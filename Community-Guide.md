@@ -16,7 +16,7 @@ Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-
 
 - [Updating](#updating)
 - [Searching on GitHub](#searching-on-github)
-- [Move merging and renaming in PC](#move-merging-and-renaming-in-pc)
+- [Move mergers and renames in PC](#move-mergers-and-renames-in-pc)
 
 
 ## Updating
@@ -44,9 +44,9 @@ To search for something in the source code with…
 See also [pokecrystal's style guide for the code](https://github.com/pret/pokecrystal/blob/master/STYLE.md) and [GitHub's help page on searching](https://docs.github.com/github/searching-for-information-on-github).
 
 
-## Move merging and renaming in PC
+## Move mergers and renames in PC
 
-Polished Crystal has replaced some moves with the ones from later Generations to implement them. Some of the replaced moves gave way by getting merged into another, e.g. Withdraw and Harden into Defense Curl. Some of the mergers come with renaming:
+Polished Crystal has replaced some moves with the ones from later Generations to implement them. Some of the replaced moves gave way by getting *merged* into another, e.g. Withdraw and Harden into Defense Curl. Some of the mergers come with *renaming*:
 
 - Fury Swipes turns into "Fury Strikes" to merge Fury Attack.
 - Soft-Boiled turns into "Fresh Snack" to merge Milk Drink.
