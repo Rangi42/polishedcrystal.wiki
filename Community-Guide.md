@@ -18,6 +18,7 @@ Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-
 - [Searching on GitHub](#searching-on-github)
 - [Move mergers and renames in PC](#move-mergers-and-renames-in-pc)
 - [EVs in PC](#evs-in-pc)
+- [Hidden Ability in PC](#hidden-ability-in-pc)
 
 
 ## Updating
@@ -60,3 +61,13 @@ Polished Crystal uses EVs with a maximum of 252 pts. for each of the six stats. 
 
 ### EV grinding
 Polished Crystal has the Power items and lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing until PC's Battle Tower gets updated, though.
+
+
+## Hidden Ability in PC
+With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game) turned on, an individual Pokémon in PC can have a Hidden Ability as well. Polished Crystal handles the HA as follows:
+
+- There's *always* a [5% chance](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm) of getting a Pokémon with a HA. The general ratio comes with `A1 : A2 : HA = 47.5% : 47.5% : 5%`.
+- Pokémon [spawning in a Hidden Grotto](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm) and [hatching from an Odd Egg](https://github.com/Rangi42/polishedcrystal/blob/master/data/events/odd_eggs.asm) are guaranteed to have a HA.
+- In [breeding](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm), if either of the parents is holding an Ability Capsule ("Ability Cap" in PC), the baby has a 25% chance of having a HA; if both are holding, 50%. An Egg checks this first.
+    - If the Ability isn't determined, the baby has a 60% chance of inheriting the Ability of the female (or non-Ditto) parent. The rest follows the general ratio.
+    - Example 1: Both parents are holding an AC, and the female has an HA. The baby has a total chance of having an HA by `50% + 50% * (60% + 40% * 5%) = 81%`.
