@@ -17,6 +17,7 @@ Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-
 - [Updating](#updating)
 - [Searching on GitHub](#searching-on-github)
 - [Move mergers and renames in PC](#move-mergers-and-renames-in-pc)
+- [EVs in PC](#evs-in-pc)
 
 
 ## Updating
@@ -51,3 +52,11 @@ Polished Crystal has replaced some moves with the ones from later Generations to
 - Fury Swipes turns into "Fury Strikes" to merge Fury Attack.
 - Soft-Boiled turns into "Fresh Snack" to merge Milk Drink.
 - Morning Sun turns into "HealingLight" to merge Synthesis and Moonlight and gets independent from the time of the day.
+
+
+## EVs in PC
+Polished Crystal uses EVs with a maximum of 252 pts. for each of the six stats. It has no limits to the total points, so you can max out all the EVs of a Pokémon. (It's a hybrid of the vanilla Stat Exp. and the modern EVs; it also serves to save some space code-wise.) As in the modern system, each species has its EV-yield data defined.
+
+
+### EV grinding
+Polished Crystal has the Power items and lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing until PC's Battle Tower gets updated, though.
