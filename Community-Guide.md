@@ -19,6 +19,7 @@ Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-
 - [Move mergers and renames in PC](#move-mergers-and-renames-in-pc)
 - [EVs in PC](#evs-in-pc)
 - [Hidden Ability in PC](#hidden-ability-in-pc)
+- [Color variation](#color-variation)
 
 
 ## Updating
@@ -71,3 +72,9 @@ With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/mast
 - In [breeding](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm), if either of the parents is holding an Ability Capsule ("Ability Cap" in PC), the baby has a 25% chance of having a HA; if both are holding, 50%. An Egg checks this first.
     - If the Ability isn't determined, the baby has a 60% chance of inheriting the Ability of the female (or non-Ditto) parent. The rest follows the general ratio.
     - Example 1: Both parents are holding an AC, and the female has an HA. The baby has a total chance of having an HA by `50% + 50% * (60% + 40% * 5%) = 81%`.
+
+
+## Color variation
+Quite a few players forget about the `IVs vary color` option they've turned on among [the preferences at the start of a new game](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). The subtle color variation for both Shiny and non-Shiny Pokémon [comes from DVs](https://github.com/Rangi42/polishedcrystal/blob/master/engine/gfx/vary_colors.asm), where the highest DV spread makes no changes. It has a complicated calculation so that players can't predict DVs from the tints and shades.
+
+As for Shininess, a Shiny Pokémon in Polished Crystal comes with a colored star-shaped icon as in FRLG and later.
