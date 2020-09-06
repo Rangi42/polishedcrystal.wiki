@@ -20,6 +20,7 @@ Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-
 - [EVs in PC](#evs-in-pc)
 - [Hidden Ability in PC](#hidden-ability-in-pc)
 - [Color variation](#color-variation)
+- [Regional Forms](#regional-forms)
 
 
 ## Updating
@@ -78,3 +79,47 @@ With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/mast
 Quite a few players forget about the `IVs vary color` option they've turned on among [the preferences at the start of a new game](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). The subtle color variation for both Shiny and non-Shiny Pokémon [comes from DVs](https://github.com/Rangi42/polishedcrystal/blob/master/engine/gfx/vary_colors.asm), where the highest DV spread makes no changes. It has a complicated calculation so that players can't predict DVs from the tints and shades.
 
 As for Shininess, a Shiny Pokémon in Polished Crystal comes with a colored star-shaped icon as in FRLG and later.
+
+
+## Regional Forms
+Polished Crystal have been implementing Regional Forms (RFs), and that's WIP as of mid-2020.
+
+[The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned the Red Gyarados from the Shiny variant into an independent form, and that's why you see no Shiny animations or icons for that.
+
+
+### Available from wild encounters
+- Alolan Sandshrew
+- Alolan Vulpix
+
+Their evolutions are also available with the Ice Stone implemented as well.
+
+[The core codes](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/core.asm) switch forms for wild encounters in accordance with `<Type>Landmarks`.
+
+### Available via evolutions
+- Alolan Raichu
+- Alolan Exeggutor
+- Alolan Marowak
+
+PC has added an evolution item named "Odd Souvenir" for those branched evolutions in post-game. It looks much like the Strange Souvenir from Alola.
+
+### Data in
+- Alolan Ratatta & Raticate
+- Alolan Diglett & Dugtrio
+- Alolan Meowth & Persian
+- Alolan Geodude, Glaveler, & Golem
+- Galarian Ponyta & Rapidash
+- Galarian Slowpoke & Slowbro
+- Alolan Grimer & Muk
+- Galarian Weezing
+
+These species have been implemented but haven't got their availability defined yet. This means that your opponents may use them and that you can grind Wonder Trades for them.
+
+### Absent
+- Galarian Meowth
+- Galarian Farfetch'd
+- Galarian Mr. Mime
+- Galarian Corsola
+
+Y'know, PC has no rooms for their evolutions….
+
+Wait for the Crown Tundra for Galarian Articuno, Zapdos, Moltres, and Slowking.
