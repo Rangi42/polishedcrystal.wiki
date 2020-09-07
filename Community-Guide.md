@@ -8,7 +8,8 @@ Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-
 
 ## General notice
 
-- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of 2020), and *NOT the debug build* unless you're going to work for the devs.
+- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of 2020), and *NOT the debug build* unless you're going to work for the devs. You can run a full playthrough there, with [some issues and to-dos left](https://github.com/Rangi42/polishedcrystal/issues) in Polished-Crystal-exclusive quests and features.
+- `v2.2.0` has been out of support; it's safe to say that's obsolete in terms of QoL updates.
 - An upgrade from `v2.2.0` to `v3.0.0-beta` is NOT available.
 
 
