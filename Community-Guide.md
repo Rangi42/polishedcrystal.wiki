@@ -3,7 +3,9 @@ This page lists various things from studies by Polished Crystal *players*.
 
 ## Disclaimers
 
-Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-accurate information*. The official documents and source code have always been your friends, particularly [**README**](https://github.com/Rangi42/polishedcrystal/blob/master/README.md) and [**FAQ**](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md). The game assumes that you're familiar with the main series games (MSGs), so you might also want to learn about the game mechanics of the MSGs somewhere else.
+Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-accurate information*. The master is always *the official source code in this repository*, and you'll want to delve into it with [the searching functions (below)](#searching-on-github). The official documents such as [**README**](https://github.com/Rangi42/polishedcrystal/blob/master/README.md) and [**FAQ**](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md) help you a lot as well, while [they might need some updates](https://github.com/Rangi42/polishedcrystal/issues/557).
+
+The game assumes that you're familiar with the main series games (MSGs), so you'll also want to learn about the game mechanics of the MSGs somewhere else.
 
 
 ## General notice
