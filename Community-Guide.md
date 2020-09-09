@@ -93,8 +93,9 @@ Polished Crystal have been implementing Regional Forms (RFs), and that's WIP as 
 ### Available from wild encounters
 - Alolan Sandshrew
 - Alolan Vulpix
+- Alolan Graveler
 
-Their evolutions are also available with the Ice Stone implemented as well.
+You can evolve and breed 'em all. The Ice Stone is available for those two icy species.
 
 [The core codes](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/core.asm) switch forms for wild encounters in accordance with `<Type>Landmarks`.
 
@@ -109,13 +110,12 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 - Alolan Ratatta & Raticate
 - Alolan Diglett & Dugtrio
 - Alolan Meowth & Persian
-- Alolan Geodude, Glaveler, & Golem
 - Galarian Ponyta & Rapidash
 - Galarian Slowpoke & Slowbro
 - Alolan Grimer & Muk
 - Galarian Weezing
 
-These species have been implemented but haven't got their availability defined yet. This means that your opponents may use them and that you can grind Wonder Trades for them.
+These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind Wonder Trades for getting them.
 
 ### No data
 - Galarian Meowth
