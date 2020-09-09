@@ -117,12 +117,12 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 
 These species have been implemented but haven't got their availability defined yet. This means that your opponents may use them and that you can grind Wonder Trades for them.
 
-### Absent
+### No data
 - Galarian Meowth
 - Galarian Farfetch'd
 - Galarian Mr. Mime
 - Galarian Corsola
 
-Y'know, PC has no rooms for their evolutions….
+In addition, PC has no rooms for their evolutions now.
 
-Wait for the Crown Tundra for Galarian Articuno, Zapdos, Moltres, and Slowking.
+No plans have been expressed for Galarian Articuno, Zapdos, Moltres, or Slowking. Let's see what Crown Tundra will do.
