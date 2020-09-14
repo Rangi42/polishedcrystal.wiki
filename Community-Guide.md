@@ -3,16 +3,20 @@ This page lists various things from studies by Polished Crystal *players*.
 
 ## Disclaimers
 
-Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-accurate information*. The master is always *the official source code in this repository*, and you'll want to delve into it with [the searching functions (below)](#searching-on-github). The official documents such as [**README**](https://github.com/Rangi42/polishedcrystal/blob/master/README.md) and [**FAQ**](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md) help you a lot as well, while [they might need some updates](https://github.com/Rangi42/polishedcrystal/issues/557).
-
-The game assumes that you're familiar with the main series games (MSGs), so you'll also want to learn about the game mechanics of the MSGs somewhere else.
+- Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-accurate information*.
+- The master is always *the official source code in this repository* with commented-out documentations. You'll want to delve into it with [the searching functions](#searching-on-github) below.
+- The official documents such as [**README**](https://github.com/Rangi42/polishedcrystal/blob/master/README.md) and [**FAQ**](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md) help you a lot as well, which are [now being updated](https://github.com/Rangi42/polishedcrystal/issues/557).
+- The game assumes that you're familiar with the main series games (MSGs), so you'll also want to learn about the game mechanics of the MSGs somewhere else.
 
 
 ## General notice
 
-- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of 2020), and *NOT the debug build* unless you're going to work for the devs. You can run a full playthrough there, with [some issues and to-dos left](https://github.com/Rangi42/polishedcrystal/issues) in Polished-Crystal-exclusive quests and features.
-- `v2.2.0` has been out of support; it's safe to say that's obsolete in terms of QoL updates.
+*Main article: [FAQ § Which file do I need to play?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#which-file-do-i-need-to-play)*
+
+- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of 2020). You can run a full playthrough there, with [some WIP elements](https://github.com/Rangi42/polishedcrystal/issues) for additional side quests and features.
+- `v2.2.0` is fixed in Sept. 2016, i.e. obsolete and out of support.
 - An upgrade from `v2.2.0` to `v3.0.0-beta` is NOT available.
+- Do NOT play the debug build unless you're going to work for the devs.
 
 
 ## Contents
@@ -27,6 +31,7 @@ The game assumes that you're familiar with the main series games (MSGs), so you'
 
 
 ## Updating
+
 If you're playing a `v3.0.0-beta` build and it isn't too old, you can update your `.gbc` to the latest.
 
 1. Save in-game at a "safe" zone: preferably in a Poké Center, and near the exit to go out immediately (NOT at the upper floor)
@@ -53,22 +58,28 @@ See also [pokecrystal's style guide for the code](https://github.com/pret/pokecr
 
 ## Move mergers and renames in PC
 
-Polished Crystal has replaced some moves with the ones from later Generations to implement them. Some of the replaced moves gave way by getting *merged* into another, e.g. Withdraw and Harden into Defense Curl. Some of the mergers come with *renaming*:
+*Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
-- Fury Swipes turns into "Fury Strikes" to merge Fury Attack.
-- Soft-Boiled turns into "Fresh Snack" to merge Milk Drink.
-- Morning Sun turns into "HealingLight" to merge Synthesis and Moonlight and gets independent from the time of the day.
+Polished Crystal has replaced some moves with the ones from later Generations to implement them. Some of the replaced moves gave way by getting *merged* into another, and some of the mergers come with *renaming*. Those moves have [the move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) handle theirs appropriately.
+
+- Fury Swipes turns into "[Fury Strikes](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm#L2196)" to merge Fury Attack.
+- Soft-Boiled turns into "[Fresh Snack](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm#L5812)" to merge Milk Drink.
+- Morning Sun turns into "[HealingLight](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/move_effects/healinglight.asm)" to merge Synthesis and Moonlight and gets independent from the time of the day.
+- [Defense Curl merges](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm#L2228) Withdraw and Harden.
 
 
 ## EVs in PC
+
 Polished Crystal uses EVs with a maximum of 252 pts. for each of the six stats. It has no limits to the total points, so you can max out all the EVs of a Pokémon. (It's a hybrid of the vanilla Stat Exp. and the modern EVs; it also serves to save some space code-wise.) As in the modern system, each species has its EV-yield data defined.
 
 
 ### EV grinding
+
 Polished Crystal has the Power items and lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing until PC's Battle Tower gets updated, though.
 
 
 ## Hidden Ability in PC
+
 With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game) turned on, an individual Pokémon in PC can have a Hidden Ability as well. Polished Crystal handles the HA as follows:
 
 - There's *always* a [5% chance](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm) of getting a Pokémon with a HA. The general ratio comes with `A1 : A2 : HA = 47.5% : 47.5% : 5%`.
@@ -79,32 +90,40 @@ With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/mast
 
 
 ## Color variation
+
+*Main article: [FAQ § My Pokémon is a different color, is it shiny?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny)*
+
 Quite a few players forget about the `IVs vary color` option they've turned on among [the preferences at the start of a new game](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). The subtle color variation for both Shiny and non-Shiny Pokémon [comes from DVs](https://github.com/Rangi42/polishedcrystal/blob/master/engine/gfx/vary_colors.asm), where the highest DV spread makes no changes. It has a complicated calculation so that players can't predict DVs from the tints and shades.
 
 As for Shininess, a Shiny Pokémon in Polished Crystal comes with a colored star-shaped icon as in FRLG and later.
 
 
 ## Regional Forms
+
 Polished Crystal have been implementing Regional Forms (RFs), and that's WIP as of mid-2020.
 
-[The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned the Red Gyarados from the Shiny variant into an independent form, and that's why you see no Shiny animations or icons for that.
+[The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form, and that's why you see no Shiny animations or icons for that.
 
 
 ### Available from wild encounters
+
 - Alolan Sandshrew
 - Alolan Vulpix
 - Alolan Graveler
 
 You can evolve and breed 'em all. The Ice Stone is available for those two icy species.
 
-[The core codes](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/core.asm) switch forms for wild encounters in accordance with `<Type>Landmarks`.
+[The core engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/core.asm) switches forms for wild encounters in accordance with `<Type>Landmarks` it defines.
+
 
 ### Available via evolutions
+
 - Alolan Raichu
 - Alolan Exeggutor
 - Alolan Marowak
 
 PC has added an evolution item named "Odd Souvenir" for those branched evolutions in post-game. It looks much like the Strange Souvenir from Alola.
+
 
 ### Data in
 - Alolan Ratatta & Raticate
@@ -117,7 +136,9 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 
 These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind Wonder Trades for getting them.
 
+
 ### No data
+
 - Galarian Meowth
 - Galarian Farfetch'd
 - Galarian Mr. Mime
