@@ -26,7 +26,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - [Move mergers and renames in PC](#move-mergers-and-renames-in-pc)
 - [EVs in PC](#evs-in-pc)
 - [Hidden Ability in PC](#hidden-ability-in-pc)
-- [Color variation](#color-variation)
+- [Color variations](#color-variations)
 - [Regional Forms](#regional-forms)
 
 
@@ -89,11 +89,13 @@ With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/mast
     - Example 1: Both parents are holding an AC, and the female has an HA. The baby has a total chance of having an HA by `50% + 50% * (60% + 40% * 5%) = 81%`.
 
 
-## Color variation
+## Color variations
 
 *Main article: [FAQ § My Pokémon is a different color, is it shiny?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny)*
 
-Quite a few players forget about the `IVs vary color` option they've turned on among [the preferences at the start of a new game](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). The subtle color variation for both Shiny and non-Shiny Pokémon [comes from DVs](https://github.com/Rangi42/polishedcrystal/blob/master/engine/gfx/vary_colors.asm), where the highest DV spread makes no changes. It has a complicated calculation so that players can't predict DVs from the tints and shades.
+Quite a few players forget about the `IVs vary color` option they've turned on among [the preferences at the start of a new game](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). With that, [the IVs\* make subtle color variations](https://github.com/Rangi42/polishedcrystal/blob/master/engine/gfx/vary_colors.asm) for both Shiny and non-Shiny Pokémon, while the highest IV spread causes no changes. It has a complicated calculation so that players can't predict IVs from the tints and shades.
+
+\* Polished Crystal gives an "IV" of 0–15 for each of the six stats. (It's a hybrid of the vanilla DVs and the modern IVs.)
 
 As for Shininess, a Shiny Pokémon in Polished Crystal comes with a colored star-shaped icon as in FRLG and later.
 
