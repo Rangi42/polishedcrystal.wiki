@@ -28,6 +28,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - [Hidden Ability in PC](#hidden-ability-in-pc)
 - [Color variations](#color-variations)
 - [Regional Forms](#regional-forms)
+- [Headbutting in PC](#headbutting-in-pc)
 
 
 ## Updating
@@ -149,3 +150,12 @@ These species have been implemented but haven't got their encounters/gifts defin
 In addition, PC has no rooms for their evolutions now.
 
 No plans have been expressed for Galarian Articuno, Zapdos, Moltres, or Slowking. Let's see what Crown Tundra will do.
+
+
+## Headbutting in PC
+
+The Headbutt trees in Polished Crystal can now give you Silver and Gold Leaves as well as wild encounters, the items you'll pay to the Move Tutors and Relearner or sell for cash.
+
+For the encounters, the trees work in the same way as in the vanilla: the rightmost digit of your Trainer ID determines which trees give rare encounters in each area. Look for a (vanilla) Headbutt-tree calculator if necessary. To get which area to go grinding, see [the Headbutt-tree encounter tables](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemons.asm) and [the Headbutt-tree map index](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemon_maps.asm). 
+
+Example 1.) Heracross appears in Azalea, but it *doesn't* for the digit of *7*—from the eastmost Headbutt tree to the westmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
