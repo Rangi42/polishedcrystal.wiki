@@ -87,7 +87,9 @@ With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/mast
 - Pokémon [spawning in a Hidden Grotto](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm) and [hatching from an Odd Egg](https://github.com/Rangi42/polishedcrystal/blob/master/data/events/odd_eggs.asm) are guaranteed to have a HA.
 - In [breeding](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm), if either of the parents is holding an Ability Capsule ("Ability Cap" in PC), the baby has a 25% chance of having a HA; if both are holding, 50%. An Egg checks this first.
     - If the Ability isn't determined, the baby has a 60% chance of inheriting the Ability of the female (or non-Ditto) parent. The rest follows the general ratio.
-    - Example 1: Both parents are holding an AC, and the female has an HA. The baby has a total chance of having an HA by `50% + 50% * (60% + 40% * 5%) = 81%`.
+    - Example 1.) Both parents are holding an AC, and the female has an HA. The baby has a total chance of having an HA by `50% + 50% * (60% + 40% * 5%) = 81%`.
+
+Note: Now that Crown Tundra introduced the Ability Patch, it may as well come to PC and change those game mechanics in future.
 
 
 ## Color variations
@@ -149,7 +151,13 @@ These species have been implemented but haven't got their encounters/gifts defin
 
 In addition, PC has no rooms for their evolutions now.
 
-No plans have been expressed for Galarian Articuno, Zapdos, Moltres, or Slowking. Let's see what Crown Tundra will do.
+
+### TBD
+
+- Galarian Articuno / Zapdos / Moltres
+- Galarian Slowking
+
+The devs are waiting for their full data to come before making plans for them. Let's see what Crown Tundra will do.
 
 
 ## Headbutting in PC
