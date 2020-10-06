@@ -13,7 +13,7 @@ This page lists various things from studies by Polished Crystal *players*.
 
 *Main article: [FAQ § Which file do I need to play?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of 2020). You can run a full playthrough there, with [some WIP elements](https://github.com/Rangi42/polishedcrystal/issues) for additional side quests and features.
+- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of 2020). You can run a full playthrough there, with [some WIP elements](#list-of-to-do-lists) for additional side quests and features.
 - `v2.2.0` is fixed in Sept. 2016, i.e. obsolete and out of support.
 - An upgrade from `v2.2.0` to `v3.0.0-beta` is NOT available.
 - Do NOT play the debug build unless you're going to work for the devs.
@@ -29,6 +29,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - [Color variations](#color-variations)
 - [Regional Forms](#regional-forms)
 - [Headbutting in PC](#headbutting-in-pc)
+- [List of to-do lists](#list-of-to-do-lists)
 
 
 ## Updating
@@ -105,7 +106,7 @@ As for Shininess, a Shiny Pokémon in Polished Crystal comes with a colored star
 
 ## Regional Forms
 
-Polished Crystal have been implementing Regional Forms (RFs), and that's WIP as of mid-2020.
+Polished Crystal have been implementing Regional Forms (RFs), and [that's WIP as of mid-2020](https://github.com/Rangi42/polishedcrystal/issues/453).
 
 [The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form, and that's why you see no Shiny animations or icons for that.
 
@@ -167,3 +168,15 @@ The Headbutt trees in Polished Crystal can now give you Silver and Gold Leaves a
 For the encounters, the trees work in the same way as in the vanilla: the rightmost digit of your Trainer ID determines which trees give rare encounters in each area. Look for a (vanilla) Headbutt-tree calculator if necessary. To get which area to go grinding, see [the Headbutt-tree encounter tables](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemons.asm) and [the Headbutt-tree map index](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemon_maps.asm). 
 
 Example 1.) Heracross appears in Azalea, but it *doesn't* for the digit of *7*—from the eastmost Headbutt tree to the westmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
+
+
+## List of to-do lists
+
+> `#general`
+> 2020-10-06 13:25 UTC
+>
+> Rangi: \[…\] There are a lot of such things that anyone could contribute to: you could PM me, collaborate on a \[new page of this wiki\] or Google Doc, whatever. I'll of course add you to the credits. =)
+
+- [The issue page of the repo](https://github.com/Rangi42/polishedcrystal/issues)
+- [TODO.md](https://github.com/Rangi42/polishedcrystal/blob/master/TODO.md): the devs' to-do list with their plans and suggestions
+- [Commented-out "TODO"s in the source code](https://github.com/Rangi42/polishedcrystal/search?q=todo&type=code) (GitHub's search function)
