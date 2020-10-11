@@ -17,6 +17,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - `v2.2.0` is fixed in Sept. 2016, i.e. obsolete and out of support.
 - An upgrade from `v2.2.0` to `v3.0.0-beta` is NOT available.
 - Do NOT play the debug build unless you're going to work for the devs.
+- Cheating is NOT officially supported. See [the `.sym` file guide](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-sym-files-for) for details.
 
 
 ## Contents
@@ -136,6 +137,7 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 
 
 ### Data in
+
 - Alolan Ratatta & Raticate
 - Alolan Diglett & Dugtrio
 - Alolan Meowth & Persian
@@ -144,7 +146,7 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 - Alolan Grimer & Muk
 - Galarian Weezing
 
-These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind Wonder Trades for getting them.
+These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind Wonder Trades for getting them. ~~or cheat for them :P~~
 
 
 ### No data
