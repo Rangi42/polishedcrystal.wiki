@@ -50,12 +50,16 @@ Too old a build may have a "save break," where only the devs can currently handl
 
 ## Searching on GitHub
 
-To search for something in the source code with…
+[FAQ lists](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#is-there-documentation-for-all-the-pok%C3%A9mon-items-moves-etc) most of the data you'll want to know, but you might as well want to look something up in the source code by yourself, e.g. items, trainers, flags, and procedures such as ifs and thens. GitHub's search functions come in handy for that purpose. Note that mobile browsers might put them in the toggle menu.
+
+To search through the source code with…
 
 - Code strings: Go to the search field, which performs a case-insensitive search. You might also want to add `extension:asm` qualifier to narrow the results.
-- File names: Press the "Go to file" button to go to the file finder. You can also use `filename:` qualifier in the search field.
+- File names: Press the "Go to file" button to open the file finder. You can also use `filename:` qualifier in the search field.
 
-See also [pokecrystal's style guide for the code](https://github.com/pret/pokecrystal/blob/master/STYLE.md) and [GitHub's help page on searching](https://docs.github.com/github/searching-for-information-on-github).
+Example 1.) Look up `ice_stone` via the search field, and the results will include a map that has one; via the file finder, and you'll see `ice_stone.png`.
+
+PC follows [pokecrystal's style guide for coding](https://github.com/pret/pokecrystal/blob/master/STYLE.md), e.g. constants in SCREAMING_SNAKE_CASE and labels in PascalCase. See also [GitHub's help page on searching](https://docs.github.com/github/searching-for-information-on-github).
 
 
 ## Move mergers and renames in PC
