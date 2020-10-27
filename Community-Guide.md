@@ -113,7 +113,7 @@ As for Shininess, a Shiny Pokémon in Polished Crystal comes with a colored star
 
 Polished Crystal have been implementing Regional Forms (RFs), and [that's WIP as of mid-2020](https://github.com/Rangi42/polishedcrystal/issues/453).
 
-[The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form, and that's why you see no Shiny animations or icons for that.
+[The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) (major spoilers there!) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form; that's why it's red without Shiny animations or icons, while "Shiny" Red Gyarados is still red as well.
 
 
 ### Available from wild encounters
