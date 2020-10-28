@@ -60,6 +60,8 @@ If you're playing a `v3.0.0-beta` build and it isn't too old, you can update you
 
 Too old a build may have a "save break," where only the devs can currently handle the update. Tell your story in Discord, and a dev will help you.
 
+Note: The devs are working on a one-go save patcher.
+
 
 ## Searching on GitHub
 
