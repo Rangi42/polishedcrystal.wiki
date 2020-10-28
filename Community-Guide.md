@@ -22,15 +22,27 @@ This page lists various things from studies by Polished Crystal *players*.
 
 ## Contents
 
+- [List of to-do lists](#list-of-to-do-lists)
 - [Updating](#updating)
 - [Searching on GitHub](#searching-on-github)
-- [Move mergers and renames in PC](#move-mergers-and-renames-in-pc)
-- [EVs in PC](#evs-in-pc)
-- [Hidden Ability in PC](#hidden-ability-in-pc)
+- [Move mergers and renames](#move-mergers-and-renames)
+- [EVs](#evs)
+- [Hidden Ability](#hidden-ability)
 - [Color variations](#color-variations)
 - [Regional Forms](#regional-forms)
-- [Headbutting in PC](#headbutting-in-pc)
-- [List of to-do lists](#list-of-to-do-lists)
+- [Headbutting](#headbutting)
+
+
+## List of to-do lists
+
+> `#general`
+> 2020-10-06 13:25 UTC
+>
+> Rangi: \[…\] There are a lot of such things that anyone could contribute to: you could PM me, collaborate on a wiki page \[this wiki\] or Google Doc, whatever. I'll of course add you to the credits. =)
+
+- [The issue page of the repo](https://github.com/Rangi42/polishedcrystal/issues), including to-dos and known issues coding-wise
+- [TODO.md](https://github.com/Rangi42/polishedcrystal/blob/master/TODO.md): the devs' to-do list with their plans and suggestions
+- [Commented-out "TODO"s in the source code](https://github.com/Rangi42/polishedcrystal/search?q=todo&type=code) (via GitHub's search function)
 
 
 ## Updating
@@ -63,7 +75,7 @@ Example 1.) Look up `ice_stone` via the search field, and the results will inclu
 PC follows [pokecrystal's style guide for coding](https://github.com/pret/pokecrystal/blob/master/STYLE.md), e.g. constants in SCREAMING_SNAKE_CASE and labels in PascalCase. See also [GitHub's help page on searching](https://docs.github.com/github/searching-for-information-on-github).
 
 
-## Move mergers and renames in PC
+## Move mergers and renames
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
@@ -75,7 +87,7 @@ Polished Crystal has replaced some moves with the ones from later Generations to
 - [Defense Curl merges](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm#L2228) Withdraw and Harden.
 
 
-## EVs in PC
+## EVs
 
 Polished Crystal uses EVs with a maximum of 252 pts. for each of the six stats. It has no limits to the total points, so you can max out all the EVs of a Pokémon. (It's a hybrid of the vanilla Stat Exp. and the modern EVs; it also serves to save some space code-wise.) As in the modern system, each species has its EV-yield data defined.
 
@@ -85,7 +97,7 @@ Polished Crystal uses EVs with a maximum of 252 pts. for each of the six stats. 
 Polished Crystal has the Power items and lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing until PC's Battle Tower gets updated, though.
 
 
-## Hidden Ability in PC
+## Hidden Ability
 
 Note: [The Ability Patch](https://www.serebii.net/itemdex/abilitypatch.shtml) has been [implemented data-wise](https://github.com/Rangi42/polishedcrystal/blob/master/engine/items/item_effects.asm#L2610) (i.e. *not obtainable yet*), so the game mechanics described below may change in future.
 
@@ -167,22 +179,10 @@ In addition, PC has no rooms for their evolutions now.
 The devs are waiting for their full data to come before making plans for them. Let's see what Crown Tundra will do.
 
 
-## Headbutting in PC
+## Headbutting
 
 The Headbutt trees in Polished Crystal can now give you Silver and Gold Leaves as well as wild encounters, the items you'll pay to the Move Tutors and Relearner or sell for cash.
 
 For the encounters, the trees work in the same way as in the vanilla: the rightmost digit of your Trainer ID determines which trees give rare encounters in each area. Look for a (vanilla) Headbutt-tree calculator if necessary. To get which area to go grinding, see [the Headbutt-tree encounter tables](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemons.asm) and [the Headbutt-tree map index](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemon_maps.asm). 
 
 Example 1.) Heracross appears in Azalea, but it *doesn't* for the digit of *7*—from the eastmost Headbutt tree to the westmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
-
-
-## List of to-do lists
-
-> `#general`
-> 2020-10-06 13:25 UTC
->
-> Rangi: \[…\] There are a lot of such things that anyone could contribute to: you could PM me, collaborate on a \[new page of this wiki\] or Google Doc, whatever. I'll of course add you to the credits. =)
-
-- [The issue page of the repo](https://github.com/Rangi42/polishedcrystal/issues)
-- [TODO.md](https://github.com/Rangi42/polishedcrystal/blob/master/TODO.md): the devs' to-do list with their plans and suggestions
-- [Commented-out "TODO"s in the source code](https://github.com/Rangi42/polishedcrystal/search?q=todo&type=code) (GitHub's search function)
