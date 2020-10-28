@@ -28,6 +28,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - [Move mergers and renames](#move-mergers-and-renames)
 - [EVs](#evs)
 - [Hidden Ability](#hidden-ability)
+- [Breeding](#breeding)
 - [Color variations](#color-variations)
 - [Regional Forms](#regional-forms)
 - [Headbutting](#headbutting)
@@ -110,6 +111,17 @@ With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/mast
 - In [breeding](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm), if either of the parents is holding an Ability Capsule ("Ability Cap" in PC), the baby has a 25% chance of having a HA; if both are holding, 50%. An Egg checks this first.
     - If the Ability isn't determined, the baby has a 60% chance of inheriting the Ability of the female (or non-Ditto) parent. The rest follows the general ratio.
     - Example 1.) Both parents are holding an AC, and the female has an HA. The baby has a total chance of having an HA by `50% + 50% * (60% + 40% * 5%) = 81%`.
+
+
+## Breeding
+
+Breeding in Polished Crystal is based on the Gen. VII game mechanics, barring [PC's Hidden Ability features](#hidden-ability).
+
+Here are some general tips as in the MSGs:
+
+- Make the most of inheritances in this order: Egg Moves; Ability; Nature with an Everstone; and perfect IVs with a Destiny Knot and an in-game gift Mr. PKMN's 6IV Ditto.
+- Speed up the hatching process with Flame Body or Magma Armor.
+- [The Masuda method works](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm#L977): PC takes all the OTIDs different from yours as coming from different languages. (In other words, the Gen. II Shiny breeding of 1/64 chance is no longer effective with the Shininess now irrelevant to IVs.)
 
 
 ## Color variations
