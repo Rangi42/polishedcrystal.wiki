@@ -87,15 +87,15 @@ Polished Crystal has the Power items and lets their EV boost apply to the Exp. S
 
 ## Hidden Ability in PC
 
+Note: [The Ability Patch](https://www.serebii.net/itemdex/abilitypatch.shtml) has been [implemented data-wise](https://github.com/Rangi42/polishedcrystal/blob/master/engine/items/item_effects.asm#L2610) (i.e. *not obtainable yet*), so the game mechanics described below may change in future.
+
 With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game) turned on, an individual Pokémon in PC can have a Hidden Ability as well. Polished Crystal handles the HA as follows:
 
-- There's *always* a [5% chance](https://github.com/Rangi42/polishedcrystal/blob/a02f81bbb19a614967261a1bd5e4e52c7959059b/engine/pokemon/move_mon.asm#L296) (as of September 2020) of getting a Pokémon with a HA. The general ratio comes with `A1 : A2 : HA = 47.5% : 47.5% : 5%`.
+- There's *always* a [5% chance](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm#L295) (as of September 2020) of getting a Pokémon with a HA. The general ratio comes with `A1 : A2 : HA = 47.5% : 47.5% : 5%`.
 - Pokémon [spawning in a Hidden Grotto](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm) and [hatching from an Odd Egg](https://github.com/Rangi42/polishedcrystal/blob/master/data/events/odd_eggs.asm) are guaranteed to have a HA.
 - In [breeding](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm), if either of the parents is holding an Ability Capsule ("Ability Cap" in PC), the baby has a 25% chance of having a HA; if both are holding, 50%. An Egg checks this first.
     - If the Ability isn't determined, the baby has a 60% chance of inheriting the Ability of the female (or non-Ditto) parent. The rest follows the general ratio.
     - Example 1.) Both parents are holding an AC, and the female has an HA. The baby has a total chance of having an HA by `50% + 50% * (60% + 40% * 5%) = 81%`.
-
-Note: Now that Crown Tundra introduced the Ability Patch, it may as well come to PC and change those game mechanics in future.
 
 
 ## Color variations
