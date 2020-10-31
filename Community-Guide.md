@@ -32,6 +32,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - [Color variations](#color-variations)
 - [Regional Forms](#regional-forms)
 - [Headbutting](#headbutting)
+- [Miscellaneous how-tos](#miscellaneous-how-tos)
 
 
 ## List of to-do lists
@@ -200,3 +201,9 @@ The Headbutt trees in Polished Crystal can now give you Silver and Gold Leaves a
 For the encounters, the trees work in the same way as in the vanilla: the rightmost digit of your Trainer ID determines which trees give rare encounters in each area. Look for a (vanilla) Headbutt-tree calculator if necessary. To get which area to go grinding, see [the Headbutt-tree encounter tables](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemons.asm) and [the Headbutt-tree map index](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemon_maps.asm). 
 
 Example 1.) Heracross appears in Azalea, but it *doesn't* for the digit of *7*—from the eastmost Headbutt tree to the westmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
+
+
+## Miscellaneous how-tos
+
+- Reset the clock: Down + B at the title screen.
+- Reset the initial options: Left + B at the title screen.
