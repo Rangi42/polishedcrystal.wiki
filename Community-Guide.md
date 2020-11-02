@@ -142,6 +142,10 @@ Polished Crystal have been implementing Regional Forms (RFs), and [that's WIP as
 
 [The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) (major spoilers there!) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form; that's why it's red without Shiny animations or icons, while "Shiny" Red Gyarados is still red as well.
 
+Note also:
+- The signature moves and Abilities don't necessarily come along due to technical limitations: e.g. Galarian Moltres is currently offensive in its stats without Berserk or Fiery Wrath.
+- Some of the RFs have their animations (`anim0`/`anim1`) undefined. See [the GFX folder](https://github.com/Rangi42/polishedcrystal/tree/master/gfx/pokemon) for those lacking theirs.
+
 
 ### Available from wild encounters
 
@@ -169,9 +173,11 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 - Alolan Diglett & Dugtrio
 - Alolan Meowth & Persian
 - Galarian Ponyta & Rapidash
-- Galarian Slowpoke & Slowbro
+- Galarian Slowpoke, Slowbro & Slowking
 - Alolan Grimer & Muk
 - Galarian Weezing
+- Galarian Articuno, Zapdos & Moltres
+
 
 These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind Wonder Trades for getting them. ~~or cheat for them :P~~
 
@@ -183,15 +189,7 @@ These species have been implemented but haven't got their encounters/gifts defin
 - Galarian Mr. Mime
 - Galarian Corsola
 
-In addition, PC has no rooms for their evolutions now.
-
-
-### TBD
-
-- Galarian Articuno / Zapdos / Moltres
-- Galarian Slowking
-
-The devs are waiting for their full data to come before making plans for them. Let's see what Crown Tundra will do.
+PC has no rooms for their evolutions, so it'll need another major update.
 
 
 ## Headbutting
