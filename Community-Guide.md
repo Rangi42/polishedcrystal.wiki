@@ -179,7 +179,7 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 - Galarian Articuno, Zapdos & Moltres
 
 
-These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind Wonder Trades for getting them. ~~or cheat for them :P~~
+These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind Wonder Trades for getting the non-Legendaries of them. ~~or cheat for them :P~~
 
 
 ### No data
