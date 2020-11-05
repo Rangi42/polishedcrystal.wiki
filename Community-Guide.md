@@ -31,6 +31,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - [Breeding](#breeding)
 - [Color variations](#color-variations)
 - [Regional Forms](#regional-forms)
+- [Wonder Trade](#wonder-trade)
 - [Headbutting](#headbutting)
 - [Miscellaneous how-tos](#miscellaneous-how-tos)
 
@@ -179,7 +180,7 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 - Galarian Articuno, Zapdos & Moltres
 
 
-These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind Wonder Trades for getting the non-Legendaries of them. ~~or cheat for them :P~~
+These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind [Wonder Trades](#wonder-trade) for getting the non-Legendaries of them. ~~or cheat for them :P~~
 
 
 ### No data
@@ -190,6 +191,11 @@ These species have been implemented but haven't got their encounters/gifts defin
 - Galarian Corsola
 
 PC has no rooms for their evolutions, so it'll need another major update.
+
+
+## Wonder Trade
+
+Polished Crystal [imitates](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/wonder_trade.asm) Wonder Trade, a Gen. VI–VII online feature, in an offline gameplay. You trade a Pokémon through a machine at the PokéCom Center in Goldenrod, and the system gets its level and returns a random Pokémon of the same level that meets conditions of [the level range](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_levels.asm) and [the form](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_variants.asm). The level range table tells that WT doesn't give the Legendaries, Unown, or Eggs.
 
 
 ## Headbutting
