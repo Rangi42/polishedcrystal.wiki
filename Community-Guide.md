@@ -72,10 +72,10 @@ Note: The devs are working on a one-go save patcher.
 
 To search through the source code with…
 
-- Code strings: Go to the search field, which performs a case-insensitive search. You might also want to add `extension:asm` qualifier to narrow the results.
-- File names: Press the "Go to file" button to open the file finder. You can also use `filename:` qualifier in the search field.
+- Code strings: Go to the search box, which performs a case-insensitive search. You might also want to add `extension:asm` qualifier to narrow the results.
+- File names: Press the "Go to file" button to open the file finder. You can also use `filename:` qualifier in the search box.
 
-Example 1.) Look up `ice_stone` via the search field, and the results will include a map that has one; via the file finder, and you'll see `ice_stone.png`.
+Example 1.) Look up `ice_stone` via the search box, and the results will include a map that has one; via the file finder, and you'll see `ice_stone.png`.
 
 PC follows [pokecrystal's style guide for coding](https://github.com/pret/pokecrystal/blob/master/STYLE.md), e.g. constants in SCREAMING_SNAKE_CASE and labels in PascalCase. See also [GitHub's help page on searching](https://docs.github.com/github/searching-for-information-on-github).
 
