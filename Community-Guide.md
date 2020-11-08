@@ -144,7 +144,7 @@ Polished Crystal have been implementing Regional Forms (RFs), and [that's WIP as
 [The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) (major spoilers there!) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form; that's why it's red without Shiny animations or icons, while "Shiny" Red Gyarados is still red as well.
 
 Note also:
-- The signature moves and Abilities don't necessarily come along due to technical limitations: e.g. Galarian Moltres is currently offensive in its stats without Berserk or Fiery Wrath.
+- The signature moves and Abilities don't necessarily come along due to technical limitations.
 - Some of the RFs have their animations (`anim0`/`anim1`) undefined. See [the GFX folder](https://github.com/Rangi42/polishedcrystal/tree/master/gfx/pokemon) for those lacking theirs.
 
 
