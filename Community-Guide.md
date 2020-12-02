@@ -101,6 +101,16 @@ Polished Crystal uses EVs with a maximum of 252 pts. for each of the six stats. 
 
 Polished Crystal has the Power items and lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing until PC's Battle Tower gets updated, though.
 
+### Best EV training spot for each stat
+
+* **HP:** Swim in the water behind the counter in Cliff Edge Gate and you'll only find Wooper and Quagsire who give HP EVs.
+* **Attack:** In Ruins of Alph the Unown give EVs in both attack and special attack.
+* **Defense:** Swim in the small pond in Celadon City and you'll only find Grimer and Muk, who give defense EVs. Alternatively you can look for wild pokemon in Victory Road, as most pokemon there give defense EVs. If you pick the second option you might want to have a pokemon with multi-hit moves or the ability Mold Breaker, since many pokemon in Victory Road have the ability Sturdy.
+* **Special Attack:** In Ruins of Alph the Unown give EVs in both attack and special attack.
+* **Special Defense:** Swim in the water in either New Bark Town, Cherrygroove City or Olivine Port, and you'll only find Tentacool and Tentacruel who give special defense EVs.
+* **Speed:** Swim in the water in Blackthorn City and you'll only find Magikarp who give speed EVs.
+Alternatively you can fish using Old Rod or Good Rod inside most towns, you'll only find Magikarp and Poliwag who both give speed EVs.
+
 
 ## Hidden Ability
 
