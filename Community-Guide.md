@@ -3,8 +3,8 @@ This page lists various things from studies by Polished Crystal *players*.
 
 ## Disclaimers
 
-- Since this is a community-driven guide, *it does NOT guarantee up-to-date, 100%-accurate information*.
-- The master is always *the official source code in this repository* with commented-out documentations. You'll want to delve into it with [the searching functions](#searching-on-github) below.
+- Since this is a community-driven guide, *it does NOT guarantee up-to-date or 100%-accurate information*.
+- The master is always *the official source code in this repository* with commented-out documentations. You'll want to delve into it with [the searching functions](#searching-on-github) described below.
 - The official documents such as [**README**](https://github.com/Rangi42/polishedcrystal/blob/master/README.md) and [**FAQ**](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md) help you a lot as well, which are [now being updated](https://github.com/Rangi42/polishedcrystal/issues/557).
 - The game assumes that you're familiar with the main series games (MSGs), so you'll also want to learn about the game mechanics of the MSGs somewhere else.
 
@@ -13,8 +13,8 @@ This page lists various things from studies by Polished Crystal *players*.
 
 *Main article: [FAQ § Which file do I need to play?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of 2020). You can run a full playthrough there, with [some WIP elements](#list-of-to-do-lists) for additional side quests and features.
-- `v2.2.0` is fixed in Sept. 2016, i.e. obsolete and out of support.
+- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of Jan. 2021). You can run a full playthrough there, with [some WIP elements](#list-of-to-do-lists) for additional side quests and features.
+- `v2.2.0` was fixed in Sept. 2016—it's obsolete and out of support.
 - An upgrade from `v2.2.0` to `v3.0.0-beta` is NOT available.
 - Do NOT play the debug build unless you're going to work for the devs.
 - Cheating is NOT officially supported. See [the `.sym` file guide](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-sym-files-for) for details.
@@ -52,7 +52,7 @@ This page lists various things from studies by Polished Crystal *players*.
 
 If you're playing a `v3.0.0-beta` build and it isn't too old, you can update your `.gbc` to the latest.
 
-1. Save in-game at a "safe" zone: preferably in a Poké Center, and near the exit to go out immediately (NOT at the upper floor)
+1. Save in-game at a "safe" zone: preferably in a Poké Center (but NOT at the upper floor), near the exit to go out immediately 
 1. As a fail-safe, keep a copy of your `.gbc`, `.sav`, and `.rtc` somewhere else
 1. Replace `.gbc` with the latest build you've grabbed
 1. Rename your `.sav` and `.rtc` to match the new `.gbc`
@@ -75,7 +75,7 @@ To search through the source code with…
 - Code strings: Go to the search box, which performs a case-insensitive search. You might also want to add `extension:asm` qualifier to narrow the results.
 - File names: Press the "Go to file" button to open the file finder. You can also use `filename:` qualifier in the search box.
 
-Example 1.) Look up `ice_stone` via the search box, and the results will include a map that has one; via the file finder, and you'll see `ice_stone.png`.
+Example 1.) Look up `ice_stone` via the search box, and the results will include a map that has one; via the file finder, `ice_stone.png`.
 
 PC follows [pokecrystal's style guide for coding](https://github.com/pret/pokecrystal/blob/master/STYLE.md), e.g. constants in SCREAMING_SNAKE_CASE and labels in PascalCase. See also [GitHub's help page on searching](https://docs.github.com/github/searching-for-information-on-github).
 
@@ -84,22 +84,23 @@ PC follows [pokecrystal's style guide for coding](https://github.com/pret/pokecr
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
-Polished Crystal has replaced some moves with the ones from later Generations to implement them. Some of the replaced moves gave way by getting *merged* into another, and some of the mergers come with *renaming*. Those moves have [the move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) handle theirs appropriately.
+Polished Crystal has replaced some moves with the ones from later Generations to implement them. Some of the replaced moves gave way by getting *merged* into another, and some of the mergers come with *renaming*. Those moves let [the move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) handle theirs appropriately.
 
 - Fury Swipes turns into "[Fury Strikes](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm#L2196)" to merge Fury Attack.
 - Soft-Boiled turns into "[Fresh Snack](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm#L5812)" to merge Milk Drink.
-- Morning Sun turns into "[HealingLight](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/move_effects/healinglight.asm)" to merge Synthesis and Moonlight and gets independent from the time of the day.
+- Morning Sun turns into "[HealingLight](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/move_effects/healinglight.asm)" to merge Synthesis and Moonlight and gets its healing amount independent from the time of the day.
 - [Defense Curl merges](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm#L2228) Withdraw and Harden.
 
 
 ## EVs
 
-Polished Crystal uses EVs with a maximum of 252 pts. for each of the six stats. It has no limits to the total points, so you can max out all the EVs of a Pokémon. (It's a hybrid of the vanilla Stat Exp. and the modern EVs; it also serves to save some space code-wise.) As in the modern system, each species has its EV-yield data defined.
+Polished Crystal uses EVs with a maximum of 252 points for each of the six stats *without* limits to the total points. (It's a hybrid of the vanilla Stat Exp. and the modern EVs; it also serves to save some space code-wise!) You can now max out all the EVs of a Pokémon in PC. Each species has its EV-yield data defined as in the modern game mechanics.
 
 
 ### EV grinding
 
-Polished Crystal has the Power items and lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing until PC's Battle Tower gets updated, though.
+Polished Crystal has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing until PC's Battle Tower gets updated, though.
+
 
 ### Best EV training spot for each stat
 
@@ -116,10 +117,10 @@ Alternatively you can fish using Old Rod or Good Rod inside most towns, you'll o
 
 Note: [The Ability Patch](https://www.serebii.net/itemdex/abilitypatch.shtml) has been [implemented data-wise](https://github.com/Rangi42/polishedcrystal/blob/master/engine/items/item_effects.asm#L2610) (i.e. *not obtainable yet*), so the game mechanics described below may change in future.
 
-With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game) turned on, an individual Pokémon in PC can have a Hidden Ability as well. Polished Crystal handles the HA as follows:
+With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game) turned on, an individual Pokémon in Polished Crystal can have a Hidden Ability as well. The game exclusively handles the HA as follows:
 
-- There's *always* a [5% chance](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm#L295) (as of September 2020) of getting a Pokémon with a HA. The general ratio comes with `A1 : A2 : HA = 47.5% : 47.5% : 5%`.
-- Pokémon [spawning in a Hidden Grotto](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm) and [hatching from an Odd Egg](https://github.com/Rangi42/polishedcrystal/blob/master/data/events/odd_eggs.asm) are guaranteed to have a HA.
+- There's *always* a [5% chance](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm#L295) (as of Jan. 2021) of getting a Pokémon with a HA. The general ratio comes with `A1 : A2 : HA = 47.5% : 47.5% : 5%`.
+- Pokémon [spawning in a Hidden Grotto](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm#L295) and [hatching from an Odd Egg](https://github.com/Rangi42/polishedcrystal/blob/master/data/events/odd_eggs.asm) are guaranteed to have a HA.
 - In [breeding](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm), if either of the parents is holding an Ability Capsule ("Ability Cap" in PC), the baby has a 25% chance of having a HA; if both are holding, 50%. An Egg checks this first.
     - If the Ability isn't determined, the baby has a 60% chance of inheriting the Ability of the female (or non-Ditto) parent. The rest follows the general ratio.
     - Example 1.) Both parents are holding an AC, and the female has an HA. The baby has a total chance of having an HA by `50% + 50% * (60% + 40% * 5%) = 81%`.
@@ -131,8 +132,8 @@ Breeding in Polished Crystal is based on the Gen. VII game mechanics, barring [P
 
 Here are some general tips as in the MSGs:
 
-- Make the most of inheritances in this order: Egg Moves; Ability; Nature with an Everstone; and perfect IVs with a Destiny Knot and an in-game gift Mr. PKMN's 6IV Ditto.
-- Speed up the hatching process with Flame Body or Magma Armor.
+- Make the most of inheritances in this order: Egg Moves; Ability; Nature with an Everstone; and perfect IVs with a Destiny Knot and a 6IV Ditto. The perfect Ditto of Polished Mr. PKMN is waiting for you to enjoy breeding!
+- Speed up the hatching process with Flame Body or Magma Armor. ~~or your emu's fast-forward :P~~
 - [The Masuda method works](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm#L977): PC takes all the OTIDs different from yours as coming from different languages. (In other words, the Gen. II Shiny breeding of 1/64 chance is no longer effective with the Shininess now irrelevant to IVs.)
 
 
@@ -149,7 +150,7 @@ As for Shininess, a Shiny Pokémon in Polished Crystal comes with a colored star
 
 ## Regional Forms
 
-Polished Crystal have been implementing Regional Forms (RFs), and [that's WIP as of mid-2020](https://github.com/Rangi42/polishedcrystal/issues/453).
+Polished Crystal have been implementing Regional Forms (RFs), and [that's WIP as of Jan. 2021](https://github.com/Rangi42/polishedcrystal/issues/453).
 
 [The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) (major spoilers there!) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form; that's why it's red without Shiny animations or icons, while "Shiny" Red Gyarados is still red as well.
 
@@ -200,12 +201,12 @@ These species have been implemented but haven't got their encounters/gifts defin
 - Galarian Mr. Mime
 - Galarian Corsola
 
-PC has no rooms for their evolutions, so it'll need another major update.
+PC has [no rooms for their evolutions at the moment](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and it'll need another major update.
 
 
 ## Wonder Trade
 
-Polished Crystal [imitates](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/wonder_trade.asm) Wonder Trade, a Gen. VI–VII online feature, in an offline gameplay. You trade a Pokémon through a machine at the PokéCom Center in Goldenrod, and the system gets its level and returns a random Pokémon of the same level that meets conditions of [the level range](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_levels.asm) and [the form](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_variants.asm). The level range table tells that WT doesn't give the Legendaries, Unown, or Eggs.
+Polished Crystal [imitates](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/wonder_trade.asm) Wonder Trade, a Gen. VI–VII online feature, in an offline gameplay. You trade a Pokémon through a machine at the PokéCom Center in Goldenrod, and the game loads its level and returns a random Pokémon of the same level that meets conditions of [the level range](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_levels.asm) and [the form](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_variants.asm). The level range table tells that WT doesn't give the Legendaries, Unown, or Eggs.
 
 
 ## Headbutting
