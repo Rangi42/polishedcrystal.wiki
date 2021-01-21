@@ -34,6 +34,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - [Wonder Trade](#wonder-trade)
 - [Headbutting](#headbutting)
 - [Miscellaneous how-tos](#miscellaneous-how-tos)
+- [Easter eggs and trivia](#easter-eggs-and-trivia)
 
 
 ## List of to-do lists
@@ -222,3 +223,8 @@ Example 1.) Heracross appears in Azalea, but it *doesn't* for the digit of *7*â€
 
 - Reset the clock: Down + B at the title screen.
 - Reset the initial options: Left + B at the title screen.
+
+
+## Easter eggs and trivia
+
+- Among the exclusive buffs on the learnsets, [Eevee](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/base_stats/eevee.asm) has taken a Tutor move that its evolutions can't be taught.
