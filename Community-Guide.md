@@ -76,9 +76,16 @@ To search through the source code with…
 - Code strings: Go to the search box, which performs a case-insensitive search. You might also want to add `extension:asm` qualifier to narrow the results.
 - File names: Press the "Go to file" button to open the file finder. You can also use `filename:` qualifier in the search box.
 
-Example 1.) Look up `ice_stone` via the search box, and the results will include a map that has one; via the file finder, `ice_stone.png`.
+The search-box results will only show you snippets. (See also [GitHub's help page on searching](https://docs.github.com/github/searching-for-information-on-github).) You might as well open the link to have the page display the code lines for you to read through.
 
-PC follows [pokecrystal's style guide for coding](https://github.com/pret/pokecrystal/blob/master/STYLE.md), e.g. constants in SCREAMING_SNAKE_CASE and labels in PascalCase. See also [GitHub's help page on searching](https://docs.github.com/github/searching-for-information-on-github).
+PC follows [pokecrystal's style guide for coding](https://github.com/pret/pokecrystal/blob/master/STYLE.md), e.g. constants in SCREAMING_SNAKE_CASE and labels in PascalCase. 
+
+Git users can `git grep`, of course.
+
+
+### Search examples
+- The search box: `ice_stone` (or `ice stone`, a space in-between) ➡️  maps with the item(s), etc.
+- The file finder: `ice_stone` (or `icestone`, no other symbols in-between) ➡️ `ice_stone.png`, etc.
 
 
 ## Move mergers and renames
