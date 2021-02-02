@@ -13,10 +13,10 @@ This page lists various things from studies by Polished Crystal *players*.
 
 *Main article: [FAQ § Which file do I need to play?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of Jan. 2021). You can run a full playthrough there, with [some WIP elements](#list-of-to-do-lists) for additional side quests and features.
-- `v2.2.0` was fixed in Sept. 2016—it's obsolete and out of support.
-- An upgrade from `v2.2.0` to `v3.0.0-beta` is NOT available.
+- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of Feb. 2021). You can run a full playthrough there, with [some WIP elements](#list-of-to-do-lists) for additional side quests and features.
 - Do NOT play the debug build unless you're going to work for the devs.
+- `v2.2.0` was fixed in Sept. 2016—it's obsolete and out of support.
+- An upgrade of your save file from `v2.2.0` to `v3.0.0-beta` is NOT available.
 - Cheating is NOT officially supported. See [the `.sym` file guide](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-sym-files-for) for details.
 
 
@@ -80,7 +80,7 @@ The search-box results will only show you snippets. (See also [GitHub's help pag
 
 PC follows [pokecrystal's style guide for coding](https://github.com/pret/pokecrystal/blob/master/STYLE.md), e.g. constants in SCREAMING_SNAKE_CASE and labels in PascalCase. 
 
-Git users can `git grep`, of course.
+Command line users can `grep` (or `git grep`), of course.
 
 
 ### Search examples
@@ -107,7 +107,7 @@ Polished Crystal uses EVs with a maximum of 252 points for each of the six stats
 
 ### EV grinding
 
-Polished Crystal has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing until PC's Battle Tower gets updated, though.
+Polished Crystal has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing [until PC's Battle Tower gets updated](https://github.com/Rangi42/polishedcrystal/issues/591), though.
 
 
 ### Best EV training spot for each stat
@@ -158,7 +158,7 @@ As for Shininess, a Shiny Pokémon in Polished Crystal comes with a colored star
 
 ## Regional Forms
 
-Polished Crystal have been implementing Regional Forms (RFs), and [that's WIP as of Jan. 2021](https://github.com/Rangi42/polishedcrystal/issues/453).
+Polished Crystal have been implementing Regional Forms (RFs), and [that's WIP as of Feb. 2021](https://github.com/Rangi42/polishedcrystal/issues/453).
 
 [The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) (major spoilers there!) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form; that's why it's red without Shiny animations or icons, while "Shiny" Red Gyarados is still red as well.
 
@@ -236,4 +236,4 @@ Example 1.) Heracross appears in Azalea, but it *doesn't* for the digit of *7*�
 
 ## Easter eggs and trivia
 
-- Among the exclusive buffs on the learnsets, [Eevee](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/base_stats/eevee.asm) has taken a Tutor move that its evolutions can't be taught.
+- Among the exclusive buffs on the learnsets, [Eevee](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/base_stats/eevee.asm) has taken a Tutor move that its evolutions can't be taught. It was a "Prism Tutor move" for Eevee.
