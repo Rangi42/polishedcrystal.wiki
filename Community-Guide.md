@@ -69,7 +69,7 @@ Note: The devs are working on a one-go save patcher.
 
 ## Searching on GitHub
 
-[FAQ lists](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#is-there-documentation-for-all-the-pok%C3%A9mon-items-moves-etc) most of the data you'll want to know, but you might as well want to look something up in the source code by yourself, e.g. items, trainers, flags, and procedures such as ifs and thens. GitHub's search functions come in handy for that purpose. Note that mobile browsers might put them in the toggle menu.
+[FAQ lists](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#is-there-documentation-for-all-the-pok%C3%A9mon-items-moves-etc) most of the data you'll want to know, but you might as well want to look something up in the source code by yourself, e.g. items, trainers, flags, and procedures such as ifs and thens. GitHub's search functions come in handy for that purpose in your browser. Note that mobile browsers might put them in the toggle menu.
 
 To search through the source code with…
 
@@ -123,7 +123,7 @@ Alternatively you can fish using Old Rod or Good Rod inside most towns, you'll o
 
 ## Hidden Ability
 
-Note: [The Ability Patch](https://www.serebii.net/itemdex/abilitypatch.shtml) has been effective, implemented as a Battle Tower reward. The game mechanics described below may change in future.
+Note: [The Ability Patch](https://bulbapedia.bulbagarden.net/wiki/Ability_Patch) has been effective, implemented as a Battle Tower reward. The game mechanics described below may change in future.
 
 With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game) turned on, an individual Pokémon in Polished Crystal can have a Hidden Ability as well. The game exclusively handles the HA as follows:
 
@@ -142,7 +142,7 @@ Here are some general tips as in the MSGs:
 
 - Make the most of inheritances in this order: Egg Moves; Ability; Nature with an Everstone; and perfect IVs with a Destiny Knot and a 6IV Ditto. The perfect Ditto of Polished Mr. PKMN is waiting for you to enjoy breeding!
 - Speed up the hatching process with Flame Body or Magma Armor. ~~or your emu's fast-forward :P~~
-- [The Masuda method works](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm#L977): PC takes all the OTIDs different from yours as coming from different languages. (In other words, the Gen. II Shiny breeding of 1/64 chance is no longer effective with the Shininess now irrelevant to IVs.)
+- [The Masuda method](https://bulbapedia.bulbagarden.net/wiki/Masuda_method) [works](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm#L977): PC takes all the OTIDs different from yours as coming from different languages. (In other words, the Gen. II Shiny breeding of 1/64 chance is no longer effective with the Shininess now irrelevant to IVs.)
 
 
 ## Color variations
@@ -199,7 +199,7 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 - Galarian Articuno, Zapdos & Moltres
 
 
-These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may use them and that you can grind [Wonder Trades](#wonder-trade) for getting the non-Legendaries of them. ~~or cheat for them :P~~
+These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may have them and that you can grind [Wonder Trades](#wonder-trade) for getting the non-Legendaries of them. ~~or cheat for them :P~~
 
 
 ### No data
