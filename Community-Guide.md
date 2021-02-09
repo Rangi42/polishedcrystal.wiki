@@ -107,7 +107,7 @@ Polished Crystal uses EVs with a maximum of 252 points for each of the six stats
 
 ### EV grinding
 
-Polished Crystal has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't become a thing [until PC's Battle Tower gets updated](https://github.com/Rangi42/polishedcrystal/issues/591), though.
+Polished Crystal has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't be mandatory in a regular playthrough but should be for Polished Battle Tower challenges.
 
 
 ### Best EV training spot for each stat
@@ -123,7 +123,7 @@ Alternatively you can fish using Old Rod or Good Rod inside most towns, you'll o
 
 ## Hidden Ability
 
-Note: [The Ability Patch](https://www.serebii.net/itemdex/abilitypatch.shtml) has been [implemented data-wise](https://github.com/Rangi42/polishedcrystal/blob/master/engine/items/item_effects.asm#L2610) (i.e. *not obtainable yet*), so the game mechanics described below may change in future.
+Note: [The Ability Patch](https://www.serebii.net/itemdex/abilitypatch.shtml) has been effective, implemented as a Battle Tower reward. The game mechanics described below may change in future.
 
 With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game) turned on, an individual Pokémon in Polished Crystal can have a Hidden Ability as well. The game exclusively handles the HA as follows:
 
