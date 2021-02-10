@@ -84,6 +84,7 @@ Command line users can `grep` (or `git grep`), of course.
 
 
 ### Search examples
+
 - The search box: `ice_stone` (or `ice stone`, a space in-between) ➡️  maps with the item(s), etc.
 - The file finder: `ice_stone` (or `icestone`, no other symbols in-between) ➡️ `ice_stone.png`, etc.
 
@@ -169,9 +170,10 @@ Note also:
 
 ### Available from wild encounters
 
-- Alolan Sandshrew
-- Alolan Vulpix
+- Alolan Sandshrew & Sandslash
+- Alolan Vulpix & Ninetales
 - Alolan Graveler
+- Alolan Diglett & Dugtrio
 
 You can evolve and breed 'em all. The Ice Stone is available for those two icy species.
 
@@ -190,14 +192,12 @@ PC has added an evolution item named "Odd Souvenir" for those branched evolution
 ### Data in
 
 - Alolan Ratatta & Raticate
-- Alolan Diglett & Dugtrio
 - Alolan Meowth & Persian
 - Galarian Ponyta & Rapidash
 - Galarian Slowpoke, Slowbro & Slowking
 - Alolan Grimer & Muk
 - Galarian Weezing
 - Galarian Articuno, Zapdos & Moltres
-
 
 These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may have them and that you can grind [Wonder Trades](#wonder-trade) for getting the non-Legendaries of them. ~~or cheat for them :P~~
 
