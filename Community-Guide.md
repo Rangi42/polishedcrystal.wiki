@@ -177,7 +177,7 @@ Note also:
 
 You can evolve and breed 'em all. The Ice Stone is available for those two icy species.
 
-[The core engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/core.asm) switches forms for wild encounters in accordance with `<Type>Landmarks` it defines.
+[The wild encounter tables](https://github.com/Rangi42/polishedcrystal/tree/master/data/wild) define which form to appear. An area may give more than one forms of the same species in this way, e.g. both Kantonian and Alolan Graveler in Rock Tunnel. (The forms in wild encounters [used to be area-specific as defined in the core engine](https://github.com/Rangi42/polishedcrystal/commit/e1336d94abce6a2206146f7d8bd994c8e2103cd0#diff-8f38534eee3d418694a7c1e975ea0f91d93a20eb233c981138422c6abc6f9b06) with some areas assigned as such.)
 
 
 ### Available via evolutions
