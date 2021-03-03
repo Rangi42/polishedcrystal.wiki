@@ -6,7 +6,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - Since this is a community-driven guide, *it does NOT guarantee up-to-date or 100%-accurate information*.
 - The master is always *the official source code in this repository* with commented-out documentations. You'll want to delve into it with [the searching functions](#searching-on-github) described below.
 - The official documents such as [**README**](https://github.com/Rangi42/polishedcrystal/blob/master/README.md) and [**FAQ**](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md) help you a lot as well, which are [now being updated](https://github.com/Rangi42/polishedcrystal/issues/557).
-  - That update campaign is also summing up the difference between Polished and "Faithful" Polished but hasn't finished it yet.
+  - That update campaign is also summing up the differences between Polished and "Faithful" Polished but hasn't finished it yet; see [the full list of conditionals for Faithful](https://github.com/Rangi42/polishedcrystal/search?q=DEF+FAITHFUL) (via GitHub's search function) instead, as shown in FAQ.
   - The changelog document needs more updates with summaries as well; see [the commit history](https://github.com/Rangi42/polishedcrystal/commits/master) instead.
 - The game assumes that you're familiar with the main series games (MSGs), so you'll also want to learn about the game mechanics of the MSGs somewhere else.
 
