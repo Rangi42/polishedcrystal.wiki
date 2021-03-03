@@ -214,7 +214,7 @@ PC has [no rooms for their evolutions at the moment](https://github.com/Rangi42/
 
 ## Wonder Trade
 
-Polished Crystal [imitates](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/wonder_trade.asm) Wonder Trade, a Gen. VI–VII online feature, in an offline gameplay. You trade a Pokémon through a machine at the PokéCom Center in Goldenrod, and the game loads its level and returns a random Pokémon of the same level that meets conditions of [the level range](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_levels.asm) and [the form](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_variants.asm). The level range table tells that WT doesn't give the Legendaries, Unown, or Eggs.
+Polished Crystal [imitates](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/wonder_trade.asm) Wonder Trade, a Gen. VI–VII online feature, in an offline gameplay. You trade a Pokémon through a machine at the PokéCom Center in Goldenrod, and the game loads its level and returns a random Pokémon of the same level that meets conditions of [the level range](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_levels.asm) and [the form](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_variants.asm). Unlike the MSG counterparts, the machine also accepts an Egg and then sends you another Egg. The level range table tells that WT doesn't give the Legendaries or Unown, or Eggs for non-Egg deposits.
 
 
 ## Headbutting
