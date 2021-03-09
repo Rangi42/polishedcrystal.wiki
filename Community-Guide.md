@@ -35,6 +35,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - [Regional Forms](#regional-forms)
 - [Wonder Trade](#wonder-trade)
 - [Headbutting](#headbutting)
+- [Bug-Catching Contest](#bug-catching-contest)
 - [Miscellaneous how-tos](#miscellaneous-how-tos)
 - [Easter eggs and trivia](#easter-eggs-and-trivia)
 
@@ -228,6 +229,27 @@ Headbutt is itself a Tutor Move in Ilex Forest and, unlike that in HG/SS, costs 
 For the encounters, the trees work in the same way as in the vanilla: the rightmost digit of your Trainer ID determines which trees give rare encounters in each area. Look for a (vanilla) Headbutt-tree calculator if necessary. To get which area to go grinding, see [the Headbutt-tree encounter tables](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemons.asm) and [the Headbutt-tree map index](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemon_maps.asm). 
 
 Example 1.) Heracross appears in Azalea, but it *doesn't* for the digit of *7*—from the eastmost Headbutt tree to the westmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
+
+
+## Bug-Catching Contest
+
+*TL;DR*: Save before your entry and go for a Lv. 15 Butterfree/Beedrill/Venomoth, a Lv. 14 Scyther/Pinsir, or a no-damage-caught Lv. 16 Venonat to win first place. Quit as soon as you catch one and see if you’re the winner. Soft-reset if you're not. 
+
+
+### Polished mechanics
+
+- [First-place prizes](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/specials.asm#L140-L145) are now relevant to times of day.
+- [Encounters](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/bug_contest_mons.asm) can also give Venomoth and Yanma.
+- [The scoring system](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/bug_contest/contest.asm#L355) has been slightly updated (described below) with the IV bonus more intuitive than [bitwise calculations in vanilla](https://bulbapedia.bulbagarden.net/wiki/Bug-Catching_Contest#Scoring).
+
+### Scoring
+
+Score = BasePoints + Bonuses, where:
+
+- BasePoints = 4 * MaxHP + Atk + Def + SpAtk + SpDef + Spe (actual values; make sure to count the base-stats buffs in Polished!)
+- IV Bonus: +6 for each 8+ IV
+- Remaining HP Bonus: + floor ( RemainingHP / 8 )
+- Item Bonus: +1 for a held item
 
 
 ## Miscellaneous how-tos
