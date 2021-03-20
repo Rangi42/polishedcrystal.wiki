@@ -15,7 +15,7 @@ This page lists various things from studies by Polished Crystal *players*.
 
 *Main article: [FAQ § Which file do I need to play?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of Feb. 2021). You can run a full playthrough there, with [some WIP elements](#list-of-to-do-lists) for additional side quests and features.
+- *Be sure to play [**the latest build**](https://github.com/Rangi42/polishedcrystal/releases)*, namely **`v3.0.0-beta`** (as of Mar. 2021). You can run a full playthrough there, with [some WIP elements](#list-of-to-do-lists) for additional side quests and features.
 - Do NOT play the debug build unless you're going to work for the devs.
 - `v2.2.0` was fixed in Sept. 2016—it's obsolete and out of support.
 - An upgrade of your save file from `v2.2.0` to `v3.0.0-beta` is NOT available.
@@ -54,20 +54,20 @@ This page lists various things from studies by Polished Crystal *players*.
 
 ## Updating
 
-If you're playing a `v3.0.0-beta` build and it isn't too old, you can update your `.gbc` to the latest.
+Polished has introduced a *save patcher* `.bsp`, listed among [the latest build release](https://github.com/Rangi42/polishedcrystal/releases), since [the "New Box" major update](https://github.com/Rangi42/polishedcrystal/commit/6303b29258b72c19faa72e23d3380220d1d12daa) went live on 2021-03-20. The patcher can enable `v3.0.0-beta` save files from 2019 and on to work with the latest `.gbc` build.
 
-1. Save in-game at a "safe" zone: preferably in a Poké Center (but NOT at the upper floor), near the exit to go out immediately 
+The repository has [a BSP directory](https://github.com/Rangi42/polishedcrystal/tree/master/tools/bsp), which links a BSP patcher tool webpage by the dev of BSP and contains a stand-alone tool of `.htm` and `.js` available when cloned.
+
+1. Save in-game in a Poké Center or Goldenrod PCC (but NOT at the upper floor), which is a "safe" zone for save patching
+    - Preferably near the exit, to go out immediately
 1. As a fail-safe, keep a copy of your `.gbc`, `.sav`, and `.rtc` somewhere else
-1. Replace `.gbc` with the latest build you've grabbed
-1. Rename your `.sav` and `.rtc` to match the new `.gbc`
+1. Grab the latest `.gbc` and `.bsp`
+1. Open a BSP patcher tool and patch your `.sav` with the `.bsp`
+1. Make sure that the latest `.gbc` and the patched `.sav` have replaced the old counterparts and that your `.gbc`, `.sav`, and `.rtc` are all named the same
 1. Play the game and get out of Poké Center immediately to let it re-calc everything right
-1. Make sure that your Pokémon in your party (and box back in Poké Center) are safe and sound
-    1. An update concerning crucial Pokémon data would force you to deposit and draw each of your Pokémon in your party to get them right
+1. Make sure that your Pokémon in your party and box back in Poké Center are safe and sound
+    - An update concerning crucial Pokémon data would force you to deposit and draw each of your Pokémon in your party to get them right
 1. Save in-game
-
-Too old a build may have a "save break," where only the devs can currently handle the update. Tell your story in Discord, and a dev will help you.
-
-Note: The devs are working on a one-go save patcher.
 
 
 ## Searching on GitHub
