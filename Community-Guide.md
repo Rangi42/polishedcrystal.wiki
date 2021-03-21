@@ -54,15 +54,24 @@ This page lists various things from studies by Polished Crystal *players*.
 
 ## Updating
 
-Polished has introduced a *save patcher* `.bsp`, listed among [the latest build release](https://github.com/Rangi42/polishedcrystal/releases), since [the "New Box" major update](https://github.com/Rangi42/polishedcrystal/commit/6303b29258b72c19faa72e23d3380220d1d12daa) went live on 2021-03-20. The patcher can enable `v3.0.0-beta` save files from 2019 and on to work with the latest `.gbc` build.
+`v3.0.0-beta` gets frequent updates (hence beta!); with some additional steps, you can keep your save `.sav` compatible with the latest build `.gbc`. You don't have to do it for every update, though; you'll want to maybe every quarter of the year.
 
-The repository has [a BSP directory](https://github.com/Rangi42/polishedcrystal/tree/master/tools/bsp), which links a BSP patcher tool webpage by the dev of BSP and contains a stand-alone tool of `.htm` and `.js` available when cloned.
+
+### Save patcher
+
+Some updates of `v3.0.0-beta` are major enough to come with restructuring; Polished has introduced a *save patcher* `.bsp`, listed among [the latest build release](https://github.com/Rangi42/polishedcrystal/releases), since [the "New Box" major update](https://github.com/Rangi42/polishedcrystal/commit/6303b29258b72c19faa72e23d3380220d1d12daa) went live on 2021-03-20. The patcher can upgrade `v3.0.0-beta` save files since around Nov. 2019. (Early/Mid 2019 is not officially supported but might as well work.) BSP patchers require a patcher tool, e.g. [Prism's](http://pokemonprism.com/patcher.html).
+
+[The BSP directory of the repository](https://github.com/Rangi42/polishedcrystal/tree/master/tools/bsp) is self-explanatory and contains a stand-alone tool of `.htm` and `.js` available when cloned, and also links BSP-dev's patcher-tool webpage.
+
+
+### Updating steps
 
 1. Save in-game in a Poké Center or Goldenrod PCC (but NOT at the upper floor), which is a "safe" zone for save patching
     - Preferably near the exit, to go out immediately
 1. As a fail-safe, keep a copy of your `.gbc`, `.sav`, and `.rtc` somewhere else
 1. Grab the latest `.gbc` and `.bsp`
 1. Open a BSP patcher tool and patch your `.sav` with the `.bsp`
+    - If the `.sav` is already compatible, the patcher tool will show as such
 1. Make sure that the latest `.gbc` and the patched `.sav` have replaced the old counterparts and that your `.gbc`, `.sav`, and `.rtc` are all named the same
 1. Play the game and get out of Poké Center immediately to let it re-calc everything right
 1. Make sure that your Pokémon in your party and box back in Poké Center are safe and sound
@@ -81,7 +90,7 @@ To search through the source code with…
 
 The search-box results will only show you snippets. (See also [GitHub's help page on searching](https://docs.github.com/github/searching-for-information-on-github).) You might as well open the link to have the page display the code lines for you to read through.
 
-PC follows [pokecrystal's style guide for coding](https://github.com/pret/pokecrystal/blob/master/STYLE.md), e.g. constants in SCREAMING_SNAKE_CASE and labels in PascalCase. 
+Polished follows [pokecrystal's style guide for coding](https://github.com/pret/pokecrystal/blob/master/STYLE.md), e.g. constants in SCREAMING_SNAKE_CASE and labels in PascalCase. 
 
 Command line users can `grep` (or `git grep`), of course.
 
@@ -96,7 +105,7 @@ Command line users can `grep` (or `git grep`), of course.
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
-Polished Crystal has replaced some moves with the ones from later Generations to implement them. Some of the replaced moves gave way by getting *merged* into another, and some of the mergers come with *renaming*. Those moves let [the move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) handle theirs appropriately.
+Polished has replaced some moves with the ones from later Generations to implement them. Some of the replaced moves gave way by getting *merged* into another, and some of the mergers come with *renaming*. Those moves let [the move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) handle theirs appropriately.
 
 - Fury Swipes turns into "[Fury Strikes](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm#L2196)" to merge Fury Attack.
 - Soft-Boiled turns into "[Fresh Snack](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm#L5812)" to merge Milk Drink.
@@ -106,12 +115,12 @@ Polished Crystal has replaced some moves with the ones from later Generations to
 
 ## EVs
 
-Polished Crystal uses EVs with a maximum of 252 points for each of the six stats *without* limits to the total points. (It's a hybrid of the vanilla Stat Exp. and the modern EVs; it also serves to save some space code-wise!) You can now max out all the EVs of a Pokémon in PC. Each species has its EV-yield data defined as in the modern game mechanics.
+Polished uses EVs with a maximum of 252 points for each of the six stats *without* limits to the total points. (It's a hybrid of the vanilla Stat Exp. and the modern EVs; it also serves to save some space code-wise!) You can now max out all the EVs of a Pokémon in Polished. Each species has its EV-yield data defined as in the modern game mechanics.
 
 
 ### EV grinding
 
-Polished Crystal has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't be mandatory in a regular playthrough but should be for Polished Battle Tower challenges.
+Polished has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't be mandatory in a regular playthrough but should be for Polished Battle Tower challenges.
 
 
 ### Best EV training spot for each stat
@@ -129,24 +138,24 @@ Alternatively you can fish using Old Rod or Good Rod inside most towns, you'll o
 
 Note: [The Ability Patch](https://bulbapedia.bulbagarden.net/wiki/Ability_Patch) has been effective, implemented as a Battle Tower reward. The game mechanics described below may change in future.
 
-With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game) turned on, an individual Pokémon in Polished Crystal can have a Hidden Ability as well. The game exclusively handles the HA as follows:
+With [the Abilities option](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game) turned on, an individual Pokémon in Polished can have a Hidden Ability as well. The game exclusively handles the HA as follows:
 
 - There's *always* a [5% chance](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm#L295) (as of Jan. 2021) of getting a Pokémon with a HA. The general ratio comes with `A1 : A2 : HA = 47.5% : 47.5% : 5%`.
 - Pokémon [spawning in a Hidden Grotto](https://github.com/Rangi42/polishedcrystal/blob/master/engine/pokemon/move_mon.asm#L295) and [hatching from an Odd Egg](https://github.com/Rangi42/polishedcrystal/blob/master/data/events/odd_eggs.asm) are guaranteed to have a HA.
-- In [breeding](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm), if either of the parents is holding an Ability Capsule ("Ability Cap" in PC), the baby has a 25% chance of having a HA; if both are holding, 50%. An Egg checks this first.
+- In [breeding](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm), if either of the parents is holding an Ability Capsule ("Ability Cap" in Polished), the baby has a 25% chance of having a HA; if both are holding, 50%. An Egg checks this first.
     - If the Ability isn't determined, the baby has a 60% chance of inheriting the Ability of the female (or non-Ditto) parent. The rest follows the general ratio.
     - Example 1.) Both parents are holding an AC, and the female has an HA. The baby has a total chance of having an HA by `50% + 50% * (60% + 40% * 5%) = 81%`.
 
 
 ## Breeding
 
-Breeding in Polished Crystal is based on the Gen. VII game mechanics, barring [PC's Hidden Ability features](#hidden-ability).
+Breeding in Polished is based on the Gen. VII game mechanics, barring [PC's Hidden Ability features](#hidden-ability).
 
 Here are some general tips as in the MSGs:
 
 - Make the most of inheritances in this order: Egg Moves; Ability; Nature with an Everstone; and perfect IVs with a Destiny Knot and a 6IV Ditto. The perfect Ditto of Polished Mr. PKMN is waiting for you to enjoy breeding!
 - Speed up the hatching process with Flame Body or Magma Armor. ~~or your emu's fast-forward :P~~
-- [The Masuda method](https://bulbapedia.bulbagarden.net/wiki/Masuda_method) [works](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm#L977): PC takes all the OTIDs different from yours as coming from different languages. (In other words, the Gen. II Shiny breeding of 1/64 chance is no longer effective with the Shininess now irrelevant to IVs.)
+- [The Masuda method](https://bulbapedia.bulbagarden.net/wiki/Masuda_method) [works](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/daycare.asm#L977): Polished takes all the OTIDs different from yours as coming from different languages. (In other words, the Gen. II Shiny breeding of 1/64 chance is no longer effective with the Shininess now irrelevant to IVs.)
 
 
 ## Color variations
@@ -155,20 +164,20 @@ Here are some general tips as in the MSGs:
 
 Quite a few players forget about the `IVs vary color` option they've turned on among [the preferences at the start of a new game](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). With that, [the IVs\* make subtle color variations](https://github.com/Rangi42/polishedcrystal/blob/master/engine/gfx/vary_colors.asm) for both Shiny and non-Shiny Pokémon, while the highest IV spread causes no changes. It has a complicated calculation so that players can't predict IVs from the tints and shades.
 
-\* Polished Crystal gives an "IV" of 0–15 for each of the six stats. (It's a hybrid of the vanilla DVs and the modern IVs.)
+\* Polished gives an "IV" of 0–15 for each of the six stats. (It's a hybrid of the vanilla DVs and the modern IVs.)
 
-As for Shininess, a Shiny Pokémon in Polished Crystal comes with a colored star-shaped icon as in FRLG and later.
+As for Shininess, a Shiny Pokémon in Polished comes with a colored star-shaped icon as in FRLG and later.
 
 
 ## Regional Forms
 
-Polished Crystal have been implementing Regional Forms (RFs), and [that's WIP as of Feb. 2021](https://github.com/Rangi42/polishedcrystal/issues/453).
+Polished has been implementing Regional Forms (RFs), and [that's WIP as of Mar. 2021](https://github.com/Rangi42/polishedcrystal/issues/453).
 
-[The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) (major spoilers there!) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. PC has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form; that's why it's red without Shiny animations or icons, while "Shiny" Red Gyarados is still red as well.
+[The form table](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/variant_forms.asm) (major spoilers there!) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`. Polished has also turned [the Red Gyarados](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) from the Shiny variant into an independent form; that's why it's red without Shiny animations or icons, while "Shiny" Red Gyarados is still red as well.
 
 Note also:
 - The signature moves and Abilities don't necessarily come along due to technical limitations.
-- Some of the RFs have their animations (`anim0`/`anim1`) undefined. See [the GFX folder](https://github.com/Rangi42/polishedcrystal/tree/master/gfx/pokemon) for those lacking theirs.
+- Some of the RFs have their animations undefined, i.e. their `anim0` and `anim1` in [the GFX directory](https://github.com/Rangi42/polishedcrystal/tree/master/gfx/pokemon) being empty. See the directory for details.
 
 
 ### Available from wild encounters
@@ -189,7 +198,7 @@ You can evolve and breed 'em all. The Ice Stone is available for those two icy s
 - Alolan Exeggutor
 - Alolan Marowak
 
-PC has added an evolution item named "Odd Souvenir" for those branched evolutions in post-game. It looks much like the Strange Souvenir from Alola.
+Polished has added an evolution item named "Odd Souvenir" for those branched evolutions in post-game. It looks much like the Strange Souvenir from Alola.
 
 
 ### Data in
@@ -212,21 +221,21 @@ These species have been implemented but haven't got their encounters/gifts defin
 - Galarian Mr. Mime
 - Galarian Corsola
 
-PC has [no rooms for their evolutions at the moment](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and it'll need another major update.
+Polished has [no rooms for their evolutions at the moment](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and it'll need another major update.
 
 
 ## Wonder Trade
 
-Polished Crystal [imitates](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/wonder_trade.asm) Wonder Trade, a Gen. VI–VII online feature, in an offline gameplay. You trade a Pokémon through a machine at the PokéCom Center in Goldenrod, and the game loads its level and returns a random Pokémon of the same level that meets conditions of [the level range](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_levels.asm) and [the form](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_variants.asm). Unlike the MSG counterparts, the machine also accepts an Egg and then sends you another Egg. The level range table tells that WT doesn't give the Legendaries or Unown, or Eggs for non-Egg deposits.
+Polished [imitates](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/wonder_trade.asm) Wonder Trade, a Gen. VI–VII online feature, in an offline gameplay. You trade a Pokémon through a machine at the PokéCom Center in Goldenrod, and the game loads its level and returns a random Pokémon of the same level that meets conditions of [the level range](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_levels.asm) and [the form](https://github.com/Rangi42/polishedcrystal/blob/master/data/pokemon/valid_variants.asm). Unlike the MSG counterparts, the machine also accepts an Egg and then sends you another Egg. The level range table tells that WT doesn't give the Legendaries or Unown, or Eggs for non-Egg deposits.
 
 
 ## Headbutting
 
-The Headbutt trees in Polished Crystal can now give you Silver and Gold Leaves as well as wild encounters, the items you'll pay to the Move Tutors and Relearner or sell for cash.
+The Headbutt trees in Polished can now give you Silver and Gold Leaves as well as wild encounters, the items you'll pay to the Move Tutors and Relearner or sell for cash.
 
 Headbutt is itself a Tutor Move in Ilex Forest and, unlike that in HG/SS, costs a Silver Leaf as with the others—but whoa, the item happens to be hidden just near the Tutor. Some Pokémon learn the move via level-up as well, of course.
 
-For the encounters, the trees work in the same way as in the vanilla: the rightmost digit of your Trainer ID determines which trees give rare encounters in each area. Look for a (vanilla) Headbutt-tree calculator if necessary. To get which area to go grinding, see [the Headbutt-tree encounter tables](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemons.asm) and [the Headbutt-tree map index](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemon_maps.asm). 
+Headbutting encounters work in the same way as in vanilla: the rightmost digit of your Trainer ID determines which tree in an area gives rare encounters. See [the Headbutting encounter tables](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemons.asm) and [the Headbutt-tree map index](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/treemon_maps.asm) to get which area to go grinding, and refer to a Headbutt-tree calculator for vanilla (e.g. [reddit](https://www.reddit.com/r/pokemon/comments/72tbz7/a_tool_for_finding_the_right_headbutt_tree_when/)) to learn which tree to aim.  
 
 Example 1.) Heracross appears in Azalea, but it *doesn't* for the digit of *7*—from the eastmost Headbutt tree to the westmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
 
