@@ -36,6 +36,7 @@ This page lists various things from studies by Polished Crystal *players*.
 - [Wonder Trade](#wonder-trade)
 - [Headbutting](#headbutting)
 - [Bug-Catching Contest](#bug-catching-contest)
+- [Battle facilities](#battle-facilities)
 - [Miscellaneous how-tos](#miscellaneous-how-tos)
 - [Easter eggs and trivia](#easter-eggs-and-trivia)
 
@@ -120,7 +121,7 @@ Polished uses EVs with a maximum of 252 points for each of the six stats *withou
 
 ### EV grinding
 
-Polished has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't be mandatory in a regular playthrough but should be for Polished Battle Tower challenges.
+Polished has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't be mandatory in a regular playthrough but should be for [Polished Battle Tower](#battle-facilities) challenges.
 
 
 ### Best EV training spot for each stat
@@ -245,13 +246,13 @@ Example 1.) Heracross appears in Azalea, but it *doesn't* for the digit of *7*�
 *TL;DR*: Save before your entry and go for a Lv. 15 Butterfree/Beedrill/Venomoth, a Lv. 14 Scyther/Pinsir, or a no-damage-caught Lv. 16 Venonat to win first place. Quit as soon as you catch one and see if you’re the winner. Soft-reset if you're not. 
 
 
-### Polished mechanics
+### Polished Bug-catching mechanics
 
 - [First-place prizes](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/specials.asm#L140-L145) are now relevant to times of day.
 - [Encounters](https://github.com/Rangi42/polishedcrystal/blob/master/data/wild/bug_contest_mons.asm) can also give Venomoth and Yanma.
 - [The scoring system](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/bug_contest/contest.asm#L355) has been slightly updated (described below) with the IV bonus more intuitive than [bitwise calculations in vanilla](https://bulbapedia.bulbagarden.net/wiki/Bug-Catching_Contest#Scoring).
 
-### Scoring
+### Bug-Catching Scoring
 
 Score = BasePoints + Bonuses, where:
 
@@ -259,6 +260,19 @@ Score = BasePoints + Bonuses, where:
 - IV Bonus: +6 for each 8+ IV
 - Remaining HP Bonus: + floor ( RemainingHP / 8 )
 - Item Bonus: +1 for a held item
+
+
+## Battle facilities
+
+Polished has two end-game battle facilities located at each of the port cities.
+
+### Battle Tower
+
+Polished Battle Tower has replaced the vanilla counterpart west of Olivine. The game has a roster of [four tiers](https://github.com/Rangi42/polishedcrystal/blob/master/data/battle_tower/parties.asm), and your win streaks will make opponents stronger [in accordance with the tiers](https://github.com/Rangi42/polishedcrystal/blob/master/data/battle_tower/tiers.asm).
+
+### Battle Factory
+
+Polished Battle Factory has arrived at the then construction site at Vermilion. It's based on the HG/SS counterpart. (See [the update document](https://github.com/Rangi42/polishedcrystal/pull/611) for details mechanics-wise.) The game gives rental Pokémon from the BT roster (i.e. polished!) in line with the difficulty level. 
 
 
 ## Miscellaneous how-tos
