@@ -1,1 +1,1 @@
-Welcome to the polishedcrystal wiki!
+This is a community-driven wiki for Polished Crystal. Not all information might be entirely up to date as a result.
