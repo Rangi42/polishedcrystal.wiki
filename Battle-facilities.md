@@ -6,14 +6,14 @@ Each facility challenge run consists of 7 trainers. As you win more battles in a
 
 Pokémon sets in the facilities are grouped into 4 tiers; D, C, B and A, which roughly corresponds to the Pokémon's strength. A Trainer gets a team composed of 3 Pokémon from these tiers, with the exact tier depending on their "difficulty level", which varies between 1-8. This also correspond to the Battle Points reward you get for winning the battle. The difficulty levels are as follows:
 
-1: CDD
-2: BDD or CCD
-3: BCD or CCC
-4: BCC or BBD
-5: ACC or BBC
-6: ABC or BBB
-7: AAC or ABB
-8: AAB
+1. CDD
+2. BDD or CCD
+3. BCD or CCC
+4. BCC or BBD
+5. ACC or BBC
+6. ABC or BBB
+7. AAC or ABB
+8. AAB
 
 The rental draft gives 6 Pokémon from both options instead of giving 2 groups of 3 at random. For example, the initial draft for your first challenge will give you a selection of one B-tier Pokémon, 2 C-tier Pokémon and 3 D-tier Pokémon (shuffled at random), corresponding to a difficulty level of 2.
 
@@ -27,14 +27,14 @@ In the Battle Tower, you choose 3 of your own Pokémon that obeys the rules for 
 
 The difficulty level and BP reward of the opponents you face are as follows:
 
-Challenge run 1: 1, 2, 2, 3, 3, 4, 5, 20 total
-Challenge run 2: 2, 3, 3, 4, 4, 5, 6, 27 total
-Challenge run 3: 3, 4, 4, 5, 5, 6, 7, 34 total (Tycoon run)
-Challenge run 4: 4, 5, 5, 6, 6, 7, 8, 41 total
-Challenge run 5: 5, 6, 6, 7, 7, 8, 8, 47 total
-Challenge run 6: 6, 7, 7, 8, 8, 8, 8, 52 total (Tycoon run)
-Challenge run 7: 7, 8, 8, 8, 8, 8, 8, 55 total
-Challenge run 8 and onwards are all at difficulty level 8, and a successful run gives a total of 56BP.
+* Challenge run 1: 1, 2, 2, 3, 3, 4, 5, 20 total
+* Challenge run 2: 2, 3, 3, 4, 4, 5, 6, 27 total
+* Challenge run 3: 3, 4, 4, 5, 5, 6, 7, 34 total (Tycoon run)
+* Challenge run 4: 4, 5, 5, 6, 6, 7, 8, 41 total
+* Challenge run 5: 5, 6, 6, 7, 7, 8, 8, 47 total
+* Challenge run 6: 6, 7, 7, 8, 8, 8, 8, 52 total (Tycoon run)
+* Challenge run 7: 7, 8, 8, 8, 8, 8, 8, 55 total
+* Challenge run 8 and onwards are all at difficulty level 8, and a successful run gives a total of 56BP.
 
 ## Battle Factory
 
@@ -44,13 +44,13 @@ In the Battle Factory, you battle with rental Pokémon instead of your own. At t
 
 The difficulty level and BP reward of the opponents you face are as follows:
 
-Challenge run 1: 1, 1, 1, 2, 2, 2, 3, 12 total
-Challenge run 2: 2, 2, 2, 3, 3, 3, 4, 19 total
-Challenge run 3: 3, 3, 3, 4, 4, 4, 5, 26 total (Tycoon run)
-Challenge run 4: 4, 4, 4, 5, 5, 5, 6, 33 total
-Challenge run 5: 5, 5, 5, 6, 6, 6, 7, 40 total
-Challenge run 6: 6, 6, 6, 7, 7, 7, 8, 47 total (Tycoon run)
-Challenge run 7: 7, 7, 7, 8, 8, 8, 8, 53 total
-Challenge run 8 and onwards are all at difficulty level 8, and a successful run gives a total of 56BP.
+* Challenge run 1: 1, 1, 1, 2, 2, 2, 3, 12 total
+* Challenge run 2: 2, 2, 2, 3, 3, 3, 4, 19 total
+* Challenge run 3: 3, 3, 3, 4, 4, 4, 5, 26 total (Tycoon run)
+* Challenge run 4: 4, 4, 4, 5, 5, 5, 6, 33 total
+* Challenge run 5: 5, 5, 5, 6, 6, 6, 7, 40 total
+* Challenge run 6: 6, 6, 6, 7, 7, 7, 8, 47 total (Tycoon run)
+* Challenge run 7: 7, 7, 7, 8, 8, 8, 8, 53 total
+* Challenge run 8 and onwards are all at difficulty level 8, and a successful run gives a total of 56BP.
 
 The draft's difficulty level corresponds to the difficulty level of the 6th Trainer you would face in that challenge run. In addition to this, for every 6 times you swap one of your Pokémon with one that the last Trainer you battled used, your initial draft's difficulty level will be increased by 1. For example, if you were to swap every single time in the first challenge run, the 2nd run's draft would give you Pokémon corresponding to difficulty level 4 instead of difficulty level 3.
