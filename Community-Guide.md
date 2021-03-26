@@ -1,3 +1,9 @@
+*Notice: This wiki itself has now become a community-driven guide! Page splitting and refactoring are under way.*
+
+↪️ [Top page](Home)
+
+---
+
 This page lists various things from studies by Polished Crystal *players*.
 
 
