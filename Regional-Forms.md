@@ -47,7 +47,7 @@ Polished has added an evolution item named "Odd Souvenir" for those branched evo
 - Galarian Weezing
 - Galarian Articuno, Zapdos & Moltres
 
-These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may have them and that you can grind [Wonder Trades](Wonder Trade) for getting the non-Legendaries of them. ~~or cheat for them :P~~
+These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may have them and that you can grind [[Wonder Trades|Wonder Trade]] for getting the non-Legendaries of them. ~~or cheat for them :P~~
 
 
 ### No data
