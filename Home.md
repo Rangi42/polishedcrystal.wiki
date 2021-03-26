@@ -1,7 +1,7 @@
 This is a community-driven wiki for Polished Crystal. Not all information might be entirely up to date as a result. It is created by players, for players. The only fully accurate, fully up to date, information, is the source code in the 'master' branch for the game.
 
 
-## General notice
+## General game-play notice 
 
 *Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
