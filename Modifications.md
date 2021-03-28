@@ -68,8 +68,8 @@ Polished has implemented newer moves by replacing older ones.
 |  90 | Avalanche       | Fissure       |
 |  96 | Hone Claws      | Meditate      |
 | 102 | Dragon Pulse    | Mimic         |
-| 106 | Rock Blast      | Harden        |
-| 110 | Aqua Tail       | Withdraw      |
+| 106 | Rock Blast      | (Harden)      |
+| 110 | Aqua Tail       | (Withdraw)    |
 | 117 | Flash Cannon    | Bide          |
 | 119 | Scald           | Mirror Move   |
 | 120 | Trick Room      | Selfdestruct  |
