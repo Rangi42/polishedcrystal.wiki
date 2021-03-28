@@ -32,4 +32,5 @@ Alternatively you can fish using Old Rod or Good Rod inside most towns, you'll o
 
 ## Trivia
 
+- The vanilla Gen. I and II have the IVs more determinant than do later Generations and thus let them often referred to as "determinant values" (**DVs**); as a matter of fact, the term "DV(s)" prevails in the code of Polished.
 - The Power items + Exp. Share combo used to be a mere oversight but has become one of the Easter eggs of the game.
