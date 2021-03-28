@@ -25,7 +25,7 @@ Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
 
 Some moves gave way by getting *merged* into another, and some of the mergers come with *renaming*. The game lets [the move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) handle theirs appropriately.
 
-| Move           | Renamed from | Merged with          | Animation |
+| Move           | Renamed from | Merging              | Animation |
 |----------------|--------------|----------------------|-----------|
 | Defense Curl   | ---          | Harden, Withdraw     | Harden's / Withdraw's for [those users](../blob/master/data/pokemon/withdraw_harden_users.asm) |
 | *Fury Strikes* | Fury Swipes  | Fury Attack          | Fury Attack's for [those users](../blob/master/data/pokemon/fury_attack_users.asm) |
