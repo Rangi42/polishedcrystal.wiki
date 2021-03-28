@@ -8,9 +8,12 @@ See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITH
 {{stub section}}
 
 
-## Move attributes
+## Moves
 
 Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
+
+Moves are all updated based on Gen. VIII, and some have also taken exclusive mods.
+
 
 ### Move mergers and renames
 
@@ -124,9 +127,30 @@ Polished has implemented newer moves by replacing older ones.
 - Struggle is now handled extraordinarily, moved into "#255".
 
 
-### Move buffs and nerfs
+### Move attribute mods on Modified
 
-{{stub section}}
+Canon updates throughout Generations are excluded here.
+
+
+|   # | Move           | Mods                                                              |
+|----:|----------------|-------------------------------------------------------------------|
+|  15 | Cut            | BP: 60 << 50 <br> Type: Steel << Normal <br> Acc.: 100% << 95%    |
+|  19 | Fly            | Acc. : 100% << 95%                                                |
+|  36 | Take Down      | Acc.: 100% << 85% <br> PP: 15 << 20                               |
+|  47 | Sing           | Acc.: 75% << 55%                                                  |
+|  48 | Supersonic     | Acc.: 65% << 55%                                                  |
+|  70 | Strength       | Type: Fighting << Normal                                          |
+|  83 | Fire Spin      | BP: 40 << 35 <br> Acc.: 90% << 85%                                |
+|  91 | Dig            | BP: 90 << 80                                                      |
+| 118 | Metronome      | Type: ??? << Normal <br> PP: 20 << 10                             |
+| 152 | Crabhammer     | Acc.: 95% << 90%                                                  |
+| 154 | *Fury Strikes* | BP: 20 << 18 <br> Acc.: 85% << 80%                                |
+| 190 | Octazooka      | BP: 75 << 65 <br> Acc.: 95% << 85% <br> Effect chance: 30% << 50% |
+| 220 | Pain Split     | Type: Ghost                                                       |
+| 229 | Rapid Spin     | PP: 20                                                            |
+| 237 | Hidden Power   | Type: ??? << Normal <br> BP: 70 << 60                             |
+| 250 | Whirlpool      | BP: 40 << 35 <br> Acc.: 90% << 85%                                |
+| 255 | Struggle       | Type: ??? << Normal                                               |
 
 
 ## Learnsets
