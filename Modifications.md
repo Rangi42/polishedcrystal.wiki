@@ -65,7 +65,7 @@ Polished has implemented newer moves by replacing older ones.
 |  28 | Toxic Spikes    | Sand Attack   |
 |  31 | Trick           | (Fury Attack) |
 |  32 | Hex             | Horn Drill    |
-|  39 | Tail Whip       | Hail          |
+|  39 | Hail            | Tail Whip     |
 |  41 | U-Turn          | Twineedle     |
 |  54 | Calm Mind       | Mist          |
 |  66 | Close Combat    | Submission    |
