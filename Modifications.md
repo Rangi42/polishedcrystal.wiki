@@ -16,7 +16,8 @@ Full list at [the `base_stats` directory](../tree/master/data/pokemon/base_stats
 
 ## Moves
 
-Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
+- Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
+- A [`.png` pic of the move list table by attributes](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png) is also available.
 
 
 ### Move mergers and renames
