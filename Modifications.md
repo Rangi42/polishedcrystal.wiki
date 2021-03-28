@@ -60,8 +60,8 @@ Polished has implemented newer moves by replacing older ones.
 |  20 | Dazzling Gleam  | Bind          |
 |  21 | Volt Switch     | Slam          |
 |  25 | Flare Blitz     | Mega Kick     |
-|  26 | Jump Kick       | Stone Edge    |
-|  27 | Rolling Kick    | Focus Blast   |
+|  26 | Stone Edge      | Jump Kick     |
+|  27 | Focus Blast     | Rolling Kick  |
 |  28 | Toxic Spikes    | Sand Attack   |
 |  31 | Trick           | (Fury Attack) |
 |  32 | Hex             | Horn Drill    |
