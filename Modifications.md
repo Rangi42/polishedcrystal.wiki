@@ -10,15 +10,7 @@ See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITH
 
 ## Move attributes
 
-### Later-Gen. moves
-
-{{stub section}}
-
-
-### Move buffs and nerfs
-
-{{stub section}}
-
+Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
 
 ### Move mergers and renames
 
@@ -34,3 +26,95 @@ Some moves gave way by getting *merged* into another, and some of the mergers co
 | [*HealingLight*](../blob/master/engine/battle/move_effects/healinglight.asm) | Morning Sun  | Synthesis, Moonlight | Synthesis's for Grass type; <br> Moonlight at night; <br> Morning Sun's otherwise |
 
 *HealingLight* now gets its healing amount independent from times of day.
+
+
+### Later-Gen. moves
+
+Polished has implemented newer moves by replacing older ones.
+
+|   # | New             | Old           |
+|----:|-----------------|---------------|
+|   1 | Acrobatics      | Pound         |
+|   4 | Aereal Ace      | Comet Punch   |
+|   5 | Dragon Claw     | Mega Punch    |
+|  11 | X-Scissor       | Vicegrip      |
+|  12 | Night Slash     | Guillotine    |
+|  13 | Air Slash       | Razor Wind    |
+|  18 | Sucker Punch    | Whirlwind     |
+|  20 | Dazzling Gleam  | Bind          |
+|  21 | Volt Switch     | Slam          |
+|  25 | Flare Blitz     | Mega Kick     |
+|  26 | Jump Kick       | Stone Edge    |
+|  27 | Rolling Kick    | Focus Blast   |
+|  28 | Toxic Spikes    | Sand Attack   |
+|  31 | Trick           | (Fury Attack) |
+|  32 | Hex             | Horn Drill    |
+|  39 | Tail Whip       | Hail          |
+|  41 | U-Turn          | Twineedle     |
+|  54 | Calm Mind       | Mist          |
+|  66 | Close Combat    | Submission    |
+|  90 | Avalanche       | Fissure       |
+|  96 | Hone Claws      | Meditate      |
+| 102 | Dragon Pulse    | Mimic         |
+| 106 | Rock Blast      | Harden        |
+| 110 | Aqua Tail       | Withdraw      |
+| 117 | Flash Cannon    | Bide          |
+| 119 | Scald           | Mirror Move   |
+| 120 | Trick Room      | Selfdestruct  |
+| 121 | Skill Swap      | Egg Bomb      |
+| 123 | Gunk Shot       | Smog          |
+| 124 | Venoshock       | Sludge        |
+| 125 | Earth Power     | Bone Club     |
+| 128 | Icicle Crash    | Clamp         |
+| 130 | Iron Head       | Skull Bash    |
+| 131 | Icicle Spear    | Spike Cannon  |
+| 132 | Bulldoze        | Constrict     |
+| 134 | Roost           | Kinesis       |
+| 139 | Poison Jab      | Poison Gas    |
+| 140 | Bullet Punch    | Barrage       |
+| 142 | Draining Kiss   | Lovely Kiss   |
+| 143 | Brave Bird      | Sky Attack    |
+| 145 | Water Pulse     | Bubble        |
+| 149 | Extrasensory    | Psywave       |
+| 151 | Dragon Dance    | Acid Armor    |
+| 159 | Bulk Up         | Sharpen       |
+| 165 | Giga Impact     | (Struggle)    |
+| 167 | Drain Punch     | Triple Kick   |
+| 169 | Will-o-Wisp     | Spider Web    |
+| 170 | Zen Headbutt    | Mind Reader   |
+| 171 | Façade          | Nightmare     |
+| 172 | Flame Charge    | Flame Wheel   |
+| 173 | Hyper Voice     | Snore         |
+| 175 | Gyro Ball       | Flail         |
+| 176 | Energy Ball     | Conversion2   |
+| 178 | Seed Bomb       | Cotton Spore  |
+| 180 | Astonish        | Spite         |
+| 181 | Ice Shard       | Powder Snow   |
+| 197 | Power Gem       | Detect        |
+| 198 | Wild Charge     | Bone Rush     |
+| 199 | Power Whip      | Lock-On       |
+| 208 | Shell Smash     | (Milk Drink)  |
+| 210 | Bug Bite        | Fury Cutter   |
+| 217 | Psystrike       | Present       |
+| 218 | Bug Buzz        | Frustration   |
+| 230 | Shadow Claw     | Sweet Scent   |
+| 233 | Aura Sphere     | Vital Throw   |
+| 235 | Hurricane       | (Synthesis)   |
+| 236 | Knock Off       | (Moonlight)   |
+| 239 | Aqua Jet        | Twister       |
+| 249 | Brick Break\*   | Rock Smash    |
+| 251 | Dark Pulse      | Beat Up       |
+| 252 | Moonblast       | ---           |
+| 253 | Play Rough      | ---           |
+| 254 | Disarming Voice | ---           |
+| 255 | (Struggle)      | ---           |
+
+\* Only on Modified
+
+- Several moves have their [name](../blob/master/data/moves/names.asm) shortened a bit; e.g. Dazzling Gleam >> `DazzlinGleam`.
+- Struggle is now handled extraordinarily, moved into "#255".
+
+
+### Move buffs and nerfs
+
+{{stub section}}
