@@ -6,7 +6,7 @@ Polished has a hybrid game mechanics of the modern and the vanilla for stats.
 The **IVs** in Polished range from 0 to 15 and are stored for each of the six stats. The flawless IVs would thus be `FFFFFF`.
 
 - The IVs determines the type of [Hidden Power](../blob/master/engine/battle/hidden_power.asm#L27) as expected.
-- The game has the `IVs vary color` option among [the game-play preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). (Oh, this seems to be [forgettable](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny). :P) The IVs will then make [subtle color variations](../blob/master/engine/gfx/vary_colors.asm) for *both* Shiny and non-Shiny Pokémon, whereas the flawless IVs will cause no changes. It has a complicated calculation so that players can't predict IVs from the tints and shades. Shiny Pokémon has a star-shaped icon as in FRLG and later.
+- The game has the `IVs vary color` option among [the initial game-play preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). (Oh, this seems to be [forgettable](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny). :P) The IVs will then make [subtle color variations](../blob/master/engine/gfx/vary_colors.asm) for *both* Shiny and non-Shiny Pokémon, whereas the flawless IVs will cause no changes. It has a complicated calculation so that players can't predict IVs from the tints and shades. Shiny Pokémon has a star-shaped icon as in FRLG and later.
 - The IVs are no longer relevant to the Shininess as in later Generations.
 
 
