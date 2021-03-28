@@ -23,9 +23,18 @@ Some moves gave way by getting *merged* into another, and some of the mergers co
 | Defense Curl   | ---          | Harden, Withdraw     | Harden's / Withdraw's for [those users](../blob/master/data/pokemon/withdraw_harden_users.asm) |
 | *Fury Strikes* | Fury Swipes  | Fury Attack          | Fury Attack's for [those users](../blob/master/data/pokemon/fury_attack_users.asm) |
 | *Fresh Snack*  | Soft-Boiled  | Milk Drink           | Milk Drink's for Miltank |
-| [*HealingLight*](../blob/master/engine/battle/move_effects/healinglight.asm) | Morning Sun  | Synthesis, Moonlight | Synthesis's for Grass type; <br> Moonlight at night; <br> Morning Sun's otherwise |
+| [*Healing Light*](../blob/master/engine/battle/move_effects/healinglight.asm) | Morning Sun  | Synthesis, Moonlight | Synthesis's for Grass type; <br> Moonlight at night; <br> Morning Sun's otherwise |
 
-*HealingLight* now gets its healing amount independent from times of day.
+*Healing Light* now gets its healing amount independent from times of day.
+
+Some moves look like a merger in terms of [learnsets](#learnsets):
+
+- Mean Look << Spider Web
+- Protect << Detect
+- Reversal << Flail
+- Leer << Tail Whip
+- Wrap << Bind, Constrict
+- Tackle << Pound
 
 
 ### Later-Gen. moves
@@ -118,3 +127,15 @@ Polished has implemented newer moves by replacing older ones.
 ### Move buffs and nerfs
 
 {{stub section}}
+
+
+## Learnsets
+
+The game has re-organized Gen. VII learnsets with the implemented 255 moves, resulting in so many replacements. Look up all the replacements in [`evos_attacks.asm`](../blob/master/data/pokemon/evos_attacks.asm), which comments most of them reasonably.
+
+
+### Notable replacements
+
+- Mud-Slap << Sand Attack
+- Close Combat << Superpower, Hammer Arm
+- Recover and alike << *some* of Heal Pulse, Aqua Ring and alike
