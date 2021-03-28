@@ -1,7 +1,7 @@
 {{stub page}}
 
 - Basic data are all updated with Gen. VII or VIII, and some have taken exclusive mods on top of that.
-- The slots of Pokémon species and moves are both limited to two bytes: 254 species and 255 moves, thanks to the extraordinary handling of Eggs and Struggle, respectively. The game has been realized as such with them.
+- The slots of Pokémon species and moves are both limited to one byte (or "8 bits") each: 254 species and 255 moves, thanks to the extraordinary handling of Eggs and Struggle, respectively. The game has been realized as such with them.
   - "9-bit species" project has been [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and "10-bit move" project has been suggested; but those would take time.
 
 See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITHFUL) (via GitHub's search).
