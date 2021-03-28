@@ -1,5 +1,9 @@
 {{stub page}}
 
+- Basic data are all updated with Gen. VII or VIII, and some have taken exclusive mods on top of that.
+- The slots of Pokémon species and moves are both limited to two bytes: 254 species and 255 moves, thanks to the extraordinary handling of Eggs and Struggle, respectively. The game has been realized as such with them.
+  - "9-bit species" project has been [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and "10-bit move" project has been suggested; but those would take time.
+
 See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITHFUL) (via GitHub's search).
 
 
@@ -7,12 +11,12 @@ See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITH
 
 {{stub section}}
 
+Full list at [the `base_stats` directory](../tree/master/data/pokemon/base_stats)
+
 
 ## Moves
 
 Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
-
-Moves are all updated based on Gen. VIII, and some have also taken exclusive mods.
 
 
 ### Move mergers and renames
@@ -123,14 +127,12 @@ Polished has implemented newer moves by replacing older ones.
 
 \* Only on Modified
 
-- Several moves have their [name](../blob/master/data/moves/names.asm) shortened a bit; e.g. Dazzling Gleam >> `DazzlinGleam`.
-- Struggle is now handled extraordinarily, moved into "#255".
+Several moves have their [name](../blob/master/data/moves/names.asm) shortened a bit; e.g. Dazzling Gleam >> `DazzlinGleam`.
 
 
 ### Move attribute mods on Modified
 
 Canon updates throughout Generations are excluded here.
-
 
 |   # | Move           | Mods                                                              |
 |----:|----------------|-------------------------------------------------------------------|
