@@ -21,13 +21,12 @@ Polished has the Power items and, as an exclusive QoL update, lets their EV boos
 
 ### Best EV training spot for each stat
 
-* **HP:** Swim in the water behind the counter in Cliff Edge Gate and you'll only find Wooper and Quagsire who give HP EVs.
-* **Attack:** In Ruins of Alph the Unown give EVs in both attack and special attack.
-* **Defense:** Swim in the small pond in Celadon City and you'll only find Grimer and Muk, who give defense EVs. Alternatively you can look for wild pokemon in Victory Road, as most pokemon there give defense EVs. If you pick the second option you might want to have a pokemon with multi-hit moves or the ability Mold Breaker, since many pokemon in Victory Road have the ability Sturdy.
-* **Special Attack:** In Ruins of Alph the Unown give EVs in both attack and special attack.
-* **Special Defense:** Swim in the water in either New Bark Town, Cherrygroove City or Olivine Port, and you'll only find Tentacool and Tentacruel who give special defense EVs.
-* **Speed:** Swim in the water in Blackthorn City and you'll only find Magikarp who give speed EVs.
-Alternatively you can fish using Old Rod or Good Rod inside most towns, you'll only find Magikarp and Poliwag who both give speed EVs.
+* **HP:** Surf in the water behind the counter in Cliff Edge Gate to encounter only Wooper and Quagsire.
+* **Attack:** Go to the Ruins of Alph, since Unown gives both Atk and Sp. Atk EVs.
+* **Defense:** Surf in the small pond in Celadon City to encounter only Grimer and Muk. Alternatively, look for random wild encounters in Victory Road, most of whom give Defense EVs (and EXPs), while (preferably) dealing with their Sturdy with multi-hit moves or Mold Breaker.
+* **Special Attack:** Again, the Ruins of Alph for Unown.
+* **Special Defense:** Surf at either New Bark Town, Cherrygrove City or Olivine Port to encounter only Tentacool and Tentacruel.
+* **Speed:** Surf at Blackthorn City to encounter only Magikarp. Alternatively, spam Old Rod or Good Rod at most towns to encounter only Magikarp and Poliwag.
 
 
 ## Trivia
