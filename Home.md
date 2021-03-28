@@ -27,6 +27,7 @@ This is a community-driven wiki for Polished Crystal. Not all information might 
 - [[Contributing]] with a list of to-do lists of the project
 - [[Save patcher and upgrading]]
 - [[IVs and EVs]]
+- [[Modifications]] (stub)
 - [[Regional Forms]]
 - [[Headbutt trees]]
 - [[Wonder Trade]]
