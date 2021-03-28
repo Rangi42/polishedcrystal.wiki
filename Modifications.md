@@ -149,8 +149,8 @@ Canon updates throughout Generations are excluded here.
 | 152 | Crabhammer     | Acc.: 95% << 90%                                                  |
 | 154 | *Fury Strikes* | BP: 20 << 18 <br> Acc.: 85% << 80%                                |
 | 190 | Octazooka      | BP: 75 << 65 <br> Acc.: 95% << 85% <br> Effect chance: 30% << 50% |
-| 220 | Pain Split     | Type: Ghost                                                       |
-| 229 | Rapid Spin     | PP: 20                                                            |
+| 220 | Pain Split     | Type: Ghost << Normal                                             |
+| 229 | Rapid Spin     | PP: 20 << 40                                                      |
 | 237 | Hidden Power   | Type: ??? << Normal <br> BP: 70 << 60                             |
 | 250 | Whirlpool      | BP: 40 << 35 <br> Acc.: 90% << 85%                                |
 | 255 | Struggle       | Type: ??? << Normal                                               |
