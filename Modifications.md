@@ -1,15 +1,13 @@
-{{stub page}}
-
-- Basic data are all updated with Gen. VII or VIII, and some have taken exclusive mods on top of that.
-- The slots of Pokémon species and moves are both limited to one byte (or "8 bits") each: 254 species and 255 moves, thanks to the extraordinary handling of Eggs and Struggle, respectively. The game has been realized as such with them.
-  - "9-bit species" project has been [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and "10-bit move" project has been suggested; but those would take time.
+- Move and Pokémon types are updated to match Gen. VI, VII and VIII with a few more changes on top of that in the Modified version.
+- Pokémon species and moves are both limited to one byte (or "8 bits") each: 254 species and 255 moves (due to Eggs and Struggle respectively).
+  - The "9-bit species" project is [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and a "10-bit move" project has been suggested; these will take time.
 
 See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITHFUL) (via GitHub's search).
 
 
 ## Pokémon stats
 
-{{stub section}}
+In the Modified version, Pokémon base stat totals have been updated to match later Gens. There are additional stat increases to make Pokémon such as Farfetch'd more viable.
 
 Full list at [the `base_stats` directory](../tree/master/data/pokemon/base_stats)
 
@@ -17,25 +15,25 @@ Full list at [the `base_stats` directory](../tree/master/data/pokemon/base_stats
 ## Moves
 
 - Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
-- A [`.png` pic of the move list table by attributes](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png) is also available.
+- A [picture](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png) of the move list table by attributes is also available.
 
 
 ### Move mergers and renames
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
-Some moves gave way by getting *merged* into another, and some of the mergers come with *renaming*. The game lets [the move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) handle theirs appropriately.
+Some moves have been *merged* together, so some of the move names are renamed. The game's [move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) is able to play different animations for the same move depending on the Pokémon.
 
-| Move           | Renamed from | Merging              | Animation |
+| Move           | Renamed from | Merged               | Animation |
 |----------------|--------------|----------------------|-----------|
-| Defense Curl   | ---          | Harden, Withdraw     | Harden's / Withdraw's for [those users](../blob/master/data/pokemon/withdraw_harden_users.asm) |
-| *Fury Strikes* | Fury Swipes  | Fury Attack          | Fury Attack's for [those users](../blob/master/data/pokemon/fury_attack_users.asm) |
-| *Fresh Snack*  | Soft-Boiled  | Milk Drink           | Milk Drink's for Miltank |
-| [*Healing Light*](../blob/master/engine/battle/move_effects/healinglight.asm) | Morning Sun  | Synthesis, Moonlight | Synthesis's for Grass type; <br> Moonlight at night; <br> Morning Sun's otherwise |
+| Defense Curl   | ---          | Harden, Withdraw     | [Harden / Withdraw](../blob/master/data/pokemon/withdraw_harden_users.asm) |
+| Fury Strikes | Fury Swipes  | Fury Attack          | [Fury Attack](../blob/master/data/pokemon/fury_attack_users.asm) |
+| Fresh Snack  | Soft-Boiled  | Milk Drink           | Milk Drink for Miltank |
+| [Healing Light](../blob/master/engine/battle/move_effects/healinglight.asm) | Morning Sun  | Synthesis, Moonlight | Synthesis for Grass types; <br> Moonlight at night; <br> Morning Sun otherwise |
 
-*Healing Light* now gets its healing amount independent from times of day.
+Healing Light's healing amount is now independent from the time of day.
 
-Some moves look like a merger in terms of [learnsets](#learnsets):
+Some Pokémon have minor [learnset](#learnsets) changes because similar moves have been removed:
 
 - Mean Look << Spider Web
 - Protect << Detect
@@ -45,7 +43,7 @@ Some moves look like a merger in terms of [learnsets](#learnsets):
 - Tackle << Pound
 
 
-### Later-Gen. moves
+### Later Gen. moves
 
 Polished has implemented newer moves by replacing older ones.
 
@@ -131,9 +129,9 @@ Polished has implemented newer moves by replacing older ones.
 Several moves have their [name](../blob/master/data/moves/names.asm) shortened a bit; e.g. Dazzling Gleam >> `DazzlinGleam`.
 
 
-### Move attribute mods on Modified
+### Move changes on Modified
 
-Canon updates throughout Generations are excluded here.
+Canon updates from newer Gens. are excluded here.
 
 |   # | Move           | Mods                                                              |
 |----:|----------------|-------------------------------------------------------------------|
@@ -158,11 +156,11 @@ Canon updates throughout Generations are excluded here.
 
 ## Learnsets
 
-The game has re-organized Gen. VII learnsets with the implemented 255 moves, resulting in so many replacements. Look up all the replacements in [`evos_attacks.asm`](../blob/master/data/pokemon/evos_attacks.asm), which comments most of them reasonably.
+Pokémon have updated Gen. VII learnsets with some limitations due to Polished Crystal's 255 move limit resulting in many changes. Look up all the [replacements](../blob/master/data/pokemon/evos_attacks.asm).
 
 
 ### Notable replacements
 
 - Mud-Slap << Sand Attack
 - Close Combat << Superpower, Hammer Arm
-- Recover and alike << *some* of Heal Pulse, Aqua Ring and alike
+- Recover and similar << *some* of Heal Pulse, Aqua Ring, etc
