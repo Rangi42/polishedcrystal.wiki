@@ -1,0 +1,14 @@
+**Headbutt** is available as a field move. Some Pokémon learn the move via level-up, or a Move Tutor in Ilex Forest teaches it for the cost of a Silver Leaf. A few Silver Leaves are hidden in Ilex Forest, wild Oddish can hold them, or headbutt trees can drop them along with Gold Leaves.
+
+
+## Headbutt encounters
+
+Headbutt encounters work in the same way as vanilla Crystal: your Trainer ID determines which trees in an area give rare encounters.
+
+1. Refer to a [Headbutt tree calculator](https://www.reddit.com/r/pokemon/comments/72tbz7/a_tool_for_finding_the_right_headbutt_tree_when/) for vanilla Crystal to find which trees to headbutt.  
+1. Alternatively, look up your target Pokémon in [the Headbutting encounter tables](../blob/master/data/wild/treemons.asm) to learn which type of area and tree to focus on.
+1. See [the Headbutt tree map index](../blob/master/data/wild/treemon_maps.asm) to decide which area to go to
+
+Example:
+
+- Heracross appears in Azalea, *barring* the digit of *7* — from the eastmost Headbutt tree to the westmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
