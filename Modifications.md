@@ -22,7 +22,7 @@ Full list at [the `base_stats` directory](../tree/master/data/pokemon/base_stats
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
-Some moves have been merged together, so some of the move names are renamed. But, the game's [move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) is able to play different animations for the same move depending on the Pokémon to preserve the original move's appearance.
+Some moves have been merged together, so some of the move names are renamed. But, the game's [move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) is able to play different animations for the same move depending on the Pokémon to preserve the original move's appearance. E.g. Chansey's Fresh Snack looks like Softboiled, while Miltank's looks like Milk Drink. That's also the case for some moves that were consolidated: for example, Withdraw and Harden were removed, but Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
 
 | Move           | Renamed from | Merged               | Animation |
 |----------------|--------------|----------------------|-----------|
