@@ -7,7 +7,7 @@ A number of modifications have been made to [Pokémon stats](##Pokémon-stats), 
 
 ## Contents
 
-- [Pokémon stats](##Pokémon-stats)
+- [Pokémon Stats](##Pokémon-stats)
 - [Moves](#moves)
 - [Species Availability](#species-availability)
 
