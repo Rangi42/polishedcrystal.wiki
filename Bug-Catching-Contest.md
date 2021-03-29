@@ -4,7 +4,6 @@
 ## Polished mechanics
 
 - [First-place prizes](../blob/master/engine/events/specials.asm#L140-L145) are now relevant to times of day.
-  - Rewards are based on the current time of day.
   - Morning - Dawn Stone
   - Day - Sun Stone
   - Evening - Dusk Stone
