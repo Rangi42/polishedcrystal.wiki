@@ -7,29 +7,29 @@ IVs in Polished Crystal range from 0 to 15 and are stored for each of the six st
 
 - IVs determine the type of [Hidden Power](../blob/master/engine/battle/hidden_power.asm#L27).
 - The game has an `IVs vary color` option that can be picked during [new game preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game).
-    - Note these variations are [different](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny) than shiny Pokémon. Shiny Pokémon have an animation and a star-shaped icon as in FRLG and later.
+    - Note these variations are [different](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny) than shiny Pokémon. Shiny Pokémon have an animation and a star-shaped icon as in FR/LG and later.
     - With this option turned on, IVs give [subtle color variations](../blob/master/engine/gfx/vary_colors.asm) for *both* Shiny and non-Shiny Pokémon. Perfect IV Pokémon have no changes. The color variations are a complicated calculation so players can't predict IVs from the tints and shades. The option makes Pokémon feel more unique.
 - IVs are independent from Shininess as in later Generations.
 
 
 ## EVs
 
-EVs in Polished Crystal max out at 252 for each stat. However, unlike the modern games, there are no limits to the total EVs. So every Pokémon's EVs can be maxed out.
+EVs in Polished Crystal max out at 252 for each stat. Unlike the modern games, however, there are no limits to the total EVs; every Pokémon can max out all its EVs.
 
 
 ### EV Grinding
 
-Polished Crystal has the Power items and, as a QoL update, lets the EV boost apply to the Exp. Share holders as well. A Power item and five Exp. Shares is the fastest way to raise EVs. Each species has an EV yield as expected. EV grinding isn't necessary in a regular playthrough but should be used for [[Polished Battle Tower|Battle facilities]] challenges.
+Polished Crystal has the Power items and, as a QoL update, lets the EV boost apply to the Exp. Share holders as well. A Power item and five Exp. Shares is the fastest way to raise EVs. Each species has an EV yield as expected (`ev_yield`). EV grinding isn't necessary in a regular playthrough but should be used for [[Polished Battle Tower|Battle facilities]] challenges.
 
 
 ### EV Training Spots
 
-* **HP:** Surf in the water behind the counter in Cliff Edge Gate to encounter only Wooper and Quagsire.
-* **Attack:** Unown in the Ruins of Alph give both Atk and Sp. Atk EVs.
-* **Defense:** Surf in the small pond in Celadon City to encounter only Grimer and Muk. Alternatively, look for wild encounters in Victory Road since most give Defense EVs (and good EXP). Use multi-hit moves or Mold Breaker to handle the Sturdy ability.
-* **Special Attack:** Unown in the Ruins of Alph.
-* **Special Defense:** Surf at either New Bark Town, Cherrygrove City or Olivine Port to encounter only Tentacool and Tentacruel.
-* **Speed:** Surf at Blackthorn City to encounter only Magikarp. Alternatively, spam Old Rod or Good Rod at most towns to encounter only Magikarp and Poliwag.
+- **HP:** Surf in the water behind the counter in Cliff Edge Gate to encounter only Wooper and Quagsire.
+- **Attack:** Unown in the Ruins of Alph give both Atk and Sp. Atk EVs.
+- **Defense:** Surf in the small pond in Celadon City to encounter only Grimer and Muk. Alternatively, look for wild encounters in Victory Road since most give Defense EVs (and good EXP). Use multi-hit moves or Mold Breaker to handle the Sturdy Ability.
+- **Special Attack:** Unown in the Ruins of Alph.
+- **Special Defense:** Surf at either New Bark Town, Cherrygrove City or Olivine Port to encounter only Tentacool and Tentacruel.
+- **Speed:** Surf at Blackthorn City to encounter only Magikarp. Alternatively, spam Old Rod or Good Rod at most towns to encounter only Magikarp and Poliwag.
 
 
 ## Trivia
