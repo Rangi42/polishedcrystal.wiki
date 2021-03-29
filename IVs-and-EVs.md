@@ -1,4 +1,4 @@
-Polished Crystal has hybrid IV and EV mechanics mixed from the modern games and vanilla Crystal.
+Polished Crystal has hybrid IV and EV mechanics mixed from the vanilla and Gen. III+.
 
 
 ## IVs
@@ -34,5 +34,5 @@ Polished Crystal has the Power items and, as a QoL update, lets the EV boost app
 
 ## Trivia
 
-- Vanilla Gen. I and II had "determinant values" (DVs) instead of IVs. The term "DVs" still exists in the code of Polished Crystal.
+- IVs in Gen. I and II have a different mechanics with more roles than in later Generations and are more commonly referred to as "determinant values" (DVs). The term "DV(s)" often appears in the code of Polished Crystal as the mechanics is hybrid.
 - The Power items + Exp. Share combo used to be an oversight but has become a feature of the game.
