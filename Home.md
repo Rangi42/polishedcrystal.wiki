@@ -27,15 +27,15 @@ This is a community-driven wiki for Polished Crystal, so not all information mig
 
 *Notice: the [[old community guide page|Community Guide]] is undergoing maintenance and this wiki is currently being updated with more information.*
 
-- [[Battle facilities]]
+- [[Battle Facilities]]
 - [[Bug-Catching Contest]]
 - [[Contributing]] with a list of to-do lists of the project
-- [[Headbutt trees]]
+- [[Headbutt Trees]]
 - [[IVs and EVs]]
 - [[Modifications]]
 - [[Regional Forms]]
 - [[Updating Polished Crystal and Save Patching]]
-- [[Tips and tricks]]
+- [[Tips and Tricks]]
 - [[Wonder Trade]]
 
 - …and more on the [[old community guide|Community Guide]]
