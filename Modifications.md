@@ -21,6 +21,22 @@ Some moves have been merged together, others have been renamed, and a few have b
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
+Some Pokémon have [learnset](../blob/master/data/pokemon/evos_attacks.asm) changes because similar moves have been removed due to the 255 move limit resulting in many changes.
+
+#### Same effect move combinations
+- Bind, Constrict &#8594; Wrap
+- Detect &#8594; Protect
+- Pound &#8594; Tackle
+- Spider Web &#8594; Mean Look
+- Tail Whip &#8594; Leer
+
+#### Similar effect move merges
+- Flail &#8594; Reversal
+- Heal Pulse, Aqua Ring, etc &#8594; Recover and similar
+- Sand Attack &#8594; Mud-Slap
+- Superpower, Hammer Arm &#8594; Close Combat
+
+#### Merged moves with unique animations
 The game's [move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) is able to play different animations for the same move depending on the Pokémon to preserve the original move's appearance. E.g. Chansey's Fresh Snack looks like Softboiled, while Miltank's looks like Milk Drink. That's also the case for some moves that were consolidated: for example, Withdraw and Harden were removed, but Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
 
 | Move           | Renamed from | Merged               | Animation |
@@ -31,21 +47,6 @@ The game's [move animation engine](https://github.com/Rangi42/polishedcrystal/bl
 | [Healing Light](../blob/master/engine/battle/move_effects/healinglight.asm) | Morning Sun  | Synthesis, Moonlight | Synthesis for Grass types; <br> Moonlight at night; <br> Morning Sun otherwise |
 
 Healing Light's healing amount is now independent from the time of day.
-
-Some Pokémon have [learnset](../blob/master/data/pokemon/evos_attacks.asm) changes because similar moves have been removed due to Polished Crystal's 255 move limit resulting in many changes.
-
-#### Same effect combinations
-- Spider Web &#8594; Mean Look
-- Detect &#8594; Protect
-- Flail &#8594; Reversal
-- Tail Whip &#8594; Leer
-- Bind, Constrict &#8594; Wrap
-- Pound &#8594; Tackle
-
-#### Similar effect merges
-- Sand Attack &#8594; Mud-Slap
-- Superpower, Hammer Arm &#8594; Close Combat
-- Heal Pulse, Aqua Ring, etc &#8594; Recover and similar
 
 ### Move changes on Modified
 
