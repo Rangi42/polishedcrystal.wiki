@@ -4,6 +4,11 @@
 ## Polished mechanics
 
 - [First-place prizes](../blob/master/engine/events/specials.asm#L140-L145) are now relevant to times of day.
+  - Rewards are based on the current time of day.
+  - Morning - Dawn Stone
+  - Day - Sun Stone
+  - Evening - Dusk Stone
+  - Night - Moon Stone
 - [Encounters](../blob/master/data/wild/bug_contest_mons.asm) can also give Venomoth and Yanma.
 - [The scoring system](../blob/master/engine/events/bug_contest/contest.asm#L355) has been slightly updated (described below) with the IV bonus more intuitive than [bitwise calculations in vanilla](https://bulbapedia.bulbagarden.net/wiki/Bug-Catching_Contest#Scoring).
 
