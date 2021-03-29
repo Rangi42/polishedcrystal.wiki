@@ -32,7 +32,7 @@ This is a community-driven wiki for Polished Crystal, so not all information mig
 - [[Contributing]] with a list of to-do lists of the project
 - [[Headbutt trees]]
 - [[IVs and EVs]]
-- [[Modifications]] (stub)
+- [[Modifications]]
 - [[Regional Forms]]
 - [[Save patcher and upgrading]]
 - [[Tips and tricks]]
