@@ -20,6 +20,7 @@ This is a community-driven wiki for Polished Crystal, so not all information mig
 - `v2.2.0` was finished in Sept. 2016 — it's obsolete and out of support.
 - An upgrade of your save file from `v2.2.0` to `v3.0.0-beta` is NOT available.
 - Cheating is NOT officially supported. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
+  - Cheatcodes for the vanilla would never work for Polished because of the different data structure.
 
 
 ## Pages
