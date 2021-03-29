@@ -272,5 +272,7 @@ Alolan and Galarian forms exist in the game. Some are currently in the process o
 
 - New evolution methods work, like Eevee evolving into Glaceon near Ice Rock, or Yanma evolving into Yanmega when knowing AncientPower.
 - Item trade evolutions (like Seadra holding a Dragon Scale) now evolve by leveling up while holding the item.
-- Machoke, Graveler, Haunter, and Kadabra evolve by having sufficient EV stats in Attack, Defense, Speed, and Special respectively (five Protein, Iron, Carbos, or Calcium is enough).
+- Machoke, Graveler (both Forms), Haunter, and Kadabra evolve by [having 50 EVs](../blob/master/constants/pokemon_data_constants.asm#L258) in Attack, Defense, Speed, and Special Attack, respectively.
 - Magneton evolves into Magnezone near the Lodestone in Rock Tunnel.
+
+↪️ [`evos_attacks.asm`](../blob/master/data/pokemon/evos_attacks.asm)
