@@ -158,11 +158,118 @@ Polished has implemented newer moves by replacing older ones.
 
 Several moves have their [name](../blob/master/data/moves/names.asm) shortened a bit; e.g. Dazzling Gleam >> `DazzlinGleam`.
 
+
 ## Species Availability
+
 The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon, like Houndour, Murkrow, and Misdreavus, are available at sensible locations in Johto without having to wait for Kanto. A few Pokémon have been removed due to storage limits, but the planned [9-bit species project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) will make room for all the original Pokémon.
+
+
+### Pokédex changes
+
 - Added: Leafeon, Glaceon, Sylveon, Togekiss, Weavile, Honchkrow, Mismagius, Electivire, Magmortar, Magnezone, Tangrowth, Rhyperior, Porygon-Z, Yanmega, Gliscor, Mamoswine, and Munchlax.
 - Removed: Spearow, Fearow, Lickitung, Goldeen, Seaking, Hoppip, Skiploom, Jumpluff, Aipom, Stantler, Cleffa, Igglybuff, Smoochum, and Delibird.
-- Alolan and Galarian forms exist in the game. Some are currently in the process of being added, so they cannot be obtained yet.
+- These changes have also shifted some species.
+
+```diff
+  ⋮
+  Raticate ; #20
+- Soearow
+- Fearow
++ Marill
++ Azumarill
+  Ekans ; #23
+  ⋮
+  Hitmonchan ; #107
+- Lickitung
+  Koffing
+  ⋮
+  Seadra
+- Goldeen
+- Seaking
++ Togepi
++ Togetic
++ Togekiss
+  Staryu ; #120
+  ⋮
+  Pichu ; #172
+- Cleffa
+- Igglybuff
+- Togepi
+- Togetic
++ Munchlax
++ Magnezone
++ Rhyperior
++ Tangrowth
+  Natu ; #177
+  ⋮
+  Bellosom ; #182
+- Marill
+- Azumarill
+  Sudowoodo
+  Politoed
+- Hoppip
+- Skiploom
+- Jumpluff
+- Aipom
+  Sunkern
+  Sunflora
+  Yanma
++ Yanmega
+  Wooper
+  ⋮
+  Murkrow
++ Honchkrow
+  Slowking
+  Misdreavus
++ Mismagius
+  Unown
+  ⋮
+  Gligar
++ Gliscor
+  Steelix
+  ⋮
+  Sneasel
++ Weavile
+  Teddiursa
+  ⋮
+  Swinub
+  Piloswine
++ Mamoswine
+  Corsola ; #222
+  Remoraid
+  Octillery ; #224
+- Delibird
+  Mantine
+  ⋮
+  Porygon2
++ Porygon-Z
+- Stantler
+  Smeargle
+  Tyrogue
+  Hitmontop
+- Smoochum 
+  Elekid
++ Electivire
+  Magby
++ Magmortar
+  Miltank ; #241
+  ⋮
+  Celebi ; #251
+- (blank)
++ Leafeon
++ Glaceon
++ Sylveon
+  (Egg)
+```
+
+### Forms
+
+Alolan and Galarian forms exist in the game. Some are currently in the process of being added, so they cannot be obtained yet.
+
+↪️ [[Regional Forms]]
+
+### Evolutions
+
 - New evolution methods work, like Eevee evolving into Glaceon near Ice Rock, or Yanma evolving into Yanmega when knowing AncientPower.
 - Item trade evolutions (like Seadra holding a Dragon Scale) now evolve by leveling up while holding the item.
 - Machoke, Graveler, Haunter, and Kadabra evolve by having sufficient EV stats in Attack, Defense, Speed, and Special respectively (five Protein, Iron, Carbos, or Calcium is enough).
