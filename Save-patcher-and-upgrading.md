@@ -1,39 +1,37 @@
-`v3.0.0-beta` gets frequent updates (hence beta!); with some steps, you can keep your save `.sav` compatible with the latest build `.gbc`. You don't have to do it for every update, barring consecutive bug fixes; you'll want to maybe every quarter of the year.
+Polished Crystal `v3.0.0-beta` gets frequent updates (hence beta!) that usually work with previous `.sav` files. However, updating the `.gbc` may rarely break previous saves. Make sure to always back up your save file before updating to the latest Polished Crystal. If an update breaks your save file, use the save patcher on your backup to make it compatible with the latest version.
 
 Caution: `.sav` is a save file that comes from the in-game save, not a savestate.
 
 
 ## Contents
 
-- [Save patcher](#save-patcher)
-- [Upgrading steps](#upgrading-steps)
+- [Save Patcher](#save-patcher)
+- [Upgrading Steps](#upgrading-steps)
 - [Trivia](#trivia)
 
 
-## Save patcher
+## Save Patcher
 
-Some updates of `v3.0.0-beta` are major enough to come with restructuring; Polished gives a *save patcher* `.bsp`, listed among [the latest build release](../releases). The patcher can upgrade `v3.0.0-beta` save files since around Nov. 2019. (Early/Mid 2019 is not officially supported but might as well work.) BSP patchers require a patcher tool, e.g. [Prism's](http://pokemonprism.com/patcher.html).
+Some updates of `v3.0.0-beta` are major enough that they restructure the data. Polished Crystal provides a *save patcher*, the `.bsp` file listed among the latest [release](../releases), to upgrade a save file. The patcher can upgrade `v3.0.0-beta` save files since approximately Nov. 2019. (Early/Mid 2019 and earlier is not officially supported but might work at your own risk.) BSP patchers require a patcher tool, e.g. Pokémon [Prism's](http://pokemonprism.com/patcher.html).
 
 Note that `.bsp` for Polished works only with `.sav`.
 
-The repo also has a [BSP directory](../tree/master/tools/bsp), which is self-explanatory and contains a stand-alone toolkit of `.htm` and `.js` available when cloned. The directory links [a patcher-tool webpage provided by the dev(s) of BSP](https://aaaaaa123456789.github.io/bsp/) as well.
+This [repo](../tree/master/tools/bsp) also has a BSP directory, which is self-explanatory and contains a stand-alone toolkit of `.htm` and `.js`. The directory contains a link to a patcher-tool [webpage](https://aaaaaa123456789.github.io/bsp/) provided by the devs of BSP.
 
 
 ## Upgrading steps
 
-It's much the same as for other works:
-
-1. Save in-game in a Poké Center or Goldenrod PCC (but NOT at the upper floor), which is a "safe" zone for upgrading
-    - Preferably near the exit, to go out immediately
-1. As a fail-safe, keep a copy of your `.gbc`, `.sav`, and `.rtc` somewhere else
-1. Grab the latest `.gbc` and `.bsp`
-1. Open a BSP patcher tool (explained above) and patch your `.sav` with the `.bsp`
-    - If the `.sav` is already compatible, the patcher tool will show as such
-1. Make sure that the latest `.gbc` and the patched `.sav` have replaced the old counterparts and that your `.gbc`, `.sav`, and `.rtc` are all named the same
-1. Play the game and get out of Poké Center immediately to let it re-calc everything right
-1. Make sure that your Pokémon in your party and box back in Poké Center are safe and sound
-    - An update concerning Pokémon data would force you to deposit and draw each of your Pokémon in your party to get them right
-1. Save in-game
+1. Save in-game in a Poké Center or the Goldenrod PCC (but NOT at the upper floor) which is a "safe" zone for upgrading.
+    - For example, save near the exit.
+1. As a fail-safe, make a backup of your `.gbc`, `.sav`, and `.rtc` and copy them into a backup folder.
+1. Grab the `.gbc` and `.bsp` from the latest [release](../releases).
+1. Open a BSP patcher tool (explained [above](#save-patcher)) and patch your `.sav` with the `.bsp`.
+    - If the `.sav` is already compatible, the patcher tool notifies you.
+1. Replace the old `.gbc` and `.sav` with the latest `.gbc`, patched `.sav`, and `.rtc` are make sure they have the same name.
+1. Play the game and immediately leave the Poké Center to refresh the game data.
+1. Make sure that the Pokémon in your party and boxes in the Poké Center are safe.
+    - An update related to Pokémon data requires you to deposit and withdraw each of the Pokémon in your party.
+1. Save in-game.
 
 
 ## Trivia
