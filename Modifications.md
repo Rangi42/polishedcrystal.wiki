@@ -1,11 +1,11 @@
-A number of modifications have been made to [Pokémon stats](##Pokémon-stats), [moves](#moves), and species availability due to storage space. Some changes are exclusive to the Modified version of Polished Crystal while some changes apply to both the Faithful and Modified versions.
+A number of modifications have been made to [Pokémon stats](##Pokémon-stats), [moves](#moves), and [species availability](#species-availability) due to storage space. Some changes are exclusive to the Modified version of Polished Crystal while some changes apply to both the Faithful and Modified versions.
 - Move and Pokémon types are updated to match Gen. VI, VII and VIII with a few more changes on top of that in the Modified version.
 - Pokémon species and moves are both limited to one byte (or "8 bits") each: 254 species and 255 moves (due to Eggs and Struggle respectively).
   - The "9-bit species" project is [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and a "10-bit move" project has been suggested; these will take time.
 - See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITHFUL) (via GitHub's search).
 
 
-## Pokémon stats
+## Pokémon Stats
 
 In the Modified version, Pokémon base stat totals have been updated to match later Gens. There are additional stat increases to make Pokémon such as Farfetch'd more viable.
 
@@ -13,16 +13,15 @@ Full list at [the `base_stats` directory](../tree/master/data/pokemon/base_stats
 
 
 ## Moves
-
+Some moves have been merged together, others have been renamed, and a few have been removed due to storage limits.
 - Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
 - A [picture](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png) of the move list table by attributes is also available.
-
 
 ### Move mergers and renames
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
-Some moves have been merged together, so some of the move names are renamed. But, the game's [move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) is able to play different animations for the same move depending on the Pokémon to preserve the original move's appearance. E.g. Chansey's Fresh Snack looks like Softboiled, while Miltank's looks like Milk Drink. That's also the case for some moves that were consolidated: for example, Withdraw and Harden were removed, but Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
+The game's [move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) is able to play different animations for the same move depending on the Pokémon to preserve the original move's appearance. E.g. Chansey's Fresh Snack looks like Softboiled, while Miltank's looks like Milk Drink. That's also the case for some moves that were consolidated: for example, Withdraw and Harden were removed, but Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
 
 | Move           | Renamed from | Merged               | Animation |
 |----------------|--------------|----------------------|-----------|
@@ -156,3 +155,13 @@ Polished has implemented newer moves by replacing older ones.
 \* Only on Modified
 
 Several moves have their [name](../blob/master/data/moves/names.asm) shortened a bit; e.g. Dazzling Gleam >> `DazzlinGleam`.
+
+## Species Availability
+The entire Pokédex of 253 Pokémon can be caught in one game. Some Pokémon, like Houndour, Murkrow, and Misdreavus, are available at sensible locations in Johto without having to wait for Kanto. A few Pokémon have been removed due to storage limits, but the planned [9-bit species project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) will make room for all the original Pokémon.
+- Added: Leafeon, Glaceon, Sylveon, Togekiss, Weavile, Honchkrow, Mismagius, Electivire, Magmortar, Magnezone, Tangrowth, Rhyperior, Porygon-Z, Yanmega, Gliscor, Mamoswine, and Munchlax.
+- Removed: Spearow, Fearow, Lickitung, Goldeen, Seaking, Hoppip, Skiploom, Jumpluff, Shuckle, Aipom, Stantler, Cleffa, Igglybuff, Smoochum, and Delibird.
+- Alolan and Galarian forms exist in the game. Some are currently in the process of being added, so they cannot be obtained yet.
+- New evolution methods work, like Eevee evolving into Glaceon near Ice Rock, or Yanma evolving into Yanmega when knowing AncientPower.
+- Item trade evolutions (like Seadra holding a Dragon Scale) now evolve by leveling up while holding the item.
+    Machoke, Graveler, Haunter, and Kadabra evolve by having sufficient EV stats in Attack, Defense, Speed, and Special respectively (five Protein, Iron, Carbos, or Calcium is enough).
+- Magneton evolves into Magnezone near the Lodestone in Rock Tunnel.
