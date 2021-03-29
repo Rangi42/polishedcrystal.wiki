@@ -3,7 +3,7 @@ Polished Crystal has hybrid IV and EV mechanics mixed from the modern games and 
 
 ## IVs
 
-IVs in Polished Crystal range from 0 to 15 and are stored for each of the six stats. The flawless IVs would thus be `FFFFFF`.
+IVs in Polished Crystal range from 0 to 15 and are stored for each of the six stats.
 
 - IVs determine the type of [Hidden Power](../blob/master/engine/battle/hidden_power.asm#L27).
 - The game has an `IVs vary color` option that can be picked during [new game preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game).
