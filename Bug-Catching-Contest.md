@@ -1,4 +1,4 @@
-*TL;DR*: To win first place, save before your entry and go for a Lv. 15 Butterfree / Beedrill / Venomoth, a Lv. 14 Scyther / Pinsir, or a no-damage-caught Lv. 16 Venonat to win first place. Quit as soon as you catch one and see if you’re the winner. Soft-reset if you're not. 
+*TL;DR*: To win first place, save before your entry and go for a Lv. 15 Butterfree / Beedrill / Venomoth, a Lv. 14 Scyther / Pinsir, or a no-damage-caught Lv. 16 Venonat. Quit as soon as you catch one and see if you’re the winner. Soft-reset if you're not. 
 
 
 ## Mechanics
