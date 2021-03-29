@@ -16,6 +16,7 @@ Note also:
 
 ### Wild encounters
 
+- Alolan Rattata & Raticate
 - Alolan Sandshrew & Sandslash
 - Alolan Vulpix & Ninetales
 - Alolan Graveler
@@ -39,7 +40,6 @@ Polished has added an evolution item named "Odd Souvenir" for those branched evo
 
 ### Data-wise
 
-- Alolan Ratatta & Raticate
 - Alolan Meowth & Persian
 - Galarian Ponyta & Rapidash
 - Galarian Slowpoke, Slowbro & Slowking
