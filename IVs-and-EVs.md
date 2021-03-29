@@ -1,36 +1,38 @@
-Polished has a hybrid game mechanics of the modern and the vanilla for stats.
+Polished Crystal has hybrid IV and EV mechanics mixed from the modern games and vanilla Crystal.
 
 
 ## IVs
 
-The **IVs** in Polished range from 0 to 15 and are stored for each of the six stats. The flawless IVs would thus be `FFFFFF`.
+IVs in Polished Crystal range from 0 to 15 and are stored for each of the six stats. The flawless IVs would thus be `FFFFFF`.
 
-- The IVs determines the type of [Hidden Power](../blob/master/engine/battle/hidden_power.asm#L27) as expected.
-- The game has the `IVs vary color` option among [the initial game-play preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). (Oh, this seems to be [forgettable](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny). :P) The IVs will then make [subtle color variations](../blob/master/engine/gfx/vary_colors.asm) for *both* Shiny and non-Shiny Pokémon, whereas the flawless IVs will cause no changes. It has a complicated calculation so that players can't predict IVs from the tints and shades. Shiny Pokémon has a star-shaped icon as in FRLG and later.
-- The IVs are no longer relevant to the Shininess as in later Generations.
+- IVs determine the type of [Hidden Power](../blob/master/engine/battle/hidden_power.asm#L27).
+- The game has an `IVs vary color` option that can be picked during [new game preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game).
+    - Note these variations are [different](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny) than shiny Pokémon. Shiny Pokémon have an animation and a star-shaped icon as in FRLG and later.
+    - With this option turned on, IVs give [subtle color variations](../blob/master/engine/gfx/vary_colors.asm) for *both* Shiny and non-Shiny Pokémon. Perfect IV Pokémon have no changes. The color variations are a complicated calculation so players can't predict IVs from the tints and shades. The option makes Pokémon feel more unique.
+- IVs are independent from Shininess as in later Generations.
 
 
 ## EVs
 
-The **EVs** in Polished have a maximum of 252 for each of the six stats and, unlike the modern, have no limits to the total points; i.e. you can max out all the EVs of an individual Pokémon. The maxed out EVs would thus be `FC FC FC FC FC FC`. Each species has its EV-yield data defined as expected.
+EVs in Polished Crystal max out at 252 for each stat. However, unlike the modern games, there are no limits to the total EVs. So every Pokémon's EVs can be maxed out.
 
 
-### EV grinding
+### EV Grinding
 
-Polished has the Power items and, as an exclusive QoL update, lets their EV boost apply to the Exp. Share holders as well. One of the Power items and five Exp. Shares can drive you the fastest. EV grinding won't be mandatory in a regular playthrough but should be for [[Polished Battle Tower|Battle facilities]] challenges.
+Polished Crystal has the Power items and, as a QoL update, lets the EV boost apply to the Exp. Share holders as well. A Power item and five Exp. Shares is the fastest way to raise EVs. Each species has an EV yield as expected. EV grinding isn't necessary in a regular playthrough but should be used for [[Polished Battle Tower|Battle facilities]] challenges.
 
 
-### Best EV training spot for each stat
+### EV Training Spots
 
 * **HP:** Surf in the water behind the counter in Cliff Edge Gate to encounter only Wooper and Quagsire.
-* **Attack:** Go to the Ruins of Alph, since Unown gives both Atk and Sp. Atk EVs.
-* **Defense:** Surf in the small pond in Celadon City to encounter only Grimer and Muk. Alternatively, look for random wild encounters in Victory Road, most of whom give Defense EVs (and EXPs), while (preferably) dealing with their Sturdy with multi-hit moves or Mold Breaker.
-* **Special Attack:** Again, the Ruins of Alph for Unown.
+* **Attack:** Unown in the Ruins of Alph give both Atk and Sp. Atk EVs.
+* **Defense:** Surf in the small pond in Celadon City to encounter only Grimer and Muk. Alternatively, look for wild encounters in Victory Road since most give Defense EVs (and good EXP). Use multi-hit moves or Mold Breaker to handle the Sturdy ability.
+* **Special Attack:** Unown in the Ruins of Alph.
 * **Special Defense:** Surf at either New Bark Town, Cherrygrove City or Olivine Port to encounter only Tentacool and Tentacruel.
 * **Speed:** Surf at Blackthorn City to encounter only Magikarp. Alternatively, spam Old Rod or Good Rod at most towns to encounter only Magikarp and Poliwag.
 
 
 ## Trivia
 
-- The vanilla Gen. I and II have the IVs more determinant than do later Generations and thus let them often referred to as "determinant values" (**DVs**); as a matter of fact, the term "DV(s)" prevails in the code of Polished.
-- The Power items + Exp. Share combo used to be a mere oversight but has become one of the Easter eggs of the game.
+- Vanilla Gen. I and II had "determinant values" (DVs) instead of IVs. The term "DVs" still exists in the code of Polished Crystal.
+- The Power items + Exp. Share combo used to be an oversight but has become a feature of the game.
