@@ -164,5 +164,5 @@ The entire Pokédex of 253 Pokémon can be caught in one game. Some Pokémon, li
 - Alolan and Galarian forms exist in the game. Some are currently in the process of being added, so they cannot be obtained yet.
 - New evolution methods work, like Eevee evolving into Glaceon near Ice Rock, or Yanma evolving into Yanmega when knowing AncientPower.
 - Item trade evolutions (like Seadra holding a Dragon Scale) now evolve by leveling up while holding the item.
-    Machoke, Graveler, Haunter, and Kadabra evolve by having sufficient EV stats in Attack, Defense, Speed, and Special respectively (five Protein, Iron, Carbos, or Calcium is enough).
+- Machoke, Graveler, Haunter, and Kadabra evolve by having sufficient EV stats in Attack, Defense, Speed, and Special respectively (five Protein, Iron, Carbos, or Calcium is enough).
 - Magneton evolves into Magnezone near the Lodestone in Rock Tunnel.
