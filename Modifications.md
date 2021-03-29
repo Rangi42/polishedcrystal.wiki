@@ -5,6 +5,11 @@ A number of modifications have been made to [Pokémon stats](##Pokémon-stats), 
   - The "9-bit species" project is [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and a "10-bit move" project has been suggested; these will take time.
 - See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITHFUL) (via GitHub's search).
 
+## Contents
+
+- [Pokémon stats](##Pokémon-stats)
+- [Moves](#moves)
+- [Species Availability](#species-availability)
 
 ## Pokémon Stats
 
