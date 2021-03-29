@@ -178,7 +178,7 @@ The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon, li
 ```diff
   ⋮
   Raticate ; #20
-- Soearow
+- Spearow
 - Fearow
 + Marill
 + Azumarill
