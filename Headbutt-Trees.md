@@ -11,4 +11,4 @@ Headbutt encounters work in the same way as vanilla Crystal: your Trainer ID det
 
 Example:
 
-- Heracross appears in Azalea, *barring* the digit of *7* — from the eastmost Headbutt tree to the westmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
+- Heracross appears in Azalea, *barring* the digit of *7* — from the westmost Headbutt tree to the eastmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
