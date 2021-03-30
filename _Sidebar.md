@@ -1,0 +1,12 @@
+
+- [[Battle Facilities]]
+- [[Bug-Catching Contest]]
+- [[Contributing]] with a list of to-do lists of the project
+- [[Headbutt Trees]]
+- [[IVs and EVs]]
+- [[Modifications]]
+- [[Pokemon Types, Stats, and Abilities]]
+- [[Regional Forms]]
+- [[Tips and Tricks]]
+- [[Updating Polished Crystal and Save Patching]]
+- [[Wonder Trade]]
