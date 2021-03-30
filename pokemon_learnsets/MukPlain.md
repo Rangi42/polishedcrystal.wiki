@@ -60,4 +60,4 @@
 | TM      | Venoshock    |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[GrimerAlolan](pokemon_learnsets/GrimerAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](pokemon_learnsets/MukAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GrimerAlolan](GrimerAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](MukAlolan.md)&nbsp;&#8594;

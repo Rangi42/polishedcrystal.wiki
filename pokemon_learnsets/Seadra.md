@@ -50,4 +50,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-&#8592;&nbsp;[Horsea](pokemon_learnsets/Horsea.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](pokemon_learnsets/Togepi.md)&nbsp;&#8594;
+&#8592;&nbsp;[Horsea](Horsea.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](Togepi.md)&nbsp;&#8594;

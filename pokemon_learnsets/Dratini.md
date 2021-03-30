@@ -67,4 +67,4 @@
 | Egg Move | Water Pulse                                   |
 | Egg Move | Aqua Jet                                      |
 
-&#8592;&nbsp;[MoltresGalarian](pokemon_learnsets/MoltresGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonair](pokemon_learnsets/Dragonair.md)&nbsp;&#8594;
+&#8592;&nbsp;[MoltresGalarian](MoltresGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonair](Dragonair.md)&nbsp;&#8594;

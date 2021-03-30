@@ -57,4 +57,4 @@
 | TM      | U Turn       |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[Zubat](pokemon_learnsets/Zubat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](pokemon_learnsets/Oddish.md)&nbsp;&#8594;
+&#8592;&nbsp;[Zubat](Zubat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](Oddish.md)&nbsp;&#8594;

@@ -61,4 +61,4 @@
 | TM      | U Turn       |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[RaticatePlain](pokemon_learnsets/RaticatePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Marill](pokemon_learnsets/Marill.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaticatePlain](RaticatePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Marill](Marill.md)&nbsp;&#8594;

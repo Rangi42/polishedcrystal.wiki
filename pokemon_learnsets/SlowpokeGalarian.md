@@ -78,4 +78,4 @@
 | Egg Move | Safeguard    |
 | Egg Move | Zen Headbutt |
 
-&#8592;&nbsp;[SlowpokePlain](pokemon_learnsets/SlowpokePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroPlain](pokemon_learnsets/SlowbroPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowpokePlain](SlowpokePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroPlain](SlowbroPlain.md)&nbsp;&#8594;

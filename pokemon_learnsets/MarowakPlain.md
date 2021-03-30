@@ -68,4 +68,4 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Cubone](pokemon_learnsets/Cubone.md)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakAlolan](pokemon_learnsets/MarowakAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Cubone](Cubone.md)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakAlolan](MarowakAlolan.md)&nbsp;&#8594;

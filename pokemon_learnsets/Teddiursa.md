@@ -81,4 +81,4 @@
 | Egg Move | Night Slash  |
 | Egg Move | Close Combat |
 
-&#8592;&nbsp;[Weavile](pokemon_learnsets/Weavile.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ursaring](pokemon_learnsets/Ursaring.md)&nbsp;&#8594;
+&#8592;&nbsp;[Weavile](Weavile.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ursaring](Ursaring.md)&nbsp;&#8594;

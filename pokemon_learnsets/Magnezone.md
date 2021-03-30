@@ -57,4 +57,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Munchlax](pokemon_learnsets/Munchlax.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](pokemon_learnsets/Rhyperior.md)&nbsp;&#8594;
+&#8592;&nbsp;[Munchlax](Munchlax.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior.md)&nbsp;&#8594;

@@ -56,4 +56,4 @@
 | Egg Move | Destiny Bond |
 | Egg Move | Pain Split   |
 
-&#8592;&nbsp;[Hitmonchan](pokemon_learnsets/Hitmonchan.md)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](pokemon_learnsets/WeezingPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmonchan](Hitmonchan.md)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain.md)&nbsp;&#8594;

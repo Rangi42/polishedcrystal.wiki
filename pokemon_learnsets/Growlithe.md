@@ -69,4 +69,4 @@
 | Egg Move | Safeguard    |
 | Egg Move | Close Combat |
 
-&#8592;&nbsp;[Primeape](pokemon_learnsets/Primeape.md)&nbsp;&nbsp;&nbsp;&nbsp;[Arcanine](pokemon_learnsets/Arcanine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Primeape](Primeape.md)&nbsp;&nbsp;&nbsp;&nbsp;[Arcanine](Arcanine.md)&nbsp;&#8594;

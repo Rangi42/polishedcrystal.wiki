@@ -55,4 +55,4 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Ekans](pokemon_learnsets/Ekans.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](pokemon_learnsets/Pikachu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ekans](Ekans.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](Pikachu.md)&nbsp;&#8594;

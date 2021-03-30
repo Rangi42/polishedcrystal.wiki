@@ -65,4 +65,4 @@
 | TM      | U Turn       |
 | TM      | X Scissor    |
 
-&#8592;&nbsp;[Qwilfish](pokemon_learnsets/Qwilfish.md)&nbsp;&nbsp;&nbsp;&nbsp;[Shuckle](pokemon_learnsets/Shuckle.md)&nbsp;&#8594;
+&#8592;&nbsp;[Qwilfish](Qwilfish.md)&nbsp;&nbsp;&nbsp;&nbsp;[Shuckle](Shuckle.md)&nbsp;&#8594;

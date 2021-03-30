@@ -82,4 +82,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[SlowbroPlain](pokemon_learnsets/SlowbroPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magnemite](pokemon_learnsets/Magnemite.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowbroPlain](SlowbroPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magnemite](Magnemite.md)&nbsp;&#8594;

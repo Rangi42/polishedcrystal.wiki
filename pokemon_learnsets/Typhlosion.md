@@ -68,4 +68,4 @@
 | TM      | Wild Charge  |
 | TM      | Will O Wisp  |
 
-&#8592;&nbsp;[Quilava](pokemon_learnsets/Quilava.md)&nbsp;&nbsp;&nbsp;&nbsp;[Totodile](pokemon_learnsets/Totodile.md)&nbsp;&#8594;
+&#8592;&nbsp;[Quilava](Quilava.md)&nbsp;&nbsp;&nbsp;&nbsp;[Totodile](Totodile.md)&nbsp;&#8594;

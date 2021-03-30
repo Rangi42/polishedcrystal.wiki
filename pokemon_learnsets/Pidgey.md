@@ -56,4 +56,4 @@
 | Egg Move | Extremespeed |
 | Egg Move | Brave Bird   |
 
-&#8592;&nbsp;[Beedrill](pokemon_learnsets/Beedrill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](pokemon_learnsets/Pidgeotto.md)&nbsp;&#8594;
+&#8592;&nbsp;[Beedrill](Beedrill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](Pidgeotto.md)&nbsp;&#8594;

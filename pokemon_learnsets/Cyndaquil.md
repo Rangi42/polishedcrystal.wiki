@@ -64,4 +64,4 @@
 | Egg Move | Thrash       |
 | Egg Move | Quick Attack |
 
-&#8592;&nbsp;[Meganium](pokemon_learnsets/Meganium.md)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](pokemon_learnsets/Quilava.md)&nbsp;&#8594;
+&#8592;&nbsp;[Meganium](Meganium.md)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava.md)&nbsp;&#8594;

@@ -58,4 +58,4 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 
-&#8592;&nbsp;[Slugma](pokemon_learnsets/Slugma.md)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](pokemon_learnsets/Swinub.md)&nbsp;&#8594;
+&#8592;&nbsp;[Slugma](Slugma.md)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](Swinub.md)&nbsp;&#8594;

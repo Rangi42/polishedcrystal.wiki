@@ -68,4 +68,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-&#8592;&nbsp;[Totodile](pokemon_learnsets/Totodile.md)&nbsp;&nbsp;&nbsp;&nbsp;[Feraligatr](pokemon_learnsets/Feraligatr.md)&nbsp;&#8594;
+&#8592;&nbsp;[Totodile](Totodile.md)&nbsp;&nbsp;&nbsp;&nbsp;[Feraligatr](Feraligatr.md)&nbsp;&#8594;

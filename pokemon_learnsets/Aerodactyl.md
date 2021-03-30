@@ -68,4 +68,4 @@
 | Egg Move | Steel Wing   |
 | Egg Move | Roost        |
 
-&#8592;&nbsp;[Kabutops](pokemon_learnsets/Kabutops.md)&nbsp;&nbsp;&nbsp;&nbsp;[Snorlax](pokemon_learnsets/Snorlax.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kabutops](Kabutops.md)&nbsp;&nbsp;&nbsp;&nbsp;[Snorlax](Snorlax.md)&nbsp;&#8594;

@@ -67,4 +67,4 @@
 | Egg Move | Earthquake   |
 | Egg Move | Rock Blast   |
 
-&#8592;&nbsp;[Gengar](pokemon_learnsets/Gengar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](pokemon_learnsets/Drowzee.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gengar](Gengar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](Drowzee.md)&nbsp;&#8594;

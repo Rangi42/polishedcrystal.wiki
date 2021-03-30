@@ -63,4 +63,4 @@
 | Egg Move | Ancientpower |
 | Egg Move | Iron Head    |
 
-&#8592;&nbsp;[Suicune](pokemon_learnsets/Suicune.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pupitar](pokemon_learnsets/Pupitar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Suicune](Suicune.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pupitar](Pupitar.md)&nbsp;&#8594;

@@ -70,4 +70,4 @@
 | TM      | Toxic        |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Teddiursa](pokemon_learnsets/Teddiursa.md)&nbsp;&nbsp;&nbsp;&nbsp;[Slugma](pokemon_learnsets/Slugma.md)&nbsp;&#8594;
+&#8592;&nbsp;[Teddiursa](Teddiursa.md)&nbsp;&nbsp;&nbsp;&nbsp;[Slugma](Slugma.md)&nbsp;&#8594;

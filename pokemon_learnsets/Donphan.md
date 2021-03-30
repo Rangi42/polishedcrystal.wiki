@@ -56,4 +56,4 @@
 | TM      | Swagger      |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Phanpy](pokemon_learnsets/Phanpy.md)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon2](pokemon_learnsets/Porygon2.md)&nbsp;&#8594;
+&#8592;&nbsp;[Phanpy](Phanpy.md)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon2](Porygon2.md)&nbsp;&#8594;

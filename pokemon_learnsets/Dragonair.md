@@ -62,4 +62,4 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Dratini](pokemon_learnsets/Dratini.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](pokemon_learnsets/Dragonite.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dratini](Dratini.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite.md)&nbsp;&#8594;

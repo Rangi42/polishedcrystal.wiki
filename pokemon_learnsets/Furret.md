@@ -72,4 +72,4 @@
 | TM      | Water Pulse  |
 | TM      | Whirlpool    |
 
-&#8592;&nbsp;[Sentret](pokemon_learnsets/Sentret.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](pokemon_learnsets/Hoothoot.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sentret](Sentret.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](Hoothoot.md)&nbsp;&#8594;

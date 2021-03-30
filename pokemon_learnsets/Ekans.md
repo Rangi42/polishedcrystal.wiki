@@ -61,4 +61,4 @@
 | Egg Move | Pursuit      |
 | Egg Move | Scary Face   |
 
-&#8592;&nbsp;[Azumarill](pokemon_learnsets/Azumarill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](pokemon_learnsets/Arbok.md)&nbsp;&#8594;
+&#8592;&nbsp;[Azumarill](Azumarill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](Arbok.md)&nbsp;&#8594;

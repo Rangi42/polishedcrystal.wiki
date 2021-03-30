@@ -69,4 +69,4 @@
 | Egg Move | Ancientpower |
 | Egg Move | Safeguard    |
 
-&#8592;&nbsp;[Yanmega](pokemon_learnsets/Yanmega.md)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](pokemon_learnsets/Quagsire.md)&nbsp;&#8594;
+&#8592;&nbsp;[Yanmega](Yanmega.md)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](Quagsire.md)&nbsp;&#8594;

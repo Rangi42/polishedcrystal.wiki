@@ -63,4 +63,4 @@
 | TM      | Swagger      |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Swinub](pokemon_learnsets/Swinub.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](pokemon_learnsets/Mamoswine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Swinub](Swinub.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](Mamoswine.md)&nbsp;&#8594;

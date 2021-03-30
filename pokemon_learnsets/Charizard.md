@@ -75,4 +75,4 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 
-&#8592;&nbsp;[Charmeleon](pokemon_learnsets/Charmeleon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Squirtle](pokemon_learnsets/Squirtle.md)&nbsp;&#8594;
+&#8592;&nbsp;[Charmeleon](Charmeleon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Squirtle](Squirtle.md)&nbsp;&#8594;

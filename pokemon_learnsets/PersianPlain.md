@@ -67,4 +67,4 @@
 | TM      | Water Pulse  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[MeowthAlolan](pokemon_learnsets/MeowthAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PersianAlolan](pokemon_learnsets/PersianAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[MeowthAlolan](MeowthAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PersianAlolan](PersianAlolan.md)&nbsp;&#8594;

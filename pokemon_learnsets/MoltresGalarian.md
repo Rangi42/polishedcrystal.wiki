@@ -49,4 +49,4 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 
-&#8592;&nbsp;[MoltresPlain](pokemon_learnsets/MoltresPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dratini](pokemon_learnsets/Dratini.md)&nbsp;&#8594;
+&#8592;&nbsp;[MoltresPlain](MoltresPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dratini](Dratini.md)&nbsp;&#8594;

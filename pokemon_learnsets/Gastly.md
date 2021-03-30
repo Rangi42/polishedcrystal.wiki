@@ -69,4 +69,4 @@
 | Egg Move | Nasty Plot   |
 | Egg Move | Feint Attack |
 
-&#8592;&nbsp;[Cloyster](pokemon_learnsets/Cloyster.md)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](pokemon_learnsets/Haunter.md)&nbsp;&#8594;
+&#8592;&nbsp;[Cloyster](Cloyster.md)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter.md)&nbsp;&#8594;

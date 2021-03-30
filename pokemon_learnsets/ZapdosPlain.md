@@ -56,4 +56,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[ArticunoGalarian](pokemon_learnsets/ArticunoGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosGalarian](pokemon_learnsets/ZapdosGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[ArticunoGalarian](ArticunoGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosGalarian](ZapdosGalarian.md)&nbsp;&#8594;

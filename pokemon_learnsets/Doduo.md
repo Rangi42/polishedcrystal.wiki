@@ -54,4 +54,4 @@
 | Egg Move | Quick Attack |
 | Egg Move | Brave Bird   |
 
-&#8592;&nbsp;[FarfetchD](pokemon_learnsets/FarfetchD.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dodrio](pokemon_learnsets/Dodrio.md)&nbsp;&#8594;
+&#8592;&nbsp;[FarfetchD](FarfetchD.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dodrio](Dodrio.md)&nbsp;&#8594;

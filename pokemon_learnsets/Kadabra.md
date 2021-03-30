@@ -67,4 +67,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[Abra](pokemon_learnsets/Abra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Alakazam](pokemon_learnsets/Alakazam.md)&nbsp;&#8594;
+&#8592;&nbsp;[Abra](Abra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Alakazam](Alakazam.md)&nbsp;&#8594;

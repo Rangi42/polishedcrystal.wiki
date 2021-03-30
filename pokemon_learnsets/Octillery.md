@@ -61,4 +61,4 @@
 | TM      | Waterfall             |
 | TM      | Whirlpool             |
 
-&#8592;&nbsp;[Remoraid](pokemon_learnsets/Remoraid.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mantine](pokemon_learnsets/Mantine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Remoraid](Remoraid.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mantine](Mantine.md)&nbsp;&#8594;

@@ -61,4 +61,4 @@
 | Egg Move | Extremespeed |
 | Egg Move | Play Rough   |
 
-&#8592;&nbsp;[GolemAlolan](pokemon_learnsets/GolemAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](pokemon_learnsets/PonytaGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[GolemAlolan](GolemAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian.md)&nbsp;&#8594;

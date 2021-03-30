@@ -52,4 +52,4 @@
 | TM      | Wild Charge  |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[RapidashPlain](pokemon_learnsets/RapidashPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokePlain](pokemon_learnsets/SlowpokePlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[RapidashPlain](RapidashPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokePlain](SlowpokePlain.md)&nbsp;&#8594;

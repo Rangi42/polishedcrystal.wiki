@@ -64,4 +64,4 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Togekiss](pokemon_learnsets/Togekiss.md)&nbsp;&nbsp;&nbsp;&nbsp;[Starmie](pokemon_learnsets/Starmie.md)&nbsp;&#8594;
+&#8592;&nbsp;[Togekiss](Togekiss.md)&nbsp;&nbsp;&nbsp;&nbsp;[Starmie](Starmie.md)&nbsp;&#8594;

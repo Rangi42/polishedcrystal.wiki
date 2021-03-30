@@ -55,4 +55,4 @@
 | TM      | Toxic        |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[Hoothoot](pokemon_learnsets/Hoothoot.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ledyba](pokemon_learnsets/Ledyba.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hoothoot](Hoothoot.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ledyba](Ledyba.md)&nbsp;&#8594;

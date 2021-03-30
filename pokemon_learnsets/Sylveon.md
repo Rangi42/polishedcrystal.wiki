@@ -50,4 +50,4 @@
 | TM      | Swift        |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Glaceon](pokemon_learnsets/Glaceon.md)
+&#8592;&nbsp;[Glaceon](Glaceon.md)

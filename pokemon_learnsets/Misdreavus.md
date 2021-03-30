@@ -67,4 +67,4 @@
 | Egg Move | Nasty Plot   |
 | Egg Move | Screech      |
 
-&#8592;&nbsp;[SlowkingGalarian](pokemon_learnsets/SlowkingGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mismagius](pokemon_learnsets/Mismagius.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowkingGalarian](SlowkingGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mismagius](Mismagius.md)&nbsp;&#8594;

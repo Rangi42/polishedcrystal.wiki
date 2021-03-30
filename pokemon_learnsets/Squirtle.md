@@ -69,4 +69,4 @@
 | Egg Move | Mirror Coat  |
 | Egg Move | Aqua Jet     |
 
-&#8592;&nbsp;[Charizard](pokemon_learnsets/Charizard.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wartortle](pokemon_learnsets/Wartortle.md)&nbsp;&#8594;
+&#8592;&nbsp;[Charizard](Charizard.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wartortle](Wartortle.md)&nbsp;&#8594;

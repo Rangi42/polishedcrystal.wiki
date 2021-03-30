@@ -61,4 +61,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-&#8592;&nbsp;[Poliwag](pokemon_learnsets/Poliwag.md)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwrath](pokemon_learnsets/Poliwrath.md)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwag](Poliwag.md)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwrath](Poliwrath.md)&nbsp;&#8594;

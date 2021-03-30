@@ -66,4 +66,4 @@
 | Egg Move | Icicle Crash |
 | Egg Move | Icicle Spear |
 
-&#8592;&nbsp;[Magcargo](pokemon_learnsets/Magcargo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](pokemon_learnsets/Piloswine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magcargo](Magcargo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine.md)&nbsp;&#8594;

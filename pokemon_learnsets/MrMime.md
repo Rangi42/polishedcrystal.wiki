@@ -78,4 +78,4 @@
 | Egg Move | Nasty Plot   |
 | Egg Move | Trick        |
 
-&#8592;&nbsp;[Starmie](pokemon_learnsets/Starmie.md)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](pokemon_learnsets/Scyther.md)&nbsp;&#8594;
+&#8592;&nbsp;[Starmie](Starmie.md)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](Scyther.md)&nbsp;&#8594;

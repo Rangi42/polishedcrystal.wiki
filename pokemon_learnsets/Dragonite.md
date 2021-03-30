@@ -87,4 +87,4 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Dragonair](pokemon_learnsets/Dragonair.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mewtwo](pokemon_learnsets/Mewtwo.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dragonair](Dragonair.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mewtwo](Mewtwo.md)&nbsp;&#8594;

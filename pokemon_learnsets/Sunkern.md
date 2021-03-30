@@ -52,4 +52,4 @@
 | TM      | Swords Dance |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Politoed](pokemon_learnsets/Politoed.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](pokemon_learnsets/Sunflora.md)&nbsp;&#8594;
+&#8592;&nbsp;[Politoed](Politoed.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora.md)&nbsp;&#8594;

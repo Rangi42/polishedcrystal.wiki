@@ -66,4 +66,4 @@
 | TM      | Toxic        |
 | TM      | X Scissor    |
 
-&#8592;&nbsp;[SandslashPlain](pokemon_learnsets/SandslashPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranF](pokemon_learnsets/NidoranF.md)&nbsp;&#8594;
+&#8592;&nbsp;[SandslashPlain](SandslashPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranF](NidoranF.md)&nbsp;&#8594;

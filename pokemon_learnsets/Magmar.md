@@ -56,4 +56,4 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 
-&#8592;&nbsp;[Electabuzz](pokemon_learnsets/Electabuzz.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pinsir](pokemon_learnsets/Pinsir.md)&nbsp;&#8594;
+&#8592;&nbsp;[Electabuzz](Electabuzz.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pinsir](Pinsir.md)&nbsp;&#8594;

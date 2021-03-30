@@ -82,4 +82,4 @@
 | TM      | Water Pulse  |
 | TM      | Whirlpool    |
 
-&#8592;&nbsp;[Pupitar](pokemon_learnsets/Pupitar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Lugia](pokemon_learnsets/Lugia.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pupitar](Pupitar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Lugia](Lugia.md)&nbsp;&#8594;

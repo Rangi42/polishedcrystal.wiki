@@ -54,4 +54,4 @@
 | TM      | Swords Dance |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Bulbasaur](pokemon_learnsets/Bulbasaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venusaur](pokemon_learnsets/Venusaur.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bulbasaur](Bulbasaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venusaur](Venusaur.md)&nbsp;&#8594;

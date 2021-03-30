@@ -61,4 +61,4 @@
 | Egg Move | Mach Punch   |
 | Egg Move | Screech      |
 
-&#8592;&nbsp;[Electivire](pokemon_learnsets/Electivire.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magmortar](pokemon_learnsets/Magmortar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Electivire](Electivire.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magmortar](Magmortar.md)&nbsp;&#8594;

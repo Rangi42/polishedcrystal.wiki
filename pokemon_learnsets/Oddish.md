@@ -54,4 +54,4 @@
 | Egg Move | Healinglight |
 | Egg Move | Swords Dance |
 
-&#8592;&nbsp;[Golbat](pokemon_learnsets/Golbat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](pokemon_learnsets/Gloom.md)&nbsp;&#8594;
+&#8592;&nbsp;[Golbat](Golbat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](Gloom.md)&nbsp;&#8594;

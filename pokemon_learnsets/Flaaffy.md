@@ -61,4 +61,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Mareep](pokemon_learnsets/Mareep.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](pokemon_learnsets/Ampharos.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mareep](Mareep.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos.md)&nbsp;&#8594;

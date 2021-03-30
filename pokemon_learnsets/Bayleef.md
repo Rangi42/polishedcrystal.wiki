@@ -57,4 +57,4 @@
 | TM      | Swords Dance |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Chikorita](pokemon_learnsets/Chikorita.md)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](pokemon_learnsets/Meganium.md)&nbsp;&#8594;
+&#8592;&nbsp;[Chikorita](Chikorita.md)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](Meganium.md)&nbsp;&#8594;

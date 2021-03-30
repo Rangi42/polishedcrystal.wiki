@@ -71,4 +71,4 @@
 | Egg Move | Amnesia      |
 | Egg Move | Calm Mind    |
 
-&#8592;&nbsp;[Wobbuffet](pokemon_learnsets/Wobbuffet.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](pokemon_learnsets/Pineco.md)&nbsp;&#8594;
+&#8592;&nbsp;[Wobbuffet](Wobbuffet.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco.md)&nbsp;&#8594;

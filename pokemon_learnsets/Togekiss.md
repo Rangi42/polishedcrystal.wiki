@@ -57,4 +57,4 @@
 | TM      | Water Pulse  |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[Togetic](pokemon_learnsets/Togetic.md)&nbsp;&nbsp;&nbsp;&nbsp;[Staryu](pokemon_learnsets/Staryu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Togetic](Togetic.md)&nbsp;&nbsp;&nbsp;&nbsp;[Staryu](Staryu.md)&nbsp;&#8594;

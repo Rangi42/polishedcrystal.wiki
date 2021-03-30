@@ -42,4 +42,4 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Weepinbell](pokemon_learnsets/Weepinbell.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacool](pokemon_learnsets/Tentacool.md)&nbsp;&#8594;
+&#8592;&nbsp;[Weepinbell](Weepinbell.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacool](Tentacool.md)&nbsp;&#8594;

@@ -59,4 +59,4 @@
 | TM      | Toxic                   |
 | TM      | U Turn                  |
 
-&#8592;&nbsp;[Yanma](pokemon_learnsets/Yanma.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](pokemon_learnsets/Wooper.md)&nbsp;&#8594;
+&#8592;&nbsp;[Yanma](Yanma.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](Wooper.md)&nbsp;&#8594;

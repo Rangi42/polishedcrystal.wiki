@@ -64,4 +64,4 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Machop](pokemon_learnsets/Machop.md)&nbsp;&nbsp;&nbsp;&nbsp;[Machamp](pokemon_learnsets/Machamp.md)&nbsp;&#8594;
+&#8592;&nbsp;[Machop](Machop.md)&nbsp;&nbsp;&nbsp;&nbsp;[Machamp](Machamp.md)&nbsp;&#8594;

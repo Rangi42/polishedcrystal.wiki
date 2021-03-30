@@ -67,4 +67,4 @@
 | TM      | Whirlpool    |
 | TM      | X Scissor    |
 
-&#8592;&nbsp;[Kabuto](pokemon_learnsets/Kabuto.md)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](pokemon_learnsets/Aerodactyl.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kabuto](Kabuto.md)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl.md)&nbsp;&#8594;

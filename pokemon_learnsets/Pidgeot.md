@@ -44,4 +44,4 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 
-&#8592;&nbsp;[Pidgeotto](pokemon_learnsets/Pidgeotto.md)&nbsp;&nbsp;&nbsp;&nbsp;[RattataPlain](pokemon_learnsets/RattataPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pidgeotto](Pidgeotto.md)&nbsp;&nbsp;&nbsp;&nbsp;[RattataPlain](RattataPlain.md)&nbsp;&#8594;

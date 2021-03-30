@@ -83,4 +83,4 @@
 | Egg Move | Rock Slide   |
 | Egg Move | Hex          |
 
-&#8592;&nbsp;[Forretress](pokemon_learnsets/Forretress.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gligar](pokemon_learnsets/Gligar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Forretress](Forretress.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gligar](Gligar.md)&nbsp;&#8594;

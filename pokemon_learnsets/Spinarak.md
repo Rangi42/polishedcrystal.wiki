@@ -64,4 +64,4 @@
 | Egg Move | Night Slash  |
 | Egg Move | Toxic Spikes |
 
-&#8592;&nbsp;[Ledian](pokemon_learnsets/Ledian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](pokemon_learnsets/Ariados.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ledian](Ledian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](Ariados.md)&nbsp;&#8594;

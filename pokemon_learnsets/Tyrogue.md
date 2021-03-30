@@ -47,4 +47,4 @@
 | Egg Move | Pursuit      |
 | Egg Move | Rapid Spin   |
 
-&#8592;&nbsp;[Smeargle](pokemon_learnsets/Smeargle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmontop](pokemon_learnsets/Hitmontop.md)&nbsp;&#8594;
+&#8592;&nbsp;[Smeargle](Smeargle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmontop](Hitmontop.md)&nbsp;&#8594;

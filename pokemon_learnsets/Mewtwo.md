@@ -87,4 +87,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[Dragonite](pokemon_learnsets/Dragonite.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mew](pokemon_learnsets/Mew.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dragonite](Dragonite.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mew](Mew.md)&nbsp;&#8594;

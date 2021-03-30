@@ -10,4 +10,4 @@
 |      15 | Tackle   |
 |      30 | Reversal |
 
-&#8592;&nbsp;[Tauros](pokemon_learnsets/Tauros.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gyarados](pokemon_learnsets/Gyarados.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tauros](Tauros.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gyarados](Gyarados.md)&nbsp;&#8594;

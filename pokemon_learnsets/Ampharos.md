@@ -67,4 +67,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Flaaffy](pokemon_learnsets/Flaaffy.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bellossom](pokemon_learnsets/Bellossom.md)&nbsp;&#8594;
+&#8592;&nbsp;[Flaaffy](Flaaffy.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bellossom](Bellossom.md)&nbsp;&#8594;

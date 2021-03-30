@@ -67,4 +67,4 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 
-&#8592;&nbsp;[GeodudeAlolan](pokemon_learnsets/GeodudeAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](pokemon_learnsets/GolemAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GeodudeAlolan](GeodudeAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](GolemAlolan.md)&nbsp;&#8594;

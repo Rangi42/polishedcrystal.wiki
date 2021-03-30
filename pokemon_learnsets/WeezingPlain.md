@@ -49,4 +49,4 @@
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Koffing](pokemon_learnsets/Koffing.md)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingGalarian](pokemon_learnsets/WeezingGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[Koffing](Koffing.md)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingGalarian](WeezingGalarian.md)&nbsp;&#8594;

@@ -59,4 +59,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[RaichuPlain](pokemon_learnsets/RaichuPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewPlain](pokemon_learnsets/SandshrewPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaichuPlain](RaichuPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewPlain](SandshrewPlain.md)&nbsp;&#8594;

@@ -131,4 +131,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[Mewtwo](pokemon_learnsets/Mewtwo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](pokemon_learnsets/Chikorita.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mewtwo](Mewtwo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](Chikorita.md)&nbsp;&#8594;

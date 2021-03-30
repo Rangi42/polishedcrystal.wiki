@@ -61,4 +61,4 @@
 | Egg Move | Reflect      |
 | Egg Move | Toxic Spikes |
 
-&#8592;&nbsp;[Girafarig](pokemon_learnsets/Girafarig.md)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](pokemon_learnsets/Forretress.md)&nbsp;&#8594;
+&#8592;&nbsp;[Girafarig](Girafarig.md)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](Forretress.md)&nbsp;&#8594;

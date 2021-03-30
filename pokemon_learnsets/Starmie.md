@@ -63,4 +63,4 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Staryu](pokemon_learnsets/Staryu.md)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](pokemon_learnsets/MrMime.md)&nbsp;&#8594;
+&#8592;&nbsp;[Staryu](Staryu.md)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime.md)&nbsp;&#8594;

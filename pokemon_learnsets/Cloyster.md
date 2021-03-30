@@ -48,4 +48,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-&#8592;&nbsp;[Shellder](pokemon_learnsets/Shellder.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gastly](pokemon_learnsets/Gastly.md)&nbsp;&#8594;
+&#8592;&nbsp;[Shellder](Shellder.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gastly](Gastly.md)&nbsp;&#8594;

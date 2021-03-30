@@ -66,4 +66,4 @@
 | Egg Move | Water Pulse  |
 | Egg Move | Knock Off    |
 
-&#8592;&nbsp;[Porygon](pokemon_learnsets/Porygon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](pokemon_learnsets/Omastar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Porygon](Porygon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](Omastar.md)&nbsp;&#8594;

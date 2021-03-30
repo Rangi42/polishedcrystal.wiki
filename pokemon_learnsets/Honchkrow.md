@@ -47,4 +47,4 @@
 | TM      | Thunder Wave |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Murkrow](pokemon_learnsets/Murkrow.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingPlain](pokemon_learnsets/SlowkingPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Murkrow](Murkrow.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingPlain](SlowkingPlain.md)&nbsp;&#8594;

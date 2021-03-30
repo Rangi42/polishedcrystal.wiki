@@ -77,4 +77,4 @@
 | Egg Move | Rock Slide   |
 | Egg Move | Counter      |
 
-&#8592;&nbsp;[WeezingGalarian](pokemon_learnsets/WeezingGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](pokemon_learnsets/Rhydon.md)&nbsp;&#8594;
+&#8592;&nbsp;[WeezingGalarian](WeezingGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon.md)&nbsp;&#8594;

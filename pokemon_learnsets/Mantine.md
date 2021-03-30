@@ -65,4 +65,4 @@
 | Egg Move | Hydro Pump   |
 | Egg Move | Gunk Shot    |
 
-&#8592;&nbsp;[Octillery](pokemon_learnsets/Octillery.md)&nbsp;&nbsp;&nbsp;&nbsp;[Skarmory](pokemon_learnsets/Skarmory.md)&nbsp;&#8594;
+&#8592;&nbsp;[Octillery](Octillery.md)&nbsp;&nbsp;&nbsp;&nbsp;[Skarmory](Skarmory.md)&nbsp;&#8594;

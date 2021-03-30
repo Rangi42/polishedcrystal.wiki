@@ -65,4 +65,4 @@
 | TM      | Swagger      |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Gliscor](pokemon_learnsets/Gliscor.md)&nbsp;&nbsp;&nbsp;&nbsp;[Snubbull](pokemon_learnsets/Snubbull.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gliscor](Gliscor.md)&nbsp;&nbsp;&nbsp;&nbsp;[Snubbull](Snubbull.md)&nbsp;&#8594;

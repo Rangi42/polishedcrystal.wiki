@@ -56,4 +56,4 @@
 | TM      | Wild Charge  |
 | TM      | Will O Wisp  |
 
-&#8592;&nbsp;[PonytaGalarian](pokemon_learnsets/PonytaGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashGalarian](pokemon_learnsets/RapidashGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[PonytaGalarian](PonytaGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashGalarian](RapidashGalarian.md)&nbsp;&#8594;

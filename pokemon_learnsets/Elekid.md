@@ -63,4 +63,4 @@
 | Egg Move | Karate Chop  |
 | Egg Move | Bulk Up      |
 
-&#8592;&nbsp;[Hitmontop](pokemon_learnsets/Hitmontop.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](pokemon_learnsets/Electivire.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmontop](Hitmontop.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](Electivire.md)&nbsp;&#8594;

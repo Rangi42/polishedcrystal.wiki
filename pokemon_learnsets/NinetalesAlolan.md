@@ -47,4 +47,4 @@
 | TM      | Toxic        |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[NinetalesPlain](pokemon_learnsets/NinetalesPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Jigglypuff](pokemon_learnsets/Jigglypuff.md)&nbsp;&#8594;
+&#8592;&nbsp;[NinetalesPlain](NinetalesPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Jigglypuff](Jigglypuff.md)&nbsp;&#8594;

@@ -63,4 +63,4 @@
 | Egg Move | Bite         |
 | Egg Move | Counter      |
 
-&#8592;&nbsp;[RattataPlain](pokemon_learnsets/RattataPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](pokemon_learnsets/RaticatePlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[RattataPlain](RattataPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](RaticatePlain.md)&nbsp;&#8594;

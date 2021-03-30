@@ -56,4 +56,4 @@
 | TM      | Whirlpool    |
 | TM      | X Scissor    |
 
-&#8592;&nbsp;[Krabby](pokemon_learnsets/Krabby.md)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](pokemon_learnsets/Voltorb.md)&nbsp;&#8594;
+&#8592;&nbsp;[Krabby](Krabby.md)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](Voltorb.md)&nbsp;&#8594;

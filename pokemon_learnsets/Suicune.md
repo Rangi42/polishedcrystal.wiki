@@ -62,4 +62,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-&#8592;&nbsp;[Entei](pokemon_learnsets/Entei.md)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](pokemon_learnsets/Larvitar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Entei](Entei.md)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar.md)&nbsp;&#8594;

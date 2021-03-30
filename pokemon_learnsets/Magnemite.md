@@ -55,4 +55,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[SlowbroGalarian](pokemon_learnsets/SlowbroGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magneton](pokemon_learnsets/Magneton.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowbroGalarian](SlowbroGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magneton](Magneton.md)&nbsp;&#8594;

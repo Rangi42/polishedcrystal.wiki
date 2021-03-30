@@ -61,4 +61,4 @@
 | Egg Move | Defense Curl |
 | Egg Move | Explosion    |
 
-&#8592;&nbsp;[Bellossom](pokemon_learnsets/Bellossom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](pokemon_learnsets/Politoed.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bellossom](Bellossom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](Politoed.md)&nbsp;&#8594;

@@ -76,4 +76,4 @@
 | Egg Move | Counter      |
 | Egg Move | Night Slash  |
 
-&#8592;&nbsp;[Dunsparce](pokemon_learnsets/Dunsparce.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gliscor](pokemon_learnsets/Gliscor.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dunsparce](Dunsparce.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gliscor](Gliscor.md)&nbsp;&#8594;

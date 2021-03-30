@@ -70,4 +70,4 @@
 | Egg Move | Light Screen |
 | Egg Move | Belly Drum   |
 
-&#8592;&nbsp;[Onix](pokemon_learnsets/Onix.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hypno](pokemon_learnsets/Hypno.md)&nbsp;&#8594;
+&#8592;&nbsp;[Onix](Onix.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hypno](Hypno.md)&nbsp;&#8594;

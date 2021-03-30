@@ -61,4 +61,4 @@
 | Egg Move | Quick Attack |
 | Egg Move | Close Combat |
 
-&#8592;&nbsp;[Magmar](pokemon_learnsets/Magmar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tauros](pokemon_learnsets/Tauros.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magmar](Magmar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tauros](Tauros.md)&nbsp;&#8594;

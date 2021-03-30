@@ -56,4 +56,4 @@
 | TM      | Swords Dance            |
 | TM      | Toxic                   |
 
-&#8592;&nbsp;[Sunkern](pokemon_learnsets/Sunkern.md)&nbsp;&nbsp;&nbsp;&nbsp;[Yanma](pokemon_learnsets/Yanma.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sunkern](Sunkern.md)&nbsp;&nbsp;&nbsp;&nbsp;[Yanma](Yanma.md)&nbsp;&#8594;

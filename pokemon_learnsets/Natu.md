@@ -68,4 +68,4 @@
 | Egg Move | Zen Headbutt |
 | Egg Move | Roost        |
 
-&#8592;&nbsp;[Tangrowth](pokemon_learnsets/Tangrowth.md)&nbsp;&nbsp;&nbsp;&nbsp;[Xatu](pokemon_learnsets/Xatu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tangrowth](Tangrowth.md)&nbsp;&nbsp;&nbsp;&nbsp;[Xatu](Xatu.md)&nbsp;&#8594;

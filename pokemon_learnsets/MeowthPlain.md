@@ -71,4 +71,4 @@
 | Egg Move | Leer         |
 | Egg Move | Night Slash  |
 
-&#8592;&nbsp;[DugtrioAlolan](pokemon_learnsets/DugtrioAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](pokemon_learnsets/MeowthAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[DugtrioAlolan](DugtrioAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](MeowthAlolan.md)&nbsp;&#8594;

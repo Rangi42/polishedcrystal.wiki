@@ -48,4 +48,4 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Doduo](pokemon_learnsets/Doduo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](pokemon_learnsets/Seel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Doduo](Doduo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](Seel.md)&nbsp;&#8594;

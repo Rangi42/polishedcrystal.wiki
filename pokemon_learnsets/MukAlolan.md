@@ -58,4 +58,4 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[MukPlain](pokemon_learnsets/MukPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Shellder](pokemon_learnsets/Shellder.md)&nbsp;&#8594;
+&#8592;&nbsp;[MukPlain](MukPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Shellder](Shellder.md)&nbsp;&#8594;

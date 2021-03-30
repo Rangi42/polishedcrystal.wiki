@@ -72,4 +72,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[Togepi](pokemon_learnsets/Togepi.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togekiss](pokemon_learnsets/Togekiss.md)&nbsp;&#8594;
+&#8592;&nbsp;[Togepi](Togepi.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togekiss](Togekiss.md)&nbsp;&#8594;

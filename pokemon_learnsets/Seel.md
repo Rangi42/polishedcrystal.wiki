@@ -63,4 +63,4 @@
 | Egg Move | Water Pulse  |
 | Egg Move | Icicle Spear |
 
-&#8592;&nbsp;[Dodrio](pokemon_learnsets/Dodrio.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](pokemon_learnsets/Dewgong.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dodrio](Dodrio.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](Dewgong.md)&nbsp;&#8594;

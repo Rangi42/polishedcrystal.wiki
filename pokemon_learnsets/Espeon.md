@@ -57,4 +57,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[Quagsire](pokemon_learnsets/Quagsire.md)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](pokemon_learnsets/Umbreon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Quagsire](Quagsire.md)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon.md)&nbsp;&#8594;

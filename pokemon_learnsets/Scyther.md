@@ -67,4 +67,4 @@
 | Egg Move | Light Screen |
 | Egg Move | Night Slash  |
 
-&#8592;&nbsp;[MrMime](pokemon_learnsets/MrMime.md)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](pokemon_learnsets/Jynx.md)&nbsp;&#8594;
+&#8592;&nbsp;[MrMime](MrMime.md)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx.md)&nbsp;&#8594;

@@ -66,4 +66,4 @@
 | Egg Move | Safeguard    |
 | Egg Move | Knock Off    |
 
-&#8592;&nbsp;[Victreebel](pokemon_learnsets/Victreebel.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacruel](pokemon_learnsets/Tentacruel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Victreebel](Victreebel.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacruel](Tentacruel.md)&nbsp;&#8594;

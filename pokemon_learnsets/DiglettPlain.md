@@ -62,4 +62,4 @@
 | Egg Move | Reversal     |
 | Egg Move | Screech      |
 
-&#8592;&nbsp;[Venomoth](pokemon_learnsets/Venomoth.md)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](pokemon_learnsets/DiglettAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Venomoth](Venomoth.md)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](DiglettAlolan.md)&nbsp;&#8594;

@@ -79,4 +79,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[SlowpokeGalarian](pokemon_learnsets/SlowpokeGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](pokemon_learnsets/SlowbroGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian.md)&nbsp;&#8594;

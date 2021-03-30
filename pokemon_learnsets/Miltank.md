@@ -72,4 +72,4 @@
 | Egg Move | Reversal     |
 | Egg Move | Seismic Toss |
 
-&#8592;&nbsp;[Magmortar](pokemon_learnsets/Magmortar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](pokemon_learnsets/Blissey.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magmortar](Magmortar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey.md)&nbsp;&#8594;

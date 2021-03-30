@@ -57,4 +57,4 @@
 | Egg Move | Healinglight             |
 | Egg Move | Power Whip               |
 
-&#8592;&nbsp;[Machamp](pokemon_learnsets/Machamp.md)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](pokemon_learnsets/Weepinbell.md)&nbsp;&#8594;
+&#8592;&nbsp;[Machamp](Machamp.md)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](Weepinbell.md)&nbsp;&#8594;

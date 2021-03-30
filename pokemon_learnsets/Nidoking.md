@@ -73,4 +73,4 @@
 | TM      | Water Pulse  |
 | TM      | Whirlpool    |
 
-&#8592;&nbsp;[Nidorino](pokemon_learnsets/Nidorino.md)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](pokemon_learnsets/Clefairy.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidorino](Nidorino.md)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy.md)&nbsp;&#8594;

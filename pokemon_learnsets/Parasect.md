@@ -57,4 +57,4 @@
 | TM      | Toxic        |
 | TM      | X Scissor    |
 
-&#8592;&nbsp;[Paras](pokemon_learnsets/Paras.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](pokemon_learnsets/Venonat.md)&nbsp;&#8594;
+&#8592;&nbsp;[Paras](Paras.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat.md)&nbsp;&#8594;

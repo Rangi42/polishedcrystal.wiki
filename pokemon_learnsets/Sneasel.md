@@ -80,4 +80,4 @@
 | Egg Move | Icicle Crash |
 | Egg Move | Ice Shard    |
 
-&#8592;&nbsp;[Heracross](pokemon_learnsets/Heracross.md)&nbsp;&nbsp;&nbsp;&nbsp;[Weavile](pokemon_learnsets/Weavile.md)&nbsp;&#8594;
+&#8592;&nbsp;[Heracross](Heracross.md)&nbsp;&nbsp;&nbsp;&nbsp;[Weavile](Weavile.md)&nbsp;&#8594;

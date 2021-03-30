@@ -57,4 +57,4 @@
 | Egg Move | Light Screen |
 | Egg Move | Knock Off    |
 
-&#8592;&nbsp;[Poliwrath](pokemon_learnsets/Poliwrath.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](pokemon_learnsets/Kadabra.md)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwrath](Poliwrath.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](Kadabra.md)&nbsp;&#8594;

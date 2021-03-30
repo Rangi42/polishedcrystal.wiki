@@ -43,4 +43,4 @@
 | TM      | Swords Dance |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Gloom](pokemon_learnsets/Gloom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](pokemon_learnsets/Paras.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gloom](Gloom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras.md)&nbsp;&#8594;

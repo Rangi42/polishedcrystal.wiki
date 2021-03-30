@@ -93,4 +93,4 @@
 | TM      | Trick Room   |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[ExeggutorPlain](pokemon_learnsets/ExeggutorPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](pokemon_learnsets/Cubone.md)&nbsp;&#8594;
+&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](Cubone.md)&nbsp;&#8594;

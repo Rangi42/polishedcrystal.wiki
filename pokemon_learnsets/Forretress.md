@@ -63,4 +63,4 @@
 | TM      | Volt Switch  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Pineco](pokemon_learnsets/Pineco.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](pokemon_learnsets/Dunsparce.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pineco](Pineco.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](Dunsparce.md)&nbsp;&#8594;

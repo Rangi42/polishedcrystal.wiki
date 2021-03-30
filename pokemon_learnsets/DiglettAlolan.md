@@ -64,4 +64,4 @@
 | Egg Move | Reversal     |
 | Egg Move | Screech      |
 
-&#8592;&nbsp;[DiglettPlain](pokemon_learnsets/DiglettPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](pokemon_learnsets/DugtrioPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[DiglettPlain](DiglettPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](DugtrioPlain.md)&nbsp;&#8594;

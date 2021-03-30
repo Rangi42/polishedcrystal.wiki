@@ -45,4 +45,4 @@
 | TM      | Will O Wisp  |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[VulpixAlolan](pokemon_learnsets/VulpixAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](pokemon_learnsets/NinetalesAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[VulpixAlolan](VulpixAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](NinetalesAlolan.md)&nbsp;&#8594;

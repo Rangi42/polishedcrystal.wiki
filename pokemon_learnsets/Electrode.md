@@ -51,4 +51,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-&#8592;&nbsp;[Voltorb](pokemon_learnsets/Voltorb.md)&nbsp;&nbsp;&nbsp;&nbsp;[Exeggcute](pokemon_learnsets/Exeggcute.md)&nbsp;&#8594;
+&#8592;&nbsp;[Voltorb](Voltorb.md)&nbsp;&nbsp;&nbsp;&nbsp;[Exeggcute](Exeggcute.md)&nbsp;&#8594;

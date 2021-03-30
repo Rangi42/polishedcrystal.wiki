@@ -65,4 +65,4 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Machoke](pokemon_learnsets/Machoke.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](pokemon_learnsets/Bellsprout.md)&nbsp;&#8594;
+&#8592;&nbsp;[Machoke](Machoke.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](Bellsprout.md)&nbsp;&#8594;

@@ -62,4 +62,4 @@
 | Egg Move | Brave Bird   |
 | Egg Move | Roost        |
 
-&#8592;&nbsp;[Umbreon](pokemon_learnsets/Umbreon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](pokemon_learnsets/Honchkrow.md)&nbsp;&#8594;
+&#8592;&nbsp;[Umbreon](Umbreon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](Honchkrow.md)&nbsp;&#8594;

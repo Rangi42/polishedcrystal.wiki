@@ -10,4 +10,4 @@
 |       1 | String Shot  |
 |       1 | Defense Curl |
 
-&#8592;&nbsp;[Caterpie](pokemon_learnsets/Caterpie.md)&nbsp;&nbsp;&nbsp;&nbsp;[Butterfree](pokemon_learnsets/Butterfree.md)&nbsp;&#8594;
+&#8592;&nbsp;[Caterpie](Caterpie.md)&nbsp;&nbsp;&nbsp;&nbsp;[Butterfree](Butterfree.md)&nbsp;&#8594;

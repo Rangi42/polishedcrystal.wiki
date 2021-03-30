@@ -76,4 +76,4 @@
 | Egg Move | Lick         |
 | Egg Move | Close Combat |
 
-&#8592;&nbsp;[Steelix](pokemon_learnsets/Steelix.md)&nbsp;&nbsp;&nbsp;&nbsp;[Granbull](pokemon_learnsets/Granbull.md)&nbsp;&#8594;
+&#8592;&nbsp;[Steelix](Steelix.md)&nbsp;&nbsp;&nbsp;&nbsp;[Granbull](Granbull.md)&nbsp;&#8594;

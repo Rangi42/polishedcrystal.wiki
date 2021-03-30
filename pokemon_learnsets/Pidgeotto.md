@@ -46,4 +46,4 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 
-&#8592;&nbsp;[Pidgey](pokemon_learnsets/Pidgey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](pokemon_learnsets/Pidgeot.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pidgey](Pidgey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](Pidgeot.md)&nbsp;&#8594;

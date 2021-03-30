@@ -52,4 +52,4 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 
-&#8592;&nbsp;[ZapdosPlain](pokemon_learnsets/ZapdosPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresPlain](pokemon_learnsets/MoltresPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[ZapdosPlain](ZapdosPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresPlain](MoltresPlain.md)&nbsp;&#8594;

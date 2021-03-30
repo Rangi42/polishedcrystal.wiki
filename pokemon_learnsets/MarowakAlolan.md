@@ -78,4 +78,4 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 
-&#8592;&nbsp;[MarowakPlain](pokemon_learnsets/MarowakPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonlee](pokemon_learnsets/Hitmonlee.md)&nbsp;&#8594;
+&#8592;&nbsp;[MarowakPlain](MarowakPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonlee](Hitmonlee.md)&nbsp;&#8594;

@@ -71,4 +71,4 @@
 | Egg Move | Bulk Up      |
 | Egg Move | Nasty Plot   |
 
-&#8592;&nbsp;[Scyther](pokemon_learnsets/Scyther.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](pokemon_learnsets/Electabuzz.md)&nbsp;&#8594;
+&#8592;&nbsp;[Scyther](Scyther.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](Electabuzz.md)&nbsp;&#8594;

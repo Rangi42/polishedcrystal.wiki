@@ -63,4 +63,4 @@
 | TM      | Water Pulse  |
 | TM      | Zen Headbutt |
 
-&#8592;&nbsp;[HoOh](pokemon_learnsets/HoOh.md)&nbsp;&nbsp;&nbsp;&nbsp;[Leafeon](pokemon_learnsets/Leafeon.md)&nbsp;&#8594;
+&#8592;&nbsp;[HoOh](HoOh.md)&nbsp;&nbsp;&nbsp;&nbsp;[Leafeon](Leafeon.md)&nbsp;&#8594;

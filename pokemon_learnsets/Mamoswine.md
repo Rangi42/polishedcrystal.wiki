@@ -61,4 +61,4 @@
 | TM      | Swagger      |
 | TM      | Toxic        |
 
-&#8592;&nbsp;[Piloswine](pokemon_learnsets/Piloswine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](pokemon_learnsets/Corsola.md)&nbsp;&#8594;
+&#8592;&nbsp;[Piloswine](Piloswine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](Corsola.md)&nbsp;&#8594;

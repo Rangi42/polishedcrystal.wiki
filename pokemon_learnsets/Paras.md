@@ -64,4 +64,4 @@
 | Egg Move | Screech      |
 | Egg Move | Shadow Claw  |
 
-&#8592;&nbsp;[Vileplume](pokemon_learnsets/Vileplume.md)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](pokemon_learnsets/Parasect.md)&nbsp;&#8594;
+&#8592;&nbsp;[Vileplume](Vileplume.md)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect.md)&nbsp;&#8594;

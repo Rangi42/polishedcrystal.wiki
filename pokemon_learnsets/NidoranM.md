@@ -65,4 +65,4 @@
 | Egg Move | Calm Mind                       |
 | Egg Move | Counter                         |
 
-&#8592;&nbsp;[Nidoqueen](pokemon_learnsets/Nidoqueen.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorino](pokemon_learnsets/Nidorino.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidoqueen](Nidoqueen.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorino](Nidorino.md)&nbsp;&#8594;
