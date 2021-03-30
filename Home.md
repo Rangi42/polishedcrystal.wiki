@@ -33,6 +33,7 @@ This is a community-driven wiki for Polished Crystal, so not all information mig
 - [[Headbutt Trees]]
 - [[IVs and EVs]]
 - [[Modifications]]
+- [[Pokemon Types, Stats, and Abilities]]
 - [[Regional Forms]]
 - [[Tips and Tricks]]
 - [[Updating Polished Crystal and Save Patching]]
