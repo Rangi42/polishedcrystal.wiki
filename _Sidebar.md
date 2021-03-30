@@ -6,6 +6,7 @@
 - [[IVs and EVs]]
 - [[Modifications]]
 - [[Pokemon Types, Stats, and Abilities]]
+- [[Pokemon-Learnsets]]
 - [[Regional Forms]]
 - [[Tips and Tricks]]
 - [[Updating Polished Crystal and Save Patching]]
