@@ -78,4 +78,4 @@
 | Egg Move | Water Pulse  |
 | Egg Move | Icicle Spear |
 
-
+&#8592;&nbsp;[Mamoswine](pokemon_learnsets/Mamoswine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Remoraid](pokemon_learnsets/Remoraid.md)&nbsp;&#8594;

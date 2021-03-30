@@ -57,4 +57,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Flareon](pokemon_learnsets/Flareon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Omanyte](pokemon_learnsets/Omanyte.md)&nbsp;&#8594;

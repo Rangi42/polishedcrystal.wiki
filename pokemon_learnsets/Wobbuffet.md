@@ -18,4 +18,4 @@
 | Egg Move | Charm        |
 | Egg Move | Encore       |
 
-
+&#8592;&nbsp;[Unown](pokemon_learnsets/Unown.md)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](pokemon_learnsets/Girafarig.md)&nbsp;&#8594;

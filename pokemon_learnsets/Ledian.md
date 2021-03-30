@@ -60,4 +60,4 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 
-
+&#8592;&nbsp;[Ledyba](pokemon_learnsets/Ledyba.md)&nbsp;&nbsp;&nbsp;&nbsp;[Spinarak](pokemon_learnsets/Spinarak.md)&nbsp;&#8594;

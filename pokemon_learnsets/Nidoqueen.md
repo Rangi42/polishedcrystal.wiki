@@ -74,4 +74,4 @@
 | TM      | Water Pulse  |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Nidorina](pokemon_learnsets/Nidorina.md)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranM](pokemon_learnsets/NidoranM.md)&nbsp;&#8594;

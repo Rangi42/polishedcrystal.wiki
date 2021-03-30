@@ -13,4 +13,4 @@
 |      81 | Sketch |
 |      91 | Sketch |
 
-
+&#8592;&nbsp;[PorygonZ](pokemon_learnsets/PorygonZ.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tyrogue](pokemon_learnsets/Tyrogue.md)&nbsp;&#8594;

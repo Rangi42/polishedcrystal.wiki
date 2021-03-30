@@ -55,4 +55,4 @@
 | TM      | Toxic        |
 | TM      | X Scissor    |
 
-
+&#8592;&nbsp;[Spinarak](pokemon_learnsets/Spinarak.md)&nbsp;&nbsp;&nbsp;&nbsp;[Crobat](pokemon_learnsets/Crobat.md)&nbsp;&#8594;

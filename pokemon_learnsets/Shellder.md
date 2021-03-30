@@ -60,4 +60,4 @@
 | Egg Move | Icicle Spear |
 | Egg Move | Rock Blast   |
 
-
+&#8592;&nbsp;[MukAlolan](pokemon_learnsets/MukAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cloyster](pokemon_learnsets/Cloyster.md)&nbsp;&#8594;

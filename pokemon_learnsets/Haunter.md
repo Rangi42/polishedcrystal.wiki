@@ -64,4 +64,4 @@
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Gastly](pokemon_learnsets/Gastly.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gengar](pokemon_learnsets/Gengar.md)&nbsp;&#8594;

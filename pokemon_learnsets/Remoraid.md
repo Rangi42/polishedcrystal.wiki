@@ -66,4 +66,4 @@
 | Egg Move | Gunk Shot    |
 | Egg Move | Water Pulse  |
 
-
+&#8592;&nbsp;[Corsola](pokemon_learnsets/Corsola.md)&nbsp;&nbsp;&nbsp;&nbsp;[Octillery](pokemon_learnsets/Octillery.md)&nbsp;&#8594;

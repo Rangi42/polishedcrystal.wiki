@@ -56,4 +56,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Vaporeon](pokemon_learnsets/Vaporeon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Flareon](pokemon_learnsets/Flareon.md)&nbsp;&#8594;

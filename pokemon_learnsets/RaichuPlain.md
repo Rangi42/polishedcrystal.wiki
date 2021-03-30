@@ -56,4 +56,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Pikachu](pokemon_learnsets/Pikachu.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuAlolan](pokemon_learnsets/RaichuAlolan.md)&nbsp;&#8594;

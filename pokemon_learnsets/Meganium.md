@@ -60,4 +60,4 @@
 | TM      | Swords Dance |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[Bayleef](pokemon_learnsets/Bayleef.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cyndaquil](pokemon_learnsets/Cyndaquil.md)&nbsp;&#8594;

@@ -54,4 +54,4 @@
 | TM      | Trick Room   |
 | TM      | U Turn       |
 
-
+&#8592;&nbsp;[ArticunoPlain](pokemon_learnsets/ArticunoPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosPlain](pokemon_learnsets/ZapdosPlain.md)&nbsp;&#8594;

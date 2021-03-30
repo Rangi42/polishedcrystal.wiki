@@ -57,4 +57,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Chinchou](pokemon_learnsets/Chinchou.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pichu](pokemon_learnsets/Pichu.md)&nbsp;&#8594;

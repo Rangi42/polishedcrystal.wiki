@@ -65,4 +65,4 @@
 | Egg Move | Calm Mind    |
 | Egg Move | Knock Off    |
 
-
+&#8592;&nbsp;[Hypno](pokemon_learnsets/Hypno.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kingler](pokemon_learnsets/Kingler.md)&nbsp;&#8594;

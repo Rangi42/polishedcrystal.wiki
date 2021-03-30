@@ -49,4 +49,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Houndoom](pokemon_learnsets/Houndoom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Phanpy](pokemon_learnsets/Phanpy.md)&nbsp;&#8594;

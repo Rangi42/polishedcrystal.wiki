@@ -60,4 +60,4 @@
 | Egg Move | Safeguard    |
 | Egg Move | Power Whip   |
 
-
+[Ivysaur](pokemon_learnsets/Ivysaur.md)&nbsp;&#8594;

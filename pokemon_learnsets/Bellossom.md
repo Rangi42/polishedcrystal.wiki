@@ -42,4 +42,4 @@
 | TM      | Swords Dance |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[Ampharos](pokemon_learnsets/Ampharos.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](pokemon_learnsets/Sudowoodo.md)&nbsp;&#8594;

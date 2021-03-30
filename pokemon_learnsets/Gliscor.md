@@ -68,4 +68,4 @@
 | TM      | U Turn       |
 | TM      | X Scissor    |
 
-
+&#8592;&nbsp;[Gligar](pokemon_learnsets/Gligar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Steelix](pokemon_learnsets/Steelix.md)&nbsp;&#8594;

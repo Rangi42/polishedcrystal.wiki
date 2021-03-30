@@ -64,4 +64,4 @@
 | Egg Move | Night Slash  |
 | Egg Move | Roost        |
 
-
+&#8592;&nbsp;[Magneton](pokemon_learnsets/Magneton.md)&nbsp;&nbsp;&nbsp;&nbsp;[Doduo](pokemon_learnsets/Doduo.md)&nbsp;&#8594;

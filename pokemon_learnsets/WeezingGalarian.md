@@ -50,4 +50,4 @@
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[WeezingPlain](pokemon_learnsets/WeezingPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyhorn](pokemon_learnsets/Rhyhorn.md)&nbsp;&#8594;

@@ -59,4 +59,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Magnemite](pokemon_learnsets/Magnemite.md)&nbsp;&nbsp;&nbsp;&nbsp;[FarfetchD](pokemon_learnsets/FarfetchD.md)&nbsp;&#8594;

@@ -57,4 +57,4 @@
 | TM      | Toxic        |
 | TM      | Water Pulse  |
 
-
+&#8592;&nbsp;[NidoranM](pokemon_learnsets/NidoranM.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](pokemon_learnsets/Nidoking.md)&nbsp;&#8594;

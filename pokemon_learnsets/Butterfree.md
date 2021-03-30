@@ -55,4 +55,4 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 
-
+&#8592;&nbsp;[Metapod](pokemon_learnsets/Metapod.md)&nbsp;&nbsp;&nbsp;&nbsp;[Weedle](pokemon_learnsets/Weedle.md)&nbsp;&#8594;

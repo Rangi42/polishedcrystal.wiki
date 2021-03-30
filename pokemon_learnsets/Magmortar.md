@@ -61,4 +61,4 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 
-
+&#8592;&nbsp;[Magby](pokemon_learnsets/Magby.md)&nbsp;&nbsp;&nbsp;&nbsp;[Miltank](pokemon_learnsets/Miltank.md)&nbsp;&#8594;

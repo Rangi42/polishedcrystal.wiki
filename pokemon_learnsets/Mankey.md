@@ -80,4 +80,4 @@
 | Egg Move | Night Slash  |
 | Egg Move | Close Combat |
 
-
+&#8592;&nbsp;[Golduck](pokemon_learnsets/Golduck.md)&nbsp;&nbsp;&nbsp;&nbsp;[Primeape](pokemon_learnsets/Primeape.md)&nbsp;&#8594;

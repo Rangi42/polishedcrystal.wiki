@@ -83,4 +83,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Miltank](pokemon_learnsets/Miltank.md)&nbsp;&nbsp;&nbsp;&nbsp;[Raikou](pokemon_learnsets/Raikou.md)&nbsp;&#8594;

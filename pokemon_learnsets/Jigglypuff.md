@@ -82,4 +82,4 @@
 | Egg Move | Perish Song  |
 | Egg Move | Moonblast    |
 
-
+&#8592;&nbsp;[NinetalesAlolan](pokemon_learnsets/NinetalesAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wigglytuff](pokemon_learnsets/Wigglytuff.md)&nbsp;&#8594;

@@ -60,4 +60,4 @@
 | Egg Move | Extremespeed |
 | Egg Move | Play Rough   |
 
-
+&#8592;&nbsp;[PonytaPlain](pokemon_learnsets/PonytaPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashPlain](pokemon_learnsets/RapidashPlain.md)&nbsp;&#8594;

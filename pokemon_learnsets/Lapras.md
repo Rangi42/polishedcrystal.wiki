@@ -74,4 +74,4 @@
 | Egg Move | Future Sight |
 | Egg Move | Heal Bell    |
 
-
+&#8592;&nbsp;[Gyarados](pokemon_learnsets/Gyarados.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](pokemon_learnsets/Ditto.md)&nbsp;&#8594;

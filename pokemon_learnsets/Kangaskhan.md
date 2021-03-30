@@ -84,4 +84,4 @@
 | Egg Move | Stomp        |
 | Egg Move | Safeguard    |
 
-
+&#8592;&nbsp;[Tangela](pokemon_learnsets/Tangela.md)&nbsp;&nbsp;&nbsp;&nbsp;[Horsea](pokemon_learnsets/Horsea.md)&nbsp;&#8594;

@@ -56,4 +56,4 @@
 | TM      | X Scissor    |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Ariados](pokemon_learnsets/Ariados.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chinchou](pokemon_learnsets/Chinchou.md)&nbsp;&#8594;

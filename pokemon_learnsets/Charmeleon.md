@@ -60,4 +60,4 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 
-
+&#8592;&nbsp;[Charmander](pokemon_learnsets/Charmander.md)&nbsp;&nbsp;&nbsp;&nbsp;[Charizard](pokemon_learnsets/Charizard.md)&nbsp;&#8594;

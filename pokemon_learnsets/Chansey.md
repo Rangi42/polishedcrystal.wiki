@@ -88,4 +88,4 @@
 | Egg Move | Metronome    |
 | Egg Move | Heal Bell    |
 
-
+&#8592;&nbsp;[Rhydon](pokemon_learnsets/Rhydon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tangela](pokemon_learnsets/Tangela.md)&nbsp;&#8594;

@@ -64,4 +64,4 @@
 | Egg Move | Brave Bird   |
 | Egg Move | Hurricane    |
 
-
+&#8592;&nbsp;[Furret](pokemon_learnsets/Furret.md)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](pokemon_learnsets/Noctowl.md)&nbsp;&#8594;

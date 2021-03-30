@@ -83,4 +83,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[SlowkingPlain](pokemon_learnsets/SlowkingPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Misdreavus](pokemon_learnsets/Misdreavus.md)&nbsp;&#8594;

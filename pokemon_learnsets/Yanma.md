@@ -60,4 +60,4 @@
 | Egg Move | Leech Life              |
 | Egg Move | Reversal                |
 
-
+&#8592;&nbsp;[Sunflora](pokemon_learnsets/Sunflora.md)&nbsp;&nbsp;&nbsp;&nbsp;[Yanmega](pokemon_learnsets/Yanmega.md)&nbsp;&#8594;

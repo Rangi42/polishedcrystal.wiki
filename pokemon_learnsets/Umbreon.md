@@ -52,4 +52,4 @@
 | TM      | Toxic        |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Espeon](pokemon_learnsets/Espeon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](pokemon_learnsets/Murkrow.md)&nbsp;&#8594;

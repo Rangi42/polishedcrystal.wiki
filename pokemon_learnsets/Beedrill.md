@@ -54,4 +54,4 @@
 | TM      | U Turn       |
 | TM      | X Scissor    |
 
-
+&#8592;&nbsp;[Kakuna](pokemon_learnsets/Kakuna.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](pokemon_learnsets/Pidgey.md)&nbsp;&#8594;

@@ -62,4 +62,4 @@
 | Egg Move | Zen Headbutt |
 | Egg Move | Brave Bird   |
 
-
+&#8592;&nbsp;[Wigglytuff](pokemon_learnsets/Wigglytuff.md)&nbsp;&nbsp;&nbsp;&nbsp;[Golbat](pokemon_learnsets/Golbat.md)&nbsp;&#8594;

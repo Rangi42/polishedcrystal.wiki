@@ -57,4 +57,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Porygon2](pokemon_learnsets/Porygon2.md)&nbsp;&nbsp;&nbsp;&nbsp;[Smeargle](pokemon_learnsets/Smeargle.md)&nbsp;&#8594;

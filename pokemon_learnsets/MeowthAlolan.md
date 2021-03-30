@@ -72,4 +72,4 @@
 | Egg Move | Leer         |
 | Egg Move | Night Slash  |
 
-
+&#8592;&nbsp;[MeowthPlain](pokemon_learnsets/MeowthPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[PersianPlain](pokemon_learnsets/PersianPlain.md)&nbsp;&#8594;

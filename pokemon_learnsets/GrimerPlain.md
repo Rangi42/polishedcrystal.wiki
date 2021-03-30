@@ -64,4 +64,4 @@
 | Egg Move | Scary Face   |
 | Egg Move | Shadow Claw  |
 
-
+&#8592;&nbsp;[Dewgong](pokemon_learnsets/Dewgong.md)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](pokemon_learnsets/GrimerAlolan.md)&nbsp;&#8594;

@@ -59,4 +59,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Donphan](pokemon_learnsets/Donphan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](pokemon_learnsets/PorygonZ.md)&nbsp;&#8594;

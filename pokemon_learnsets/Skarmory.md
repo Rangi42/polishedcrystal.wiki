@@ -58,4 +58,4 @@
 | Egg Move | Pursuit      |
 | Egg Move | Brave Bird   |
 
-
+&#8592;&nbsp;[Mantine](pokemon_learnsets/Mantine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Houndour](pokemon_learnsets/Houndour.md)&nbsp;&#8594;

@@ -56,4 +56,4 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[DiglettAlolan](pokemon_learnsets/DiglettAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioAlolan](pokemon_learnsets/DugtrioAlolan.md)&nbsp;&#8594;

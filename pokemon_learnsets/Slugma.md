@@ -54,4 +54,4 @@
 | Egg Move | Smokescreen  |
 | Egg Move | Curse        |
 
-
+&#8592;&nbsp;[Ursaring](pokemon_learnsets/Ursaring.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](pokemon_learnsets/Magcargo.md)&nbsp;&#8594;

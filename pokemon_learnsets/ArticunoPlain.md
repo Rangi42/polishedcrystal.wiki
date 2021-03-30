@@ -55,4 +55,4 @@
 | TM      | U Turn       |
 | TM      | Water Pulse  |
 
-
+&#8592;&nbsp;[Snorlax](pokemon_learnsets/Snorlax.md)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoGalarian](pokemon_learnsets/ArticunoGalarian.md)&nbsp;&#8594;

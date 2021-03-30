@@ -60,4 +60,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Blissey](pokemon_learnsets/Blissey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Entei](pokemon_learnsets/Entei.md)&nbsp;&#8594;

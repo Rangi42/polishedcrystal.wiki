@@ -67,4 +67,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Elekid](pokemon_learnsets/Elekid.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](pokemon_learnsets/Magby.md)&nbsp;&#8594;

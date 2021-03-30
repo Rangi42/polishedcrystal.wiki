@@ -69,4 +69,4 @@
 | TM      | Toxic        |
 | TM      | X Scissor    |
 
-
+&#8592;&nbsp;[SandshrewAlolan](pokemon_learnsets/SandshrewAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashAlolan](pokemon_learnsets/SandslashAlolan.md)&nbsp;&#8594;

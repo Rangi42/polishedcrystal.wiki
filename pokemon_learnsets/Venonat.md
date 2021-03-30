@@ -53,4 +53,4 @@
 | Egg Move | Screech      |
 | Egg Move | Toxic Spikes |
 
-
+&#8592;&nbsp;[Parasect](pokemon_learnsets/Parasect.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](pokemon_learnsets/Venomoth.md)&nbsp;&#8594;

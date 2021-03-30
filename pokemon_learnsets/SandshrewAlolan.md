@@ -82,4 +82,4 @@
 | Egg Move | Icicle Spear                    |
 | Egg Move | Night Slash                     |
 
-
+&#8592;&nbsp;[SandshrewPlain](pokemon_learnsets/SandshrewPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashPlain](pokemon_learnsets/SandslashPlain.md)&nbsp;&#8594;

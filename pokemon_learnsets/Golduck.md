@@ -68,4 +68,4 @@
 | TM      | Whirlpool    |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Psyduck](pokemon_learnsets/Psyduck.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mankey](pokemon_learnsets/Mankey.md)&nbsp;&#8594;

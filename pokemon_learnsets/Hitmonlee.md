@@ -57,4 +57,4 @@
 | TM      | Thief                 |
 | TM      | Toxic                 |
 
-
+&#8592;&nbsp;[MarowakAlolan](pokemon_learnsets/MarowakAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonchan](pokemon_learnsets/Hitmonchan.md)&nbsp;&#8594;

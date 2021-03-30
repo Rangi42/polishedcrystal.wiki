@@ -64,4 +64,4 @@
 | Egg Move | Supersonic                 |
 | Egg Move | Water Pulse                |
 
-
+&#8592;&nbsp;[Crobat](pokemon_learnsets/Crobat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Lanturn](pokemon_learnsets/Lanturn.md)&nbsp;&#8594;

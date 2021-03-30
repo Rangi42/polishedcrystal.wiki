@@ -68,4 +68,4 @@
 | TM      | Water Pulse  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[PersianPlain](pokemon_learnsets/PersianPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Psyduck](pokemon_learnsets/Psyduck.md)&nbsp;&#8594;

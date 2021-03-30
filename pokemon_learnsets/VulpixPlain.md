@@ -69,4 +69,4 @@
 | Egg Move | Energy Ball  |
 | Egg Move | Roar         |
 
-
+&#8592;&nbsp;[Clefable](pokemon_learnsets/Clefable.md)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](pokemon_learnsets/VulpixAlolan.md)&nbsp;&#8594;

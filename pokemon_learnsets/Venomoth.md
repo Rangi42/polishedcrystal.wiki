@@ -54,4 +54,4 @@
 | TM      | U Turn       |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Venonat](pokemon_learnsets/Venonat.md)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettPlain](pokemon_learnsets/DiglettPlain.md)&nbsp;&#8594;

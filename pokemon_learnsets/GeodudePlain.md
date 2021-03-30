@@ -64,4 +64,4 @@
 | ---      | ---          |
 | Egg Move | Rock Slide   |
 
-
+&#8592;&nbsp;[Tentacruel](pokemon_learnsets/Tentacruel.md)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](pokemon_learnsets/GravelerPlain.md)&nbsp;&#8594;

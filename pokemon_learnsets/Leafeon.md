@@ -57,4 +57,4 @@
 | TM      | Toxic        |
 | TM      | X Scissor    |
 
-
+&#8592;&nbsp;[Celebi](pokemon_learnsets/Celebi.md)&nbsp;&nbsp;&nbsp;&nbsp;[Glaceon](pokemon_learnsets/Glaceon.md)&nbsp;&#8594;

@@ -59,4 +59,4 @@
 | TM      | Swords Dance |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[Ivysaur](pokemon_learnsets/Ivysaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Charmander](pokemon_learnsets/Charmander.md)&nbsp;&#8594;

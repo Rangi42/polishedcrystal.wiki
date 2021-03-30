@@ -79,4 +79,4 @@
 | Egg Move | Light Screen |
 | Egg Move | Psychic M    |
 
-
+&#8592;&nbsp;[PersianAlolan](pokemon_learnsets/PersianAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Golduck](pokemon_learnsets/Golduck.md)&nbsp;&#8594;

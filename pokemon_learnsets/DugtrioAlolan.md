@@ -58,4 +58,4 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[DugtrioPlain](pokemon_learnsets/DugtrioPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](pokemon_learnsets/MeowthPlain.md)&nbsp;&#8594;

@@ -69,4 +69,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Clefairy](pokemon_learnsets/Clefairy.md)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixPlain](pokemon_learnsets/VulpixPlain.md)&nbsp;&#8594;

@@ -63,4 +63,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Jynx](pokemon_learnsets/Jynx.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](pokemon_learnsets/Magmar.md)&nbsp;&#8594;

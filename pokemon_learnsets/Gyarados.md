@@ -70,4 +70,4 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Magikarp](pokemon_learnsets/Magikarp.md)&nbsp;&nbsp;&nbsp;&nbsp;[Lapras](pokemon_learnsets/Lapras.md)&nbsp;&#8594;

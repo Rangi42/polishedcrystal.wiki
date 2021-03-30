@@ -50,4 +50,4 @@
 | TM      | Swords Dance |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[Oddish](pokemon_learnsets/Oddish.md)&nbsp;&nbsp;&nbsp;&nbsp;[Vileplume](pokemon_learnsets/Vileplume.md)&nbsp;&#8594;

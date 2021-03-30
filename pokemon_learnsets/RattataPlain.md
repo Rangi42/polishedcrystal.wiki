@@ -64,4 +64,4 @@
 | Egg Move | Bite         |
 | Egg Move | Counter      |
 
-
+&#8592;&nbsp;[Pidgeot](pokemon_learnsets/Pidgeot.md)&nbsp;&nbsp;&nbsp;&nbsp;[RattataAlolan](pokemon_learnsets/RattataAlolan.md)&nbsp;&#8594;

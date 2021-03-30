@@ -79,4 +79,4 @@
 | Egg Move | Lick         |
 | Egg Move | Gunk Shot    |
 
-
+&#8592;&nbsp;[Pichu](pokemon_learnsets/Pichu.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magnezone](pokemon_learnsets/Magnezone.md)&nbsp;&#8594;

@@ -56,4 +56,4 @@
 | Egg Move | Encore       |
 | Egg Move | Reversal     |
 
-
+&#8592;&nbsp;[Lanturn](pokemon_learnsets/Lanturn.md)&nbsp;&nbsp;&nbsp;&nbsp;[Munchlax](pokemon_learnsets/Munchlax.md)&nbsp;&#8594;

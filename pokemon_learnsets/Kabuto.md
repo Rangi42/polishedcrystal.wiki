@@ -70,4 +70,4 @@
 | Egg Move | Dig          |
 | Egg Move | Knock Off    |
 
-
+&#8592;&nbsp;[Omastar](pokemon_learnsets/Omastar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kabutops](pokemon_learnsets/Kabutops.md)&nbsp;&#8594;

@@ -80,4 +80,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Tyranitar](pokemon_learnsets/Tyranitar.md)&nbsp;&nbsp;&nbsp;&nbsp;[HoOh](pokemon_learnsets/HoOh.md)&nbsp;&#8594;

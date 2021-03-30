@@ -65,4 +65,4 @@
 | Egg Move | Mud Slap     |
 | Egg Move | Rock Blast   |
 
-
+&#8592;&nbsp;[Scizor](pokemon_learnsets/Scizor.md)&nbsp;&nbsp;&nbsp;&nbsp;[Heracross](pokemon_learnsets/Heracross.md)&nbsp;&#8594;

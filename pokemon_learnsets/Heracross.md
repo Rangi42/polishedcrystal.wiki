@@ -62,4 +62,4 @@
 | Egg Move | Defense Curl |
 | Egg Move | Pursuit      |
 
-
+&#8592;&nbsp;[Shuckle](pokemon_learnsets/Shuckle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](pokemon_learnsets/Sneasel.md)&nbsp;&#8594;

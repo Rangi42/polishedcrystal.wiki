@@ -69,4 +69,4 @@
 | Egg Move | Flare Blitz  |
 | Egg Move | Outrage      |
 
-
+&#8592;&nbsp;[Venusaur](pokemon_learnsets/Venusaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](pokemon_learnsets/Charmeleon.md)&nbsp;&#8594;

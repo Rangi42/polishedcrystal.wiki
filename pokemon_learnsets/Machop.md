@@ -72,4 +72,4 @@
 | Egg Move | Close Combat |
 | Egg Move | Knock Off    |
 
-
+&#8592;&nbsp;[Alakazam](pokemon_learnsets/Alakazam.md)&nbsp;&nbsp;&nbsp;&nbsp;[Machoke](pokemon_learnsets/Machoke.md)&nbsp;&#8594;

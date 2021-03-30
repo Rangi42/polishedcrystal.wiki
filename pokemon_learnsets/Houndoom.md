@@ -57,4 +57,4 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 
-
+&#8592;&nbsp;[Houndour](pokemon_learnsets/Houndour.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kingdra](pokemon_learnsets/Kingdra.md)&nbsp;&#8594;

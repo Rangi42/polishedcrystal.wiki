@@ -58,4 +58,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Eevee](pokemon_learnsets/Eevee.md)&nbsp;&nbsp;&nbsp;&nbsp;[Jolteon](pokemon_learnsets/Jolteon.md)&nbsp;&#8594;

@@ -70,4 +70,4 @@
 | TM      | Whirlpool    |
 | TM      | X Scissor    |
 
-
+&#8592;&nbsp;[Sneasel](pokemon_learnsets/Sneasel.md)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](pokemon_learnsets/Teddiursa.md)&nbsp;&#8594;

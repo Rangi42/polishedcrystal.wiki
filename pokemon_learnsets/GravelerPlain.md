@@ -62,4 +62,4 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[GeodudePlain](pokemon_learnsets/GeodudePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GolemPlain](pokemon_learnsets/GolemPlain.md)&nbsp;&#8594;

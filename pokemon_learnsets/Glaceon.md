@@ -54,4 +54,4 @@
 | TM      | Toxic        |
 | TM      | Water Pulse  |
 
-
+&#8592;&nbsp;[Leafeon](pokemon_learnsets/Leafeon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](pokemon_learnsets/Sylveon.md)&nbsp;&#8594;

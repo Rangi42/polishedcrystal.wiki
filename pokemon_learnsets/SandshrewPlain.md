@@ -74,4 +74,4 @@
 | Egg Move | Counter      |
 | Egg Move | Night Slash  |
 
-
+&#8592;&nbsp;[RaichuAlolan](pokemon_learnsets/RaichuAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewAlolan](pokemon_learnsets/SandshrewAlolan.md)&nbsp;&#8594;

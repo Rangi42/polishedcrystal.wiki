@@ -66,4 +66,4 @@
 | Egg Move | Ice Beam     |
 | Egg Move | Roar         |
 
-
+&#8592;&nbsp;[VulpixPlain](pokemon_learnsets/VulpixPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesPlain](pokemon_learnsets/NinetalesPlain.md)&nbsp;&#8594;

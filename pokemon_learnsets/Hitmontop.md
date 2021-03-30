@@ -55,4 +55,4 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[Tyrogue](pokemon_learnsets/Tyrogue.md)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](pokemon_learnsets/Elekid.md)&nbsp;&#8594;

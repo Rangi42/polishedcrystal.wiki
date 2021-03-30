@@ -67,4 +67,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Wooper](pokemon_learnsets/Wooper.md)&nbsp;&nbsp;&nbsp;&nbsp;[Espeon](pokemon_learnsets/Espeon.md)&nbsp;&#8594;

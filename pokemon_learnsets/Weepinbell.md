@@ -50,4 +50,4 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[Bellsprout](pokemon_learnsets/Bellsprout.md)&nbsp;&nbsp;&nbsp;&nbsp;[Victreebel](pokemon_learnsets/Victreebel.md)&nbsp;&#8594;

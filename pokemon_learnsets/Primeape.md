@@ -70,4 +70,4 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 
-
+&#8592;&nbsp;[Mankey](pokemon_learnsets/Mankey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Growlithe](pokemon_learnsets/Growlithe.md)&nbsp;&#8594;

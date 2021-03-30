@@ -84,4 +84,4 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Magnezone](pokemon_learnsets/Magnezone.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tangrowth](pokemon_learnsets/Tangrowth.md)&nbsp;&#8594;

@@ -54,4 +54,4 @@
 | TM      | Trick        |
 | TM      | Will O Wisp  |
 
-
+&#8592;&nbsp;[Misdreavus](pokemon_learnsets/Misdreavus.md)&nbsp;&nbsp;&nbsp;&nbsp;[Unown](pokemon_learnsets/Unown.md)&nbsp;&#8594;

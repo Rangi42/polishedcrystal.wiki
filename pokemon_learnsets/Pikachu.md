@@ -70,4 +70,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Arbok](pokemon_learnsets/Arbok.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuPlain](pokemon_learnsets/RaichuPlain.md)&nbsp;&#8594;

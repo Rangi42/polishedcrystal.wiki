@@ -70,4 +70,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Snubbull](pokemon_learnsets/Snubbull.md)&nbsp;&nbsp;&nbsp;&nbsp;[Qwilfish](pokemon_learnsets/Qwilfish.md)&nbsp;&#8594;

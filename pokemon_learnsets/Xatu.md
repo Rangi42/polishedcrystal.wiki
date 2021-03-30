@@ -60,4 +60,4 @@
 | TM      | U Turn       |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Natu](pokemon_learnsets/Natu.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mareep](pokemon_learnsets/Mareep.md)&nbsp;&#8594;

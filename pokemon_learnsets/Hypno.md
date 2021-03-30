@@ -102,4 +102,4 @@
 | Egg Move | Nasty Plot   |
 | Egg Move | Trick        |
 
-
+&#8592;&nbsp;[Drowzee](pokemon_learnsets/Drowzee.md)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](pokemon_learnsets/Krabby.md)&nbsp;&#8594;

@@ -91,4 +91,4 @@
 | Egg Move | Splash ; Requires Hoppip |
 | Egg Move | Fresh Snack              |
 
-
+&#8592;&nbsp;[Nidoking](pokemon_learnsets/Nidoking.md)&nbsp;&nbsp;&nbsp;&nbsp;[Clefable](pokemon_learnsets/Clefable.md)&nbsp;&#8594;

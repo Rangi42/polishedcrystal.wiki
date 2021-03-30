@@ -67,4 +67,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Kadabra](pokemon_learnsets/Kadabra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Machop](pokemon_learnsets/Machop.md)&nbsp;&#8594;

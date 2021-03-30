@@ -79,4 +79,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Honchkrow](pokemon_learnsets/Honchkrow.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingGalarian](pokemon_learnsets/SlowkingGalarian.md)&nbsp;&#8594;

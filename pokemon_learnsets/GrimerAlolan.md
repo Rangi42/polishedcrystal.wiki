@@ -63,4 +63,4 @@
 | Egg Move | Scary Face   |
 | Egg Move | Pursuit      |
 
-
+&#8592;&nbsp;[GrimerPlain](pokemon_learnsets/GrimerPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](pokemon_learnsets/MukPlain.md)&nbsp;&#8594;

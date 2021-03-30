@@ -61,4 +61,4 @@
 | Egg Move | Gunk Shot    |
 | Egg Move | Ice Shard    |
 
-
+&#8592;&nbsp;[Kingdra](pokemon_learnsets/Kingdra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Donphan](pokemon_learnsets/Donphan.md)&nbsp;&#8594;

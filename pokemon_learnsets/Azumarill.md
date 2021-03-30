@@ -63,4 +63,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Marill](pokemon_learnsets/Marill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ekans](pokemon_learnsets/Ekans.md)&nbsp;&#8594;

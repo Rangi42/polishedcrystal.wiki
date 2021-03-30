@@ -56,4 +56,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Poliwhirl](pokemon_learnsets/Poliwhirl.md)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](pokemon_learnsets/Abra.md)&nbsp;&#8594;

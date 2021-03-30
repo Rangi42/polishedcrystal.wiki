@@ -78,4 +78,4 @@
 | Egg Move | Safeguard    |
 | Egg Move | Zen Headbutt |
 
-
+&#8592;&nbsp;[RapidashGalarian](pokemon_learnsets/RapidashGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokeGalarian](pokemon_learnsets/SlowpokeGalarian.md)&nbsp;&#8594;

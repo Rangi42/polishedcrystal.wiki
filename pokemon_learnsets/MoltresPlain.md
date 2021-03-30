@@ -54,4 +54,4 @@
 | TM      | U Turn       |
 | TM      | Will O Wisp  |
 
-
+&#8592;&nbsp;[ZapdosGalarian](pokemon_learnsets/ZapdosGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresGalarian](pokemon_learnsets/MoltresGalarian.md)&nbsp;&#8594;

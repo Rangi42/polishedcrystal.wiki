@@ -84,4 +84,4 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Rhyhorn](pokemon_learnsets/Rhyhorn.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](pokemon_learnsets/Chansey.md)&nbsp;&#8594;

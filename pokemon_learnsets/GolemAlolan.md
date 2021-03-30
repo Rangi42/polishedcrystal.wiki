@@ -69,4 +69,4 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 
-
+&#8592;&nbsp;[GravelerAlolan](pokemon_learnsets/GravelerAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaPlain](pokemon_learnsets/PonytaPlain.md)&nbsp;&#8594;

@@ -57,4 +57,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Tentacool](pokemon_learnsets/Tentacool.md)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudePlain](pokemon_learnsets/GeodudePlain.md)&nbsp;&#8594;

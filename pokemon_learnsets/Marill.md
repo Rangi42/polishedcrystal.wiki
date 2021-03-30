@@ -73,4 +73,4 @@
 | Egg Move | Calm Mind    |
 | Egg Move | Aqua Jet     |
 
-
+&#8592;&nbsp;[RaticateAlolan](pokemon_learnsets/RaticateAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Azumarill](pokemon_learnsets/Azumarill.md)&nbsp;&#8594;

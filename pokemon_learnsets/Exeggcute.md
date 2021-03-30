@@ -60,4 +60,4 @@
 | Egg Move | Ancientpower |
 | Egg Move | Reflect      |
 
-
+&#8592;&nbsp;[Electrode](pokemon_learnsets/Electrode.md)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorPlain](pokemon_learnsets/ExeggutorPlain.md)&nbsp;&#8594;

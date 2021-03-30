@@ -73,4 +73,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Croconaw](pokemon_learnsets/Croconaw.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sentret](pokemon_learnsets/Sentret.md)&nbsp;&#8594;

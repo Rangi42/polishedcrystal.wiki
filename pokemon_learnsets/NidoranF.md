@@ -65,4 +65,4 @@
 | Egg Move | Supersonic ; Requires Lickitung |
 | Egg Move | Take Down                       |
 
-
+&#8592;&nbsp;[SandslashAlolan](pokemon_learnsets/SandslashAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorina](pokemon_learnsets/Nidorina.md)&nbsp;&#8594;

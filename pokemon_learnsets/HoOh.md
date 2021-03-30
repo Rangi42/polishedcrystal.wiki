@@ -69,4 +69,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Lugia](pokemon_learnsets/Lugia.md)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](pokemon_learnsets/Celebi.md)&nbsp;&#8594;

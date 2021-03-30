@@ -61,4 +61,4 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[Rhyperior](pokemon_learnsets/Rhyperior.md)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](pokemon_learnsets/Natu.md)&nbsp;&#8594;

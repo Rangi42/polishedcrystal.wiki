@@ -77,4 +77,4 @@
 | Egg Move | Double Edge  |
 | Egg Move | Trick        |
 
-
+&#8592;&nbsp;[Feraligatr](pokemon_learnsets/Feraligatr.md)&nbsp;&nbsp;&nbsp;&nbsp;[Furret](pokemon_learnsets/Furret.md)&nbsp;&#8594;

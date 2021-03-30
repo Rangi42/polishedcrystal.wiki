@@ -53,4 +53,4 @@
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Jolteon](pokemon_learnsets/Jolteon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](pokemon_learnsets/Porygon.md)&nbsp;&#8594;

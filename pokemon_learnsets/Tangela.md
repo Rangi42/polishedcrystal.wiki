@@ -64,4 +64,4 @@
 | Egg Move | Amnesia ; Requires Hoppip |
 | Egg Move | Leech Seed                |
 
-
+&#8592;&nbsp;[Chansey](pokemon_learnsets/Chansey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](pokemon_learnsets/Kangaskhan.md)&nbsp;&#8594;

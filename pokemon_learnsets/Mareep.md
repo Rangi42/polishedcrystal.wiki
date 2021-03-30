@@ -60,4 +60,4 @@
 | Egg Move | Body Slam    |
 | Egg Move | Safeguard    |
 
-
+&#8592;&nbsp;[Xatu](pokemon_learnsets/Xatu.md)&nbsp;&nbsp;&nbsp;&nbsp;[Flaaffy](pokemon_learnsets/Flaaffy.md)&nbsp;&#8594;

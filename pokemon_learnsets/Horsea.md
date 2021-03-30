@@ -57,4 +57,4 @@
 | Egg Move | Haze         |
 | Egg Move | Water Pulse  |
 
-
+&#8592;&nbsp;[Kangaskhan](pokemon_learnsets/Kangaskhan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Seadra](pokemon_learnsets/Seadra.md)&nbsp;&#8594;

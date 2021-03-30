@@ -66,4 +66,4 @@
 | Egg Move | Counter      |
 | Egg Move | Will O Wisp  |
 
-
+&#8592;&nbsp;[Skarmory](pokemon_learnsets/Skarmory.md)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](pokemon_learnsets/Houndoom.md)&nbsp;&#8594;

@@ -63,4 +63,4 @@
 | TM      | Whirlpool    |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Squirtle](pokemon_learnsets/Squirtle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Blastoise](pokemon_learnsets/Blastoise.md)&nbsp;&#8594;

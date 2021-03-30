@@ -59,4 +59,4 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[Hitmonlee](pokemon_learnsets/Hitmonlee.md)&nbsp;&nbsp;&nbsp;&nbsp;[Koffing](pokemon_learnsets/Koffing.md)&nbsp;&#8594;

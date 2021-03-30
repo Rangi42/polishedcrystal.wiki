@@ -59,4 +59,4 @@
 | ---      | ---          |
 | Egg Move | Charm        |
 
-
+&#8592;&nbsp;[Ditto](pokemon_learnsets/Ditto.md)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](pokemon_learnsets/Vaporeon.md)&nbsp;&#8594;

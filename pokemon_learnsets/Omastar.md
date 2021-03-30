@@ -58,4 +58,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Omanyte](pokemon_learnsets/Omanyte.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kabuto](pokemon_learnsets/Kabuto.md)&nbsp;&#8594;

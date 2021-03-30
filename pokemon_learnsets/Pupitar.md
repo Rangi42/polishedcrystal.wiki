@@ -56,4 +56,4 @@
 | TM      | Swagger      |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[Larvitar](pokemon_learnsets/Larvitar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tyranitar](pokemon_learnsets/Tyranitar.md)&nbsp;&#8594;

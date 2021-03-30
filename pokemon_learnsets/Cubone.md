@@ -78,4 +78,4 @@
 | Egg Move | Swords Dance |
 | Egg Move | Iron Head    |
 
-
+&#8592;&nbsp;[ExeggutorPlain](pokemon_learnsets/ExeggutorPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](pokemon_learnsets/MarowakPlain.md)&nbsp;&#8594;

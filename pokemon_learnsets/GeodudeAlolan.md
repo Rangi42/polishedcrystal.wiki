@@ -69,4 +69,4 @@
 | ---      | ---          |
 | Egg Move | Rock Slide   |
 
-
+&#8592;&nbsp;[GolemPlain](pokemon_learnsets/GolemPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerAlolan](pokemon_learnsets/GravelerAlolan.md)&nbsp;&#8594;

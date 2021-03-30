@@ -59,4 +59,4 @@
 | Egg Move | Bubble Beam  |
 | Egg Move | Water Pulse  |
 
-
+&#8592;&nbsp;[Arcanine](pokemon_learnsets/Arcanine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwhirl](pokemon_learnsets/Poliwhirl.md)&nbsp;&#8594;

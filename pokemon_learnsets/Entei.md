@@ -60,4 +60,4 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 
-
+&#8592;&nbsp;[Raikou](pokemon_learnsets/Raikou.md)&nbsp;&nbsp;&nbsp;&nbsp;[Suicune](pokemon_learnsets/Suicune.md)&nbsp;&#8594;

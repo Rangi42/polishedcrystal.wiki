@@ -72,4 +72,4 @@
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Haunter](pokemon_learnsets/Haunter.md)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](pokemon_learnsets/Onix.md)&nbsp;&#8594;

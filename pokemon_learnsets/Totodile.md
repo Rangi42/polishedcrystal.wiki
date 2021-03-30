@@ -76,4 +76,4 @@
 | Egg Move | Water Pulse  |
 | Egg Move | Aqua Jet     |
 
-
+&#8592;&nbsp;[Typhlosion](pokemon_learnsets/Typhlosion.md)&nbsp;&nbsp;&nbsp;&nbsp;[Croconaw](pokemon_learnsets/Croconaw.md)&nbsp;&#8594;

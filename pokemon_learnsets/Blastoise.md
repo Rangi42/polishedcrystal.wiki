@@ -76,4 +76,4 @@
 | TM      | Zap Cannon           |
 | TM      | Zen Headbutt         |
 
-
+&#8592;&nbsp;[Wartortle](pokemon_learnsets/Wartortle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Caterpie](pokemon_learnsets/Caterpie.md)&nbsp;&#8594;

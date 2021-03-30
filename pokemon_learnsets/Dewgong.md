@@ -56,4 +56,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Seel](pokemon_learnsets/Seel.md)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerPlain](pokemon_learnsets/GrimerPlain.md)&nbsp;&#8594;

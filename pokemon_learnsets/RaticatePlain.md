@@ -61,4 +61,4 @@
 | TM      | Wild Charge  |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[RattataAlolan](pokemon_learnsets/RattataAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](pokemon_learnsets/RaticateAlolan.md)&nbsp;&#8594;

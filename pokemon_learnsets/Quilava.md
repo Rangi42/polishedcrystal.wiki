@@ -57,4 +57,4 @@
 | TM      | Wild Charge  |
 | TM      | Will O Wisp  |
 
-
+&#8592;&nbsp;[Cyndaquil](pokemon_learnsets/Cyndaquil.md)&nbsp;&nbsp;&nbsp;&nbsp;[Typhlosion](pokemon_learnsets/Typhlosion.md)&nbsp;&#8594;

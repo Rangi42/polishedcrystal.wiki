@@ -64,4 +64,4 @@
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
 
-
+&#8592;&nbsp;[Pinsir](pokemon_learnsets/Pinsir.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](pokemon_learnsets/Magikarp.md)&nbsp;&#8594;

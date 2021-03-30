@@ -65,4 +65,4 @@
 | Egg Move | Poison Jab   |
 | Egg Move | Water Pulse  |
 
-
+&#8592;&nbsp;[Granbull](pokemon_learnsets/Granbull.md)&nbsp;&nbsp;&nbsp;&nbsp;[Scizor](pokemon_learnsets/Scizor.md)&nbsp;&#8594;

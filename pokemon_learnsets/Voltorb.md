@@ -53,4 +53,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Kingler](pokemon_learnsets/Kingler.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electrode](pokemon_learnsets/Electrode.md)&nbsp;&#8594;

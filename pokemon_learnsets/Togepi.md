@@ -71,4 +71,4 @@
 | Egg Move | Nasty Plot   |
 | Egg Move | Peck         |
 
-
+&#8592;&nbsp;[Seadra](pokemon_learnsets/Seadra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togetic](pokemon_learnsets/Togetic.md)&nbsp;&#8594;

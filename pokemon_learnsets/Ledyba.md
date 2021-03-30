@@ -67,4 +67,4 @@
 | Egg Move | Knock Off                 |
 | Egg Move | Drain Punch               |
 
-
+&#8592;&nbsp;[Noctowl](pokemon_learnsets/Noctowl.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ledian](pokemon_learnsets/Ledian.md)&nbsp;&#8594;

@@ -57,4 +57,4 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 
-
+&#8592;&nbsp;[Sudowoodo](pokemon_learnsets/Sudowoodo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](pokemon_learnsets/Sunkern.md)&nbsp;&#8594;

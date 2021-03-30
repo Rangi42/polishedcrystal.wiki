@@ -64,4 +64,4 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 
-
+&#8592;&nbsp;[GravelerPlain](pokemon_learnsets/GravelerPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudeAlolan](pokemon_learnsets/GeodudeAlolan.md)&nbsp;&#8594;

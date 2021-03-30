@@ -67,4 +67,4 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 
-
+&#8592;&nbsp;[Jigglypuff](pokemon_learnsets/Jigglypuff.md)&nbsp;&nbsp;&nbsp;&nbsp;[Zubat](pokemon_learnsets/Zubat.md)&nbsp;&#8594;

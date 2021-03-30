@@ -63,4 +63,4 @@
 | Egg Move | Charm        |
 | Egg Move | Heal Bell    |
 
-
+&#8592;&nbsp;[Mew](pokemon_learnsets/Mew.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](pokemon_learnsets/Bayleef.md)&nbsp;&#8594;
