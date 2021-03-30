@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Fire Stone | [Ninetales](ninetales.md) |
+| Evolve Item      | Fire Stone | [Ninetales](Ninetales.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

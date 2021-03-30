@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method      | Evolution               |
 |:-----------------|:------------|:------------------------|
-| Evolve Item      | Water Stone | [Cloyster](cloyster.md) |
+| Evolve Item      | Water Stone | [Cloyster](Cloyster.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

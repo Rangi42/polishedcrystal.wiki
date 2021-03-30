@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Metal Coat | [Steelix](steelix.md) |
+| Evolve Holding   | Metal Coat | [Steelix](Steelix.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

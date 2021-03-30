@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Pikachu](pikachu.md) |
+| Evolve Happiness | Tr Anytime | [Pikachu](Pikachu.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

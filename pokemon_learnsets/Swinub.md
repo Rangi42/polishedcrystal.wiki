@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       33 | [Piloswine](piloswine.md) |
+| Evolve Level     |       33 | [Piloswine](Piloswine.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

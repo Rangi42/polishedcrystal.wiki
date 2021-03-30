@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Moon Stone | [Nidoqueen](nidoqueen.md) |
+| Evolve Item      | Moon Stone | [Nidoqueen](Nidoqueen.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution         |
 |:-----------------|---------:|:------------------|
-| Evolve Level     |       22 | [Arbok](arbok.md) |
+| Evolve Level     |       22 | [Arbok](Arbok.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

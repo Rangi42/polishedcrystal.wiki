@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       35 | [Weezing](weezing.md) |
+| Evolve Level     |       35 | [Weezing](Weezing.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

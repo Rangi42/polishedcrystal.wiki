@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Rapidash](rapidash.md) |
+| Evolve Level     |       40 | [Rapidash](Rapidash.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

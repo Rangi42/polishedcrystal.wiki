@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Tentacruel](tentacruel.md) |
+| Evolve Level     |       30 | [Tentacruel](Tentacruel.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

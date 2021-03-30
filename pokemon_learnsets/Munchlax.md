@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Snorlax](snorlax.md) |
+| Evolve Happiness | Tr Anytime | [Snorlax](Snorlax.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

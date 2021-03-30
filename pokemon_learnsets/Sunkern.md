@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method    | Evolution               |
 |:-----------------|:----------|:------------------------|
-| Evolve Item      | Sun Stone | [Sunflora](sunflora.md) |
+| Evolve Item      | Sun Stone | [Sunflora](Sunflora.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

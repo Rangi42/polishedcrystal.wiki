@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       25 | [Haunter](haunter.md) |
+| Evolve Level     |       25 | [Haunter](Haunter.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

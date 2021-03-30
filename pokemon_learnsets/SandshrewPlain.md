@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       22 | [Sandslash](sandslash.md) |
+| Evolve Level     |       22 | [Sandslash](Sandslash.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

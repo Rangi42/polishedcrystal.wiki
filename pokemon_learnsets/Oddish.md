@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution         |
 |:-----------------|---------:|:------------------|
-| Evolve Level     |       21 | [Gloom](gloom.md) |
+| Evolve Level     |       21 | [Gloom](Gloom.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

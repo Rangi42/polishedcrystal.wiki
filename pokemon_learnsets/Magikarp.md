@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Gyarados](gyarados.md) |
+| Evolve Level     |       20 | [Gyarados](Gyarados.md) |
 
 |   Level | Move     |
 |--------:|:---------|

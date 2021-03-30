@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method       | Evolution             |
 |:-----------------|:-------------|:----------------------|
-| Evolve Move      | Ancientpower | [Yanmega](yanmega.md) |
+| Evolve Move      | Ancientpower | [Yanmega](Yanmega.md) |
 
 | Level    | Move                    |
 |:---------|:------------------------|

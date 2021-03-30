@@ -2,8 +2,8 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Leaf Stone | [Vileplume](vileplume.md) |
-| Evolve Item      | Sun Stone  | [Bellossom](bellossom.md) |
+| Evolve Item      | Leaf Stone | [Vileplume](Vileplume.md) |
+| Evolve Item      | Sun Stone  | [Bellossom](Bellossom.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

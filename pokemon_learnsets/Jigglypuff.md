@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution                   |
 |:-----------------|:-----------|:----------------------------|
-| Evolve Item      | Moon Stone | [Wigglytuff](wigglytuff.md) |
+| Evolve Item      | Moon Stone | [Wigglytuff](Wigglytuff.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

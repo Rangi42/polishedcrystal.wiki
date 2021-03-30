@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |        7 | [Kakuna](kakuna.md) |
+| Evolve Level     |        7 | [Kakuna](Kakuna.md) |
 
 |   Level | Move         |
 |--------:|:-------------|

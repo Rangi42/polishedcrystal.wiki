@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       36 | [Pidgeot](pidgeot.md) |
+| Evolve Level     |       36 | [Pidgeot](Pidgeot.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

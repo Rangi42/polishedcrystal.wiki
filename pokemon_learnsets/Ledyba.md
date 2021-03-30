@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       18 | [Ledian](ledian.md) |
+| Evolve Level     |       18 | [Ledian](Ledian.md) |
 
 | Level    | Move                      |
 |:---------|:--------------------------|

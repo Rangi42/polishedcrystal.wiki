@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       10 | [Butterfree](butterfree.md) |
+| Evolve Level     |       10 | [Butterfree](Butterfree.md) |
 
 |   Level | Move         |
 |--------:|:-------------|

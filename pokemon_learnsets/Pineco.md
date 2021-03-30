@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       31 | [Forretress](forretress.md) |
+| Evolve Level     |       31 | [Forretress](Forretress.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       36 | [Blastoise](blastoise.md) |
+| Evolve Level     |       36 | [Blastoise](Blastoise.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

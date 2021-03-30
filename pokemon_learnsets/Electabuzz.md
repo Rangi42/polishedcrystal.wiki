@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method      | Evolution                   |
 |:-----------------|:------------|:----------------------------|
-| Evolve Holding   | Electirizer | [Electivire](electivire.md) |
+| Evolve Holding   | Electirizer | [Electivire](Electivire.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

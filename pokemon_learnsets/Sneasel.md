@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Razor Claw | [Weavile](weavile.md) |
+| Evolve Holding   | Razor Claw | [Weavile](Weavile.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

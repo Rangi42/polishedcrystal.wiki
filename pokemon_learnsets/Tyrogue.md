@@ -2,9 +2,9 @@
 
 | Evolution Type              |   Method | Evolution   |
 |:----------------------------|---------:|:------------|
-| [Atk Lt Def](atk lt def.md) |       20 | Hitmonchan  |
-| [Atk Gt Def](atk gt def.md) |       20 | Hitmonlee   |
-| [Atk Eq Def](atk eq def.md) |       20 | Hitmontop   |
+| [Atk Lt Def](Atk Lt Def.md) |       20 | Hitmonchan  |
+| [Atk Gt Def](Atk Gt Def.md) |       20 | Hitmonlee   |
+| [Atk Eq Def](Atk Eq Def.md) |       20 | Hitmontop   |
 
 | Level    | Move         |
 |:---------|:-------------|

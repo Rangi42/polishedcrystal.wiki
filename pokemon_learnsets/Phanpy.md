@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       25 | [Donphan](donphan.md) |
+| Evolve Level     |       25 | [Donphan](Donphan.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

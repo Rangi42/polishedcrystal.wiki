@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Evs       | Mon Atk Ev | [Machamp](machamp.md) |
+| Evolve Evs       | Mon Atk Ev | [Machamp](Machamp.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution       |
 |:-----------------|---------:|:----------------|
-| Evolve Level     |       25 | [Xatu](xatu.md) |
+| Evolve Level     |       25 | [Xatu](Xatu.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

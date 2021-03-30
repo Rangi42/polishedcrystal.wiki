@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Quagsire](quagsire.md) |
+| Evolve Level     |       20 | [Quagsire](Quagsire.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

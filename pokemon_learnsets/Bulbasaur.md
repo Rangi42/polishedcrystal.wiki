@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Ivysaur](ivysaur.md) |
+| Evolve Level     |       16 | [Ivysaur](Ivysaur.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

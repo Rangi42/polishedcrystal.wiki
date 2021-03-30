@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Togetic](togetic.md) |
+| Evolve Happiness | Tr Anytime | [Togetic](Togetic.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

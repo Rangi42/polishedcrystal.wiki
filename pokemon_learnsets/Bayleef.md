@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       32 | [Meganium](meganium.md) |
+| Evolve Level     |       32 | [Meganium](Meganium.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

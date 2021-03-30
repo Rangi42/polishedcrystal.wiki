@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution           |
 |:-----------------|:-----------|:--------------------|
-| Evolve Happiness | Tr Anytime | [Crobat](crobat.md) |
+| Evolve Happiness | Tr Anytime | [Crobat](Crobat.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       30 | [Ursaring](ursaring.md) |
+| Evolve Level     |       30 | [Ursaring](Ursaring.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

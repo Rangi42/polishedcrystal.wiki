@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Blissey](blissey.md) |
+| Evolve Happiness | Tr Anytime | [Blissey](Blissey.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

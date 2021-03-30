@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       25 | [Poliwhirl](poliwhirl.md) |
+| Evolve Level     |       25 | [Poliwhirl](Poliwhirl.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution                   |
 |:-----------------|:-----------|:----------------------------|
-| Evolve Item      | Leaf Stone | [Victreebel](victreebel.md) |
+| Evolve Item      | Leaf Stone | [Victreebel](Victreebel.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

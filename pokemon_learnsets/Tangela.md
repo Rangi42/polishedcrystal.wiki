@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Move      | Ancientpower | [Tangrowth](tangrowth.md) |
+| Evolve Move      | Ancientpower | [Tangrowth](Tangrowth.md) |
 
 | Level    | Move                      |
 |:---------|:--------------------------|

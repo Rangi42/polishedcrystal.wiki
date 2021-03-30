@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Electabuzz](electabuzz.md) |
+| Evolve Level     |       30 | [Electabuzz](Electabuzz.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

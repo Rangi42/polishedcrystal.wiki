@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |        7 | [Metapod](metapod.md) |
+| Evolve Level     |        7 | [Metapod](Metapod.md) |
 
 |   Level | Move        |
 |--------:|:------------|

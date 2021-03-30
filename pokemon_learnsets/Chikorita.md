@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Bayleef](bayleef.md) |
+| Evolve Level     |       16 | [Bayleef](Bayleef.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Item      | Fire Stone | [Arcanine](arcanine.md) |
+| Evolve Item      | Fire Stone | [Arcanine](Arcanine.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

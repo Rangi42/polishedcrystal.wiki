@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Raticate](raticate.md) |
+| Evolve Level     |       20 | [Raticate](Raticate.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

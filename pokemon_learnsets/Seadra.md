@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method       | Evolution             |
 |:-----------------|:-------------|:----------------------|
-| Evolve Holding   | Dragon Scale | [Kingdra](kingdra.md) |
+| Evolve Holding   | Dragon Scale | [Kingdra](Kingdra.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

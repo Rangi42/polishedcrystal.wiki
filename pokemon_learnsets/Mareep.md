@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       15 | [Flaaffy](flaaffy.md) |
+| Evolve Level     |       15 | [Flaaffy](Flaaffy.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

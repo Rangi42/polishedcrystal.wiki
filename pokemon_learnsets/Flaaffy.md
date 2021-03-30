@@ -2,8 +2,8 @@
 
 | Evolution Type   | Method         | Evolution               |
 |:-----------------|:---------------|:------------------------|
-| Evolve Level     | (Faithful)  30 | [Ampharos](ampharos.md) |
-| Evolve Level     | (Polished)  36 | [Ampharos](ampharos.md) |
+| Evolve Level     | (Faithful)  30 | [Ampharos](Ampharos.md) |
+| Evolve Level     | (Polished)  36 | [Ampharos](Ampharos.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

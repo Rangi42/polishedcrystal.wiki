@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       14 | [Quilava](quilava.md) |
+| Evolve Level     |       14 | [Quilava](Quilava.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       36 | [Typhlosion](typhlosion.md) |
+| Evolve Level     |       36 | [Typhlosion](Typhlosion.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

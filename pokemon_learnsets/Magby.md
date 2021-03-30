@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       30 | [Magmar](magmar.md) |
+| Evolve Level     |       30 | [Magmar](Magmar.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

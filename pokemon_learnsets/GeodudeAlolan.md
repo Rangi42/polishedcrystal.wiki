@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       25 | [Graveler](graveler.md) |
+| Evolve Level     |       25 | [Graveler](Graveler.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

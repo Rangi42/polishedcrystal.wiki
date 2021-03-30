@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       30 | [Dragonair](dragonair.md) |
+| Evolve Level     |       30 | [Dragonair](Dragonair.md) |
 
 | Level    | Move                                          |
 |:---------|:----------------------------------------------|

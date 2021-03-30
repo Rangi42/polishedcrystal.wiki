@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       34 | [Dewgong](dewgong.md) |
+| Evolve Level     |       34 | [Dewgong](Dewgong.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,8 +2,8 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Holding   | Kings Rock | [Slowking](slowking.md) |
-| Evolve Level     | 37         | [Slowbro](slowbro.md)   |
+| Evolve Holding   | Kings Rock | [Slowking](Slowking.md) |
+| Evolve Level     | 37         | [Slowbro](Slowbro.md)   |
 
 | Level    | Move         |
 |:---------|:-------------|

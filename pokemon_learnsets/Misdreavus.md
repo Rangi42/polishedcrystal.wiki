@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Dusk Stone | [Mismagius](mismagius.md) |
+| Evolve Item      | Dusk Stone | [Mismagius](Mismagius.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution         |
 |:-----------------|---------:|:------------------|
-| Evolve Level     |       26 | [Hypno](hypno.md) |
+| Evolve Level     |       26 | [Hypno](Hypno.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

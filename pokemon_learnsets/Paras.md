@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       24 | [Parasect](parasect.md) |
+| Evolve Level     |       24 | [Parasect](Parasect.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

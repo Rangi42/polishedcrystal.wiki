@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Holding   | Dubious Disc | [Porygon Z](porygon z.md) |
+| Evolve Holding   | Dubious Disc | [Porygon Z](Porygon Z.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

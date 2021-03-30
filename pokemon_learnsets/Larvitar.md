@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       30 | [Pupitar](pupitar.md) |
+| Evolve Level     |       30 | [Pupitar](Pupitar.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

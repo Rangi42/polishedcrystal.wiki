@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       31 | [Dodrio](dodrio.md) |
+| Evolve Level     |       31 | [Dodrio](Dodrio.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

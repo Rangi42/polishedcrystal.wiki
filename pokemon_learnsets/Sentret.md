@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       15 | [Furret](furret.md) |
+| Evolve Level     |       15 | [Furret](Furret.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       26 | [Dugtrio](dugtrio.md) |
+| Evolve Level     |       26 | [Dugtrio](Dugtrio.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       22 | [Ariados](ariados.md) |
+| Evolve Level     |       22 | [Ariados](Ariados.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

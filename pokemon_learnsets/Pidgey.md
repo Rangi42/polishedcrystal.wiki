@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       18 | [Pidgeotto](pidgeotto.md) |
+| Evolve Level     |       18 | [Pidgeotto](Pidgeotto.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

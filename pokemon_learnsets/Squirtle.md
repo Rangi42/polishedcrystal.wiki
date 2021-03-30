@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       16 | [Wartortle](wartortle.md) |
+| Evolve Level     |       16 | [Wartortle](Wartortle.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

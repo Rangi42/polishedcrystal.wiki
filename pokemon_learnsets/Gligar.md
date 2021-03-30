@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Razor Fang | [Gliscor](gliscor.md) |
+| Evolve Holding   | Razor Fang | [Gliscor](Gliscor.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

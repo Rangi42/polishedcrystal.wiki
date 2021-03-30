@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       32 | [Seadra](seadra.md) |
+| Evolve Level     |       32 | [Seadra](Seadra.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

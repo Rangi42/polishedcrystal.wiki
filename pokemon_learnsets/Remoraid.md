@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       25 | [Octillery](octillery.md) |
+| Evolve Level     |       25 | [Octillery](Octillery.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

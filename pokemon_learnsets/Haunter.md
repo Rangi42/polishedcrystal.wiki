@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution           |
 |:-----------------|:-----------|:--------------------|
-| Evolve Evs       | Mon Spd Ev | [Gengar](gengar.md) |
+| Evolve Evs       | Mon Spd Ev | [Gengar](Gengar.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

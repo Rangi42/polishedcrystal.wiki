@@ -2,8 +2,8 @@
 
 | Evolution Type   | Method      | Evolution                 |
 |:-----------------|:------------|:--------------------------|
-| Evolve Item      | Water Stone | [Poliwrath](poliwrath.md) |
-| Evolve Holding   | Kings Rock  | [Politoed](politoed.md)   |
+| Evolve Item      | Water Stone | [Poliwrath](Poliwrath.md) |
+| Evolve Holding   | Kings Rock  | [Politoed](Politoed.md)   |
 
 | Level   | Move         |
 |:--------|:-------------|

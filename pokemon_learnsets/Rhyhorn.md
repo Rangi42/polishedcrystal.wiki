@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       42 | [Rhydon](rhydon.md) |
+| Evolve Level     |       42 | [Rhydon](Rhydon.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

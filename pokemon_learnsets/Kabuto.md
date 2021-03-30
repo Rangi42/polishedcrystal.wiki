@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Kabutops](kabutops.md) |
+| Evolve Level     |       40 | [Kabutops](Kabutops.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       33 | [Golduck](golduck.md) |
+| Evolve Level     |       33 | [Golduck](Golduck.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

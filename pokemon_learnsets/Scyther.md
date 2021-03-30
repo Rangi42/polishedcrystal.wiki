@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution           |
 |:-----------------|:-----------|:--------------------|
-| Evolve Holding   | Metal Coat | [Scizor](scizor.md) |
+| Evolve Holding   | Metal Coat | [Scizor](Scizor.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

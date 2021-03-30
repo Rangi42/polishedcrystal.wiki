@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       10 | [Beedrill](beedrill.md) |
+| Evolve Level     |       10 | [Beedrill](Beedrill.md) |
 
 |   Level | Move         |
 |--------:|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Persian](persian.md) |
+| Evolve Level     |       28 | [Persian](Persian.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

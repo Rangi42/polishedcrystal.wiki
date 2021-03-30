@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       21 | [Weepinbell](weepinbell.md) |
+| Evolve Level     |       21 | [Weepinbell](Weepinbell.md) |
 
 | Level    | Move                     |
 |:---------|:-------------------------|

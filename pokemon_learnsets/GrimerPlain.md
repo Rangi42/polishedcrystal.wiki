@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution     |
 |:-----------------|---------:|:--------------|
-| Evolve Level     |       38 | [Muk](muk.md) |
+| Evolve Level     |       38 | [Muk](Muk.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

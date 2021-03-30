@@ -2,8 +2,8 @@
 
 | Evolution Type   | Method       | Evolution           |
 |:-----------------|:-------------|:--------------------|
-| Evolve Item      | Thunderstone | [Raichu](raichu.md) |
-| Evolve Item      | Odd Souvenir | [Raichu](raichu.md) |
+| Evolve Item      | Thunderstone | [Raichu](Raichu.md) |
+| Evolve Item      | Odd Souvenir | [Raichu](Raichu.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

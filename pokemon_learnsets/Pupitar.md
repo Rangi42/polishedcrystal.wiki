@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       55 | [Tyranitar](tyranitar.md) |
+| Evolve Level     |       55 | [Tyranitar](Tyranitar.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

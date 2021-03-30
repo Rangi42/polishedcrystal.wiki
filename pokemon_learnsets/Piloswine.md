@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Move      | Ancientpower | [Mamoswine](mamoswine.md) |
+| Evolve Move      | Ancientpower | [Mamoswine](Mamoswine.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

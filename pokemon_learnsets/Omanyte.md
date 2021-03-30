@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       40 | [Omastar](omastar.md) |
+| Evolve Level     |       40 | [Omastar](Omastar.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

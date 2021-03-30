@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       22 | [Golbat](golbat.md) |
+| Evolve Level     |       22 | [Golbat](Golbat.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       16 | [Nidorina](nidorina.md) |
+| Evolve Level     |       16 | [Nidorina](Nidorina.md) |
 
 | Level    | Move                            |
 |:---------|:--------------------------------|

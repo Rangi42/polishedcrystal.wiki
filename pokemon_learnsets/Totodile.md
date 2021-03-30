@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       18 | [Croconaw](croconaw.md) |
+| Evolve Level     |       18 | [Croconaw](Croconaw.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

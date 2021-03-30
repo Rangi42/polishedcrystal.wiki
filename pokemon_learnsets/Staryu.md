@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method      | Evolution             |
 |:-----------------|:------------|:----------------------|
-| Evolve Item      | Water Stone | [Starmie](starmie.md) |
+| Evolve Item      | Water Stone | [Starmie](Starmie.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

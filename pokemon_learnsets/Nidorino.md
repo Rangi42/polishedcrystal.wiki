@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Item      | Moon Stone | [Nidoking](nidoking.md) |
+| Evolve Item      | Moon Stone | [Nidoking](Nidoking.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       55 | [Dragonite](dragonite.md) |
+| Evolve Level     |       55 | [Dragonite](Dragonite.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

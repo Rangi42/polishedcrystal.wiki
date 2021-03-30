@@ -2,8 +2,8 @@
 
 | Evolution Type   | Method       | Evolution             |
 |:-----------------|:-------------|:----------------------|
-| Evolve Level     | 28           | [Marowak](marowak.md) |
-| Evolve Item      | Odd Souvenir | [Marowak](marowak.md) |
+| Evolve Level     | 28           | [Marowak](Marowak.md) |
+| Evolve Item      | Odd Souvenir | [Marowak](Marowak.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

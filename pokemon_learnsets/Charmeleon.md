@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       36 | [Charizard](charizard.md) |
+| Evolve Level     |       36 | [Charizard](Charizard.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

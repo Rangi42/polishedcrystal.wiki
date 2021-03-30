@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method    | Evolution                 |
 |:-----------------|:----------|:--------------------------|
-| Evolve Item      | Ice Stone | [Sandslash](sandslash.md) |
+| Evolve Item      | Ice Stone | [Sandslash](Sandslash.md) |
 
 | Level    | Move                            |
 |:---------|:--------------------------------|

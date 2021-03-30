@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Machoke](machoke.md) |
+| Evolve Level     |       28 | [Machoke](Machoke.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

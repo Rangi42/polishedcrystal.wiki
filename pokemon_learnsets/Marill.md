@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       18 | [Azumarill](azumarill.md) |
+| Evolve Level     |       18 | [Azumarill](Azumarill.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

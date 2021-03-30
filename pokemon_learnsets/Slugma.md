@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       38 | [Magcargo](magcargo.md) |
+| Evolve Level     |       38 | [Magcargo](Magcargo.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

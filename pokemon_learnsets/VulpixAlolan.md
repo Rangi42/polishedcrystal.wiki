@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method    | Evolution                 |
 |:-----------------|:----------|:--------------------------|
-| Evolve Item      | Ice Stone | [Ninetales](ninetales.md) |
+| Evolve Item      | Ice Stone | [Ninetales](Ninetales.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

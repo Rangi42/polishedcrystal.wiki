@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Dusk Stone | [Honchkrow](honchkrow.md) |
+| Evolve Item      | Dusk Stone | [Honchkrow](Honchkrow.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

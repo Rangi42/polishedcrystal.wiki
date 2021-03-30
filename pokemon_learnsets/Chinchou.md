@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       27 | [Lanturn](lanturn.md) |
+| Evolve Level     |       27 | [Lanturn](Lanturn.md) |
 
 | Level    | Move                       |
 |:---------|:---------------------------|

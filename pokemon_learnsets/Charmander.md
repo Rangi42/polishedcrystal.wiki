@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       16 | [Charmeleon](charmeleon.md) |
+| Evolve Level     |       16 | [Charmeleon](Charmeleon.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

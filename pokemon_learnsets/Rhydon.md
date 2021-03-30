@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method    | Evolution                 |
 |:-----------------|:----------|:--------------------------|
-| Evolve Holding   | Protector | [Rhyperior](rhyperior.md) |
+| Evolve Holding   | Protector | [Rhyperior](Rhyperior.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

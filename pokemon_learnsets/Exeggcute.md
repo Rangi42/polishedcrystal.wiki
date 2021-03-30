@@ -2,8 +2,8 @@
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Item      | Leaf Stone   | [Exeggutor](exeggutor.md) |
-| Evolve Item      | Odd Souvenir | [Exeggutor](exeggutor.md) |
+| Evolve Item      | Leaf Stone   | [Exeggutor](Exeggutor.md) |
+| Evolve Item      | Odd Souvenir | [Exeggutor](Exeggutor.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

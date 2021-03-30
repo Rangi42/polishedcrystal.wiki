@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       24 | [Houndoom](houndoom.md) |
+| Evolve Level     |       24 | [Houndoom](Houndoom.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

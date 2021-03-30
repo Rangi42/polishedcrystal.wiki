@@ -2,14 +2,14 @@
 
 | Evolution Type   | Method       | Evolution               |
 |:-----------------|:-------------|:------------------------|
-| Evolve Item      | Thunderstone | [Jolteon](jolteon.md)   |
-| Evolve Item      | Water Stone  | [Vaporeon](vaporeon.md) |
-| Evolve Item      | Fire Stone   | [Flareon](flareon.md)   |
-| Evolve Item      | Shiny Stone  | [Sylveon](sylveon.md)   |
-| Evolve Location  | Ilex Forest  | [Leafeon](leafeon.md)   |
-| Evolve Location  | Ice Path     | [Glaceon](glaceon.md)   |
-| Evolve Happiness | Tr Mornday   | [Espeon](espeon.md)     |
-| Evolve Happiness | Tr Evenite   | [Umbreon](umbreon.md)   |
+| Evolve Item      | Thunderstone | [Jolteon](Jolteon.md)   |
+| Evolve Item      | Water Stone  | [Vaporeon](Vaporeon.md) |
+| Evolve Item      | Fire Stone   | [Flareon](Flareon.md)   |
+| Evolve Item      | Shiny Stone  | [Sylveon](Sylveon.md)   |
+| Evolve Location  | Ilex Forest  | [Leafeon](Leafeon.md)   |
+| Evolve Location  | Ice Path     | [Glaceon](Glaceon.md)   |
+| Evolve Happiness | Tr Mornday   | [Espeon](Espeon.md)     |
+| Evolve Happiness | Tr Evenite   | [Umbreon](Umbreon.md)   |
 
 | Level    | Move         |
 |:---------|:-------------|

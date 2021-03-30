@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       32 | [Venusaur](venusaur.md) |
+| Evolve Level     |       32 | [Venusaur](Venusaur.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method      | Evolution               |
 |:-----------------|:------------|:------------------------|
-| Evolve Item      | Shiny Stone | [Togekiss](togekiss.md) |
+| Evolve Item      | Shiny Stone | [Togekiss](Togekiss.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

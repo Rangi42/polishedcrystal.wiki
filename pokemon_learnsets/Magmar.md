@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Holding   | Magmarizer | [Magmortar](magmortar.md) |
+| Evolve Holding   | Magmarizer | [Magmortar](Magmortar.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

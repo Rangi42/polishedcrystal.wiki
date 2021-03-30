@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       30 | [Magneton](magneton.md) |
+| Evolve Level     |       30 | [Magneton](Magneton.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

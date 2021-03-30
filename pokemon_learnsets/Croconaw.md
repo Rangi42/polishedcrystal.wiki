@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Feraligatr](feraligatr.md) |
+| Evolve Level     |       30 | [Feraligatr](Feraligatr.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method   | Evolution               |
 |:-----------------|:---------|:------------------------|
-| Evolve Holding   | Up Grade | [Porygon2](porygon2.md) |
+| Evolve Holding   | Up Grade | [Porygon2](Porygon2.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

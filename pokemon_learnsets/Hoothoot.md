@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       20 | [Noctowl](noctowl.md) |
+| Evolve Level     |       20 | [Noctowl](Noctowl.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

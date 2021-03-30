@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       30 | [Electrode](electrode.md) |
+| Evolve Level     |       30 | [Electrode](Electrode.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

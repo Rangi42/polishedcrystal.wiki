@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution         |
 |:-----------------|:-----------|:------------------|
-| Evolve Evs       | Mon Def Ev | [Golem](golem.md) |
+| Evolve Evs       | Mon Def Ev | [Golem](Golem.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Item      | Moon Stone | [Clefable](clefable.md) |
+| Evolve Item      | Moon Stone | [Clefable](Clefable.md) |
 
 | Level    | Move                     |
 |:---------|:-------------------------|

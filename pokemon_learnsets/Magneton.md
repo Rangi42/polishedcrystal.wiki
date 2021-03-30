@@ -2,8 +2,8 @@
 
 | Evolution Type   | Method        | Evolution                 |
 |:-----------------|:--------------|:--------------------------|
-| Evolve Location  | Magnet Tunnel | [Magnezone](magnezone.md) |
-| Evolve Location  | Rock Tunnel   | [Magnezone](magnezone.md) |
+| Evolve Location  | Magnet Tunnel | [Magnezone](Magnezone.md) |
+| Evolve Location  | Rock Tunnel   | [Magnezone](Magnezone.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

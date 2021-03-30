@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       23 | [Granbull](granbull.md) |
+| Evolve Level     |       23 | [Granbull](Granbull.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

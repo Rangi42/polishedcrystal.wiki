@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Kadabra](kadabra.md) |
+| Evolve Level     |       16 | [Kadabra](Kadabra.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

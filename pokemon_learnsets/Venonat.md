@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       31 | [Venomoth](venomoth.md) |
+| Evolve Level     |       31 | [Venomoth](Venomoth.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

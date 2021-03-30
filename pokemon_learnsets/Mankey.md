@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       28 | [Primeape](primeape.md) |
+| Evolve Level     |       28 | [Primeape](Primeape.md) |
 
 | Level    | Move         |
 |:---------|:-------------|

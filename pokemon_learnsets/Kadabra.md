@@ -2,7 +2,7 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Evs       | Mon Sat Ev | [Alakazam](alakazam.md) |
+| Evolve Evs       | Mon Sat Ev | [Alakazam](Alakazam.md) |
 
 | Level   | Move         |
 |:--------|:-------------|

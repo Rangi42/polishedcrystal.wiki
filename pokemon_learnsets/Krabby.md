@@ -2,7 +2,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Kingler](kingler.md) |
+| Evolve Level     |       28 | [Kingler](Kingler.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
