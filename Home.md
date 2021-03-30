@@ -5,7 +5,7 @@ This is a community-driven wiki for Polished Crystal, so not all information mig
 *[**The official FAQ**](../blob/master/FAQ.md) is available in the repo. Take a look at that first!*
 
 > If you have a question about playing Polished Crystal, or think you've found a bug, please read this FAQ first.
-> 
+>
 > — Polished Crystal dev, `FAQ.md`
 
 
