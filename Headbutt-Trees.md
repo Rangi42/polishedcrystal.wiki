@@ -1,4 +1,4 @@
-**Headbutt** is available as a field move. Some Pokémon learn the move via level-up, or a Move Tutor in Ilex Forest teaches it for the cost of a Silver Leaf. A few Silver Leaves are hidden in Ilex Forest, wild Oddish can hold them, or headbutt trees can drop them along with Gold Leaves (which are used for the Move Relearner in Cianwood City).
+**Headbutt** is available as a field move. Some Pokémon learn the move via level-up, or a Move Tutor in Ilex Forest teaches it for the cost of a Silver Leaf. Silver Leaves are the price for the various Move Tutors in Polished Crystal. A few Silver Leaves are hidden in Ilex Forest, wild Oddish can hold them, or headbutt trees can drop them along with Gold Leaves (which are used for the Move Relearner in Cianwood City).
 
 
 ## Headbutt Encounters
