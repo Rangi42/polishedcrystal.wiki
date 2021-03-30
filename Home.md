@@ -34,8 +34,8 @@ This is a community-driven wiki for Polished Crystal, so not all information mig
 - [[IVs and EVs]]
 - [[Modifications]]
 - [[Regional Forms]]
-- [[Updating Polished Crystal and Save Patching]]
 - [[Tips and Tricks]]
+- [[Updating Polished Crystal and Save Patching]]
 - [[Wonder Trade]]
 
 - …and more on the [[old community guide|Community Guide]]
