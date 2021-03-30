@@ -1,15 +1,18 @@
-A number of modifications have been made to [Pokémon stats](##Pokémon-stats), [moves](#moves), and [species availability](#species-availability) due to storage space. Some changes are exclusive to the Modified version of Polished Crystal while some changes apply to both the Faithful and Modified versions.
-- Move and Pokémon types are updated to match Gen. VI, VII and VIII with a few more changes on top of that in the Modified version.
+A number of modifications have been made to [Pokémon stats](#Pokémon-stats), [moves](#moves), and [species availability](#species-availability) due to storage space. Some changes are exclusive to the Modified version of Polished Crystal while the others apply to both the Faithful and Modified versions.
+
+- Moves and Pokémon types are updated to match Gen. VI, VII and VIII with a few more changes on top of that in the Modified version.
 - Pokémon species and moves are both limited to one byte (or "8 bits") each: 254 species and 255 moves.
   - #0 (`$00`) and #255 (`$ff`) are special cases and normally unavailable, but the game has enabled the latter to serve as the Egg and Struggle, respectively.
   - The "9-bit species" project is [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and a "10-bit move" project has been suggested; these will take time.
 - See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITHFUL) (via GitHub's search).
+
 
 ## Contents
 
 - [Pokémon Stats](##Pokémon-stats)
 - [Moves](#moves)
 - [Species Availability](#species-availability)
+
 
 ## Pokémon Stats
 
@@ -19,92 +22,71 @@ Full list at [the `base_stats` directory](../tree/master/data/pokemon/base_stats
 
 
 ## Moves
-Some moves have been merged together, others have been renamed, and a few have been removed due to storage limits.
+
+Due to the storage limits, about 30% of the moves have been replaced and a few merged together.
+
 - Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
 - A [picture](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png) of the move list table by attributes is also available.
 
-### Move mergers and renames
+
+### Explicit Mergers and Renames
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
-Some Pokémon have [learnset](../blob/master/data/pokemon/evos_attacks.asm) changes because similar moves have been removed due to the 255 move limit resulting in many changes.
+Four moves below have merged others explicitly, and three of them have been renamed for more accurate despcriptions. The game's [move animation engine](../blob/master/engine/battle/effect_commands.asm) can now play different animations for the same move depending on the conditions to preserve the original moves' appearance. For example, Chansey's Fresh Snack looks like Soft-Boiled, while Miltank's looks like Milk Drink; Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
 
-#### Same effect move combinations
-- Bind, Constrict &#8594; Wrap
-- Detect &#8594; Protect
+|   # | Original     | Renamed to      | Merging              | Animation alts |
+|----:|--------------|-----------------|----------------------|----------------|
+| 111 | Defense Curl | ---             | Harden, Withdraw     | [Harden / Withdraw for the original users](../blob/master/data/pokemon/withdraw_harden_users.asm) |
+| 135 | Soft-Boiled  | *Fresh Snack*   | Milk Drink           | Milk Drink for Miltank |
+| 154 | Fury Swipes  | *Fury Strikes*  | Fury Attack          | [Fury Attack for the original users](../blob/master/data/pokemon/fury_attack_users.asm) |
+| 234 | Morning Sun  | *Healing Light* | Synthesis, Moonlight | [Synthesis for Grass types; <br> Moonlight at night; <br> Morning Sun otherwise](../blob/master/engine/battle/move_effects/healinglight.asm) |
+
+In addition, Healing Light's healing amount is now independent from the time of day.
+
+
+### Common Learnset Consolidations
+
+The 255-move limits result in many changes on the [learnsets](../blob/master/data/pokemon/evos_attacks.asm), which are based on Gen. VII. There are some implicit mergers on top of the explicit four. Below are common replacements, though they aren't universal due to the balancing:
+
 - Pound &#8594; Tackle
-- Spider Web &#8594; Mean Look
 - Tail Whip &#8594; Leer
-
-#### Similar effect move merges
+- Bind, Constrict &#8594; Wrap
+- Sand Attack &#8594; Mud-Slap
+- Detect &#8594; Protect
+- Spider Web &#8594; Mean Look
 - Flail &#8594; Reversal
 - Heal Pulse, Aqua Ring, etc &#8594; Recover and similar
-- Sand Attack &#8594; Mud-Slap
 - Superpower, Hammer Arm &#8594; Close Combat
 
-#### Merged moves with unique animations
-The game's [move animation engine](https://github.com/Rangi42/polishedcrystal/blob/master/engine/battle/effect_commands.asm) is able to play different animations for the same move depending on the Pokémon to preserve the original move's appearance. E.g. Chansey's Fresh Snack looks like Softboiled, while Miltank's looks like Milk Drink. That's also the case for some moves that were consolidated: for example, Withdraw and Harden were removed, but Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
 
-| Move           | Renamed from | Merged               | Animation |
-|----------------|--------------|----------------------|-----------|
-| Defense Curl   | ---          | Harden, Withdraw     | [Harden / Withdraw](../blob/master/data/pokemon/withdraw_harden_users.asm) |
-| Fury Strikes   | Fury Swipes  | Fury Attack          | [Fury Attack](../blob/master/data/pokemon/fury_attack_users.asm) |
-| Fresh Snack    | Soft-Boiled  | Milk Drink           | Milk Drink for Miltank |
-| [Healing Light](../blob/master/engine/battle/move_effects/healinglight.asm) | Morning Sun  | Synthesis, Moonlight | Synthesis for Grass types; <br> Moonlight at night; <br> Morning Sun otherwise |
+### Later Gen. Moves
 
-Healing Light's healing amount is now independent from the time of day.
+Newer moves have replaced older ones. These apply to both the Modified and Faithful version, barring Brick Break.
 
-### Move changes on Modified
-
-Canon updates from newer Gens. are excluded here.
-
-|   # | Move           | Mods                                                                             |
-|----:|----------------|----------------------------------------------------------------------------------|
-|  15 | Cut            | BP: 50 &#8594; 60 <br> Type: Normal &#8594; Steel <br> Acc.: 95% &#8594; 100%    |
-|  19 | Fly            | Acc. : 95% &#8594; 100%                                                          |
-|  36 | Take Down      | Acc.: 85% &#8594; 100% <br> PP: 20 &#8594; 15                                    |
-|  47 | Sing           | Acc.: 55% &#8594; 75%                                                            |
-|  48 | Supersonic     | Acc.: 55% &#8594; 65%                                                            |
-|  70 | Strength       | Type: Normal &#8594; Fighting                                                    |
-|  83 | Fire Spin      | BP: 35 &#8594; 40 <br> Acc.: 85% &#8594; 90%                                     |
-|  91 | Dig            | BP: 80 &#8594; 90                                                                |
-| 118 | Metronome      | Type: Normal &#8594; ??? <br> PP: 10 &#8594; 20                                  |
-| 152 | Crabhammer     | Acc.: 90% &#8594; 95%                                                            |
-| 154 | *Fury Strikes* | BP: 18 &#8594; 20 <br> Acc.: 80% &#8594; 85%                                     |
-| 190 | Octazooka      | BP: 65 &#8594; 75 <br> Acc.: 85% &#8594; 95% <br> Effect chance: 50% &#8594; 30% |
-| 220 | Pain Split     | Type: Normal &#8594; Ghost                                                       |
-| 229 | Rapid Spin     | PP: 40 &#8594; 20                                                                |
-| 237 | Hidden Power   | Type: Normal &#8594; ??? <br> BP: 60 &#8594; 70                                  |
-| 250 | Whirlpool      | BP: 35 &#8594; 40 <br> Acc.: 85% &#8594; 90%                                     |
-| 255 | Struggle       | Type: Normal &#8594; ???                                                         |
-
-### Later Gen. moves
-
-Polished has implemented newer moves by replacing older ones.
-
-|     | Old           | New             |
-|-----|---------------|-----------------|
-| 1   | Pound         | Acrobatics      |
-| 4   | Comet Punch   | Aereal Ace      |
-| 5   | Mega Punch    | Dragon Claw     |
-| 11  | Vicegrip      | X-Scissor       |
-| 12  | Guillotine    | Night Slash     |
-| 13  | Razor Wind    | Air Slash       |
-| 18  | Whirlwind     | Sucker Punch    |
-| 20  | Bind          | Dazzling Gleam  |
-| 21  | Slam          | Volt Switch     |
-| 25  | Mega Kick     | Flare Blitz     |
-| 26  | Jump Kick     | Stone Edge      |
-| 27  | Rolling Kick  | Focus Blast     |
-| 28  | Sand Attack   | Toxic Spikes    |
-| 31  | (Fury Attack) | Trick           |
-| 32  | Horn Drill    | Hex             |
-| 39  | Tail Whip     | Hail            |
-| 41  | Twineedle     | U-Turn          |
-| 54  | Mist          | Calm Mind       |
-| 66  | Submission    | Close Combat    |
-| 90  | Fissure       | Avalanche       |
-| 96  | Meditate      | Hone Claws      |
+|   # | Old           | New             |
+|----:|---------------|-----------------|
+|   1 | Pound         | Acrobatics      |
+|   4 | Comet Punch   | Aereal Ace      |
+|   5 | Mega Punch    | Dragon Claw     |
+|  11 | Vicegrip      | X-Scissor       |
+|  12 | Guillotine    | Night Slash     |
+|  13 | Razor Wind    | Air Slash       |
+|  18 | Whirlwind     | Sucker Punch    |
+|  20 | Bind          | Dazzling Gleam  |
+|  21 | Slam          | Volt Switch     |
+|  25 | Mega Kick     | Flare Blitz     |
+|  26 | Jump Kick     | Stone Edge      |
+|  27 | Rolling Kick  | Focus Blast     |
+|  28 | Sand Attack   | Toxic Spikes    |
+|  31 | (Fury Attack) | Trick           |
+|  32 | Horn Drill    | Hex             |
+|  39 | Tail Whip     | Hail            |
+|  41 | Twineedle     | U-Turn          |
+|  54 | Mist          | Calm Mind       |
+|  66 | Submission    | Close Combat    |
+|  90 | Fissure       | Avalanche       |
+|  96 | Meditate      | Hone Claws      |
 | 102 | Mimic         | Dragon Pulse    |
 | 106 | (Harden)      | Rock Blast      |
 | 110 | (Withdraw)    | Aqua Tail       |
@@ -161,7 +143,31 @@ Polished has implemented newer moves by replacing older ones.
 
 \* Only on Modified
 
-Several moves have their [name](../blob/master/data/moves/names.asm) shortened a bit; e.g. Dazzling Gleam >> `DazzlinGleam`.
+Several moves have their [name](../blob/master/data/moves/names.asm) shortened a bit due to the character limits; e.g. Dazzling Gleam >> `DazzlinGleam`.
+
+### Move Changes on Modified
+
+Canon updates from newer Gens. are excluded here.
+
+|   # | Move           | Mods                                                                             |
+|----:|----------------|----------------------------------------------------------------------------------|
+|  15 | Cut            | BP: 50 &#8594; 60 <br> Type: Normal &#8594; Steel <br> Acc.: 95% &#8594; 100%    |
+|  19 | Fly            | Acc. : 95% &#8594; 100%                                                          |
+|  36 | Take Down      | Acc.: 85% &#8594; 100% <br> PP: 20 &#8594; 15                                    |
+|  47 | Sing           | Acc.: 55% &#8594; 75%                                                            |
+|  48 | Supersonic     | Acc.: 55% &#8594; 65%                                                            |
+|  70 | Strength       | Type: Normal &#8594; Fighting                                                    |
+|  83 | Fire Spin      | BP: 35 &#8594; 40 <br> Acc.: 85% &#8594; 90%                                     |
+|  91 | Dig            | BP: 80 &#8594; 90                                                                |
+| 118 | Metronome      | Type: Normal &#8594; ??? <br> PP: 10 &#8594; 20                                  |
+| 152 | Crabhammer     | Acc.: 90% &#8594; 95%                                                            |
+| 154 | *Fury Strikes* | BP: 18 &#8594; 20 <br> Acc.: 80% &#8594; 85%                                     |
+| 190 | Octazooka      | BP: 65 &#8594; 75 <br> Acc.: 85% &#8594; 95% <br> Effect chance: 50% &#8594; 30% |
+| 220 | Pain Split     | Type: Normal &#8594; Ghost                                                       |
+| 229 | Rapid Spin     | PP: 40 &#8594; 20                                                                |
+| 237 | Hidden Power   | Type: Normal &#8594; ??? <br> BP: 60 &#8594; 70                                  |
+| 250 | Whirlpool      | BP: 35 &#8594; 40 <br> Acc.: 85% &#8594; 90%                                     |
+| 255 | Struggle       | Type: Normal &#8594; ???                                                         |
 
 
 ## Species Availability
@@ -169,7 +175,7 @@ Several moves have their [name](../blob/master/data/moves/names.asm) shortened a
 The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon, like Houndour, Murkrow, and Misdreavus, are available at sensible locations in Johto without having to wait for Kanto. A few Pokémon have been removed due to storage limits, but the planned [9-bit species project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) will make room for all the original Pokémon.
 
 
-### Pokédex changes
+### Pokédex Changes
 
 - Added: Leafeon, Glaceon, Sylveon, Togekiss, Weavile, Honchkrow, Mismagius, Electivire, Magmortar, Magnezone, Tangrowth, Rhyperior, Porygon-Z, Yanmega, Gliscor, Mamoswine, and Munchlax.
 - Removed: Spearow, Fearow, Lickitung, Goldeen, Seaking, Hoppip, Skiploom, Jumpluff, Aipom, Stantler, Cleffa, Igglybuff, Smoochum, and Delibird.
