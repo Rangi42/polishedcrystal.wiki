@@ -18,8 +18,9 @@ A number of modifications have been made to [Pokémon stats](#Pokémon-stats), [
 
 In the Modified version, Pokémon base stat totals have been updated to match later Gens. There are additional stat increases to make Pokémon such as Farfetch'd more viable.
 
-Full list at [the `base_stats` directory](../tree/master/data/pokemon/base_stats)
+Full table of each Pokemon's [[Pokemon Types, Stats, and Abilities]]
 
+Full list in the code at the [`base_stats` directory](../tree/master/data/pokemon/base_stats)
 
 ## Moves
 
