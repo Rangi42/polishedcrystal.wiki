@@ -1,8 +1,9 @@
 &#8592;&nbsp;[MeowthAlolan](MeowthAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PersianAlolan](PersianAlolan.md)&nbsp;&#8594;
 ## PersianPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:----------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
+| Normal | ---             | Limber, Technician, Unnerve | ---                  | 65,   70,   60,   65,   65,  115 | ---            | Ground, Ground |
 
 | Level   | Move         |
 |:--------|:-------------|

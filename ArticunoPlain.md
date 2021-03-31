@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Snorlax](Snorlax.md)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoGalarian](ArticunoGalarian.md)&nbsp;&#8594;
 ## ArticunoPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type        | Polished Type   | Abilities                      | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups   |
+|:------------|:----------------|:-------------------------------|:-----------------------------------|:---------------------------------|:---------------|:-------------|
+| Ice, Flying | ---             | Pressure, Pressure, Snow Cloak | Pressure, Snow Warning, Snow Cloak | 90,   85,  100,   95,  125,   85 | ---            | None, None   |
 
 | Level   | Move         |
 |:--------|:-------------|

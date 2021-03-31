@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Tentacruel](Tentacruel.md)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](GravelerPlain.md)&nbsp;&#8594;
 ## GeodudePlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type         | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
+|:-------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
+| Rock, Ground | ---             | Rock Head, Sturdy, Sand Veil | ---                  | 40,   80,  100,   30,   30,   20 | ---            | Mineral, Mineral |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|

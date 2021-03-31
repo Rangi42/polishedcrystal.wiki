@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Pidgeot](Pidgeot.md)&nbsp;&nbsp;&nbsp;&nbsp;[RattataAlolan](RattataAlolan.md)&nbsp;&#8594;
 ## RattataPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities              | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:-----------------------|:---------------------|:---------------------------------|:---------------|:---------------|
+| Normal | ---             | Run Away, Guts, Hustle | ---                  | 30,   56,   35,   25,   35,   72 | ---            | Ground, Ground |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|

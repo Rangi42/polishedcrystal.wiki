@@ -1,8 +1,9 @@
 &#8592;&nbsp;[GrimerAlolan](GrimerAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](MukAlolan.md)&nbsp;&#8594;
 ## MukPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups                   |
+|:-------|:----------------|:----------------------------------|:---------------------|:----------------------------------|:---------------|:-----------------------------|
+| Poison | ---             | Stench, Sticky Hold, Poison Touch | ---                  | 105,  105,   75,   65,  100,   50 | ---            | Indeterminate, Indeterminate |
 
 | Level   | Move         |
 |:--------|:-------------|

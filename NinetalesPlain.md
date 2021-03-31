@@ -1,8 +1,9 @@
 &#8592;&nbsp;[VulpixAlolan](VulpixAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](NinetalesAlolan.md)&nbsp;&#8594;
 ## NinetalesPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                       | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:--------------------------------|:------------------------------|:---------------------------------|:---------------|:---------------|
+| Fire   | Fire, Ghost     | Flash Fire, Flash Fire, Drought | Flash Fire, Forewarn, Drought | 73,   76,   75,   81,  100,  100 | ---            | Ground, Ground |
 
 | Level   | Move         |
 |:--------|:-------------|

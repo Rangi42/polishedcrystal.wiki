@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Pikachu](Pikachu.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuAlolan](RaichuAlolan.md)&nbsp;&#8594;
 ## RaichuPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups    |
+|:---------|:----------------|:------------------------------|:---------------------|:---------------------------------|:---------------------------------|:--------------|
+| Electric | ---             | Static, Static, Lightning Rod | ---                  | 60,   90,   55,   90,   80,  110 | 60,  100,   55,  100,   80,  121 | Ground, Fairy |
 
 | Level   | Move         |
 |:--------|:-------------|

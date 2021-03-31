@@ -1,8 +1,9 @@
 &#8592;&nbsp;[ArticunoGalarian](ArticunoGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosGalarian](ZapdosGalarian.md)&nbsp;&#8594;
 ## ZapdosPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type             | Polished Type   | Abilities                  | Polished Abilities        | Bst                              | Polished Bst   | Egg Groups   |
+|:-----------------|:----------------|:---------------------------|:--------------------------|:---------------------------------|:---------------|:-------------|
+| Electric, Flying | ---             | Pressure, Pressure, Static | Pressure, Drizzle, Static | 90,   90,   85,  125,   90,  100 | ---            | None, None   |
 
 | Level   | Move         |
 |:--------|:-------------|

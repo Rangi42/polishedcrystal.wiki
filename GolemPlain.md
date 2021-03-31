@@ -1,8 +1,9 @@
 &#8592;&nbsp;[GravelerPlain](GravelerPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudeAlolan](GeodudeAlolan.md)&nbsp;&#8594;
 ## GolemPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type         | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
+|:-------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
+| Rock, Ground | ---             | Rock Head, Sturdy, Sand Veil | ---                  | 80,  120,  130,   55,   65,   45 | ---            | Mineral, Mineral |
 
 | Level   | Move         |
 |:--------|:-------------|

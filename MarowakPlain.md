@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Cubone](Cubone.md)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakAlolan](MarowakAlolan.md)&nbsp;&#8594;
 ## MarowakPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                              | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
+|:-------|:----------------|:---------------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------|
+| Ground | ---             | Rock Head, Lightning Rod, Battle Armor | ---                  | 60,   80,  110,   50,   80,   45 | 60,   80,  110,   50,   80,   70 | Monster, Monster |
 
 | Level   | Move         |
 |:--------|:-------------|

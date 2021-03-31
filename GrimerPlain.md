@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Dewgong](Dewgong.md)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](GrimerAlolan.md)&nbsp;&#8594;
 ## GrimerPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
+|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------------|
+| Poison | ---             | Stench, Sticky Hold, Poison Touch | ---                  | 80,   80,   50,   40,   50,   25 | ---            | Indeterminate, Indeterminate |
 
 | Evolution Type   |   Method | Evolution     |
 |:-----------------|---------:|:--------------|

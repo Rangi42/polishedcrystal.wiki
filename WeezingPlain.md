@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Koffing](Koffing.md)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingGalarian](WeezingGalarian.md)&nbsp;&#8594;
 ## WeezingPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
+|:-------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------------|
+| Poison | ---             | Levitate, Neutralizing Gas, Stench | ---                  | 65,   90,  120,   85,   70,   60 | ---            | Indeterminate, Indeterminate |
 
 | Level   | Move         |
 |:--------|:-------------|

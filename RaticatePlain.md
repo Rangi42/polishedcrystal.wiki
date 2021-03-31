@@ -1,8 +1,9 @@
 &#8592;&nbsp;[RattataAlolan](RattataAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](RaticateAlolan.md)&nbsp;&#8594;
 ## RaticatePlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities              | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
+|:-------|:----------------|:-----------------------|:---------------------|:---------------------------------|:---------------------------------|:---------------|
+| Normal | ---             | Run Away, Guts, Hustle | ---                  | 55,   81,   60,   50,   70,   97 | 65,   91,   60,   50,   70,  107 | Ground, Ground |
 
 | Level   | Move         |
 |:--------|:-------------|

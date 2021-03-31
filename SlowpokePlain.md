@@ -1,8 +1,9 @@
 &#8592;&nbsp;[RapidashGalarian](RapidashGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokeGalarian](SlowpokeGalarian.md)&nbsp;&#8594;
 ## SlowpokePlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
+|:---------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
+| Water, Psychic | ---             | Oblivious, Own Tempo, Regenerator | ---                  | 90,   65,   65,   40,   40,   15 | ---            | Monster, Water 1 |
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|

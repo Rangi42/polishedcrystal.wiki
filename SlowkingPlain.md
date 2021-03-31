@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Honchkrow](Honchkrow.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingGalarian](SlowkingGalarian.md)&nbsp;&#8594;
 ## SlowkingPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
+|:---------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------|
+| Water, Psychic | ---             | Oblivious, Own Tempo, Regenerator | ---                  | 95,   75,   80,  100,  110,   30 | 95,   75,   80,  100,  120,   30 | Monster, Water 1 |
 
 | Level   | Move         |
 |:--------|:-------------|

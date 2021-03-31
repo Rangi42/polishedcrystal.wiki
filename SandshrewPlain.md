@@ -1,8 +1,9 @@
 &#8592;&nbsp;[RaichuAlolan](RaichuAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewAlolan](SandshrewAlolan.md)&nbsp;&#8594;
 ## SandshrewPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
+| Ground | ---             | Sand Veil, Sand Veil, Sand Rush | ---                  | 50,   75,   85,   20,   30,   40 | ---            | Ground, Ground |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|

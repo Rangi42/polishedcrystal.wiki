@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Magneton](Magneton.md)&nbsp;&nbsp;&nbsp;&nbsp;[Doduo](Doduo.md)&nbsp;&#8594;
 ## FarfetchD
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type           | Polished Type    | Abilities                      | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
+|:---------------|:-----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------------------------|:---------------|
+| Normal, Flying | Flying, Fighting | Keen Eye, Inner Focus, Defiant | ---                  | 52,   90,   55,   58,   62,   60 | 55,  110,   55,   60,   65,  105 | Flying, Ground |
 
 | Level    | Move         |
 |:---------|:-------------|

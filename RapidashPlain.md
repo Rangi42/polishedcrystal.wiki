@@ -1,8 +1,9 @@
 &#8592;&nbsp;[PonytaGalarian](PonytaGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashGalarian](RapidashGalarian.md)&nbsp;&#8594;
 ## RapidashPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
+| Fire   | Fire, Fairy     | Run Away, Flash Fire, Flame Body | ---                  | 65,  100,   70,   80,   80,  105 | ---            | Ground, Ground |
 
 | Level   | Move         |
 |:--------|:-------------|

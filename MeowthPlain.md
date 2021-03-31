@@ -1,8 +1,9 @@
 &#8592;&nbsp;[DugtrioAlolan](DugtrioAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](MeowthAlolan.md)&nbsp;&#8594;
 ## MeowthPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:----------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
+| Normal | ---             | Pickup, Technician, Unnerve | ---                  | 40,   45,   35,   40,   40,   90 | ---            | Ground, Ground |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|

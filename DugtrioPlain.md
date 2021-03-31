@@ -1,8 +1,9 @@
 &#8592;&nbsp;[DiglettAlolan](DiglettAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioAlolan](DugtrioAlolan.md)&nbsp;&#8594;
 ## DugtrioPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
+| Ground | ---             | Sand Veil, Arena Trap, Sand Force | ---                  | 35,  100,   50,   50,   70,  120 | ---            | Ground, Ground |
 
 | Level   | Move         |
 |:--------|:-------------|

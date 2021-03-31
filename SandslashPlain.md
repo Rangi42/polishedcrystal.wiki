@@ -1,8 +1,9 @@
 &#8592;&nbsp;[SandshrewAlolan](SandshrewAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashAlolan](SandslashAlolan.md)&nbsp;&#8594;
 ## SandslashPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
+| Ground | ---             | Sand Veil, Sand Veil, Sand Rush | ---                  | 75,  100,  110,   45,   55,   65 | ---            | Ground, Ground |
 
 | Level   | Move         |
 |:--------|:-------------|

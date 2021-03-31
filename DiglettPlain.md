@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Venomoth](Venomoth.md)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](DiglettAlolan.md)&nbsp;&#8594;
 ## DiglettPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
+| Ground | ---             | Sand Veil, Arena Trap, Sand Force | ---                  | 10,   55,   25,   35,   45,   95 | ---            | Ground, Ground |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|

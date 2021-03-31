@@ -1,8 +1,9 @@
 &#8592;&nbsp;[GeodudePlain](GeodudePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GolemPlain](GolemPlain.md)&nbsp;&#8594;
 ## GravelerPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type         | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
+|:-------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
+| Rock, Ground | ---             | Rock Head, Sturdy, Sand Veil | ---                  | 55,   95,  115,   45,   45,   35 | ---            | Mineral, Mineral |
 
 | Evolution Type   | Method     | Evolution         |
 |:-----------------|:-----------|:------------------|

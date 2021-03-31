@@ -1,8 +1,9 @@
 &#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian.md)&nbsp;&#8594;
 ## SlowbroPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
+|:---------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------|
+| Water, Psychic | ---             | Oblivious, Own Tempo, Regenerator | ---                  | 95,   75,  110,  100,   80,   30 | 95,   75,  120,  100,   80,   30 | Monster, Water 1 |
 
 | Level   | Move         |
 |:--------|:-------------|

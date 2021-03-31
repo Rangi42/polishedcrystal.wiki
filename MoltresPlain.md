@@ -1,8 +1,9 @@
 &#8592;&nbsp;[ZapdosGalarian](ZapdosGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresGalarian](MoltresGalarian.md)&nbsp;&#8594;
 ## MoltresPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type         | Polished Type   | Abilities                      | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups   |
+|:-------------|:----------------|:-------------------------------|:------------------------------|:---------------------------------|:---------------|:-------------|
+| Fire, Flying | ---             | Pressure, Pressure, Flame Body | Pressure, Drought, Flame Body | 90,  100,   90,  125,   85,   90 | ---            | None, None   |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -1,8 +1,9 @@
 &#8592;&nbsp;[Clefable](Clefable.md)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](VulpixAlolan.md)&nbsp;&#8594;
 ## VulpixPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                       | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:--------------------------------|:------------------------------|:---------------------------------|:---------------|:---------------|
+| Fire   | ---             | Flash Fire, Flash Fire, Drought | Flash Fire, Forewarn, Drought | 38,   41,   40,   50,   65,   65 | ---            | Ground, Ground |
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|

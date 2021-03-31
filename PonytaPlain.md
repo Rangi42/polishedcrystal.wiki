@@ -1,8 +1,9 @@
 &#8592;&nbsp;[GolemAlolan](GolemAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian.md)&nbsp;&#8594;
 ## PonytaPlain
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Type   | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
+|:-------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
+| Fire   | ---             | Run Away, Flash Fire, Flame Body | ---                  | 50,   85,   55,   65,   65,   90 | ---            | Ground, Ground |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
