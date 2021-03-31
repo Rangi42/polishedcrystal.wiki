@@ -1,4 +1,5 @@
-[Ivysaur](Ivysaur.md)&nbsp;&#8594;## Bulbasaur
+[Ivysaur](Ivysaur.md)&nbsp;&#8594;
+## Bulbasaur
 
 | Type          | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
 |:--------------|:----------------|:------------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
