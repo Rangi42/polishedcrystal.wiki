@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Kangaskhan](Kangaskhan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Seadra](Seadra.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&nbsp;&nbsp;&nbsp;[Seadra](Seadra)&nbsp;&#8594;
 ## Horsea
 
 | Type   | Polished Type   | Abilities                | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       32 | [Seadra](Seadra.md) |
+| Evolve Level     |       32 | [Seadra](Seadra) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Kangaskhan](Kangaskhan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Seadra](Seadra.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&nbsp;&nbsp;&nbsp;[Seadra](Seadra)&nbsp;&#8594;

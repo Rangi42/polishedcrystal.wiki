@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Aerodactyl](Aerodactyl.md)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoPlain](ArticunoPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&#8594;
 ## Snorlax
 
 | Type   | Polished Type   | Abilities                     | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups       |
@@ -82,4 +82,4 @@
 
 
 
-&#8592;&nbsp;[Aerodactyl](Aerodactyl.md)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoPlain](ArticunoPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&#8594;

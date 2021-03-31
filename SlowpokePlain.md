@@ -1,4 +1,4 @@
-&#8592;&nbsp;[RapidashGalarian](RapidashGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokeGalarian](SlowpokeGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[RapidashGalarian](RapidashGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&#8594;
 ## SlowpokePlain
 
 | Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,8 +7,8 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Holding   | Kings Rock | [Slowking](Slowking.md) |
-| Evolve Level     | 37         | [Slowbro](Slowbro.md)   |
+| Evolve Holding   | Kings Rock | [Slowking](Slowking) |
+| Evolve Level     | 37         | [Slowbro](Slowbro)   |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -85,4 +85,4 @@
 
 
 
-&#8592;&nbsp;[RapidashGalarian](RapidashGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokeGalarian](SlowpokeGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[RapidashGalarian](RapidashGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&#8594;

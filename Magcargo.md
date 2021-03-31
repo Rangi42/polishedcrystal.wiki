@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Slugma](Slugma.md)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](Swinub.md)&nbsp;&#8594;
+&#8592;&nbsp;[Slugma](Slugma)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](Swinub)&nbsp;&#8594;
 ## Magcargo
 
 | Type       | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups                   |
@@ -65,4 +65,4 @@
 
 
 
-&#8592;&nbsp;[Slugma](Slugma.md)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](Swinub.md)&nbsp;&#8594;
+&#8592;&nbsp;[Slugma](Slugma)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](Swinub)&nbsp;&#8594;

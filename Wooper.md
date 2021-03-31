@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Yanmega](Yanmega.md)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](Quagsire.md)&nbsp;&#8594;
+&#8592;&nbsp;[Yanmega](Yanmega)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](Quagsire)&nbsp;&#8594;
 ## Wooper
 
 | Type          | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Quagsire](Quagsire.md) |
+| Evolve Level     |       20 | [Quagsire](Quagsire) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -76,4 +76,4 @@
 
 
 
-&#8592;&nbsp;[Yanmega](Yanmega.md)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](Quagsire.md)&nbsp;&#8594;
+&#8592;&nbsp;[Yanmega](Yanmega)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](Quagsire)&nbsp;&#8594;

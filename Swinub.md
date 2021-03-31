@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Magcargo](Magcargo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magcargo](Magcargo)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine)&nbsp;&#8594;
 ## Swinub
 
 | Type        | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       33 | [Piloswine](Piloswine.md) |
+| Evolve Level     |       33 | [Piloswine](Piloswine) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,4 +73,4 @@
 
 
 
-&#8592;&nbsp;[Magcargo](Magcargo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magcargo](Magcargo)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine)&nbsp;&#8594;

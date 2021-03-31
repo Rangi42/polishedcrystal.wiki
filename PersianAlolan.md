@@ -1,4 +1,4 @@
-&#8592;&nbsp;[PersianPlain](PersianPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Psyduck](Psyduck.md)&nbsp;&#8594;
+&#8592;&nbsp;[PersianPlain](PersianPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Psyduck](Psyduck)&nbsp;&#8594;
 ## PersianAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[PersianPlain](PersianPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Psyduck](Psyduck.md)&nbsp;&#8594;
+&#8592;&nbsp;[PersianPlain](PersianPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Psyduck](Psyduck)&nbsp;&#8594;

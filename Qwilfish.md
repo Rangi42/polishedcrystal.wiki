@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Granbull](Granbull.md)&nbsp;&nbsp;&nbsp;&nbsp;[Scizor](Scizor.md)&nbsp;&#8594;
+&#8592;&nbsp;[Granbull](Granbull)&nbsp;&nbsp;&nbsp;&nbsp;[Scizor](Scizor)&nbsp;&#8594;
 ## Qwilfish
 
 | Type          | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
@@ -72,4 +72,4 @@
 
 
 
-&#8592;&nbsp;[Granbull](Granbull.md)&nbsp;&nbsp;&nbsp;&nbsp;[Scizor](Scizor.md)&nbsp;&#8594;
+&#8592;&nbsp;[Granbull](Granbull)&nbsp;&nbsp;&nbsp;&nbsp;[Scizor](Scizor)&nbsp;&#8594;

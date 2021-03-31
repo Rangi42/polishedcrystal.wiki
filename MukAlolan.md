@@ -1,4 +1,4 @@
-&#8592;&nbsp;[MukPlain](MukPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Shellder](Shellder.md)&nbsp;&#8594;
+&#8592;&nbsp;[MukPlain](MukPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Shellder](Shellder)&nbsp;&#8594;
 ## MukAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[MukPlain](MukPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Shellder](Shellder.md)&nbsp;&#8594;
+&#8592;&nbsp;[MukPlain](MukPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Shellder](Shellder)&nbsp;&#8594;

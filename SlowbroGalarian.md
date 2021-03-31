@@ -1,4 +1,4 @@
-&#8592;&nbsp;[SlowbroPlain](SlowbroPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magnemite](Magnemite.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowbroPlain](SlowbroPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Magnemite](Magnemite)&nbsp;&#8594;
 ## SlowbroGalarian
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -88,4 +88,4 @@
 
 
 
-&#8592;&nbsp;[SlowbroPlain](SlowbroPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magnemite](Magnemite.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowbroPlain](SlowbroPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Magnemite](Magnemite)&nbsp;&#8594;

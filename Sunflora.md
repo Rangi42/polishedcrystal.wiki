@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Sunkern](Sunkern.md)&nbsp;&nbsp;&nbsp;&nbsp;[Yanma](Yanma.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sunkern](Sunkern)&nbsp;&nbsp;&nbsp;&nbsp;[Yanma](Yanma)&nbsp;&#8594;
 ## Sunflora
 
 | Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Sunkern](Sunkern.md)&nbsp;&nbsp;&nbsp;&nbsp;[Yanma](Yanma.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sunkern](Sunkern)&nbsp;&nbsp;&nbsp;&nbsp;[Yanma](Yanma)&nbsp;&#8594;

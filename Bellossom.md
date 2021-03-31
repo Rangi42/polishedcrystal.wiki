@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Ampharos](Ampharos.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ampharos](Ampharos)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&#8594;
 ## Bellossom
 
 | Type   | Polished Type   | Abilities                             | Polished Abilities                  | Bst                              | Polished Bst                     | Egg Groups   |
@@ -49,4 +49,4 @@
 
 
 
-&#8592;&nbsp;[Ampharos](Ampharos.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ampharos](Ampharos)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&#8594;

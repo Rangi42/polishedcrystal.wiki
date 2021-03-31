@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Ledian](Ledian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](Ariados.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ledian](Ledian)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](Ariados)&nbsp;&#8594;
 ## Spinarak
 
 | Type        | Polished Type   | Abilities               | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       22 | [Ariados](Ariados.md) |
+| Evolve Level     |       22 | [Ariados](Ariados) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Ledian](Ledian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](Ariados.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ledian](Ledian)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](Ariados)&nbsp;&#8594;

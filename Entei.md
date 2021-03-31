@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Raikou](Raikou.md)&nbsp;&nbsp;&nbsp;&nbsp;[Suicune](Suicune.md)&nbsp;&#8594;
+&#8592;&nbsp;[Raikou](Raikou)&nbsp;&nbsp;&nbsp;&nbsp;[Suicune](Suicune)&nbsp;&#8594;
 ## Entei
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities                | Bst                               | Polished Bst   | Egg Groups   |
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[Raikou](Raikou.md)&nbsp;&nbsp;&nbsp;&nbsp;[Suicune](Suicune.md)&nbsp;&#8594;
+&#8592;&nbsp;[Raikou](Raikou)&nbsp;&nbsp;&nbsp;&nbsp;[Suicune](Suicune)&nbsp;&#8594;

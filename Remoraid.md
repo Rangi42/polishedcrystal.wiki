@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Corsola](Corsola.md)&nbsp;&nbsp;&nbsp;&nbsp;[Octillery](Octillery.md)&nbsp;&#8594;
+&#8592;&nbsp;[Corsola](Corsola)&nbsp;&nbsp;&nbsp;&nbsp;[Octillery](Octillery)&nbsp;&#8594;
 ## Remoraid
 
 | Type   | Polished Type   | Abilities             | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       25 | [Octillery](Octillery.md) |
+| Evolve Level     |       25 | [Octillery](Octillery) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,4 +73,4 @@
 
 
 
-&#8592;&nbsp;[Corsola](Corsola.md)&nbsp;&nbsp;&nbsp;&nbsp;[Octillery](Octillery.md)&nbsp;&#8594;
+&#8592;&nbsp;[Corsola](Corsola)&nbsp;&nbsp;&nbsp;&nbsp;[Octillery](Octillery)&nbsp;&#8594;

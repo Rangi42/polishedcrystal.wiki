@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Scizor](Scizor.md)&nbsp;&nbsp;&nbsp;&nbsp;[Heracross](Heracross.md)&nbsp;&#8594;
+&#8592;&nbsp;[Scizor](Scizor)&nbsp;&nbsp;&nbsp;&nbsp;[Heracross](Heracross)&nbsp;&#8594;
 ## Shuckle
 
 | Type      | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -72,4 +72,4 @@
 
 
 
-&#8592;&nbsp;[Scizor](Scizor.md)&nbsp;&nbsp;&nbsp;&nbsp;[Heracross](Heracross.md)&nbsp;&#8594;
+&#8592;&nbsp;[Scizor](Scizor)&nbsp;&nbsp;&nbsp;&nbsp;[Heracross](Heracross)&nbsp;&#8594;

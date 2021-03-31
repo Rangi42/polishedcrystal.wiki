@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Tauros](Tauros.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gyarados](Gyarados.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tauros](Tauros)&nbsp;&nbsp;&nbsp;&nbsp;[Gyarados](Gyarados)&nbsp;&#8594;
 ## Magikarp
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Gyarados](Gyarados.md) |
+| Evolve Level     |       20 | [Gyarados](Gyarados) |
 
 |   Level | Move     |
 |--------:|:---------|
@@ -17,4 +17,4 @@
 
 
 
-&#8592;&nbsp;[Tauros](Tauros.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gyarados](Gyarados.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tauros](Tauros)&nbsp;&nbsp;&nbsp;&nbsp;[Gyarados](Gyarados)&nbsp;&#8594;

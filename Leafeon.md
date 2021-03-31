@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Celebi](Celebi.md)&nbsp;&nbsp;&nbsp;&nbsp;[Glaceon](Glaceon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Celebi](Celebi)&nbsp;&nbsp;&nbsp;&nbsp;[Glaceon](Glaceon)&nbsp;&#8594;
 ## Leafeon
 
 | Type   | Polished Type   | Abilities                           | Polished Abilities                    | Bst                              | Polished Bst   | Egg Groups     |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Celebi](Celebi.md)&nbsp;&nbsp;&nbsp;&nbsp;[Glaceon](Glaceon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Celebi](Celebi)&nbsp;&nbsp;&nbsp;&nbsp;[Glaceon](Glaceon)&nbsp;&#8594;

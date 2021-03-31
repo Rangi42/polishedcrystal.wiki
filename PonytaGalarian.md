@@ -1,4 +1,4 @@
-&#8592;&nbsp;[PonytaPlain](PonytaPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashPlain](RapidashPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashPlain](RapidashPlain)&nbsp;&#8594;
 ## PonytaGalarian
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Rapidash](Rapidash.md) |
+| Evolve Level     |       40 | [Rapidash](Rapidash) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -66,4 +66,4 @@
 
 
 
-&#8592;&nbsp;[PonytaPlain](PonytaPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashPlain](RapidashPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashPlain](RapidashPlain)&nbsp;&#8594;

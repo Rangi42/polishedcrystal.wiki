@@ -1,4 +1,4 @@
-&#8592;&nbsp;[MukAlolan](MukAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cloyster](Cloyster.md)&nbsp;&#8594;
+&#8592;&nbsp;[MukAlolan](MukAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Cloyster](Cloyster)&nbsp;&#8594;
 ## Shellder
 
 | Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method      | Evolution               |
 |:-----------------|:------------|:------------------------|
-| Evolve Item      | Water Stone | [Cloyster](Cloyster.md) |
+| Evolve Item      | Water Stone | [Cloyster](Cloyster) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[MukAlolan](MukAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cloyster](Cloyster.md)&nbsp;&#8594;
+&#8592;&nbsp;[MukAlolan](MukAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Cloyster](Cloyster)&nbsp;&#8594;

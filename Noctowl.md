@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Hoothoot](Hoothoot.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ledyba](Ledyba.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hoothoot](Hoothoot)&nbsp;&nbsp;&nbsp;&nbsp;[Ledyba](Ledyba)&nbsp;&#8594;
 ## Noctowl
 
 | Type           | Polished Type   | Abilities                       | Polished Abilities   | Bst                               | Polished Bst                      | Egg Groups     |
@@ -62,4 +62,4 @@
 
 
 
-&#8592;&nbsp;[Hoothoot](Hoothoot.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ledyba](Ledyba.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hoothoot](Hoothoot)&nbsp;&nbsp;&nbsp;&nbsp;[Ledyba](Ledyba)&nbsp;&#8594;

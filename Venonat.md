@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Parasect](Parasect.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth.md)&nbsp;&#8594;
+&#8592;&nbsp;[Parasect](Parasect)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth)&nbsp;&#8594;
 ## Venonat
 
 | Type        | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       31 | [Venomoth](Venomoth.md) |
+| Evolve Level     |       31 | [Venomoth](Venomoth) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -60,4 +60,4 @@
 
 
 
-&#8592;&nbsp;[Parasect](Parasect.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth.md)&nbsp;&#8594;
+&#8592;&nbsp;[Parasect](Parasect)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth)&nbsp;&#8594;

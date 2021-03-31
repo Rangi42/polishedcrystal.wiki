@@ -1,4 +1,4 @@
-&#8592;&nbsp;[GeodudeAlolan](GeodudeAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](GolemAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&#8594;
 ## GravelerAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   | Method     | Evolution         |
 |:-----------------|:-----------|:------------------|
-| Evolve Evs       | Mon Def Ev | [Golem](Golem.md) |
+| Evolve Evs       | Mon Def Ev | [Golem](Golem) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -73,4 +73,4 @@
 
 
 
-&#8592;&nbsp;[GeodudeAlolan](GeodudeAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](GolemAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&#8594;

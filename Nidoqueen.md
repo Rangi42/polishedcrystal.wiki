@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Nidorina](Nidorina.md)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranM](NidoranM.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidorina](Nidorina)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranM](NidoranM)&nbsp;&#8594;
 ## Nidoqueen
 
 | Type           | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -81,4 +81,4 @@
 
 
 
-&#8592;&nbsp;[Nidorina](Nidorina.md)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranM](NidoranM.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidorina](Nidorina)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranM](NidoranM)&nbsp;&#8594;

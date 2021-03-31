@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Staryu](Staryu.md)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime.md)&nbsp;&#8594;
+&#8592;&nbsp;[Staryu](Staryu)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime)&nbsp;&#8594;
 ## Starmie
 
 | Type           | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Staryu](Staryu.md)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime.md)&nbsp;&#8594;
+&#8592;&nbsp;[Staryu](Staryu)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime)&nbsp;&#8594;

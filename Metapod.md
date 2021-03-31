@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Caterpie](Caterpie.md)&nbsp;&nbsp;&nbsp;&nbsp;[Butterfree](Butterfree.md)&nbsp;&#8594;
+&#8592;&nbsp;[Caterpie](Caterpie)&nbsp;&nbsp;&nbsp;&nbsp;[Butterfree](Butterfree)&nbsp;&#8594;
 ## Metapod
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       10 | [Butterfree](Butterfree.md) |
+| Evolve Level     |       10 | [Butterfree](Butterfree) |
 
 |   Level | Move         |
 |--------:|:-------------|
@@ -17,4 +17,4 @@
 
 
 
-&#8592;&nbsp;[Caterpie](Caterpie.md)&nbsp;&nbsp;&nbsp;&nbsp;[Butterfree](Butterfree.md)&nbsp;&#8594;
+&#8592;&nbsp;[Caterpie](Caterpie)&nbsp;&nbsp;&nbsp;&nbsp;[Butterfree](Butterfree)&nbsp;&#8594;

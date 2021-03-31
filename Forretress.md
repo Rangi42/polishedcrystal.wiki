@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Pineco](Pineco.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](Dunsparce.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pineco](Pineco)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](Dunsparce)&nbsp;&#8594;
 ## Forretress
 
 | Type       | Polished Type   | Abilities                | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Pineco](Pineco.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](Dunsparce.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pineco](Pineco)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](Dunsparce)&nbsp;&#8594;

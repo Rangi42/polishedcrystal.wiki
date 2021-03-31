@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Gliscor](Gliscor.md)&nbsp;&nbsp;&nbsp;&nbsp;[Snubbull](Snubbull.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gliscor](Gliscor)&nbsp;&nbsp;&nbsp;&nbsp;[Snubbull](Snubbull)&nbsp;&#8594;
 ## Steelix
 
 | Type          | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
@@ -72,4 +72,4 @@
 
 
 
-&#8592;&nbsp;[Gliscor](Gliscor.md)&nbsp;&nbsp;&nbsp;&nbsp;[Snubbull](Snubbull.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gliscor](Gliscor)&nbsp;&nbsp;&nbsp;&nbsp;[Snubbull](Snubbull)&nbsp;&#8594;

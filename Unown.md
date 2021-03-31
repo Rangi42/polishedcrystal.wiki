@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Mismagius](Mismagius.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wobbuffet](Wobbuffet.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mismagius](Mismagius)&nbsp;&nbsp;&nbsp;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&#8594;
 ## Unown
 
 | Type    | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -13,4 +13,4 @@
 
 
 
-&#8592;&nbsp;[Mismagius](Mismagius.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wobbuffet](Wobbuffet.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mismagius](Mismagius)&nbsp;&nbsp;&nbsp;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&#8594;

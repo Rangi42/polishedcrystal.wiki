@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Scyther](Scyther.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](Electabuzz.md)&nbsp;&#8594;
+&#8592;&nbsp;[Scyther](Scyther)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](Electabuzz)&nbsp;&#8594;
 ## Jynx
 
 | Type         | Polished Type   | Abilities                     | Polished Abilities          | Bst                              | Polished Bst                     | Egg Groups             |
@@ -78,4 +78,4 @@
 
 
 
-&#8592;&nbsp;[Scyther](Scyther.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](Electabuzz.md)&nbsp;&#8594;
+&#8592;&nbsp;[Scyther](Scyther)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](Electabuzz)&nbsp;&#8594;

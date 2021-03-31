@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Wobbuffet](Wobbuffet.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco.md)&nbsp;&#8594;
+&#8592;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco)&nbsp;&#8594;
 ## Girafarig
 
 | Type            | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
@@ -78,4 +78,4 @@
 
 
 
-&#8592;&nbsp;[Wobbuffet](Wobbuffet.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco.md)&nbsp;&#8594;
+&#8592;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco)&nbsp;&#8594;

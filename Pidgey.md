@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Beedrill](Beedrill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](Pidgeotto.md)&nbsp;&#8594;
+&#8592;&nbsp;[Beedrill](Beedrill)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&#8594;
 ## Pidgey
 
 | Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       18 | [Pidgeotto](Pidgeotto.md) |
+| Evolve Level     |       18 | [Pidgeotto](Pidgeotto) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Beedrill](Beedrill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](Pidgeotto.md)&nbsp;&#8594;
+&#8592;&nbsp;[Beedrill](Beedrill)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&#8594;

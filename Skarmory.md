@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Mantine](Mantine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Houndour](Houndour.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mantine](Mantine)&nbsp;&nbsp;&nbsp;&nbsp;[Houndour](Houndour)&nbsp;&#8594;
 ## Skarmory
 
 | Type          | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -65,4 +65,4 @@
 
 
 
-&#8592;&nbsp;[Mantine](Mantine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Houndour](Houndour.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mantine](Mantine)&nbsp;&nbsp;&nbsp;&nbsp;[Houndour](Houndour)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Murkrow](Murkrow.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingPlain](SlowkingPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Murkrow](Murkrow)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingPlain](SlowkingPlain)&nbsp;&#8594;
 ## Honchkrow
 
 | Type         | Polished Type   | Abilities                   | Polished Abilities   | Bst                               | Polished Bst                      | Egg Groups     |
@@ -54,4 +54,4 @@
 
 
 
-&#8592;&nbsp;[Murkrow](Murkrow.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingPlain](SlowkingPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Murkrow](Murkrow)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingPlain](SlowkingPlain)&nbsp;&#8594;

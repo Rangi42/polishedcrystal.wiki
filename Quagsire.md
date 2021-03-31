@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Wooper](Wooper.md)&nbsp;&nbsp;&nbsp;&nbsp;[Espeon](Espeon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Wooper](Wooper)&nbsp;&nbsp;&nbsp;&nbsp;[Espeon](Espeon)&nbsp;&#8594;
 ## Quagsire
 
 | Type          | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups      |
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[Wooper](Wooper.md)&nbsp;&nbsp;&nbsp;&nbsp;[Espeon](Espeon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Wooper](Wooper)&nbsp;&nbsp;&nbsp;&nbsp;[Espeon](Espeon)&nbsp;&#8594;

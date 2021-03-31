@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Furret](Furret.md)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl.md)&nbsp;&#8594;
+&#8592;&nbsp;[Furret](Furret)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl)&nbsp;&#8594;
 ## Hoothoot
 
 | Type           | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       20 | [Noctowl](Noctowl.md) |
+| Evolve Level     |       20 | [Noctowl](Noctowl) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Furret](Furret.md)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl.md)&nbsp;&#8594;
+&#8592;&nbsp;[Furret](Furret)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl)&nbsp;&#8594;

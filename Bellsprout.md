@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Machamp](Machamp.md)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](Weepinbell.md)&nbsp;&#8594;
+&#8592;&nbsp;[Machamp](Machamp)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](Weepinbell)&nbsp;&#8594;
 ## Bellsprout
 
 | Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       21 | [Weepinbell](Weepinbell.md) |
+| Evolve Level     |       21 | [Weepinbell](Weepinbell) |
 
 | Level    | Move                     |
 |:---------|:-------------------------|
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Machamp](Machamp.md)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](Weepinbell.md)&nbsp;&#8594;
+&#8592;&nbsp;[Machamp](Machamp)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](Weepinbell)&nbsp;&#8594;

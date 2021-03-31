@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Electabuzz](Electabuzz.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pinsir](Pinsir.md)&nbsp;&#8594;
+&#8592;&nbsp;[Electabuzz](Electabuzz)&nbsp;&nbsp;&nbsp;&nbsp;[Pinsir](Pinsir)&nbsp;&#8594;
 ## Magmar
 
 | Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Holding   | Magmarizer | [Magmortar](Magmortar.md) |
+| Evolve Holding   | Magmarizer | [Magmortar](Magmortar) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Electabuzz](Electabuzz.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pinsir](Pinsir.md)&nbsp;&#8594;
+&#8592;&nbsp;[Electabuzz](Electabuzz)&nbsp;&nbsp;&nbsp;&nbsp;[Pinsir](Pinsir)&nbsp;&#8594;

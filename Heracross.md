@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Shuckle](Shuckle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Shuckle](Shuckle)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel)&nbsp;&#8594;
 ## Heracross
 
 | Type          | Polished Type   | Abilities               | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -69,4 +69,4 @@
 
 
 
-&#8592;&nbsp;[Shuckle](Shuckle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Shuckle](Shuckle)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel)&nbsp;&#8594;

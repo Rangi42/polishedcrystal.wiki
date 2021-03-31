@@ -1,4 +1,4 @@
-&#8592;&nbsp;[VulpixAlolan](VulpixAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](NinetalesAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&#8594;
 ## NinetalesPlain
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
@@ -52,4 +52,4 @@
 
 
 
-&#8592;&nbsp;[VulpixAlolan](VulpixAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](NinetalesAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&#8594;

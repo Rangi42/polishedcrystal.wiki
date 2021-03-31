@@ -1,4 +1,4 @@
-&#8592;&nbsp;[MoltresPlain](MoltresPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dratini](Dratini.md)&nbsp;&#8594;
+&#8592;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Dratini](Dratini)&nbsp;&#8594;
 ## MoltresGalarian
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -55,4 +55,4 @@
 
 
 
-&#8592;&nbsp;[MoltresPlain](MoltresPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dratini](Dratini.md)&nbsp;&#8594;
+&#8592;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Dratini](Dratini)&nbsp;&#8594;

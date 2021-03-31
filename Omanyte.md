@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Porygon](Porygon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](Omastar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Porygon](Porygon)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](Omastar)&nbsp;&#8594;
 ## Omanyte
 
 | Type        | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       40 | [Omastar](Omastar.md) |
+| Evolve Level     |       40 | [Omastar](Omastar) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,4 +73,4 @@
 
 
 
-&#8592;&nbsp;[Porygon](Porygon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](Omastar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Porygon](Porygon)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](Omastar)&nbsp;&#8594;

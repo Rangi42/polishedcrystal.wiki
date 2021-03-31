@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Poliwag](Poliwag.md)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwrath](Poliwrath.md)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwag](Poliwag)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwrath](Poliwrath)&nbsp;&#8594;
 ## Poliwhirl
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,8 +7,8 @@
 
 | Evolution Type   | Method      | Evolution                 |
 |:-----------------|:------------|:--------------------------|
-| Evolve Item      | Water Stone | [Poliwrath](Poliwrath.md) |
-| Evolve Holding   | Kings Rock  | [Politoed](Politoed.md)   |
+| Evolve Item      | Water Stone | [Poliwrath](Poliwrath) |
+| Evolve Holding   | Kings Rock  | [Politoed](Politoed)   |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Poliwag](Poliwag.md)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwrath](Poliwrath.md)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwag](Poliwag)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwrath](Poliwrath)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Dratini](Dratini.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dratini](Dratini)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite)&nbsp;&#8594;
 ## Dragonair
 
 | Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       55 | [Dragonite](Dragonite.md) |
+| Evolve Level     |       55 | [Dragonite](Dragonite) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -69,4 +69,4 @@
 
 
 
-&#8592;&nbsp;[Dratini](Dratini.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dratini](Dratini)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite)&nbsp;&#8594;

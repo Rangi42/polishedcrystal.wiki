@@ -1,4 +1,4 @@
-&#8592;&nbsp;[ArticunoPlain](ArticunoPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosPlain](ZapdosPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&#8594;
 ## ArticunoGalarian
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -60,4 +60,4 @@
 
 
 
-&#8592;&nbsp;[ArticunoPlain](ArticunoPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosPlain](ZapdosPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&#8594;

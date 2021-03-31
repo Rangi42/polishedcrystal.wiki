@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Machoke](Machoke.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](Bellsprout.md)&nbsp;&#8594;
+&#8592;&nbsp;[Machoke](Machoke)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](Bellsprout)&nbsp;&#8594;
 ## Machamp
 
 | Type     | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -72,4 +72,4 @@
 
 
 
-&#8592;&nbsp;[Machoke](Machoke.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](Bellsprout.md)&nbsp;&#8594;
+&#8592;&nbsp;[Machoke](Machoke)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](Bellsprout)&nbsp;&#8594;

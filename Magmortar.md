@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Magby](Magby.md)&nbsp;&nbsp;&nbsp;&nbsp;[Miltank](Miltank.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magby](Magby)&nbsp;&nbsp;&nbsp;&nbsp;[Miltank](Miltank)&nbsp;&#8594;
 ## Magmortar
 
 | Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups             |
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Magby](Magby.md)&nbsp;&nbsp;&nbsp;&nbsp;[Miltank](Miltank.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magby](Magby)&nbsp;&nbsp;&nbsp;&nbsp;[Miltank](Miltank)&nbsp;&#8594;

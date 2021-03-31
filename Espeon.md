@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Quagsire](Quagsire.md)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Quagsire](Quagsire)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon)&nbsp;&#8594;
 ## Espeon
 
 | Type    | Polished Type   | Abilities                              | Polished Abilities                     | Bst                              | Polished Bst   | Egg Groups     |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Quagsire](Quagsire.md)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Quagsire](Quagsire)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon)&nbsp;&#8594;

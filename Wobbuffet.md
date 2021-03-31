@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Unown](Unown.md)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](Girafarig.md)&nbsp;&#8594;
+&#8592;&nbsp;[Unown](Unown)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](Girafarig)&nbsp;&#8594;
 ## Wobbuffet
 
 | Type    | Polished Type   | Abilities                          | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups                   |
@@ -25,4 +25,4 @@
 
 
 
-&#8592;&nbsp;[Unown](Unown.md)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](Girafarig.md)&nbsp;&#8594;
+&#8592;&nbsp;[Unown](Unown)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](Girafarig)&nbsp;&#8594;

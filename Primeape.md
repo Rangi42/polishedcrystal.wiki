@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Mankey](Mankey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Growlithe](Growlithe.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mankey](Mankey)&nbsp;&nbsp;&nbsp;&nbsp;[Growlithe](Growlithe)&nbsp;&#8594;
 ## Primeape
 
 | Type     | Polished Type   | Abilities                          | Polished Abilities                    | Bst                              | Polished Bst   | Egg Groups     |
@@ -77,4 +77,4 @@
 
 
 
-&#8592;&nbsp;[Mankey](Mankey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Growlithe](Growlithe.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mankey](Mankey)&nbsp;&nbsp;&nbsp;&nbsp;[Growlithe](Growlithe)&nbsp;&#8594;

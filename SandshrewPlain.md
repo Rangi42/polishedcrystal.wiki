@@ -1,4 +1,4 @@
-&#8592;&nbsp;[RaichuAlolan](RaichuAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewAlolan](SandshrewAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaichuAlolan](RaichuAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewAlolan](SandshrewAlolan)&nbsp;&#8594;
 ## SandshrewPlain
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       22 | [Sandslash](Sandslash.md) |
+| Evolve Level     |       22 | [Sandslash](Sandslash) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -81,4 +81,4 @@
 
 
 
-&#8592;&nbsp;[RaichuAlolan](RaichuAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewAlolan](SandshrewAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaichuAlolan](RaichuAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewAlolan](SandshrewAlolan)&nbsp;&#8594;

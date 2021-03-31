@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Jolteon](Jolteon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](Porygon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Jolteon](Jolteon)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](Porygon)&nbsp;&#8594;
 ## Flareon
 
 | Type   | Polished Type   | Abilities                    | Polished Abilities        | Bst                              | Polished Bst   | Egg Groups     |
@@ -60,4 +60,4 @@
 
 
 
-&#8592;&nbsp;[Jolteon](Jolteon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](Porygon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Jolteon](Jolteon)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](Porygon)&nbsp;&#8594;

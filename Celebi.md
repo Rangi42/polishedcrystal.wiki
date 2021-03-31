@@ -1,4 +1,4 @@
-&#8592;&nbsp;[HoOh](HoOh.md)&nbsp;&nbsp;&nbsp;&nbsp;[Leafeon](Leafeon.md)&nbsp;&#8594;
+&#8592;&nbsp;[HoOh](HoOh)&nbsp;&nbsp;&nbsp;&nbsp;[Leafeon](Leafeon)&nbsp;&#8594;
 ## Celebi
 
 | Type           | Polished Type   | Abilities                                | Polished Abilities                      | Bst                               | Polished Bst   | Egg Groups   |
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[HoOh](HoOh.md)&nbsp;&nbsp;&nbsp;&nbsp;[Leafeon](Leafeon.md)&nbsp;&#8594;
+&#8592;&nbsp;[HoOh](HoOh)&nbsp;&nbsp;&nbsp;&nbsp;[Leafeon](Leafeon)&nbsp;&#8594;

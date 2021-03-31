@@ -1,4 +1,4 @@
-&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;
 ## Cubone
 
 | Type   | Polished Type   | Abilities                              | Polished Abilities                   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,8 +7,8 @@
 
 | Evolution Type   | Method       | Evolution             |
 |:-----------------|:-------------|:----------------------|
-| Evolve Level     | 28           | [Marowak](Marowak.md) |
-| Evolve Item      | Odd Souvenir | [Marowak](Marowak.md) |
+| Evolve Level     | 28           | [Marowak](Marowak) |
+| Evolve Item      | Odd Souvenir | [Marowak](Marowak) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -85,4 +85,4 @@
 
 
 
-&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;

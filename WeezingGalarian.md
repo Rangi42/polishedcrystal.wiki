@@ -1,4 +1,4 @@
-&#8592;&nbsp;[WeezingPlain](WeezingPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyhorn](Rhyhorn.md)&nbsp;&#8594;
+&#8592;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&#8594;
 ## WeezingGalarian
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -56,4 +56,4 @@
 
 
 
-&#8592;&nbsp;[WeezingPlain](WeezingPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyhorn](Rhyhorn.md)&nbsp;&#8594;
+&#8592;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&#8594;

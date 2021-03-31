@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Koffing](Koffing.md)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingGalarian](WeezingGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[Koffing](Koffing)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&#8594;
 ## WeezingPlain
 
 | Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
@@ -56,4 +56,4 @@
 
 
 
-&#8592;&nbsp;[Koffing](Koffing.md)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingGalarian](WeezingGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[Koffing](Koffing)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&#8594;

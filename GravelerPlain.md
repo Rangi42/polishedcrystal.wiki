@@ -1,4 +1,4 @@
-&#8592;&nbsp;[GeodudePlain](GeodudePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GolemPlain](GolemPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&nbsp;&nbsp;&nbsp;[GolemPlain](GolemPlain)&nbsp;&#8594;
 ## GravelerPlain
 
 | Type         | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution         |
 |:-----------------|:-----------|:------------------|
-| Evolve Evs       | Mon Def Ev | [Golem](Golem.md) |
+| Evolve Evs       | Mon Def Ev | [Golem](Golem) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -69,4 +69,4 @@
 
 
 
-&#8592;&nbsp;[GeodudePlain](GeodudePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GolemPlain](GolemPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&nbsp;&nbsp;&nbsp;[GolemPlain](GolemPlain)&nbsp;&#8594;

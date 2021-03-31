@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Pupitar](Pupitar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Lugia](Lugia.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pupitar](Pupitar)&nbsp;&nbsp;&nbsp;&nbsp;[Lugia](Lugia)&nbsp;&#8594;
 ## Tyranitar
 
 | Type       | Polished Type   | Abilities                         | Polished Abilities                 | Bst                               | Polished Bst   | Egg Groups       |
@@ -89,4 +89,4 @@
 
 
 
-&#8592;&nbsp;[Pupitar](Pupitar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Lugia](Lugia.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pupitar](Pupitar)&nbsp;&nbsp;&nbsp;&nbsp;[Lugia](Lugia)&nbsp;&#8594;

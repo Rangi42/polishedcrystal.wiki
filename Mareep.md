@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Xatu](Xatu.md)&nbsp;&nbsp;&nbsp;&nbsp;[Flaaffy](Flaaffy.md)&nbsp;&#8594;
+&#8592;&nbsp;[Xatu](Xatu)&nbsp;&nbsp;&nbsp;&nbsp;[Flaaffy](Flaaffy)&nbsp;&#8594;
 ## Mareep
 
 | Type     | Polished Type   | Abilities              | Polished Abilities          | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       15 | [Flaaffy](Flaaffy.md) |
+| Evolve Level     |       15 | [Flaaffy](Flaaffy) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[Xatu](Xatu.md)&nbsp;&nbsp;&nbsp;&nbsp;[Flaaffy](Flaaffy.md)&nbsp;&#8594;
+&#8592;&nbsp;[Xatu](Xatu)&nbsp;&nbsp;&nbsp;&nbsp;[Flaaffy](Flaaffy)&nbsp;&#8594;

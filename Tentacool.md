@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Victreebel](Victreebel.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacruel](Tentacruel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Victreebel](Victreebel)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacruel](Tentacruel)&nbsp;&#8594;
 ## Tentacool
 
 | Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Tentacruel](Tentacruel.md) |
+| Evolve Level     |       30 | [Tentacruel](Tentacruel) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,4 +73,4 @@
 
 
 
-&#8592;&nbsp;[Victreebel](Victreebel.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacruel](Tentacruel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Victreebel](Victreebel)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacruel](Tentacruel)&nbsp;&#8594;

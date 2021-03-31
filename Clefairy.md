@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Nidoking](Nidoking.md)&nbsp;&nbsp;&nbsp;&nbsp;[Clefable](Clefable.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidoking](Nidoking)&nbsp;&nbsp;&nbsp;&nbsp;[Clefable](Clefable)&nbsp;&#8594;
 ## Clefairy
 
 | Type   | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Item      | Moon Stone | [Clefable](Clefable.md) |
+| Evolve Item      | Moon Stone | [Clefable](Clefable) |
 
 | Level    | Move                     |
 |:---------|:-------------------------|
@@ -98,4 +98,4 @@
 
 
 
-&#8592;&nbsp;[Nidoking](Nidoking.md)&nbsp;&nbsp;&nbsp;&nbsp;[Clefable](Clefable.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidoking](Nidoking)&nbsp;&nbsp;&nbsp;&nbsp;[Clefable](Clefable)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[MrMime](MrMime.md)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx.md)&nbsp;&#8594;
+&#8592;&nbsp;[MrMime](MrMime)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx)&nbsp;&#8594;
 ## Scyther
 
 | Type        | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution           |
 |:-----------------|:-----------|:--------------------|
-| Evolve Holding   | Metal Coat | [Scizor](Scizor.md) |
+| Evolve Holding   | Metal Coat | [Scizor](Scizor) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[MrMime](MrMime.md)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx.md)&nbsp;&#8594;
+&#8592;&nbsp;[MrMime](MrMime)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx)&nbsp;&#8594;

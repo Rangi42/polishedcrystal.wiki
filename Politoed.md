@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Sudowoodo](Sudowoodo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](Sunkern.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](Sunkern)&nbsp;&#8594;
 ## Politoed
 
 | Type   | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Sudowoodo](Sudowoodo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](Sunkern.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](Sunkern)&nbsp;&#8594;

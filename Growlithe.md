@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Primeape](Primeape.md)&nbsp;&nbsp;&nbsp;&nbsp;[Arcanine](Arcanine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Primeape](Primeape)&nbsp;&nbsp;&nbsp;&nbsp;[Arcanine](Arcanine)&nbsp;&#8594;
 ## Growlithe
 
 | Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Item      | Fire Stone | [Arcanine](Arcanine.md) |
+| Evolve Item      | Fire Stone | [Arcanine](Arcanine) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -76,4 +76,4 @@
 
 
 
-&#8592;&nbsp;[Primeape](Primeape.md)&nbsp;&nbsp;&nbsp;&nbsp;[Arcanine](Arcanine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Primeape](Primeape)&nbsp;&nbsp;&nbsp;&nbsp;[Arcanine](Arcanine)&nbsp;&#8594;

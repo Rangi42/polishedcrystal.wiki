@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Haunter](Haunter.md)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix.md)&nbsp;&#8594;
+&#8592;&nbsp;[Haunter](Haunter)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix)&nbsp;&#8594;
 ## Gengar
 
 | Type          | Polished Type   | Abilities                            | Polished Abilities                | Bst                              | Polished Bst   | Egg Groups                   |
@@ -79,4 +79,4 @@
 
 
 
-&#8592;&nbsp;[Haunter](Haunter.md)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix.md)&nbsp;&#8594;
+&#8592;&nbsp;[Haunter](Haunter)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix)&nbsp;&#8594;

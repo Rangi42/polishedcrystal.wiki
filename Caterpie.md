@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Blastoise](Blastoise.md)&nbsp;&nbsp;&nbsp;&nbsp;[Metapod](Metapod.md)&nbsp;&#8594;
+&#8592;&nbsp;[Blastoise](Blastoise)&nbsp;&nbsp;&nbsp;&nbsp;[Metapod](Metapod)&nbsp;&#8594;
 ## Caterpie
 
 | Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |        7 | [Metapod](Metapod.md) |
+| Evolve Level     |        7 | [Metapod](Metapod) |
 
 |   Level | Move        |
 |--------:|:------------|
@@ -17,4 +17,4 @@
 
 
 
-&#8592;&nbsp;[Blastoise](Blastoise.md)&nbsp;&nbsp;&nbsp;&nbsp;[Metapod](Metapod.md)&nbsp;&#8594;
+&#8592;&nbsp;[Blastoise](Blastoise)&nbsp;&nbsp;&nbsp;&nbsp;[Metapod](Metapod)&nbsp;&#8594;

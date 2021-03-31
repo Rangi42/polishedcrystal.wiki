@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Butterfree](Butterfree.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kakuna](Kakuna.md)&nbsp;&#8594;
+&#8592;&nbsp;[Butterfree](Butterfree)&nbsp;&nbsp;&nbsp;&nbsp;[Kakuna](Kakuna)&nbsp;&#8594;
 ## Weedle
 
 | Type        | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |        7 | [Kakuna](Kakuna.md) |
+| Evolve Level     |        7 | [Kakuna](Kakuna) |
 
 |   Level | Move         |
 |--------:|:-------------|
@@ -17,4 +17,4 @@
 
 
 
-&#8592;&nbsp;[Butterfree](Butterfree.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kakuna](Kakuna.md)&nbsp;&#8594;
+&#8592;&nbsp;[Butterfree](Butterfree)&nbsp;&nbsp;&nbsp;&nbsp;[Kakuna](Kakuna)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Pidgeot](Pidgeot.md)&nbsp;&nbsp;&nbsp;&nbsp;[RattataAlolan](RattataAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pidgeot](Pidgeot)&nbsp;&nbsp;&nbsp;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&#8594;
 ## RattataPlain
 
 | Type   | Polished Type   | Abilities              | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Raticate](Raticate.md) |
+| Evolve Level     |       20 | [Raticate](Raticate) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Pidgeot](Pidgeot.md)&nbsp;&nbsp;&nbsp;&nbsp;[RattataAlolan](RattataAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pidgeot](Pidgeot)&nbsp;&nbsp;&nbsp;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&#8594;

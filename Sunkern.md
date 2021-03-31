@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Politoed](Politoed.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora.md)&nbsp;&#8594;
+&#8592;&nbsp;[Politoed](Politoed)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora)&nbsp;&#8594;
 ## Sunkern
 
 | Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method    | Evolution               |
 |:-----------------|:----------|:------------------------|
-| Evolve Item      | Sun Stone | [Sunflora](Sunflora.md) |
+| Evolve Item      | Sun Stone | [Sunflora](Sunflora) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -59,4 +59,4 @@
 
 
 
-&#8592;&nbsp;[Politoed](Politoed.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora.md)&nbsp;&#8594;
+&#8592;&nbsp;[Politoed](Politoed)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora)&nbsp;&#8594;

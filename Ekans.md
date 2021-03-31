@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Azumarill](Azumarill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](Arbok.md)&nbsp;&#8594;
+&#8592;&nbsp;[Azumarill](Azumarill)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](Arbok)&nbsp;&#8594;
 ## Ekans
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution         |
 |:-----------------|---------:|:------------------|
-| Evolve Level     |       22 | [Arbok](Arbok.md) |
+| Evolve Level     |       22 | [Arbok](Arbok) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Azumarill](Azumarill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](Arbok.md)&nbsp;&#8594;
+&#8592;&nbsp;[Azumarill](Azumarill)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](Arbok)&nbsp;&#8594;

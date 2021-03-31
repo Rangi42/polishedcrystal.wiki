@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Flareon](Flareon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Omanyte](Omanyte.md)&nbsp;&#8594;
+&#8592;&nbsp;[Flareon](Flareon)&nbsp;&nbsp;&nbsp;&nbsp;[Omanyte](Omanyte)&nbsp;&#8594;
 ## Porygon
 
 | Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method   | Evolution               |
 |:-----------------|:---------|:------------------------|
-| Evolve Holding   | Up Grade | [Porygon2](Porygon2.md) |
+| Evolve Holding   | Up Grade | [Porygon2](Porygon2) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Flareon](Flareon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Omanyte](Omanyte.md)&nbsp;&#8594;
+&#8592;&nbsp;[Flareon](Flareon)&nbsp;&nbsp;&nbsp;&nbsp;[Omanyte](Omanyte)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Weedle](Weedle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Beedrill](Beedrill.md)&nbsp;&#8594;
+&#8592;&nbsp;[Weedle](Weedle)&nbsp;&nbsp;&nbsp;&nbsp;[Beedrill](Beedrill)&nbsp;&#8594;
 ## Kakuna
 
 | Type        | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       10 | [Beedrill](Beedrill.md) |
+| Evolve Level     |       10 | [Beedrill](Beedrill) |
 
 |   Level | Move         |
 |--------:|:-------------|
@@ -17,4 +17,4 @@
 
 
 
-&#8592;&nbsp;[Weedle](Weedle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Beedrill](Beedrill.md)&nbsp;&#8594;
+&#8592;&nbsp;[Weedle](Weedle)&nbsp;&nbsp;&nbsp;&nbsp;[Beedrill](Beedrill)&nbsp;&#8594;

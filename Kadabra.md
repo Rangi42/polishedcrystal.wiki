@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Abra](Abra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Alakazam](Alakazam.md)&nbsp;&#8594;
+&#8592;&nbsp;[Abra](Abra)&nbsp;&nbsp;&nbsp;&nbsp;[Alakazam](Alakazam)&nbsp;&#8594;
 ## Kadabra
 
 | Type    | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Evs       | Mon Sat Ev | [Alakazam](Alakazam.md) |
+| Evolve Evs       | Mon Sat Ev | [Alakazam](Alakazam) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[Abra](Abra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Alakazam](Alakazam.md)&nbsp;&#8594;
+&#8592;&nbsp;[Abra](Abra)&nbsp;&nbsp;&nbsp;&nbsp;[Alakazam](Alakazam)&nbsp;&#8594;

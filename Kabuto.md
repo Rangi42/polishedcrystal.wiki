@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Omastar](Omastar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kabutops](Kabutops.md)&nbsp;&#8594;
+&#8592;&nbsp;[Omastar](Omastar)&nbsp;&nbsp;&nbsp;&nbsp;[Kabutops](Kabutops)&nbsp;&#8594;
 ## Kabuto
 
 | Type        | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Kabutops](Kabutops.md) |
+| Evolve Level     |       40 | [Kabutops](Kabutops) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -77,4 +77,4 @@
 
 
 
-&#8592;&nbsp;[Omastar](Omastar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kabutops](Kabutops.md)&nbsp;&#8594;
+&#8592;&nbsp;[Omastar](Omastar)&nbsp;&nbsp;&nbsp;&nbsp;[Kabutops](Kabutops)&nbsp;&#8594;

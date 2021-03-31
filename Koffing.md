@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Hitmonchan](Hitmonchan.md)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&#8594;
 ## Koffing
 
 | Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       35 | [Weezing](Weezing.md) |
+| Evolve Level     |       35 | [Weezing](Weezing) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Hitmonchan](Hitmonchan.md)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&#8594;

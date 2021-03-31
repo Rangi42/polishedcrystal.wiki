@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Bulbasaur](Bulbasaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venusaur](Venusaur.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bulbasaur](Bulbasaur)&nbsp;&nbsp;&nbsp;&nbsp;[Venusaur](Venusaur)&nbsp;&#8594;
 ## Ivysaur
 
 | Type          | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       32 | [Venusaur](Venusaur.md) |
+| Evolve Level     |       32 | [Venusaur](Venusaur) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,4 +61,4 @@
 
 
 
-&#8592;&nbsp;[Bulbasaur](Bulbasaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venusaur](Venusaur.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bulbasaur](Bulbasaur)&nbsp;&nbsp;&nbsp;&nbsp;[Venusaur](Venusaur)&nbsp;&#8594;

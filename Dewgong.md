@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Seel](Seel.md)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerPlain](GrimerPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Seel](Seel)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&#8594;
 ## Dewgong
 
 | Type       | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups      |
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Seel](Seel.md)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerPlain](GrimerPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Seel](Seel)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&#8594;

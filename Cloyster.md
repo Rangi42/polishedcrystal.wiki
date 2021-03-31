@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Shellder](Shellder.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gastly](Gastly.md)&nbsp;&#8594;
+&#8592;&nbsp;[Shellder](Shellder)&nbsp;&nbsp;&nbsp;&nbsp;[Gastly](Gastly)&nbsp;&#8594;
 ## Cloyster
 
 | Type       | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -55,4 +55,4 @@
 
 
 
-&#8592;&nbsp;[Shellder](Shellder.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gastly](Gastly.md)&nbsp;&#8594;
+&#8592;&nbsp;[Shellder](Shellder)&nbsp;&nbsp;&nbsp;&nbsp;[Gastly](Gastly)&nbsp;&#8594;

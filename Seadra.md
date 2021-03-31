@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Horsea](Horsea.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](Togepi.md)&nbsp;&#8594;
+&#8592;&nbsp;[Horsea](Horsea)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](Togepi)&nbsp;&#8594;
 ## Seadra
 
 | Type   | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method       | Evolution             |
 |:-----------------|:-------------|:----------------------|
-| Evolve Holding   | Dragon Scale | [Kingdra](Kingdra.md) |
+| Evolve Holding   | Dragon Scale | [Kingdra](Kingdra) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -57,4 +57,4 @@
 
 
 
-&#8592;&nbsp;[Horsea](Horsea.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](Togepi.md)&nbsp;&#8594;
+&#8592;&nbsp;[Horsea](Horsea)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](Togepi)&nbsp;&#8594;

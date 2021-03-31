@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Tyrogue](Tyrogue.md)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](Elekid.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tyrogue](Tyrogue)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](Elekid)&nbsp;&#8594;
 ## Hitmontop
 
 | Type     | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -62,4 +62,4 @@
 
 
 
-&#8592;&nbsp;[Tyrogue](Tyrogue.md)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](Elekid.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tyrogue](Tyrogue)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](Elekid)&nbsp;&#8594;

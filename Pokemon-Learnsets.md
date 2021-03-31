@@ -1,562 +1,562 @@
-[Bulbasaur](Bulbasaur.md)
+[Bulbasaur](Bulbasaur)
 
-[Ivysaur](Ivysaur.md)
+[Ivysaur](Ivysaur)
 
-[Venusaur](Venusaur.md)
+[Venusaur](Venusaur)
 
-[Charmander](Charmander.md)
+[Charmander](Charmander)
 
-[Charmeleon](Charmeleon.md)
+[Charmeleon](Charmeleon)
 
-[Charizard](Charizard.md)
+[Charizard](Charizard)
 
-[Squirtle](Squirtle.md)
+[Squirtle](Squirtle)
 
-[Wartortle](Wartortle.md)
+[Wartortle](Wartortle)
 
-[Blastoise](Blastoise.md)
+[Blastoise](Blastoise)
 
-[Caterpie](Caterpie.md)
+[Caterpie](Caterpie)
 
-[Metapod](Metapod.md)
+[Metapod](Metapod)
 
-[Butterfree](Butterfree.md)
+[Butterfree](Butterfree)
 
-[Weedle](Weedle.md)
+[Weedle](Weedle)
 
-[Kakuna](Kakuna.md)
+[Kakuna](Kakuna)
 
-[Beedrill](Beedrill.md)
+[Beedrill](Beedrill)
 
-[Pidgey](Pidgey.md)
+[Pidgey](Pidgey)
 
-[Pidgeotto](Pidgeotto.md)
+[Pidgeotto](Pidgeotto)
 
-[Pidgeot](Pidgeot.md)
+[Pidgeot](Pidgeot)
 
-[RattataPlain](RattataPlain.md)
+[RattataPlain](RattataPlain)
 
-[RattataAlolan](RattataAlolan.md)
+[RattataAlolan](RattataAlolan)
 
-[RaticatePlain](RaticatePlain.md)
+[RaticatePlain](RaticatePlain)
 
-[RaticateAlolan](RaticateAlolan.md)
+[RaticateAlolan](RaticateAlolan)
 
-[Marill](Marill.md)
+[Marill](Marill)
 
-[Azumarill](Azumarill.md)
+[Azumarill](Azumarill)
 
-[Ekans](Ekans.md)
+[Ekans](Ekans)
 
-[Arbok](Arbok.md)
+[Arbok](Arbok)
 
-[Pikachu](Pikachu.md)
+[Pikachu](Pikachu)
 
-[RaichuPlain](RaichuPlain.md)
+[RaichuPlain](RaichuPlain)
 
-[RaichuAlolan](RaichuAlolan.md)
+[RaichuAlolan](RaichuAlolan)
 
-[SandshrewPlain](SandshrewPlain.md)
+[SandshrewPlain](SandshrewPlain)
 
-[SandshrewAlolan](SandshrewAlolan.md)
+[SandshrewAlolan](SandshrewAlolan)
 
-[SandslashPlain](SandslashPlain.md)
+[SandslashPlain](SandslashPlain)
 
-[SandslashAlolan](SandslashAlolan.md)
+[SandslashAlolan](SandslashAlolan)
 
-[NidoranF](NidoranF.md)
+[NidoranF](NidoranF)
 
-[Nidorina](Nidorina.md)
+[Nidorina](Nidorina)
 
-[Nidoqueen](Nidoqueen.md)
+[Nidoqueen](Nidoqueen)
 
-[NidoranM](NidoranM.md)
+[NidoranM](NidoranM)
 
-[Nidorino](Nidorino.md)
+[Nidorino](Nidorino)
 
-[Nidoking](Nidoking.md)
+[Nidoking](Nidoking)
 
-[Clefairy](Clefairy.md)
+[Clefairy](Clefairy)
 
-[Clefable](Clefable.md)
+[Clefable](Clefable)
 
-[VulpixPlain](VulpixPlain.md)
+[VulpixPlain](VulpixPlain)
 
-[VulpixAlolan](VulpixAlolan.md)
+[VulpixAlolan](VulpixAlolan)
 
-[NinetalesPlain](NinetalesPlain.md)
+[NinetalesPlain](NinetalesPlain)
 
-[NinetalesAlolan](NinetalesAlolan.md)
+[NinetalesAlolan](NinetalesAlolan)
 
-[Jigglypuff](Jigglypuff.md)
+[Jigglypuff](Jigglypuff)
 
-[Wigglytuff](Wigglytuff.md)
+[Wigglytuff](Wigglytuff)
 
-[Zubat](Zubat.md)
+[Zubat](Zubat)
 
-[Golbat](Golbat.md)
+[Golbat](Golbat)
 
-[Oddish](Oddish.md)
+[Oddish](Oddish)
 
-[Gloom](Gloom.md)
+[Gloom](Gloom)
 
-[Vileplume](Vileplume.md)
+[Vileplume](Vileplume)
 
-[Paras](Paras.md)
+[Paras](Paras)
 
-[Parasect](Parasect.md)
+[Parasect](Parasect)
 
-[Venonat](Venonat.md)
+[Venonat](Venonat)
 
-[Venomoth](Venomoth.md)
+[Venomoth](Venomoth)
 
-[DiglettPlain](DiglettPlain.md)
+[DiglettPlain](DiglettPlain)
 
-[DiglettAlolan](DiglettAlolan.md)
+[DiglettAlolan](DiglettAlolan)
 
-[DugtrioPlain](DugtrioPlain.md)
+[DugtrioPlain](DugtrioPlain)
 
-[DugtrioAlolan](DugtrioAlolan.md)
+[DugtrioAlolan](DugtrioAlolan)
 
-[MeowthPlain](MeowthPlain.md)
+[MeowthPlain](MeowthPlain)
 
-[MeowthAlolan](MeowthAlolan.md)
+[MeowthAlolan](MeowthAlolan)
 
-[PersianPlain](PersianPlain.md)
+[PersianPlain](PersianPlain)
 
-[PersianAlolan](PersianAlolan.md)
+[PersianAlolan](PersianAlolan)
 
-[Psyduck](Psyduck.md)
+[Psyduck](Psyduck)
 
-[Golduck](Golduck.md)
+[Golduck](Golduck)
 
-[Mankey](Mankey.md)
+[Mankey](Mankey)
 
-[Primeape](Primeape.md)
+[Primeape](Primeape)
 
-[Growlithe](Growlithe.md)
+[Growlithe](Growlithe)
 
-[Arcanine](Arcanine.md)
+[Arcanine](Arcanine)
 
-[Poliwag](Poliwag.md)
+[Poliwag](Poliwag)
 
-[Poliwhirl](Poliwhirl.md)
+[Poliwhirl](Poliwhirl)
 
-[Poliwrath](Poliwrath.md)
+[Poliwrath](Poliwrath)
 
-[Abra](Abra.md)
+[Abra](Abra)
 
-[Kadabra](Kadabra.md)
+[Kadabra](Kadabra)
 
-[Alakazam](Alakazam.md)
+[Alakazam](Alakazam)
 
-[Machop](Machop.md)
+[Machop](Machop)
 
-[Machoke](Machoke.md)
+[Machoke](Machoke)
 
-[Machamp](Machamp.md)
+[Machamp](Machamp)
 
-[Bellsprout](Bellsprout.md)
+[Bellsprout](Bellsprout)
 
-[Weepinbell](Weepinbell.md)
+[Weepinbell](Weepinbell)
 
-[Victreebel](Victreebel.md)
+[Victreebel](Victreebel)
 
-[Tentacool](Tentacool.md)
+[Tentacool](Tentacool)
 
-[Tentacruel](Tentacruel.md)
+[Tentacruel](Tentacruel)
 
-[GeodudePlain](GeodudePlain.md)
+[GeodudePlain](GeodudePlain)
 
-[GravelerPlain](GravelerPlain.md)
+[GravelerPlain](GravelerPlain)
 
-[GolemPlain](GolemPlain.md)
+[GolemPlain](GolemPlain)
 
-[GeodudeAlolan](GeodudeAlolan.md)
+[GeodudeAlolan](GeodudeAlolan)
 
-[GravelerAlolan](GravelerAlolan.md)
+[GravelerAlolan](GravelerAlolan)
 
-[GolemAlolan](GolemAlolan.md)
+[GolemAlolan](GolemAlolan)
 
-[PonytaPlain](PonytaPlain.md)
+[PonytaPlain](PonytaPlain)
 
-[PonytaGalarian](PonytaGalarian.md)
+[PonytaGalarian](PonytaGalarian)
 
-[RapidashPlain](RapidashPlain.md)
+[RapidashPlain](RapidashPlain)
 
-[RapidashGalarian](RapidashGalarian.md)
+[RapidashGalarian](RapidashGalarian)
 
-[SlowpokePlain](SlowpokePlain.md)
+[SlowpokePlain](SlowpokePlain)
 
-[SlowpokeGalarian](SlowpokeGalarian.md)
+[SlowpokeGalarian](SlowpokeGalarian)
 
-[SlowbroPlain](SlowbroPlain.md)
+[SlowbroPlain](SlowbroPlain)
 
-[SlowbroGalarian](SlowbroGalarian.md)
+[SlowbroGalarian](SlowbroGalarian)
 
-[Magnemite](Magnemite.md)
+[Magnemite](Magnemite)
 
-[Magneton](Magneton.md)
+[Magneton](Magneton)
 
-[FarfetchD](FarfetchD.md)
+[FarfetchD](FarfetchD)
 
-[Doduo](Doduo.md)
+[Doduo](Doduo)
 
-[Dodrio](Dodrio.md)
+[Dodrio](Dodrio)
 
-[Seel](Seel.md)
+[Seel](Seel)
 
-[Dewgong](Dewgong.md)
+[Dewgong](Dewgong)
 
-[GrimerPlain](GrimerPlain.md)
+[GrimerPlain](GrimerPlain)
 
-[GrimerAlolan](GrimerAlolan.md)
+[GrimerAlolan](GrimerAlolan)
 
-[MukPlain](MukPlain.md)
+[MukPlain](MukPlain)
 
-[MukAlolan](MukAlolan.md)
+[MukAlolan](MukAlolan)
 
-[Shellder](Shellder.md)
+[Shellder](Shellder)
 
-[Cloyster](Cloyster.md)
+[Cloyster](Cloyster)
 
-[Gastly](Gastly.md)
+[Gastly](Gastly)
 
-[Haunter](Haunter.md)
+[Haunter](Haunter)
 
-[Gengar](Gengar.md)
+[Gengar](Gengar)
 
-[Onix](Onix.md)
+[Onix](Onix)
 
-[Drowzee](Drowzee.md)
+[Drowzee](Drowzee)
 
-[Hypno](Hypno.md)
+[Hypno](Hypno)
 
-[Krabby](Krabby.md)
+[Krabby](Krabby)
 
-[Kingler](Kingler.md)
+[Kingler](Kingler)
 
-[Voltorb](Voltorb.md)
+[Voltorb](Voltorb)
 
-[Electrode](Electrode.md)
+[Electrode](Electrode)
 
-[Exeggcute](Exeggcute.md)
+[Exeggcute](Exeggcute)
 
-[ExeggutorPlain](ExeggutorPlain.md)
+[ExeggutorPlain](ExeggutorPlain)
 
-[ExeggutorPlain](ExeggutorPlain.md)
+[ExeggutorPlain](ExeggutorPlain)
 
-[Cubone](Cubone.md)
+[Cubone](Cubone)
 
-[MarowakPlain](MarowakPlain.md)
+[MarowakPlain](MarowakPlain)
 
-[MarowakAlolan](MarowakAlolan.md)
+[MarowakAlolan](MarowakAlolan)
 
-[Hitmonlee](Hitmonlee.md)
+[Hitmonlee](Hitmonlee)
 
-[Hitmonchan](Hitmonchan.md)
+[Hitmonchan](Hitmonchan)
 
-[Koffing](Koffing.md)
+[Koffing](Koffing)
 
-[WeezingPlain](WeezingPlain.md)
+[WeezingPlain](WeezingPlain)
 
-[WeezingGalarian](WeezingGalarian.md)
+[WeezingGalarian](WeezingGalarian)
 
-[Rhyhorn](Rhyhorn.md)
+[Rhyhorn](Rhyhorn)
 
-[Rhydon](Rhydon.md)
+[Rhydon](Rhydon)
 
-[Chansey](Chansey.md)
+[Chansey](Chansey)
 
-[Tangela](Tangela.md)
+[Tangela](Tangela)
 
-[Kangaskhan](Kangaskhan.md)
+[Kangaskhan](Kangaskhan)
 
-[Horsea](Horsea.md)
+[Horsea](Horsea)
 
-[Seadra](Seadra.md)
+[Seadra](Seadra)
 
-[Togepi](Togepi.md)
+[Togepi](Togepi)
 
-[Togetic](Togetic.md)
+[Togetic](Togetic)
 
-[Togekiss](Togekiss.md)
+[Togekiss](Togekiss)
 
-[Staryu](Staryu.md)
+[Staryu](Staryu)
 
-[Starmie](Starmie.md)
+[Starmie](Starmie)
 
-[MrMime](MrMime.md)
+[MrMime](MrMime)
 
-[Scyther](Scyther.md)
+[Scyther](Scyther)
 
-[Jynx](Jynx.md)
+[Jynx](Jynx)
 
-[Electabuzz](Electabuzz.md)
+[Electabuzz](Electabuzz)
 
-[Magmar](Magmar.md)
+[Magmar](Magmar)
 
-[Pinsir](Pinsir.md)
+[Pinsir](Pinsir)
 
-[Tauros](Tauros.md)
+[Tauros](Tauros)
 
-[Magikarp](Magikarp.md)
+[Magikarp](Magikarp)
 
-[Gyarados](Gyarados.md)
+[Gyarados](Gyarados)
 
-[Lapras](Lapras.md)
+[Lapras](Lapras)
 
-[Ditto](Ditto.md)
+[Ditto](Ditto)
 
-[Eevee](Eevee.md)
+[Eevee](Eevee)
 
-[Vaporeon](Vaporeon.md)
+[Vaporeon](Vaporeon)
 
-[Jolteon](Jolteon.md)
+[Jolteon](Jolteon)
 
-[Flareon](Flareon.md)
+[Flareon](Flareon)
 
-[Porygon](Porygon.md)
+[Porygon](Porygon)
 
-[Omanyte](Omanyte.md)
+[Omanyte](Omanyte)
 
-[Omastar](Omastar.md)
+[Omastar](Omastar)
 
-[Kabuto](Kabuto.md)
+[Kabuto](Kabuto)
 
-[Kabutops](Kabutops.md)
+[Kabutops](Kabutops)
 
-[Aerodactyl](Aerodactyl.md)
+[Aerodactyl](Aerodactyl)
 
-[Snorlax](Snorlax.md)
+[Snorlax](Snorlax)
 
-[ArticunoPlain](ArticunoPlain.md)
+[ArticunoPlain](ArticunoPlain)
 
-[ArticunoGalarian](ArticunoGalarian.md)
+[ArticunoGalarian](ArticunoGalarian)
 
-[ZapdosPlain](ZapdosPlain.md)
+[ZapdosPlain](ZapdosPlain)
 
-[ZapdosGalarian](ZapdosGalarian.md)
+[ZapdosGalarian](ZapdosGalarian)
 
-[MoltresPlain](MoltresPlain.md)
+[MoltresPlain](MoltresPlain)
 
-[MoltresGalarian](MoltresGalarian.md)
+[MoltresGalarian](MoltresGalarian)
 
-[Dratini](Dratini.md)
+[Dratini](Dratini)
 
-[Dragonair](Dragonair.md)
+[Dragonair](Dragonair)
 
-[Dragonite](Dragonite.md)
+[Dragonite](Dragonite)
 
-[Mewtwo](Mewtwo.md)
+[Mewtwo](Mewtwo)
 
-[Mew](Mew.md)
+[Mew](Mew)
 
-[Chikorita](Chikorita.md)
+[Chikorita](Chikorita)
 
-[Bayleef](Bayleef.md)
+[Bayleef](Bayleef)
 
-[Meganium](Meganium.md)
+[Meganium](Meganium)
 
-[Cyndaquil](Cyndaquil.md)
+[Cyndaquil](Cyndaquil)
 
-[Quilava](Quilava.md)
+[Quilava](Quilava)
 
-[Typhlosion](Typhlosion.md)
+[Typhlosion](Typhlosion)
 
-[Totodile](Totodile.md)
+[Totodile](Totodile)
 
-[Croconaw](Croconaw.md)
+[Croconaw](Croconaw)
 
-[Feraligatr](Feraligatr.md)
+[Feraligatr](Feraligatr)
 
-[Sentret](Sentret.md)
+[Sentret](Sentret)
 
-[Furret](Furret.md)
+[Furret](Furret)
 
-[Hoothoot](Hoothoot.md)
+[Hoothoot](Hoothoot)
 
-[Noctowl](Noctowl.md)
+[Noctowl](Noctowl)
 
-[Ledyba](Ledyba.md)
+[Ledyba](Ledyba)
 
-[Ledian](Ledian.md)
+[Ledian](Ledian)
 
-[Spinarak](Spinarak.md)
+[Spinarak](Spinarak)
 
-[Ariados](Ariados.md)
+[Ariados](Ariados)
 
-[Crobat](Crobat.md)
+[Crobat](Crobat)
 
-[Chinchou](Chinchou.md)
+[Chinchou](Chinchou)
 
-[Lanturn](Lanturn.md)
+[Lanturn](Lanturn)
 
-[Pichu](Pichu.md)
+[Pichu](Pichu)
 
-[Munchlax](Munchlax.md)
+[Munchlax](Munchlax)
 
-[Magnezone](Magnezone.md)
+[Magnezone](Magnezone)
 
-[Rhyperior](Rhyperior.md)
+[Rhyperior](Rhyperior)
 
-[Tangrowth](Tangrowth.md)
+[Tangrowth](Tangrowth)
 
-[Natu](Natu.md)
+[Natu](Natu)
 
-[Xatu](Xatu.md)
+[Xatu](Xatu)
 
-[Mareep](Mareep.md)
+[Mareep](Mareep)
 
-[Flaaffy](Flaaffy.md)
+[Flaaffy](Flaaffy)
 
-[Ampharos](Ampharos.md)
+[Ampharos](Ampharos)
 
-[Bellossom](Bellossom.md)
+[Bellossom](Bellossom)
 
-[Sudowoodo](Sudowoodo.md)
+[Sudowoodo](Sudowoodo)
 
-[Politoed](Politoed.md)
+[Politoed](Politoed)
 
-[Sunkern](Sunkern.md)
+[Sunkern](Sunkern)
 
-[Sunflora](Sunflora.md)
+[Sunflora](Sunflora)
 
-[Yanma](Yanma.md)
+[Yanma](Yanma)
 
-[Yanmega](Yanmega.md)
+[Yanmega](Yanmega)
 
-[Wooper](Wooper.md)
+[Wooper](Wooper)
 
-[Quagsire](Quagsire.md)
+[Quagsire](Quagsire)
 
-[Espeon](Espeon.md)
+[Espeon](Espeon)
 
-[Umbreon](Umbreon.md)
+[Umbreon](Umbreon)
 
-[Murkrow](Murkrow.md)
+[Murkrow](Murkrow)
 
-[Honchkrow](Honchkrow.md)
+[Honchkrow](Honchkrow)
 
-[SlowkingPlain](SlowkingPlain.md)
+[SlowkingPlain](SlowkingPlain)
 
-[SlowkingGalarian](SlowkingGalarian.md)
+[SlowkingGalarian](SlowkingGalarian)
 
-[Misdreavus](Misdreavus.md)
+[Misdreavus](Misdreavus)
 
-[Mismagius](Mismagius.md)
+[Mismagius](Mismagius)
 
-[Unown](Unown.md)
+[Unown](Unown)
 
-[Wobbuffet](Wobbuffet.md)
+[Wobbuffet](Wobbuffet)
 
-[Girafarig](Girafarig.md)
+[Girafarig](Girafarig)
 
-[Pineco](Pineco.md)
+[Pineco](Pineco)
 
-[Forretress](Forretress.md)
+[Forretress](Forretress)
 
-[Dunsparce](Dunsparce.md)
+[Dunsparce](Dunsparce)
 
-[Gligar](Gligar.md)
+[Gligar](Gligar)
 
-[Gliscor](Gliscor.md)
+[Gliscor](Gliscor)
 
-[Steelix](Steelix.md)
+[Steelix](Steelix)
 
-[Snubbull](Snubbull.md)
+[Snubbull](Snubbull)
 
-[Granbull](Granbull.md)
+[Granbull](Granbull)
 
-[Qwilfish](Qwilfish.md)
+[Qwilfish](Qwilfish)
 
-[Scizor](Scizor.md)
+[Scizor](Scizor)
 
-[Shuckle](Shuckle.md)
+[Shuckle](Shuckle)
 
-[Heracross](Heracross.md)
+[Heracross](Heracross)
 
-[Sneasel](Sneasel.md)
+[Sneasel](Sneasel)
 
-[Weavile](Weavile.md)
+[Weavile](Weavile)
 
-[Teddiursa](Teddiursa.md)
+[Teddiursa](Teddiursa)
 
-[Ursaring](Ursaring.md)
+[Ursaring](Ursaring)
 
-[Slugma](Slugma.md)
+[Slugma](Slugma)
 
-[Magcargo](Magcargo.md)
+[Magcargo](Magcargo)
 
-[Swinub](Swinub.md)
+[Swinub](Swinub)
 
-[Piloswine](Piloswine.md)
+[Piloswine](Piloswine)
 
-[Mamoswine](Mamoswine.md)
+[Mamoswine](Mamoswine)
 
-[Corsola](Corsola.md)
+[Corsola](Corsola)
 
-[Remoraid](Remoraid.md)
+[Remoraid](Remoraid)
 
-[Octillery](Octillery.md)
+[Octillery](Octillery)
 
-[Mantine](Mantine.md)
+[Mantine](Mantine)
 
-[Skarmory](Skarmory.md)
+[Skarmory](Skarmory)
 
-[Houndour](Houndour.md)
+[Houndour](Houndour)
 
-[Houndoom](Houndoom.md)
+[Houndoom](Houndoom)
 
-[Kingdra](Kingdra.md)
+[Kingdra](Kingdra)
 
-[Phanpy](Phanpy.md)
+[Phanpy](Phanpy)
 
-[Donphan](Donphan.md)
+[Donphan](Donphan)
 
-[Porygon2](Porygon2.md)
+[Porygon2](Porygon2)
 
-[PorygonZ](PorygonZ.md)
+[PorygonZ](PorygonZ)
 
-[Smeargle](Smeargle.md)
+[Smeargle](Smeargle)
 
-[Tyrogue](Tyrogue.md)
+[Tyrogue](Tyrogue)
 
-[Hitmontop](Hitmontop.md)
+[Hitmontop](Hitmontop)
 
-[Elekid](Elekid.md)
+[Elekid](Elekid)
 
-[Electivire](Electivire.md)
+[Electivire](Electivire)
 
-[Magby](Magby.md)
+[Magby](Magby)
 
-[Magmortar](Magmortar.md)
+[Magmortar](Magmortar)
 
-[Miltank](Miltank.md)
+[Miltank](Miltank)
 
-[Blissey](Blissey.md)
+[Blissey](Blissey)
 
-[Raikou](Raikou.md)
+[Raikou](Raikou)
 
-[Entei](Entei.md)
+[Entei](Entei)
 
-[Suicune](Suicune.md)
+[Suicune](Suicune)
 
-[Larvitar](Larvitar.md)
+[Larvitar](Larvitar)
 
-[Pupitar](Pupitar.md)
+[Pupitar](Pupitar)
 
-[Tyranitar](Tyranitar.md)
+[Tyranitar](Tyranitar)
 
-[Lugia](Lugia.md)
+[Lugia](Lugia)
 
-[HoOh](HoOh.md)
+[HoOh](HoOh)
 
-[Celebi](Celebi.md)
+[Celebi](Celebi)
 
-[Leafeon](Leafeon.md)
+[Leafeon](Leafeon)
 
-[Glaceon](Glaceon.md)
+[Glaceon](Glaceon)
 
-[Sylveon](Sylveon.md)
+[Sylveon](Sylveon)
 

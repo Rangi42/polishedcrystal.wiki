@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Snubbull](Snubbull.md)&nbsp;&nbsp;&nbsp;&nbsp;[Qwilfish](Qwilfish.md)&nbsp;&#8594;
+&#8592;&nbsp;[Snubbull](Snubbull)&nbsp;&nbsp;&nbsp;&nbsp;[Qwilfish](Qwilfish)&nbsp;&#8594;
 ## Granbull
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups    |
@@ -77,4 +77,4 @@
 
 
 
-&#8592;&nbsp;[Snubbull](Snubbull.md)&nbsp;&nbsp;&nbsp;&nbsp;[Qwilfish](Qwilfish.md)&nbsp;&#8594;
+&#8592;&nbsp;[Snubbull](Snubbull)&nbsp;&nbsp;&nbsp;&nbsp;[Qwilfish](Qwilfish)&nbsp;&#8594;

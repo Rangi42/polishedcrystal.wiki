@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Mew](Mew.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mew](Mew)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef)&nbsp;&#8594;
 ## Chikorita
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Bayleef](Bayleef.md) |
+| Evolve Level     |       16 | [Bayleef](Bayleef) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Mew](Mew.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mew](Mew)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef)&nbsp;&#8594;

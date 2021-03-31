@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Sentret](Sentret.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](Hoothoot.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sentret](Sentret)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](Hoothoot)&nbsp;&#8594;
 ## Furret
 
 | Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
@@ -79,4 +79,4 @@
 
 
 
-&#8592;&nbsp;[Sentret](Sentret.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](Hoothoot.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sentret](Sentret)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](Hoothoot)&nbsp;&#8594;

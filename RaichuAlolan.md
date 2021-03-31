@@ -1,4 +1,4 @@
-&#8592;&nbsp;[RaichuPlain](RaichuPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewPlain](SandshrewPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewPlain](SandshrewPlain)&nbsp;&#8594;
 ## RaichuAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -65,4 +65,4 @@
 
 
 
-&#8592;&nbsp;[RaichuPlain](RaichuPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewPlain](SandshrewPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewPlain](SandshrewPlain)&nbsp;&#8594;

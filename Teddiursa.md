@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Weavile](Weavile.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ursaring](Ursaring.md)&nbsp;&#8594;
+&#8592;&nbsp;[Weavile](Weavile)&nbsp;&nbsp;&nbsp;&nbsp;[Ursaring](Ursaring)&nbsp;&#8594;
 ## Teddiursa
 
 | Type   | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       30 | [Ursaring](Ursaring.md) |
+| Evolve Level     |       30 | [Ursaring](Ursaring) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -88,4 +88,4 @@
 
 
 
-&#8592;&nbsp;[Weavile](Weavile.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ursaring](Ursaring.md)&nbsp;&#8594;
+&#8592;&nbsp;[Weavile](Weavile)&nbsp;&nbsp;&nbsp;&nbsp;[Ursaring](Ursaring)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Magnezone](Magnezone.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tangrowth](Tangrowth.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magnezone](Magnezone)&nbsp;&nbsp;&nbsp;&nbsp;[Tangrowth](Tangrowth)&nbsp;&#8594;
 ## Rhyperior
 
 | Type         | Polished Type   | Abilities                           | Polished Abilities   | Bst                               | Polished Bst                      | Egg Groups      |
@@ -91,4 +91,4 @@
 
 
 
-&#8592;&nbsp;[Magnezone](Magnezone.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tangrowth](Tangrowth.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magnezone](Magnezone)&nbsp;&nbsp;&nbsp;&nbsp;[Tangrowth](Tangrowth)&nbsp;&#8594;

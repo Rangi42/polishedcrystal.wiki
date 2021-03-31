@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Leafeon](Leafeon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Leafeon](Leafeon)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon)&nbsp;&#8594;
 ## Glaceon
 
 | Type   | Polished Type   | Abilities                        | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
@@ -61,4 +61,4 @@
 
 
 
-&#8592;&nbsp;[Leafeon](Leafeon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Leafeon](Leafeon)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon)&nbsp;&#8594;

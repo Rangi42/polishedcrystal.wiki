@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Cloyster](Cloyster.md)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter.md)&nbsp;&#8594;
+&#8592;&nbsp;[Cloyster](Cloyster)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter)&nbsp;&#8594;
 ## Gastly
 
 | Type          | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       25 | [Haunter](Haunter.md) |
+| Evolve Level     |       25 | [Haunter](Haunter) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -76,4 +76,4 @@
 
 
 
-&#8592;&nbsp;[Cloyster](Cloyster.md)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter.md)&nbsp;&#8594;
+&#8592;&nbsp;[Cloyster](Cloyster)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter)&nbsp;&#8594;

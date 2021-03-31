@@ -1,4 +1,4 @@
-&#8592;&nbsp;[MarowakPlain](MarowakPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonlee](Hitmonlee.md)&nbsp;&#8594;
+&#8592;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&#8594;
 ## MarowakAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -84,4 +84,4 @@
 
 
 
-&#8592;&nbsp;[MarowakPlain](MarowakPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonlee](Hitmonlee.md)&nbsp;&#8594;
+&#8592;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&#8594;

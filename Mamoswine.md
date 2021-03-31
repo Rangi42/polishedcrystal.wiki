@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Piloswine](Piloswine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](Corsola.md)&nbsp;&#8594;
+&#8592;&nbsp;[Piloswine](Piloswine)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](Corsola)&nbsp;&#8594;
 ## Mamoswine
 
 | Type        | Polished Type   | Abilities                        | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups     |
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Piloswine](Piloswine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](Corsola.md)&nbsp;&#8594;
+&#8592;&nbsp;[Piloswine](Piloswine)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](Corsola)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Forretress](Forretress.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gligar](Gligar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Forretress](Forretress)&nbsp;&nbsp;&nbsp;&nbsp;[Gligar](Gligar)&nbsp;&#8594;
 ## Dunsparce
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities                  | Bst                               | Polished Bst                      | Egg Groups     |
@@ -90,4 +90,4 @@
 
 
 
-&#8592;&nbsp;[Forretress](Forretress.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gligar](Gligar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Forretress](Forretress)&nbsp;&nbsp;&nbsp;&nbsp;[Gligar](Gligar)&nbsp;&#8594;

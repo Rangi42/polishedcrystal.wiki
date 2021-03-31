@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Feraligatr](Feraligatr.md)&nbsp;&nbsp;&nbsp;&nbsp;[Furret](Furret.md)&nbsp;&#8594;
+&#8592;&nbsp;[Feraligatr](Feraligatr)&nbsp;&nbsp;&nbsp;&nbsp;[Furret](Furret)&nbsp;&#8594;
 ## Sentret
 
 | Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       15 | [Furret](Furret.md) |
+| Evolve Level     |       15 | [Furret](Furret) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -84,4 +84,4 @@
 
 
 
-&#8592;&nbsp;[Feraligatr](Feraligatr.md)&nbsp;&nbsp;&nbsp;&nbsp;[Furret](Furret.md)&nbsp;&#8594;
+&#8592;&nbsp;[Feraligatr](Feraligatr)&nbsp;&nbsp;&nbsp;&nbsp;[Furret](Furret)&nbsp;&#8594;

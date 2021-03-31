@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Smeargle](Smeargle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmontop](Hitmontop.md)&nbsp;&#8594;
+&#8592;&nbsp;[Smeargle](Smeargle)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmontop](Hitmontop)&nbsp;&#8594;
 ## Tyrogue
 
 | Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,9 +7,9 @@
 
 | Evolution Type              |   Method | Evolution   |
 |:----------------------------|---------:|:------------|
-| [Atk Lt Def](Atk Lt Def.md) |       20 | Hitmonchan  |
-| [Atk Gt Def](Atk Gt Def.md) |       20 | Hitmonlee   |
-| [Atk Eq Def](Atk Eq Def.md) |       20 | Hitmontop   |
+| [Atk Lt Def](Atk Lt Def) |       20 | Hitmonchan  |
+| [Atk Gt Def](Atk Gt Def) |       20 | Hitmonlee   |
+| [Atk Eq Def](Atk Eq Def) |       20 | Hitmontop   |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -54,4 +54,4 @@
 
 
 
-&#8592;&nbsp;[Smeargle](Smeargle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmontop](Hitmontop.md)&nbsp;&#8594;
+&#8592;&nbsp;[Smeargle](Smeargle)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmontop](Hitmontop)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[SlowbroGalarian](SlowbroGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magneton](Magneton.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Magneton](Magneton)&nbsp;&#8594;
 ## Magnemite
 
 | Type            | Polished Type   | Abilities                     | Polished Abilities              | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       30 | [Magneton](Magneton.md) |
+| Evolve Level     |       30 | [Magneton](Magneton) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -62,4 +62,4 @@
 
 
 
-&#8592;&nbsp;[SlowbroGalarian](SlowbroGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magneton](Magneton.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Magneton](Magneton)&nbsp;&#8594;

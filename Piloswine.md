@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Swinub](Swinub.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](Mamoswine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Swinub](Swinub)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](Mamoswine)&nbsp;&#8594;
 ## Piloswine
 
 | Type        | Polished Type   | Abilities                        | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Move      | Ancientpower | [Mamoswine](Mamoswine.md) |
+| Evolve Move      | Ancientpower | [Mamoswine](Mamoswine) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Swinub](Swinub.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](Mamoswine.md)&nbsp;&#8594;
+&#8592;&nbsp;[Swinub](Swinub)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](Mamoswine)&nbsp;&#8594;

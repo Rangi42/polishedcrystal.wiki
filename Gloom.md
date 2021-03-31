@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Oddish](Oddish.md)&nbsp;&nbsp;&nbsp;&nbsp;[Vileplume](Vileplume.md)&nbsp;&#8594;
+&#8592;&nbsp;[Oddish](Oddish)&nbsp;&nbsp;&nbsp;&nbsp;[Vileplume](Vileplume)&nbsp;&#8594;
 ## Gloom
 
 | Type          | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,8 +7,8 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Leaf Stone | [Vileplume](Vileplume.md) |
-| Evolve Item      | Sun Stone  | [Bellossom](Bellossom.md) |
+| Evolve Item      | Leaf Stone | [Vileplume](Vileplume) |
+| Evolve Item      | Sun Stone  | [Bellossom](Bellossom) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -57,4 +57,4 @@
 
 
 
-&#8592;&nbsp;[Oddish](Oddish.md)&nbsp;&nbsp;&nbsp;&nbsp;[Vileplume](Vileplume.md)&nbsp;&#8594;
+&#8592;&nbsp;[Oddish](Oddish)&nbsp;&nbsp;&nbsp;&nbsp;[Vileplume](Vileplume)&nbsp;&#8594;

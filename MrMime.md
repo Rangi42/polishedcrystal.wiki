@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Starmie](Starmie.md)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](Scyther.md)&nbsp;&#8594;
+&#8592;&nbsp;[Starmie](Starmie)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](Scyther)&nbsp;&#8594;
 ## MrMime
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -84,4 +84,4 @@
 
 
 
-&#8592;&nbsp;[Starmie](Starmie.md)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](Scyther.md)&nbsp;&#8594;
+&#8592;&nbsp;[Starmie](Starmie)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](Scyther)&nbsp;&#8594;

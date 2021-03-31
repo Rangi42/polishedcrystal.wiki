@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Ariados](Ariados.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chinchou](Chinchou.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ariados](Ariados)&nbsp;&nbsp;&nbsp;&nbsp;[Chinchou](Chinchou)&nbsp;&#8594;
 ## Crobat
 
 | Type           | Polished Type   | Abilities                             | Polished Abilities                     | Bst                              | Polished Bst   | Egg Groups     |
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Ariados](Ariados.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chinchou](Chinchou.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ariados](Ariados)&nbsp;&nbsp;&nbsp;&nbsp;[Chinchou](Chinchou)&nbsp;&#8594;

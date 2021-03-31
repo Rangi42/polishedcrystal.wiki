@@ -1,4 +1,4 @@
-&#8592;&nbsp;[NinetalesAlolan](NinetalesAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wigglytuff](Wigglytuff.md)&nbsp;&#8594;
+&#8592;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&#8594;
 ## Jigglypuff
 
 | Type          | Polished Type   | Abilities                      | Polished Abilities                  | Bst                               | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution                   |
 |:-----------------|:-----------|:----------------------------|
-| Evolve Item      | Moon Stone | [Wigglytuff](Wigglytuff.md) |
+| Evolve Item      | Moon Stone | [Wigglytuff](Wigglytuff) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -89,4 +89,4 @@
 
 
 
-&#8592;&nbsp;[NinetalesAlolan](NinetalesAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wigglytuff](Wigglytuff.md)&nbsp;&#8594;
+&#8592;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&#8594;

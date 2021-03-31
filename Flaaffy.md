@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Mareep](Mareep.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mareep](Mareep)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos)&nbsp;&#8594;
 ## Flaaffy
 
 | Type     | Polished Type   | Abilities              | Polished Abilities          | Bst                              | Polished Bst                     | Egg Groups      |
@@ -7,8 +7,8 @@
 
 | Evolution Type   | Method         | Evolution               |
 |:-----------------|:---------------|:------------------------|
-| Evolve Level     | (Faithful)  30 | [Ampharos](Ampharos.md) |
-| Evolve Level     | (Polished)  36 | [Ampharos](Ampharos.md) |
+| Evolve Level     | (Faithful)  30 | [Ampharos](Ampharos) |
+| Evolve Level     | (Polished)  36 | [Ampharos](Ampharos) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Mareep](Mareep.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mareep](Mareep)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos)&nbsp;&#8594;

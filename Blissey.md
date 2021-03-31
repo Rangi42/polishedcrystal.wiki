@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Miltank](Miltank.md)&nbsp;&nbsp;&nbsp;&nbsp;[Raikou](Raikou.md)&nbsp;&#8594;
+&#8592;&nbsp;[Miltank](Miltank)&nbsp;&nbsp;&nbsp;&nbsp;[Raikou](Raikou)&nbsp;&#8594;
 ## Blissey
 
 | Type   | Polished Type   | Abilities                                | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups   |
@@ -90,4 +90,4 @@
 
 
 
-&#8592;&nbsp;[Miltank](Miltank.md)&nbsp;&nbsp;&nbsp;&nbsp;[Raikou](Raikou.md)&nbsp;&#8594;
+&#8592;&nbsp;[Miltank](Miltank)&nbsp;&nbsp;&nbsp;&nbsp;[Raikou](Raikou)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Typhlosion](Typhlosion.md)&nbsp;&nbsp;&nbsp;&nbsp;[Croconaw](Croconaw.md)&nbsp;&#8594;
+&#8592;&nbsp;[Typhlosion](Typhlosion)&nbsp;&nbsp;&nbsp;&nbsp;[Croconaw](Croconaw)&nbsp;&#8594;
 ## Totodile
 
 | Type   | Polished Type   | Abilities                     | Polished Abilities         | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       18 | [Croconaw](Croconaw.md) |
+| Evolve Level     |       18 | [Croconaw](Croconaw) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -83,4 +83,4 @@
 
 
 
-&#8592;&nbsp;[Typhlosion](Typhlosion.md)&nbsp;&nbsp;&nbsp;&nbsp;[Croconaw](Croconaw.md)&nbsp;&#8594;
+&#8592;&nbsp;[Typhlosion](Typhlosion)&nbsp;&nbsp;&nbsp;&nbsp;[Croconaw](Croconaw)&nbsp;&#8594;

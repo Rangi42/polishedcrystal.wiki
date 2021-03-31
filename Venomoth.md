@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Venonat](Venonat.md)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettPlain](DiglettPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Venonat](Venonat)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&#8594;
 ## Venomoth
 
 | Type        | Polished Type   | Abilities                             | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -61,4 +61,4 @@
 
 
 
-&#8592;&nbsp;[Venonat](Venonat.md)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettPlain](DiglettPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Venonat](Venonat)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&#8594;

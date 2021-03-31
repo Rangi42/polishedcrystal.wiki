@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Dodrio](Dodrio.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](Dewgong.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dodrio](Dodrio)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](Dewgong)&nbsp;&#8594;
 ## Seel
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       34 | [Dewgong](Dewgong.md) |
+| Evolve Level     |       34 | [Dewgong](Dewgong) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Dodrio](Dodrio.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](Dewgong.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dodrio](Dodrio)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](Dewgong)&nbsp;&#8594;

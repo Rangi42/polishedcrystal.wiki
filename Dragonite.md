@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Dragonair](Dragonair.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mewtwo](Mewtwo.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dragonair](Dragonair)&nbsp;&nbsp;&nbsp;&nbsp;[Mewtwo](Mewtwo)&nbsp;&#8594;
 ## Dragonite
 
 | Type           | Polished Type   | Abilities                            | Polished Abilities                    | Bst                              | Polished Bst   | Egg Groups      |
@@ -94,4 +94,4 @@
 
 
 
-&#8592;&nbsp;[Dragonair](Dragonair.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mewtwo](Mewtwo.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dragonair](Dragonair)&nbsp;&nbsp;&nbsp;&nbsp;[Mewtwo](Mewtwo)&nbsp;&#8594;

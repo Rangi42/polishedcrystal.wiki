@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Kakuna](Kakuna.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kakuna](Kakuna)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey)&nbsp;&#8594;
 ## Beedrill
 
 | Type        | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -61,4 +61,4 @@
 
 
 
-&#8592;&nbsp;[Kakuna](Kakuna.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kakuna](Kakuna)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey)&nbsp;&#8594;

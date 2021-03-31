@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Gligar](Gligar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Steelix](Steelix.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gligar](Gligar)&nbsp;&nbsp;&nbsp;&nbsp;[Steelix](Steelix)&nbsp;&#8594;
 ## Gliscor
 
 | Type           | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -75,4 +75,4 @@
 
 
 
-&#8592;&nbsp;[Gligar](Gligar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Steelix](Steelix.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gligar](Gligar)&nbsp;&nbsp;&nbsp;&nbsp;[Steelix](Steelix)&nbsp;&#8594;

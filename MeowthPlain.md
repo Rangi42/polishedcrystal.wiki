@@ -1,4 +1,4 @@
-&#8592;&nbsp;[DugtrioAlolan](DugtrioAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](MeowthAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](MeowthAlolan)&nbsp;&#8594;
 ## MeowthPlain
 
 | Type   | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Persian](Persian.md) |
+| Evolve Level     |       28 | [Persian](Persian) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -78,4 +78,4 @@
 
 
 
-&#8592;&nbsp;[DugtrioAlolan](DugtrioAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](MeowthAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](MeowthAlolan)&nbsp;&#8594;

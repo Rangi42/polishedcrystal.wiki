@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Drowzee](Drowzee.md)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](Krabby.md)&nbsp;&#8594;
+&#8592;&nbsp;[Drowzee](Drowzee)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](Krabby)&nbsp;&#8594;
 ## Hypno
 
 | Type    | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -109,4 +109,4 @@
 
 
 
-&#8592;&nbsp;[Drowzee](Drowzee.md)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](Krabby.md)&nbsp;&#8594;
+&#8592;&nbsp;[Drowzee](Drowzee)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](Krabby)&nbsp;&#8594;

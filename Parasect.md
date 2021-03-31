@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Paras](Paras.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat.md)&nbsp;&#8594;
+&#8592;&nbsp;[Paras](Paras)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat)&nbsp;&#8594;
 ## Parasect
 
 | Type       | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Paras](Paras.md)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat.md)&nbsp;&#8594;
+&#8592;&nbsp;[Paras](Paras)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat)&nbsp;&#8594;

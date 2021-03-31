@@ -1,4 +1,4 @@
-&#8592;&nbsp;[SlowkingGalarian](SlowkingGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mismagius](Mismagius.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowkingGalarian](SlowkingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Mismagius](Mismagius)&nbsp;&#8594;
 ## Misdreavus
 
 | Type   | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Dusk Stone | [Mismagius](Mismagius.md) |
+| Evolve Item      | Dusk Stone | [Mismagius](Mismagius) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[SlowkingGalarian](SlowkingGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mismagius](Mismagius.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowkingGalarian](SlowkingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Mismagius](Mismagius)&nbsp;&#8594;

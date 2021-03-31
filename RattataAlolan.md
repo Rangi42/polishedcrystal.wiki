@@ -1,4 +1,4 @@
-&#8592;&nbsp;[RattataPlain](RattataPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](RaticatePlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[RattataPlain](RattataPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&#8594;
 ## RattataAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Raticate](Raticate.md) |
+| Evolve Level     |       20 | [Raticate](Raticate) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -69,4 +69,4 @@
 
 
 
-&#8592;&nbsp;[RattataPlain](RattataPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](RaticatePlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[RattataPlain](RattataPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Pichu](Pichu.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magnezone](Magnezone.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pichu](Pichu)&nbsp;&nbsp;&nbsp;&nbsp;[Magnezone](Magnezone)&nbsp;&#8594;
 ## Munchlax
 
 | Type   | Polished Type   | Abilities                   | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Snorlax](Snorlax.md) |
+| Evolve Happiness | Tr Anytime | [Snorlax](Snorlax) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -86,4 +86,4 @@
 
 
 
-&#8592;&nbsp;[Pichu](Pichu.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magnezone](Magnezone.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pichu](Pichu)&nbsp;&nbsp;&nbsp;&nbsp;[Magnezone](Magnezone)&nbsp;&#8594;

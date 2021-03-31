@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Vileplume](Vileplume.md)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect.md)&nbsp;&#8594;
+&#8592;&nbsp;[Vileplume](Vileplume)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect)&nbsp;&#8594;
 ## Paras
 
 | Type       | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       24 | [Parasect](Parasect.md) |
+| Evolve Level     |       24 | [Parasect](Parasect) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Vileplume](Vileplume.md)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect.md)&nbsp;&#8594;
+&#8592;&nbsp;[Vileplume](Vileplume)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect)&nbsp;&#8594;

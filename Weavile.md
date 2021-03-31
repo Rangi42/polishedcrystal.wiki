@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Sneasel](Sneasel.md)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](Teddiursa.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sneasel](Sneasel)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](Teddiursa)&nbsp;&#8594;
 ## Weavile
 
 | Type      | Polished Type   | Abilities                      | Polished Abilities               | Bst                              | Polished Bst   | Egg Groups     |
@@ -77,4 +77,4 @@
 
 
 
-&#8592;&nbsp;[Sneasel](Sneasel.md)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](Teddiursa.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sneasel](Sneasel)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](Teddiursa)&nbsp;&#8594;

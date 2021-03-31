@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Blissey](Blissey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Entei](Entei.md)&nbsp;&#8594;
+&#8592;&nbsp;[Blissey](Blissey)&nbsp;&nbsp;&nbsp;&nbsp;[Entei](Entei)&nbsp;&#8594;
 ## Raikou
 
 | Type     | Polished Type   | Abilities                       | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups   |
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[Blissey](Blissey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Entei](Entei.md)&nbsp;&#8594;
+&#8592;&nbsp;[Blissey](Blissey)&nbsp;&nbsp;&nbsp;&nbsp;[Entei](Entei)&nbsp;&#8594;

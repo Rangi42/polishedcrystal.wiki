@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Voltorb](Voltorb.md)&nbsp;&nbsp;&nbsp;&nbsp;[Exeggcute](Exeggcute.md)&nbsp;&#8594;
+&#8592;&nbsp;[Voltorb](Voltorb)&nbsp;&nbsp;&nbsp;&nbsp;[Exeggcute](Exeggcute)&nbsp;&#8594;
 ## Electrode
 
 | Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -58,4 +58,4 @@
 
 
 
-&#8592;&nbsp;[Voltorb](Voltorb.md)&nbsp;&nbsp;&nbsp;&nbsp;[Exeggcute](Exeggcute.md)&nbsp;&#8594;
+&#8592;&nbsp;[Voltorb](Voltorb)&nbsp;&nbsp;&nbsp;&nbsp;[Exeggcute](Exeggcute)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Pidgey](Pidgey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](Pidgeot.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pidgey](Pidgey)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](Pidgeot)&nbsp;&#8594;
 ## Pidgeotto
 
 | Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       36 | [Pidgeot](Pidgeot.md) |
+| Evolve Level     |       36 | [Pidgeot](Pidgeot) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -53,4 +53,4 @@
 
 
 
-&#8592;&nbsp;[Pidgey](Pidgey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](Pidgeot.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pidgey](Pidgey)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](Pidgeot)&nbsp;&#8594;

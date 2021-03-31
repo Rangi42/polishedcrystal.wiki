@@ -1,4 +1,4 @@
-&#8592;&nbsp;[PorygonZ](PorygonZ.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tyrogue](Tyrogue.md)&nbsp;&#8594;
+&#8592;&nbsp;[PorygonZ](PorygonZ)&nbsp;&nbsp;&nbsp;&nbsp;[Tyrogue](Tyrogue)&nbsp;&#8594;
 ## Smeargle
 
 | Type   | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
@@ -20,4 +20,4 @@
 
 
 
-&#8592;&nbsp;[PorygonZ](PorygonZ.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tyrogue](Tyrogue.md)&nbsp;&#8594;
+&#8592;&nbsp;[PorygonZ](PorygonZ)&nbsp;&nbsp;&nbsp;&nbsp;[Tyrogue](Tyrogue)&nbsp;&#8594;

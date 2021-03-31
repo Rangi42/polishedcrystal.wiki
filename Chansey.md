@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Rhydon](Rhydon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tangela](Tangela.md)&nbsp;&#8594;
+&#8592;&nbsp;[Rhydon](Rhydon)&nbsp;&nbsp;&nbsp;&nbsp;[Tangela](Tangela)&nbsp;&#8594;
 ## Chansey
 
 | Type   | Polished Type   | Abilities                                | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Blissey](Blissey.md) |
+| Evolve Happiness | Tr Anytime | [Blissey](Blissey) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -95,4 +95,4 @@
 
 
 
-&#8592;&nbsp;[Rhydon](Rhydon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tangela](Tangela.md)&nbsp;&#8594;
+&#8592;&nbsp;[Rhydon](Rhydon)&nbsp;&nbsp;&nbsp;&nbsp;[Tangela](Tangela)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[DiglettPlain](DiglettPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](DugtrioPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&#8594;
 ## DiglettAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       26 | [Dugtrio](Dugtrio.md) |
+| Evolve Level     |       26 | [Dugtrio](Dugtrio) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[DiglettPlain](DiglettPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](DugtrioPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Gengar](Gengar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](Drowzee.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gengar](Gengar)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](Drowzee)&nbsp;&#8594;
 ## Onix
 
 | Type         | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Metal Coat | [Steelix](Steelix.md) |
+| Evolve Holding   | Metal Coat | [Steelix](Steelix) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[Gengar](Gengar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](Drowzee.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gengar](Gengar)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](Drowzee)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Clefairy](Clefairy.md)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixPlain](VulpixPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Clefairy](Clefairy)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&#8594;
 ## Clefable
 
 | Type   | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -76,4 +76,4 @@
 
 
 
-&#8592;&nbsp;[Clefairy](Clefairy.md)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixPlain](VulpixPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Clefairy](Clefairy)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Golbat](Golbat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](Gloom.md)&nbsp;&#8594;
+&#8592;&nbsp;[Golbat](Golbat)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](Gloom)&nbsp;&#8594;
 ## Oddish
 
 | Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution         |
 |:-----------------|---------:|:------------------|
-| Evolve Level     |       21 | [Gloom](Gloom.md) |
+| Evolve Level     |       21 | [Gloom](Gloom) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -61,4 +61,4 @@
 
 
 
-&#8592;&nbsp;[Golbat](Golbat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](Gloom.md)&nbsp;&#8594;
+&#8592;&nbsp;[Golbat](Golbat)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](Gloom)&nbsp;&#8594;

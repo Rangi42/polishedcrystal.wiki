@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Magnemite](Magnemite.md)&nbsp;&nbsp;&nbsp;&nbsp;[FarfetchD](FarfetchD.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magnemite](Magnemite)&nbsp;&nbsp;&nbsp;&nbsp;[FarfetchD](FarfetchD)&nbsp;&#8594;
 ## Magneton
 
 | Type            | Polished Type   | Abilities                     | Polished Abilities              | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,8 +7,8 @@
 
 | Evolution Type   | Method        | Evolution                 |
 |:-----------------|:--------------|:--------------------------|
-| Evolve Location  | Magnet Tunnel | [Magnezone](Magnezone.md) |
-| Evolve Location  | Rock Tunnel   | [Magnezone](Magnezone.md) |
+| Evolve Location  | Magnet Tunnel | [Magnezone](Magnezone) |
+| Evolve Location  | Rock Tunnel   | [Magnezone](Magnezone) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -66,4 +66,4 @@
 
 
 
-&#8592;&nbsp;[Magnemite](Magnemite.md)&nbsp;&nbsp;&nbsp;&nbsp;[FarfetchD](FarfetchD.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magnemite](Magnemite)&nbsp;&nbsp;&nbsp;&nbsp;[FarfetchD](FarfetchD)&nbsp;&#8594;

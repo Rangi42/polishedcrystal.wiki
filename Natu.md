@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Tangrowth](Tangrowth.md)&nbsp;&nbsp;&nbsp;&nbsp;[Xatu](Xatu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tangrowth](Tangrowth)&nbsp;&nbsp;&nbsp;&nbsp;[Xatu](Xatu)&nbsp;&#8594;
 ## Natu
 
 | Type            | Polished Type   | Abilities                             | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution       |
 |:-----------------|---------:|:----------------|
-| Evolve Level     |       25 | [Xatu](Xatu.md) |
+| Evolve Level     |       25 | [Xatu](Xatu) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -75,4 +75,4 @@
 
 
 
-&#8592;&nbsp;[Tangrowth](Tangrowth.md)&nbsp;&nbsp;&nbsp;&nbsp;[Xatu](Xatu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tangrowth](Tangrowth)&nbsp;&nbsp;&nbsp;&nbsp;[Xatu](Xatu)&nbsp;&#8594;

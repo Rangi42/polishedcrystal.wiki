@@ -1,4 +1,4 @@
-&#8592;&nbsp;[RaticateAlolan](RaticateAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Azumarill](Azumarill.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Azumarill](Azumarill)&nbsp;&#8594;
 ## Marill
 
 | Type         | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       18 | [Azumarill](Azumarill.md) |
+| Evolve Level     |       18 | [Azumarill](Azumarill) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -80,4 +80,4 @@
 
 
 
-&#8592;&nbsp;[RaticateAlolan](RaticateAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Azumarill](Azumarill.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Azumarill](Azumarill)&nbsp;&#8594;

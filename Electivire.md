@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Elekid](Elekid.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](Magby.md)&nbsp;&#8594;
+&#8592;&nbsp;[Elekid](Elekid)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;
 ## Electivire
 
 | Type     | Polished Type      | Abilities                              | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups             |
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[Elekid](Elekid.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](Magby.md)&nbsp;&#8594;
+&#8592;&nbsp;[Elekid](Elekid)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Magmar](Magmar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tauros](Tauros.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magmar](Magmar)&nbsp;&nbsp;&nbsp;&nbsp;[Tauros](Tauros)&nbsp;&#8594;
 ## Pinsir
 
 | Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Magmar](Magmar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tauros](Tauros.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magmar](Magmar)&nbsp;&nbsp;&nbsp;&nbsp;[Tauros](Tauros)&nbsp;&#8594;

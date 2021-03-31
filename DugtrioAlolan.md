@@ -1,4 +1,4 @@
-&#8592;&nbsp;[DugtrioPlain](DugtrioPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](MeowthPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](MeowthPlain)&nbsp;&#8594;
 ## DugtrioAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[DugtrioPlain](DugtrioPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](MeowthPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](MeowthPlain)&nbsp;&#8594;

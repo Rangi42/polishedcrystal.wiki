@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Eevee](Eevee.md)&nbsp;&nbsp;&nbsp;&nbsp;[Jolteon](Jolteon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Eevee](Eevee)&nbsp;&nbsp;&nbsp;&nbsp;[Jolteon](Jolteon)&nbsp;&#8594;
 ## Vaporeon
 
 | Type   | Polished Type   | Abilities                             | Polished Abilities               | Bst                               | Polished Bst   | Egg Groups     |
@@ -65,4 +65,4 @@
 
 
 
-&#8592;&nbsp;[Eevee](Eevee.md)&nbsp;&nbsp;&nbsp;&nbsp;[Jolteon](Jolteon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Eevee](Eevee)&nbsp;&nbsp;&nbsp;&nbsp;[Jolteon](Jolteon)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Noctowl](Noctowl.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ledian](Ledian.md)&nbsp;&#8594;
+&#8592;&nbsp;[Noctowl](Noctowl)&nbsp;&nbsp;&nbsp;&nbsp;[Ledian](Ledian)&nbsp;&#8594;
 ## Ledyba
 
 | Type        | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       18 | [Ledian](Ledian.md) |
+| Evolve Level     |       18 | [Ledian](Ledian) |
 
 | Level    | Move                      |
 |:---------|:--------------------------|
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[Noctowl](Noctowl.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ledian](Ledian.md)&nbsp;&#8594;
+&#8592;&nbsp;[Noctowl](Noctowl)&nbsp;&nbsp;&nbsp;&nbsp;[Ledian](Ledian)&nbsp;&#8594;

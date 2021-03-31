@@ -5,7 +5,7 @@ Polished has been implementing Regional Forms (RFs), and [that's WIP as of Mar. 
 
 [The form table](../blob/master/data/pokemon/variant_forms.asm) (*major spoilers there!*) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`.
 
-Polished has some exclusive tweaks: e.g. [the Red Gyarados](../blob/master/FAQ.md#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) is now a new form of Gyarados rather than the Shiny variant. (This leads to no Shiny animations or icons for that and to a possible "Shiny Red Gyarados", who is also red.)
+Polished has some exclusive tweaks: e.g. [the Red Gyarados](../blob/master/FAQ#why-is-shiny-gyarados-gold-is-the-red-gyarados-shiny) is now a new form of Gyarados rather than the Shiny variant. (This leads to no Shiny animations or icons for that and to a possible "Shiny Red Gyarados", who is also red.)
 
 Note also:
 - Some of the RFs have their animations undefined, i.e. their `anim0` and `anim1` in [the GFX directory](../tree/master/gfx/pokemon) being empty. See the directory for details.
@@ -57,4 +57,4 @@ These species have been implemented but haven't got their encounters/gifts defin
 - Galarian Mr. Mime
 - Galarian Corsola
 
-They're absent at the moment as the game has [no rooms for their evolutions](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back). It'll need another major update.
+They're absent at the moment as the game has [no rooms for their evolutions](../blob/master/FAQ#i-want-the-missing-pok%C3%A9mon-back). It'll need another major update.

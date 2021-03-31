@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Kingler](Kingler.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electrode](Electrode.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kingler](Kingler)&nbsp;&nbsp;&nbsp;&nbsp;[Electrode](Electrode)&nbsp;&#8594;
 ## Voltorb
 
 | Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       30 | [Electrode](Electrode.md) |
+| Evolve Level     |       30 | [Electrode](Electrode) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,4 +60,4 @@
 
 
 
-&#8592;&nbsp;[Kingler](Kingler.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electrode](Electrode.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kingler](Kingler)&nbsp;&nbsp;&nbsp;&nbsp;[Electrode](Electrode)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Bayleef](Bayleef.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cyndaquil](Cyndaquil.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bayleef](Bayleef)&nbsp;&nbsp;&nbsp;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&#8594;
 ## Meganium
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[Bayleef](Bayleef.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cyndaquil](Cyndaquil.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bayleef](Bayleef)&nbsp;&nbsp;&nbsp;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&#8594;

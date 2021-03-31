@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Mamoswine](Mamoswine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Remoraid](Remoraid.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mamoswine](Mamoswine)&nbsp;&nbsp;&nbsp;&nbsp;[Remoraid](Remoraid)&nbsp;&#8594;
 ## Corsola
 
 | Type        | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
@@ -85,4 +85,4 @@
 
 
 
-&#8592;&nbsp;[Mamoswine](Mamoswine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Remoraid](Remoraid.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mamoswine](Mamoswine)&nbsp;&nbsp;&nbsp;&nbsp;[Remoraid](Remoraid)&nbsp;&#8594;

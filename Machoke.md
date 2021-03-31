@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Machop](Machop.md)&nbsp;&nbsp;&nbsp;&nbsp;[Machamp](Machamp.md)&nbsp;&#8594;
+&#8592;&nbsp;[Machop](Machop)&nbsp;&nbsp;&nbsp;&nbsp;[Machamp](Machamp)&nbsp;&#8594;
 ## Machoke
 
 | Type     | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Evs       | Mon Atk Ev | [Machamp](Machamp.md) |
+| Evolve Evs       | Mon Atk Ev | [Machamp](Machamp) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Machop](Machop.md)&nbsp;&nbsp;&nbsp;&nbsp;[Machamp](Machamp.md)&nbsp;&#8594;
+&#8592;&nbsp;[Machop](Machop)&nbsp;&nbsp;&nbsp;&nbsp;[Machamp](Machamp)&nbsp;&#8594;

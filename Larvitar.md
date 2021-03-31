@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Suicune](Suicune.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pupitar](Pupitar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Suicune](Suicune)&nbsp;&nbsp;&nbsp;&nbsp;[Pupitar](Pupitar)&nbsp;&#8594;
 ## Larvitar
 
 | Type         | Polished Type   | Abilities             | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       30 | [Pupitar](Pupitar.md) |
+| Evolve Level     |       30 | [Pupitar](Pupitar) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Suicune](Suicune.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pupitar](Pupitar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Suicune](Suicune)&nbsp;&nbsp;&nbsp;&nbsp;[Pupitar](Pupitar)&nbsp;&#8594;

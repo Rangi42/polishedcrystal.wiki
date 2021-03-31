@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Growlithe](Growlithe.md)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwag](Poliwag.md)&nbsp;&#8594;
+&#8592;&nbsp;[Growlithe](Growlithe)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwag](Poliwag)&nbsp;&#8594;
 ## Arcanine
 
 | Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -56,4 +56,4 @@
 
 
 
-&#8592;&nbsp;[Growlithe](Growlithe.md)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwag](Poliwag.md)&nbsp;&#8594;
+&#8592;&nbsp;[Growlithe](Growlithe)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwag](Poliwag)&nbsp;&#8594;

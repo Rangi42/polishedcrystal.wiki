@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Metapod](Metapod.md)&nbsp;&nbsp;&nbsp;&nbsp;[Weedle](Weedle.md)&nbsp;&#8594;
+&#8592;&nbsp;[Metapod](Metapod)&nbsp;&nbsp;&nbsp;&nbsp;[Weedle](Weedle)&nbsp;&#8594;
 ## Butterfree
 
 | Type        | Polished Type   | Abilities                                 | Polished Abilities                   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -62,4 +62,4 @@
 
 
 
-&#8592;&nbsp;[Metapod](Metapod.md)&nbsp;&nbsp;&nbsp;&nbsp;[Weedle](Weedle.md)&nbsp;&#8594;
+&#8592;&nbsp;[Metapod](Metapod)&nbsp;&nbsp;&nbsp;&nbsp;[Weedle](Weedle)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Gloom](Gloom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gloom](Gloom)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras)&nbsp;&#8594;
 ## Vileplume
 
 | Type          | Polished Type   | Abilities                              | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -50,4 +50,4 @@
 
 
 
-&#8592;&nbsp;[Gloom](Gloom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gloom](Gloom)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Yanma](Yanma.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](Wooper.md)&nbsp;&#8594;
+&#8592;&nbsp;[Yanma](Yanma)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](Wooper)&nbsp;&#8594;
 ## Yanmega
 
 | Type        | Polished Type   | Abilities                       | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups   |
@@ -66,4 +66,4 @@
 
 
 
-&#8592;&nbsp;[Yanma](Yanma.md)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](Wooper.md)&nbsp;&#8594;
+&#8592;&nbsp;[Yanma](Yanma)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](Wooper)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Arcanine](Arcanine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwhirl](Poliwhirl.md)&nbsp;&#8594;
+&#8592;&nbsp;[Arcanine](Arcanine)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&#8594;
 ## Poliwag
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       25 | [Poliwhirl](Poliwhirl.md) |
+| Evolve Level     |       25 | [Poliwhirl](Poliwhirl) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -66,4 +66,4 @@
 
 
 
-&#8592;&nbsp;[Arcanine](Arcanine.md)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwhirl](Poliwhirl.md)&nbsp;&#8594;
+&#8592;&nbsp;[Arcanine](Arcanine)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&#8594;

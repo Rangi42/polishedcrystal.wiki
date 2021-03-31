@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Togekiss](Togekiss.md)&nbsp;&nbsp;&nbsp;&nbsp;[Starmie](Starmie.md)&nbsp;&#8594;
+&#8592;&nbsp;[Togekiss](Togekiss)&nbsp;&nbsp;&nbsp;&nbsp;[Starmie](Starmie)&nbsp;&#8594;
 ## Staryu
 
 | Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method      | Evolution             |
 |:-----------------|:------------|:----------------------|
-| Evolve Item      | Water Stone | [Starmie](Starmie.md) |
+| Evolve Item      | Water Stone | [Starmie](Starmie) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Togekiss](Togekiss.md)&nbsp;&nbsp;&nbsp;&nbsp;[Starmie](Starmie.md)&nbsp;&#8594;
+&#8592;&nbsp;[Togekiss](Togekiss)&nbsp;&nbsp;&nbsp;&nbsp;[Starmie](Starmie)&nbsp;&#8594;

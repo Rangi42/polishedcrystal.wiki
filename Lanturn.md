@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Chinchou](Chinchou.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pichu](Pichu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Chinchou](Chinchou)&nbsp;&nbsp;&nbsp;&nbsp;[Pichu](Pichu)&nbsp;&#8594;
 ## Lanturn
 
 | Type            | Polished Type   | Abilities                             | Polished Abilities   | Bst                               | Polished Bst                      | Egg Groups       |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Chinchou](Chinchou.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pichu](Pichu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Chinchou](Chinchou)&nbsp;&nbsp;&nbsp;&nbsp;[Pichu](Pichu)&nbsp;&#8594;

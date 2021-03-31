@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Nidorino](Nidorino.md)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidorino](Nidorino)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy)&nbsp;&#8594;
 ## Nidoking
 
 | Type           | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -80,4 +80,4 @@
 
 
 
-&#8592;&nbsp;[Nidorino](Nidorino.md)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidorino](Nidorino)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy)&nbsp;&#8594;

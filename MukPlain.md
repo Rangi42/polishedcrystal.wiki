@@ -1,4 +1,4 @@
-&#8592;&nbsp;[GrimerAlolan](GrimerAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](MukAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](MukAlolan)&nbsp;&#8594;
 ## MukPlain
 
 | Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups                   |
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[GrimerAlolan](GrimerAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](MukAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](MukAlolan)&nbsp;&#8594;

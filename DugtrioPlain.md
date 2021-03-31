@@ -1,4 +1,4 @@
-&#8592;&nbsp;[DiglettAlolan](DiglettAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioAlolan](DugtrioAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&#8594;
 ## DugtrioPlain
 
 | Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[DiglettAlolan](DiglettAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioAlolan](DugtrioAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&#8594;

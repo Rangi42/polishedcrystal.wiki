@@ -1,4 +1,4 @@
-&#8592;&nbsp;[RaticatePlain](RaticatePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Marill](Marill.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&nbsp;&nbsp;&nbsp;[Marill](Marill)&nbsp;&#8594;
 ## RaticateAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[RaticatePlain](RaticatePlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Marill](Marill.md)&nbsp;&#8594;
+&#8592;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&nbsp;&nbsp;&nbsp;[Marill](Marill)&nbsp;&#8594;

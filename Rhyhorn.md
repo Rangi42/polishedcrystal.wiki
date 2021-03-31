@@ -1,4 +1,4 @@
-&#8592;&nbsp;[WeezingGalarian](WeezingGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon.md)&nbsp;&#8594;
+&#8592;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon)&nbsp;&#8594;
 ## Rhyhorn
 
 | Type         | Polished Type   | Abilities                          | Polished Abilities              | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       42 | [Rhydon](Rhydon.md) |
+| Evolve Level     |       42 | [Rhydon](Rhydon) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -84,4 +84,4 @@
 
 
 
-&#8592;&nbsp;[WeezingGalarian](WeezingGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon.md)&nbsp;&#8594;
+&#8592;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon)&nbsp;&#8594;

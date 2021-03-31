@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Houndour](Houndour.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kingdra](Kingdra.md)&nbsp;&#8594;
+&#8592;&nbsp;[Houndour](Houndour)&nbsp;&nbsp;&nbsp;&nbsp;[Kingdra](Kingdra)&nbsp;&#8594;
 ## Houndoom
 
 | Type       | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Houndour](Houndour.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kingdra](Kingdra.md)&nbsp;&#8594;
+&#8592;&nbsp;[Houndour](Houndour)&nbsp;&nbsp;&nbsp;&nbsp;[Kingdra](Kingdra)&nbsp;&#8594;

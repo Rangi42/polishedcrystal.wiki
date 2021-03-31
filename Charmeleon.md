@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Charmander](Charmander.md)&nbsp;&nbsp;&nbsp;&nbsp;[Charizard](Charizard.md)&nbsp;&#8594;
+&#8592;&nbsp;[Charmander](Charmander)&nbsp;&nbsp;&nbsp;&nbsp;[Charizard](Charizard)&nbsp;&#8594;
 ## Charmeleon
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       36 | [Charizard](Charizard.md) |
+| Evolve Level     |       36 | [Charizard](Charizard) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[Charmander](Charmander.md)&nbsp;&nbsp;&nbsp;&nbsp;[Charizard](Charizard.md)&nbsp;&#8594;
+&#8592;&nbsp;[Charmander](Charmander)&nbsp;&nbsp;&nbsp;&nbsp;[Charizard](Charizard)&nbsp;&#8594;

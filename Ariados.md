@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Spinarak](Spinarak.md)&nbsp;&nbsp;&nbsp;&nbsp;[Crobat](Crobat.md)&nbsp;&#8594;
+&#8592;&nbsp;[Spinarak](Spinarak)&nbsp;&nbsp;&nbsp;&nbsp;[Crobat](Crobat)&nbsp;&#8594;
 ## Ariados
 
 | Type        | Polished Type   | Abilities               | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -62,4 +62,4 @@
 
 
 
-&#8592;&nbsp;[Spinarak](Spinarak.md)&nbsp;&nbsp;&nbsp;&nbsp;[Crobat](Crobat.md)&nbsp;&#8594;
+&#8592;&nbsp;[Spinarak](Spinarak)&nbsp;&nbsp;&nbsp;&nbsp;[Crobat](Crobat)&nbsp;&#8594;

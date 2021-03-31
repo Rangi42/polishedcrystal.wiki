@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Larvitar](Larvitar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tyranitar](Tyranitar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Larvitar](Larvitar)&nbsp;&nbsp;&nbsp;&nbsp;[Tyranitar](Tyranitar)&nbsp;&#8594;
 ## Pupitar
 
 | Type         | Polished Type   | Abilities                       | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       55 | [Tyranitar](Tyranitar.md) |
+| Evolve Level     |       55 | [Tyranitar](Tyranitar) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Larvitar](Larvitar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Tyranitar](Tyranitar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Larvitar](Larvitar)&nbsp;&nbsp;&nbsp;&nbsp;[Tyranitar](Tyranitar)&nbsp;&#8594;

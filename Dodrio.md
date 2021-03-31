@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Doduo](Doduo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](Seel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Doduo](Doduo)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](Seel)&nbsp;&#8594;
 ## Dodrio
 
 | Type           | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -55,4 +55,4 @@
 
 
 
-&#8592;&nbsp;[Doduo](Doduo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](Seel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Doduo](Doduo)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](Seel)&nbsp;&#8594;

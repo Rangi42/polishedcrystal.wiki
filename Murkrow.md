@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Umbreon](Umbreon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](Honchkrow.md)&nbsp;&#8594;
+&#8592;&nbsp;[Umbreon](Umbreon)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](Honchkrow)&nbsp;&#8594;
 ## Murkrow
 
 | Type         | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Dusk Stone | [Honchkrow](Honchkrow.md) |
+| Evolve Item      | Dusk Stone | [Honchkrow](Honchkrow) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -69,4 +69,4 @@
 
 
 
-&#8592;&nbsp;[Umbreon](Umbreon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](Honchkrow.md)&nbsp;&#8594;
+&#8592;&nbsp;[Umbreon](Umbreon)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](Honchkrow)&nbsp;&#8594;

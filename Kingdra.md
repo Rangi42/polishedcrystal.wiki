@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Houndoom](Houndoom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Phanpy](Phanpy.md)&nbsp;&#8594;
+&#8592;&nbsp;[Houndoom](Houndoom)&nbsp;&nbsp;&nbsp;&nbsp;[Phanpy](Phanpy)&nbsp;&#8594;
 ## Kingdra
 
 | Type          | Polished Type   | Abilities                | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -56,4 +56,4 @@
 
 
 
-&#8592;&nbsp;[Houndoom](Houndoom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Phanpy](Phanpy.md)&nbsp;&#8594;
+&#8592;&nbsp;[Houndoom](Houndoom)&nbsp;&nbsp;&nbsp;&nbsp;[Phanpy](Phanpy)&nbsp;&#8594;

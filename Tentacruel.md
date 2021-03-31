@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Tentacool](Tentacool.md)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudePlain](GeodudePlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tentacool](Tentacool)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&#8594;
 ## Tentacruel
 
 | Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Tentacool](Tentacool.md)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudePlain](GeodudePlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tentacool](Tentacool)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](Cubone.md)&nbsp;&#8594;
+&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](Cubone)&nbsp;&#8594;
 ## ExeggutorPlain
 
 | Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -100,4 +100,4 @@
 
 
 
-&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](Cubone.md)&nbsp;&#8594;
+&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](Cubone)&nbsp;&#8594;

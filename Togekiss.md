@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Togetic](Togetic.md)&nbsp;&nbsp;&nbsp;&nbsp;[Staryu](Staryu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Togetic](Togetic)&nbsp;&nbsp;&nbsp;&nbsp;[Staryu](Staryu)&nbsp;&#8594;
 ## Togekiss
 
 | Type          | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups    |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Togetic](Togetic.md)&nbsp;&nbsp;&nbsp;&nbsp;[Staryu](Staryu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Togetic](Togetic)&nbsp;&nbsp;&nbsp;&nbsp;[Staryu](Staryu)&nbsp;&#8594;

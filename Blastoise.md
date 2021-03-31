@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Wartortle](Wartortle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Caterpie](Caterpie.md)&nbsp;&#8594;
+&#8592;&nbsp;[Wartortle](Wartortle)&nbsp;&nbsp;&nbsp;&nbsp;[Caterpie](Caterpie)&nbsp;&#8594;
 ## Blastoise
 
 | Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -83,4 +83,4 @@
 
 
 
-&#8592;&nbsp;[Wartortle](Wartortle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Caterpie](Caterpie.md)&nbsp;&#8594;
+&#8592;&nbsp;[Wartortle](Wartortle)&nbsp;&nbsp;&nbsp;&nbsp;[Caterpie](Caterpie)&nbsp;&#8594;

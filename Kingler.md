@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Krabby](Krabby.md)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](Voltorb.md)&nbsp;&#8594;
+&#8592;&nbsp;[Krabby](Krabby)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](Voltorb)&nbsp;&#8594;
 ## Kingler
 
 | Type   | Polished Type   | Abilities                              | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Krabby](Krabby.md)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](Voltorb.md)&nbsp;&#8594;
+&#8592;&nbsp;[Krabby](Krabby)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](Voltorb)&nbsp;&#8594;

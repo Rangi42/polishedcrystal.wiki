@@ -1,4 +1,4 @@
-&#8592;&nbsp;[GravelerPlain](GravelerPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudeAlolan](GeodudeAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&#8594;
 ## GolemPlain
 
 | Type         | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[GravelerPlain](GravelerPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudeAlolan](GeodudeAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&#8594;

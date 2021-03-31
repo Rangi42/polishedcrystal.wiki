@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Venusaur](Venusaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Venusaur](Venusaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon)&nbsp;&#8594;
 ## Charmander
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       16 | [Charmeleon](Charmeleon.md) |
+| Evolve Level     |       16 | [Charmeleon](Charmeleon) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -76,4 +76,4 @@
 
 
 
-&#8592;&nbsp;[Venusaur](Venusaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Venusaur](Venusaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon)&nbsp;&#8594;

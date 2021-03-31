@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Golduck](Golduck.md)&nbsp;&nbsp;&nbsp;&nbsp;[Primeape](Primeape.md)&nbsp;&#8594;
+&#8592;&nbsp;[Golduck](Golduck)&nbsp;&nbsp;&nbsp;&nbsp;[Primeape](Primeape)&nbsp;&#8594;
 ## Mankey
 
 | Type     | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       28 | [Primeape](Primeape.md) |
+| Evolve Level     |       28 | [Primeape](Primeape) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -87,4 +87,4 @@
 
 
 
-&#8592;&nbsp;[Golduck](Golduck.md)&nbsp;&nbsp;&nbsp;&nbsp;[Primeape](Primeape.md)&nbsp;&#8594;
+&#8592;&nbsp;[Golduck](Golduck)&nbsp;&nbsp;&nbsp;&nbsp;[Primeape](Primeape)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Charmeleon](Charmeleon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Squirtle](Squirtle.md)&nbsp;&#8594;
+&#8592;&nbsp;[Charmeleon](Charmeleon)&nbsp;&nbsp;&nbsp;&nbsp;[Squirtle](Squirtle)&nbsp;&#8594;
 ## Charizard
 
 | Type         | Polished Type   | Abilities                   | Polished Abilities              | Bst                              | Polished Bst                     | Egg Groups      |
@@ -82,4 +82,4 @@
 
 
 
-&#8592;&nbsp;[Charmeleon](Charmeleon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Squirtle](Squirtle.md)&nbsp;&#8594;
+&#8592;&nbsp;[Charmeleon](Charmeleon)&nbsp;&nbsp;&nbsp;&nbsp;[Squirtle](Squirtle)&nbsp;&#8594;

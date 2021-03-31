@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Sunflora](Sunflora.md)&nbsp;&nbsp;&nbsp;&nbsp;[Yanmega](Yanmega.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sunflora](Sunflora)&nbsp;&nbsp;&nbsp;&nbsp;[Yanmega](Yanmega)&nbsp;&#8594;
 ## Yanma
 
 | Type        | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method       | Evolution             |
 |:-----------------|:-------------|:----------------------|
-| Evolve Move      | Ancientpower | [Yanmega](Yanmega.md) |
+| Evolve Move      | Ancientpower | [Yanmega](Yanmega) |
 
 | Level    | Move                    |
 |:---------|:------------------------|
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[Sunflora](Sunflora.md)&nbsp;&nbsp;&nbsp;&nbsp;[Yanmega](Yanmega.md)&nbsp;&#8594;
+&#8592;&nbsp;[Sunflora](Sunflora)&nbsp;&nbsp;&nbsp;&nbsp;[Yanmega](Yanmega)&nbsp;&#8594;

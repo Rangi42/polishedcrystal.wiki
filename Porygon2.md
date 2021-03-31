@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Donphan](Donphan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ.md)&nbsp;&#8594;
+&#8592;&nbsp;[Donphan](Donphan)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ)&nbsp;&#8594;
 ## Porygon2
 
 | Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Holding   | Dubious Disc | [Porygon Z](Porygon Z.md) |
+| Evolve Holding   | Dubious Disc | [Porygon Z](Porygon Z) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -66,4 +66,4 @@
 
 
 
-&#8592;&nbsp;[Donphan](Donphan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ.md)&nbsp;&#8594;
+&#8592;&nbsp;[Donphan](Donphan)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ)&nbsp;&#8594;

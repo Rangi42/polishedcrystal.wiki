@@ -1,4 +1,4 @@
-&#8592;&nbsp;[GrimerPlain](GrimerPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain)&nbsp;&#8594;
 ## GrimerAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   |   Method | Evolution     |
 |:-----------------|---------:|:--------------|
-| Evolve Level     |       38 | [Muk](Muk.md) |
+| Evolve Level     |       38 | [Muk](Muk) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -69,4 +69,4 @@
 
 
 
-&#8592;&nbsp;[GrimerPlain](GrimerPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain)&nbsp;&#8594;

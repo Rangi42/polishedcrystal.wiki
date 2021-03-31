@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Psyduck](Psyduck.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mankey](Mankey.md)&nbsp;&#8594;
+&#8592;&nbsp;[Psyduck](Psyduck)&nbsp;&nbsp;&nbsp;&nbsp;[Mankey](Mankey)&nbsp;&#8594;
 ## Golduck
 
 | Type   | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -75,4 +75,4 @@
 
 
 
-&#8592;&nbsp;[Psyduck](Psyduck.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mankey](Mankey.md)&nbsp;&#8594;
+&#8592;&nbsp;[Psyduck](Psyduck)&nbsp;&nbsp;&nbsp;&nbsp;[Mankey](Mankey)&nbsp;&#8594;

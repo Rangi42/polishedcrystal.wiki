@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Bellsprout](Bellsprout.md)&nbsp;&nbsp;&nbsp;&nbsp;[Victreebel](Victreebel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bellsprout](Bellsprout)&nbsp;&nbsp;&nbsp;&nbsp;[Victreebel](Victreebel)&nbsp;&#8594;
 ## Weepinbell
 
 | Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution                   |
 |:-----------------|:-----------|:----------------------------|
-| Evolve Item      | Leaf Stone | [Victreebel](Victreebel.md) |
+| Evolve Item      | Leaf Stone | [Victreebel](Victreebel) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -57,4 +57,4 @@
 
 
 
-&#8592;&nbsp;[Bellsprout](Bellsprout.md)&nbsp;&nbsp;&nbsp;&nbsp;[Victreebel](Victreebel.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bellsprout](Bellsprout)&nbsp;&nbsp;&nbsp;&nbsp;[Victreebel](Victreebel)&nbsp;&#8594;

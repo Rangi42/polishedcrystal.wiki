@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Skarmory](Skarmory.md)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom.md)&nbsp;&#8594;
+&#8592;&nbsp;[Skarmory](Skarmory)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom)&nbsp;&#8594;
 ## Houndour
 
 | Type       | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       24 | [Houndoom](Houndoom.md) |
+| Evolve Level     |       24 | [Houndoom](Houndoom) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,4 +73,4 @@
 
 
 
-&#8592;&nbsp;[Skarmory](Skarmory.md)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom.md)&nbsp;&#8594;
+&#8592;&nbsp;[Skarmory](Skarmory)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom)&nbsp;&#8594;

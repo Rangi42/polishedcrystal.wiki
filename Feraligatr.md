@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Croconaw](Croconaw.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sentret](Sentret.md)&nbsp;&#8594;
+&#8592;&nbsp;[Croconaw](Croconaw)&nbsp;&nbsp;&nbsp;&nbsp;[Sentret](Sentret)&nbsp;&#8594;
 ## Feraligatr
 
 | Type   | Polished Type   | Abilities                     | Polished Abilities               | Bst                              | Polished Bst   | Egg Groups       |
@@ -80,4 +80,4 @@
 
 
 
-&#8592;&nbsp;[Croconaw](Croconaw.md)&nbsp;&nbsp;&nbsp;&nbsp;[Sentret](Sentret.md)&nbsp;&#8594;
+&#8592;&nbsp;[Croconaw](Croconaw)&nbsp;&nbsp;&nbsp;&nbsp;[Sentret](Sentret)&nbsp;&#8594;

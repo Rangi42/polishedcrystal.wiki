@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Kingdra](Kingdra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Donphan](Donphan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kingdra](Kingdra)&nbsp;&nbsp;&nbsp;&nbsp;[Donphan](Donphan)&nbsp;&#8594;
 ## Phanpy
 
 | Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       25 | [Donphan](Donphan.md) |
+| Evolve Level     |       25 | [Donphan](Donphan) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Kingdra](Kingdra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Donphan](Donphan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kingdra](Kingdra)&nbsp;&nbsp;&nbsp;&nbsp;[Donphan](Donphan)&nbsp;&#8594;

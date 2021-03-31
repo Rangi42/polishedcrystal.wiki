@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Espeon](Espeon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](Murkrow.md)&nbsp;&#8594;
+&#8592;&nbsp;[Espeon](Espeon)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](Murkrow)&nbsp;&#8594;
 ## Umbreon
 
 | Type   | Polished Type   | Abilities                             | Polished Abilities                    | Bst                              | Polished Bst   | Egg Groups     |
@@ -59,4 +59,4 @@
 
 
 
-&#8592;&nbsp;[Espeon](Espeon.md)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](Murkrow.md)&nbsp;&#8594;
+&#8592;&nbsp;[Espeon](Espeon)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](Murkrow)&nbsp;&#8594;

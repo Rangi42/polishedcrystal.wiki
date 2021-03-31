@@ -1,4 +1,4 @@
-&#8592;&nbsp;[RapidashPlain](RapidashPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokePlain](SlowpokePlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[RapidashPlain](RapidashPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokePlain](SlowpokePlain)&nbsp;&#8594;
 ## RapidashGalarian
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -58,4 +58,4 @@
 
 
 
-&#8592;&nbsp;[RapidashPlain](RapidashPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokePlain](SlowpokePlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[RapidashPlain](RapidashPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokePlain](SlowpokePlain)&nbsp;&#8594;

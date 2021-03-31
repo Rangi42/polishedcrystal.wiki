@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Ivysaur](Ivysaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Charmander](Charmander.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ivysaur](Ivysaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmander](Charmander)&nbsp;&#8594;
 ## Venusaur
 
 | Type          | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -66,4 +66,4 @@
 
 
 
-&#8592;&nbsp;[Ivysaur](Ivysaur.md)&nbsp;&nbsp;&nbsp;&nbsp;[Charmander](Charmander.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ivysaur](Ivysaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmander](Charmander)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[GolemPlain](GolemPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerAlolan](GravelerAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GolemPlain](GolemPlain)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&#8594;
 ## GeodudeAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       25 | [Graveler](Graveler.md) |
+| Evolve Level     |       25 | [Graveler](Graveler) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -75,4 +75,4 @@
 
 
 
-&#8592;&nbsp;[GolemPlain](GolemPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerAlolan](GravelerAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[GolemPlain](GolemPlain)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&#8594;

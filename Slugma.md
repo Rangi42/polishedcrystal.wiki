@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Ursaring](Ursaring.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](Magcargo.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ursaring](Ursaring)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](Magcargo)&nbsp;&#8594;
 ## Slugma
 
 | Type   | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       38 | [Magcargo](Magcargo.md) |
+| Evolve Level     |       38 | [Magcargo](Magcargo) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -61,4 +61,4 @@
 
 
 
-&#8592;&nbsp;[Ursaring](Ursaring.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](Magcargo.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ursaring](Ursaring)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](Magcargo)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Magmortar](Magmortar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magmortar](Magmortar)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey)&nbsp;&#8594;
 ## Miltank
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -79,4 +79,4 @@
 
 
 
-&#8592;&nbsp;[Magmortar](Magmortar.md)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey.md)&nbsp;&#8594;
+&#8592;&nbsp;[Magmortar](Magmortar)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey)&nbsp;&#8594;

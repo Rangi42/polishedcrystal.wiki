@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Glaceon](Glaceon.md)
+&#8592;&nbsp;[Glaceon](Glaceon)
 ## Sylveon
 
 | Type   | Polished Type   | Abilities                        | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
@@ -57,4 +57,4 @@
 
 
 
-&#8592;&nbsp;[Glaceon](Glaceon.md)
+&#8592;&nbsp;[Glaceon](Glaceon)

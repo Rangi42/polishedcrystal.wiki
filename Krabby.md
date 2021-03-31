@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Hypno](Hypno.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kingler](Kingler.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hypno](Hypno)&nbsp;&nbsp;&nbsp;&nbsp;[Kingler](Kingler)&nbsp;&#8594;
 ## Krabby
 
 | Type   | Polished Type   | Abilities                              | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Kingler](Kingler.md) |
+| Evolve Level     |       28 | [Kingler](Kingler) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -72,4 +72,4 @@
 
 
 
-&#8592;&nbsp;[Hypno](Hypno.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kingler](Kingler.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hypno](Hypno)&nbsp;&nbsp;&nbsp;&nbsp;[Kingler](Kingler)&nbsp;&#8594;

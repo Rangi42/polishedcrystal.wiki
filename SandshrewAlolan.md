@@ -1,4 +1,4 @@
-&#8592;&nbsp;[SandshrewPlain](SandshrewPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashPlain](SandslashPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[SandshrewPlain](SandshrewPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashPlain](SandslashPlain)&nbsp;&#8594;
 ## SandshrewAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   | Method    | Evolution                 |
 |:-----------------|:----------|:--------------------------|
-| Evolve Item      | Ice Stone | [Sandslash](Sandslash.md) |
+| Evolve Item      | Ice Stone | [Sandslash](Sandslash) |
 
 | Level    | Move                            |
 |:---------|:--------------------------------|
@@ -88,4 +88,4 @@
 
 
 
-&#8592;&nbsp;[SandshrewPlain](SandshrewPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashPlain](SandslashPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[SandshrewPlain](SandshrewPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashPlain](SandslashPlain)&nbsp;&#8594;

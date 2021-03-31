@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Poliwrath](Poliwrath.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](Kadabra.md)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwrath](Poliwrath)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](Kadabra)&nbsp;&#8594;
 ## Abra
 
 | Type    | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Kadabra](Kadabra.md) |
+| Evolve Level     |       16 | [Kadabra](Kadabra) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Poliwrath](Poliwrath.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](Kadabra.md)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwrath](Poliwrath)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](Kadabra)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Lugia](Lugia.md)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi.md)&nbsp;&#8594;
+&#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi)&nbsp;&#8594;
 ## HoOh
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -75,4 +75,4 @@
 
 
 
-&#8592;&nbsp;[Lugia](Lugia.md)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi.md)&nbsp;&#8594;
+&#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[VulpixPlain](VulpixPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesPlain](NinetalesPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&#8594;
 ## VulpixAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   | Method    | Evolution                 |
 |:-----------------|:----------|:--------------------------|
-| Evolve Item      | Ice Stone | [Ninetales](Ninetales.md) |
+| Evolve Item      | Ice Stone | [Ninetales](Ninetales) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -72,4 +72,4 @@
 
 
 
-&#8592;&nbsp;[VulpixPlain](VulpixPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesPlain](NinetalesPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&#8594;

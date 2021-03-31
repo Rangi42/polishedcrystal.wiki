@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Phanpy](Phanpy.md)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon2](Porygon2.md)&nbsp;&#8594;
+&#8592;&nbsp;[Phanpy](Phanpy)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon2](Porygon2)&nbsp;&#8594;
 ## Donphan
 
 | Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Phanpy](Phanpy.md)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon2](Porygon2.md)&nbsp;&#8594;
+&#8592;&nbsp;[Phanpy](Phanpy)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon2](Porygon2)&nbsp;&#8594;

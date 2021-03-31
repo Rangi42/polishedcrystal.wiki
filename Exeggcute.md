@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Electrode](Electrode.md)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorPlain](ExeggutorPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Electrode](Electrode)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&#8594;
 ## Exeggcute
 
 | Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,8 +7,8 @@
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Item      | Leaf Stone   | [Exeggutor](Exeggutor.md) |
-| Evolve Item      | Odd Souvenir | [Exeggutor](Exeggutor.md) |
+| Evolve Item      | Leaf Stone   | [Exeggutor](Exeggutor) |
+| Evolve Item      | Odd Souvenir | [Exeggutor](Exeggutor) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[Electrode](Electrode.md)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorPlain](ExeggutorPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Electrode](Electrode)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&#8594;

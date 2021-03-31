@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Dewgong](Dewgong.md)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](GrimerAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dewgong](Dewgong)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&#8594;
 ## GrimerPlain
 
 | Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution     |
 |:-----------------|---------:|:--------------|
-| Evolve Level     |       38 | [Muk](Muk.md) |
+| Evolve Level     |       38 | [Muk](Muk) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Dewgong](Dewgong.md)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](GrimerAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dewgong](Dewgong)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&#8594;

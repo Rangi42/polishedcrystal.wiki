@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Hitmontop](Hitmontop.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](Electivire.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmontop](Hitmontop)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](Electivire)&nbsp;&#8594;
 ## Elekid
 
 | Type     | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Electabuzz](Electabuzz.md) |
+| Evolve Level     |       30 | [Electabuzz](Electabuzz) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Hitmontop](Hitmontop.md)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](Electivire.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmontop](Hitmontop)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](Electivire)&nbsp;&#8594;

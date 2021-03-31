@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Snorlax](Snorlax.md)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoGalarian](ArticunoGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[Snorlax](Snorlax)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoGalarian](ArticunoGalarian)&nbsp;&#8594;
 ## ArticunoPlain
 
 | Type        | Polished Type   | Abilities                      | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups   |
@@ -62,4 +62,4 @@
 
 
 
-&#8592;&nbsp;[Snorlax](Snorlax.md)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoGalarian](ArticunoGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[Snorlax](Snorlax)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoGalarian](ArticunoGalarian)&nbsp;&#8594;

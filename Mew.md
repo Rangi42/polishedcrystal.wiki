@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Mewtwo](Mewtwo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](Chikorita.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mewtwo](Mewtwo)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](Chikorita)&nbsp;&#8594;
 ## Mew
 
 | Type    | Polished Type   | Abilities                             | Polished Abilities                    | Bst                               | Polished Bst   | Egg Groups   |
@@ -138,4 +138,4 @@
 
 
 
-&#8592;&nbsp;[Mewtwo](Mewtwo.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](Chikorita.md)&nbsp;&#8594;
+&#8592;&nbsp;[Mewtwo](Mewtwo)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](Chikorita)&nbsp;&#8594;

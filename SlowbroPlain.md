@@ -1,4 +1,4 @@
-&#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&#8594;
 ## SlowbroPlain
 
 | Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
@@ -86,4 +86,4 @@
 
 
 
-&#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&#8594;

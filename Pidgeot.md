@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Pidgeotto](Pidgeotto.md)&nbsp;&nbsp;&nbsp;&nbsp;[RattataPlain](RattataPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&nbsp;&nbsp;&nbsp;[RattataPlain](RattataPlain)&nbsp;&#8594;
 ## Pidgeot
 
 | Type           | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
@@ -51,4 +51,4 @@
 
 
 
-&#8592;&nbsp;[Pidgeotto](Pidgeotto.md)&nbsp;&nbsp;&nbsp;&nbsp;[RattataPlain](RattataPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&nbsp;&nbsp;&nbsp;[RattataPlain](RattataPlain)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Ekans](Ekans.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](Pikachu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ekans](Ekans)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](Pikachu)&nbsp;&#8594;
 ## Arbok
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -62,4 +62,4 @@
 
 
 
-&#8592;&nbsp;[Ekans](Ekans.md)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](Pikachu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ekans](Ekans)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](Pikachu)&nbsp;&#8594;

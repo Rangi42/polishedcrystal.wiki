@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Tentacruel](Tentacruel.md)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](GravelerPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tentacruel](Tentacruel)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&#8594;
 ## GeodudePlain
 
 | Type         | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       25 | [Graveler](Graveler.md) |
+| Evolve Level     |       25 | [Graveler](Graveler) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Tentacruel](Tentacruel.md)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](GravelerPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tentacruel](Tentacruel)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&#8594;

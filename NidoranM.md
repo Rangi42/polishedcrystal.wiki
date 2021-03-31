@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Nidoqueen](Nidoqueen.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorino](Nidorino.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidoqueen](Nidoqueen)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorino](Nidorino)&nbsp;&#8594;
 ## NidoranM
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       16 | [Nidorino](Nidorino.md) |
+| Evolve Level     |       16 | [Nidorino](Nidorino) |
 
 | Level    | Move                            |
 |:---------|:--------------------------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Nidoqueen](Nidoqueen.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorino](Nidorino.md)&nbsp;&#8594;
+&#8592;&nbsp;[Nidoqueen](Nidoqueen)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorino](Nidorino)&nbsp;&#8594;

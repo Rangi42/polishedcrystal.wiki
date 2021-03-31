@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Tangela](Tangela.md)&nbsp;&nbsp;&nbsp;&nbsp;[Horsea](Horsea.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tangela](Tangela)&nbsp;&nbsp;&nbsp;&nbsp;[Horsea](Horsea)&nbsp;&#8594;
 ## Kangaskhan
 
 | Type   | Polished Type   | Abilities                        | Polished Abilities                 | Bst                               | Polished Bst   | Egg Groups       |
@@ -91,4 +91,4 @@
 
 
 
-&#8592;&nbsp;[Tangela](Tangela.md)&nbsp;&nbsp;&nbsp;&nbsp;[Horsea](Horsea.md)&nbsp;&#8594;
+&#8592;&nbsp;[Tangela](Tangela)&nbsp;&nbsp;&nbsp;&nbsp;[Horsea](Horsea)&nbsp;&#8594;

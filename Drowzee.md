@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Onix](Onix.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hypno](Hypno.md)&nbsp;&#8594;
+&#8592;&nbsp;[Onix](Onix)&nbsp;&nbsp;&nbsp;&nbsp;[Hypno](Hypno)&nbsp;&#8594;
 ## Drowzee
 
 | Type    | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution         |
 |:-----------------|---------:|:------------------|
-| Evolve Level     |       26 | [Hypno](Hypno.md) |
+| Evolve Level     |       26 | [Hypno](Hypno) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -77,4 +77,4 @@
 
 
 
-&#8592;&nbsp;[Onix](Onix.md)&nbsp;&nbsp;&nbsp;&nbsp;[Hypno](Hypno.md)&nbsp;&#8594;
+&#8592;&nbsp;[Onix](Onix)&nbsp;&nbsp;&nbsp;&nbsp;[Hypno](Hypno)&nbsp;&#8594;

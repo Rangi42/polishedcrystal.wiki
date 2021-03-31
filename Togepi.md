@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Seadra](Seadra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togetic](Togetic.md)&nbsp;&#8594;
+&#8592;&nbsp;[Seadra](Seadra)&nbsp;&nbsp;&nbsp;&nbsp;[Togetic](Togetic)&nbsp;&#8594;
 ## Togepi
 
 | Type   | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Togetic](Togetic.md) |
+| Evolve Happiness | Tr Anytime | [Togetic](Togetic) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -78,4 +78,4 @@
 
 
 
-&#8592;&nbsp;[Seadra](Seadra.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togetic](Togetic.md)&nbsp;&#8594;
+&#8592;&nbsp;[Seadra](Seadra)&nbsp;&nbsp;&nbsp;&nbsp;[Togetic](Togetic)&nbsp;&#8594;

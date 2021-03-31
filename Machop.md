@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Alakazam](Alakazam.md)&nbsp;&nbsp;&nbsp;&nbsp;[Machoke](Machoke.md)&nbsp;&#8594;
+&#8592;&nbsp;[Alakazam](Alakazam)&nbsp;&nbsp;&nbsp;&nbsp;[Machoke](Machoke)&nbsp;&#8594;
 ## Machop
 
 | Type     | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Machoke](Machoke.md) |
+| Evolve Level     |       28 | [Machoke](Machoke) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -79,4 +79,4 @@
 
 
 
-&#8592;&nbsp;[Alakazam](Alakazam.md)&nbsp;&nbsp;&nbsp;&nbsp;[Machoke](Machoke.md)&nbsp;&#8594;
+&#8592;&nbsp;[Alakazam](Alakazam)&nbsp;&nbsp;&nbsp;&nbsp;[Machoke](Machoke)&nbsp;&#8594;

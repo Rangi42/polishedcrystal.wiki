@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Gastly](Gastly.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gengar](Gengar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gastly](Gastly)&nbsp;&nbsp;&nbsp;&nbsp;[Gengar](Gengar)&nbsp;&#8594;
 ## Haunter
 
 | Type          | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution           |
 |:-----------------|:-----------|:--------------------|
-| Evolve Evs       | Mon Spd Ev | [Gengar](Gengar.md) |
+| Evolve Evs       | Mon Spd Ev | [Gengar](Gengar) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Gastly](Gastly.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gengar](Gengar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gastly](Gastly)&nbsp;&nbsp;&nbsp;&nbsp;[Gengar](Gengar)&nbsp;&#8594;

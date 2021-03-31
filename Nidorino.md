@@ -1,4 +1,4 @@
-&#8592;&nbsp;[NidoranM](NidoranM.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](Nidoking.md)&nbsp;&#8594;
+&#8592;&nbsp;[NidoranM](NidoranM)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](Nidoking)&nbsp;&#8594;
 ## Nidorino
 
 | Type   | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Item      | Moon Stone | [Nidoking](Nidoking.md) |
+| Evolve Item      | Moon Stone | [Nidoking](Nidoking) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[NidoranM](NidoranM.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](Nidoking.md)&nbsp;&#8594;
+&#8592;&nbsp;[NidoranM](NidoranM)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](Nidoking)&nbsp;&#8594;

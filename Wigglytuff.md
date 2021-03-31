@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Jigglypuff](Jigglypuff.md)&nbsp;&nbsp;&nbsp;&nbsp;[Zubat](Zubat.md)&nbsp;&#8594;
+&#8592;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&nbsp;&nbsp;&nbsp;[Zubat](Zubat)&nbsp;&#8594;
 ## Wigglytuff
 
 | Type          | Polished Type   | Abilities                      | Polished Abilities                  | Bst                               | Polished Bst                      | Egg Groups   |
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[Jigglypuff](Jigglypuff.md)&nbsp;&nbsp;&nbsp;&nbsp;[Zubat](Zubat.md)&nbsp;&#8594;
+&#8592;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&nbsp;&nbsp;&nbsp;[Zubat](Zubat)&nbsp;&#8594;

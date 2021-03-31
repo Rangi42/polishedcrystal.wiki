@@ -1,4 +1,4 @@
-&#8592;&nbsp;[SandslashAlolan](SandslashAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorina](Nidorina.md)&nbsp;&#8594;
+&#8592;&nbsp;[SandslashAlolan](SandslashAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorina](Nidorina)&nbsp;&#8594;
 ## NidoranF
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -6,7 +6,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       16 | [Nidorina](Nidorina.md) |
+| Evolve Level     |       16 | [Nidorina](Nidorina) |
 
 | Level    | Move                            |
 |:---------|:--------------------------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[SandslashAlolan](SandslashAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorina](Nidorina.md)&nbsp;&#8594;
+&#8592;&nbsp;[SandslashAlolan](SandslashAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorina](Nidorina)&nbsp;&#8594;

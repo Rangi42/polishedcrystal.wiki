@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Chikorita](Chikorita.md)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](Meganium.md)&nbsp;&#8594;
+&#8592;&nbsp;[Chikorita](Chikorita)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](Meganium)&nbsp;&#8594;
 ## Bayleef
 
 | Type   | Polished Type   | Abilities                      | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       32 | [Meganium](Meganium.md) |
+| Evolve Level     |       32 | [Meganium](Meganium) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Chikorita](Chikorita.md)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](Meganium.md)&nbsp;&#8594;
+&#8592;&nbsp;[Chikorita](Chikorita)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](Meganium)&nbsp;&#8594;

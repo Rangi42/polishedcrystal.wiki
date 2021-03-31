@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Hitmonlee](Hitmonlee.md)&nbsp;&nbsp;&nbsp;&nbsp;[Koffing](Koffing.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&nbsp;&nbsp;&nbsp;[Koffing](Koffing)&nbsp;&#8594;
 ## Hitmonchan
 
 | Type     | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
@@ -66,4 +66,4 @@
 
 
 
-&#8592;&nbsp;[Hitmonlee](Hitmonlee.md)&nbsp;&nbsp;&nbsp;&nbsp;[Koffing](Koffing.md)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&nbsp;&nbsp;&nbsp;[Koffing](Koffing)&nbsp;&#8594;

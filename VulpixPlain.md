@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Clefable](Clefable.md)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](VulpixAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Clefable](Clefable)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&#8594;
 ## VulpixPlain
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Fire Stone | [Ninetales](Ninetales.md) |
+| Evolve Item      | Fire Stone | [Ninetales](Ninetales) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -76,4 +76,4 @@
 
 
 
-&#8592;&nbsp;[Clefable](Clefable.md)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](VulpixAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Clefable](Clefable)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&#8594;

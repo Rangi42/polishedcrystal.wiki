@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Kabuto](Kabuto.md)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kabuto](Kabuto)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&#8594;
 ## Kabutops
 
 | Type        | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[Kabuto](Kabuto.md)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl.md)&nbsp;&#8594;
+&#8592;&nbsp;[Kabuto](Kabuto)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&#8594;

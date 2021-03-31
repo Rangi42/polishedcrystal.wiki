@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Gyarados](Gyarados.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](Ditto.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gyarados](Gyarados)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](Ditto)&nbsp;&#8594;
 ## Lapras
 
 | Type       | Polished Type   | Abilities                            | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups       |
@@ -81,4 +81,4 @@
 
 
 
-&#8592;&nbsp;[Gyarados](Gyarados.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](Ditto.md)&nbsp;&#8594;
+&#8592;&nbsp;[Gyarados](Gyarados)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](Ditto)&nbsp;&#8594;

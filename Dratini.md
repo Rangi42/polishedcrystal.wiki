@@ -1,4 +1,4 @@
-&#8592;&nbsp;[MoltresGalarian](MoltresGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonair](Dragonair.md)&nbsp;&#8594;
+&#8592;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonair](Dragonair)&nbsp;&#8594;
 ## Dratini
 
 | Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       30 | [Dragonair](Dragonair.md) |
+| Evolve Level     |       30 | [Dragonair](Dragonair) |
 
 | Level    | Move                                          |
 |:---------|:----------------------------------------------|
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[MoltresGalarian](MoltresGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonair](Dragonair.md)&nbsp;&#8594;
+&#8592;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonair](Dragonair)&nbsp;&#8594;

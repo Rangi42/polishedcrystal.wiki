@@ -1,4 +1,4 @@
-&#8592;&nbsp;[SandslashPlain](SandslashPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranF](NidoranF.md)&nbsp;&#8594;
+&#8592;&nbsp;[SandslashPlain](SandslashPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranF](NidoranF)&nbsp;&#8594;
 ## SandslashAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -72,4 +72,4 @@
 
 
 
-&#8592;&nbsp;[SandslashPlain](SandslashPlain.md)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranF](NidoranF.md)&nbsp;&#8594;
+&#8592;&nbsp;[SandslashPlain](SandslashPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranF](NidoranF)&nbsp;&#8594;

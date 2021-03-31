@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Wigglytuff](Wigglytuff.md)&nbsp;&nbsp;&nbsp;&nbsp;[Golbat](Golbat.md)&nbsp;&#8594;
+&#8592;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&nbsp;&nbsp;&nbsp;[Golbat](Golbat)&nbsp;&#8594;
 ## Zubat
 
 | Type           | Polished Type   | Abilities                             | Polished Abilities                     | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       22 | [Golbat](Golbat.md) |
+| Evolve Level     |       22 | [Golbat](Golbat) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -69,4 +69,4 @@
 
 
 
-&#8592;&nbsp;[Wigglytuff](Wigglytuff.md)&nbsp;&nbsp;&nbsp;&nbsp;[Golbat](Golbat.md)&nbsp;&#8594;
+&#8592;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&nbsp;&nbsp;&nbsp;[Golbat](Golbat)&nbsp;&#8594;

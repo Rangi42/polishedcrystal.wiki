@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Chansey](Chansey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Chansey](Chansey)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&#8594;
 ## Tangela
 
 | Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Move      | Ancientpower | [Tangrowth](Tangrowth.md) |
+| Evolve Move      | Ancientpower | [Tangrowth](Tangrowth) |
 
 | Level    | Move                      |
 |:---------|:--------------------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Chansey](Chansey.md)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Chansey](Chansey)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&#8594;

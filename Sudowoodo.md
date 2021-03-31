@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Bellossom](Bellossom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](Politoed.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bellossom](Bellossom)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](Politoed)&nbsp;&#8594;
 ## Sudowoodo
 
 | Type   | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Bellossom](Bellossom.md)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](Politoed.md)&nbsp;&#8594;
+&#8592;&nbsp;[Bellossom](Bellossom)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](Politoed)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Venomoth](Venomoth.md)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](DiglettAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Venomoth](Venomoth)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&#8594;
 ## DiglettPlain
 
 | Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       26 | [Dugtrio](Dugtrio.md) |
+| Evolve Level     |       26 | [Dugtrio](Dugtrio) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -69,4 +69,4 @@
 
 
 
-&#8592;&nbsp;[Venomoth](Venomoth.md)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](DiglettAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[Venomoth](Venomoth)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&#8594;

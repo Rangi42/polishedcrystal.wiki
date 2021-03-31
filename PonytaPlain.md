@@ -1,4 +1,4 @@
-&#8592;&nbsp;[GolemAlolan](GolemAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&#8594;
 ## PonytaPlain
 
 | Type   | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Rapidash](Rapidash.md) |
+| Evolve Level     |       40 | [Rapidash](Rapidash) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[GolemAlolan](GolemAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Meganium](Meganium.md)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava.md)&nbsp;&#8594;
+&#8592;&nbsp;[Meganium](Meganium)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava)&nbsp;&#8594;
 ## Cyndaquil
 
 | Type   | Polished Type   | Abilities                | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       14 | [Quilava](Quilava.md) |
+| Evolve Level     |       14 | [Quilava](Quilava) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Meganium](Meganium.md)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava.md)&nbsp;&#8594;
+&#8592;&nbsp;[Meganium](Meganium)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava)&nbsp;&#8594;

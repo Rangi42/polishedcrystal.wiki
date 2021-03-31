@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Ditto](Ditto.md)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](Vaporeon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ditto](Ditto)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](Vaporeon)&nbsp;&#8594;
 ## Eevee
 
 | Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,14 +7,14 @@
 
 | Evolution Type   | Method       | Evolution               |
 |:-----------------|:-------------|:------------------------|
-| Evolve Item      | Thunderstone | [Jolteon](Jolteon.md)   |
-| Evolve Item      | Water Stone  | [Vaporeon](Vaporeon.md) |
-| Evolve Item      | Fire Stone   | [Flareon](Flareon.md)   |
-| Evolve Item      | Shiny Stone  | [Sylveon](Sylveon.md)   |
-| Evolve Location  | Ilex Forest  | [Leafeon](Leafeon.md)   |
-| Evolve Location  | Ice Path     | [Glaceon](Glaceon.md)   |
-| Evolve Happiness | Tr Mornday   | [Espeon](Espeon.md)     |
-| Evolve Happiness | Tr Evenite   | [Umbreon](Umbreon.md)   |
+| Evolve Item      | Thunderstone | [Jolteon](Jolteon)   |
+| Evolve Item      | Water Stone  | [Vaporeon](Vaporeon) |
+| Evolve Item      | Fire Stone   | [Flareon](Flareon)   |
+| Evolve Item      | Shiny Stone  | [Sylveon](Sylveon)   |
+| Evolve Location  | Ilex Forest  | [Leafeon](Leafeon)   |
+| Evolve Location  | Ice Path     | [Glaceon](Glaceon)   |
+| Evolve Happiness | Tr Mornday   | [Espeon](Espeon)     |
+| Evolve Happiness | Tr Evenite   | [Umbreon](Umbreon)   |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -66,4 +66,4 @@
 
 
 
-&#8592;&nbsp;[Ditto](Ditto.md)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](Vaporeon.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ditto](Ditto)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](Vaporeon)&nbsp;&#8594;

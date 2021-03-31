@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Pinsir](Pinsir.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pinsir](Pinsir)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp)&nbsp;&#8594;
 ## Tauros
 
 | Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Pinsir](Pinsir.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp.md)&nbsp;&#8594;
+&#8592;&nbsp;[Pinsir](Pinsir)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp)&nbsp;&#8594;

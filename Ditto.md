@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Lapras](Lapras.md)&nbsp;&nbsp;&nbsp;&nbsp;[Eevee](Eevee.md)&nbsp;&#8594;
+&#8592;&nbsp;[Lapras](Lapras)&nbsp;&nbsp;&nbsp;&nbsp;[Eevee](Eevee)&nbsp;&#8594;
 ## Ditto
 
 | Type   | Polished Type   | Abilities                | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -11,4 +11,4 @@
 
 
 
-&#8592;&nbsp;[Lapras](Lapras.md)&nbsp;&nbsp;&nbsp;&nbsp;[Eevee](Eevee.md)&nbsp;&#8594;
+&#8592;&nbsp;[Lapras](Lapras)&nbsp;&nbsp;&nbsp;&nbsp;[Eevee](Eevee)&nbsp;&#8594;

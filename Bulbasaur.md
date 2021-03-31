@@ -1,4 +1,4 @@
-[Ivysaur](Ivysaur.md)&nbsp;&#8594;
+[Ivysaur](Ivysaur)&nbsp;&#8594;
 ## Bulbasaur
 
 | Type          | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Ivysaur](Ivysaur.md) |
+| Evolve Level     |       16 | [Ivysaur](Ivysaur) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -67,4 +67,4 @@
 
 
 
-[Ivysaur](Ivysaur.md)&nbsp;&#8594;
+[Ivysaur](Ivysaur)&nbsp;&#8594;

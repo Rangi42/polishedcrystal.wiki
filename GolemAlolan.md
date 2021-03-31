@@ -1,4 +1,4 @@
-&#8592;&nbsp;[GravelerAlolan](GravelerAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaPlain](PonytaPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&#8594;
 ## GolemAlolan
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -75,4 +75,4 @@
 
 
 
-&#8592;&nbsp;[GravelerAlolan](GravelerAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaPlain](PonytaPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&#8594;

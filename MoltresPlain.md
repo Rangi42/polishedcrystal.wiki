@@ -1,4 +1,4 @@
-&#8592;&nbsp;[ZapdosGalarian](ZapdosGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresGalarian](MoltresGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[ZapdosGalarian](ZapdosGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&#8594;
 ## MoltresPlain
 
 | Type         | Polished Type   | Abilities                      | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups   |
@@ -61,4 +61,4 @@
 
 
 
-&#8592;&nbsp;[ZapdosGalarian](ZapdosGalarian.md)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresGalarian](MoltresGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[ZapdosGalarian](ZapdosGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Munchlax](Munchlax.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior.md)&nbsp;&#8594;
+&#8592;&nbsp;[Munchlax](Munchlax)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior)&nbsp;&#8594;
 ## Magnezone
 
 | Type            | Polished Type   | Abilities                     | Polished Abilities              | Bst                              | Polished Bst   | Egg Groups       |
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Munchlax](Munchlax.md)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior.md)&nbsp;&#8594;
+&#8592;&nbsp;[Munchlax](Munchlax)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior)&nbsp;&#8594;

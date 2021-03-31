@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Togepi](Togepi.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togekiss](Togekiss.md)&nbsp;&#8594;
+&#8592;&nbsp;[Togepi](Togepi)&nbsp;&nbsp;&nbsp;&nbsp;[Togekiss](Togekiss)&nbsp;&#8594;
 ## Togetic
 
 | Type          | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups    |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method      | Evolution               |
 |:-----------------|:------------|:------------------------|
-| Evolve Item      | Shiny Stone | [Togekiss](Togekiss.md) |
+| Evolve Item      | Shiny Stone | [Togekiss](Togekiss) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -79,4 +79,4 @@
 
 
 
-&#8592;&nbsp;[Togepi](Togepi.md)&nbsp;&nbsp;&nbsp;&nbsp;[Togekiss](Togekiss.md)&nbsp;&#8594;
+&#8592;&nbsp;[Togepi](Togepi)&nbsp;&nbsp;&nbsp;&nbsp;[Togekiss](Togekiss)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Marill](Marill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ekans](Ekans.md)&nbsp;&#8594;
+&#8592;&nbsp;[Marill](Marill)&nbsp;&nbsp;&nbsp;&nbsp;[Ekans](Ekans)&nbsp;&#8594;
 ## Azumarill
 
 | Type         | Polished Type   | Abilities                         | Polished Abilities   | Bst                               | Polished Bst                      | Egg Groups     |
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Marill](Marill.md)&nbsp;&nbsp;&nbsp;&nbsp;[Ekans](Ekans.md)&nbsp;&#8594;
+&#8592;&nbsp;[Marill](Marill)&nbsp;&nbsp;&nbsp;&nbsp;[Ekans](Ekans)&nbsp;&#8594;

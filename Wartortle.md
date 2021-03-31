@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Squirtle](Squirtle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Blastoise](Blastoise.md)&nbsp;&#8594;
+&#8592;&nbsp;[Squirtle](Squirtle)&nbsp;&nbsp;&nbsp;&nbsp;[Blastoise](Blastoise)&nbsp;&#8594;
 ## Wartortle
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       36 | [Blastoise](Blastoise.md) |
+| Evolve Level     |       36 | [Blastoise](Blastoise) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Squirtle](Squirtle.md)&nbsp;&nbsp;&nbsp;&nbsp;[Blastoise](Blastoise.md)&nbsp;&#8594;
+&#8592;&nbsp;[Squirtle](Squirtle)&nbsp;&nbsp;&nbsp;&nbsp;[Blastoise](Blastoise)&nbsp;&#8594;

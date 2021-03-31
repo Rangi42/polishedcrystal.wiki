@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Flaaffy](Flaaffy.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bellossom](Bellossom.md)&nbsp;&#8594;
+&#8592;&nbsp;[Flaaffy](Flaaffy)&nbsp;&nbsp;&nbsp;&nbsp;[Bellossom](Bellossom)&nbsp;&#8594;
 ## Ampharos
 
 | Type     | Polished Type    | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups      |
@@ -74,4 +74,4 @@
 
 
 
-&#8592;&nbsp;[Flaaffy](Flaaffy.md)&nbsp;&nbsp;&nbsp;&nbsp;[Bellossom](Bellossom.md)&nbsp;&#8594;
+&#8592;&nbsp;[Flaaffy](Flaaffy)&nbsp;&nbsp;&nbsp;&nbsp;[Bellossom](Bellossom)&nbsp;&#8594;

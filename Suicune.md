@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Entei](Entei.md)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Entei](Entei)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar)&nbsp;&#8594;
 ## Suicune
 
 | Type   | Polished Type   | Abilities                       | Polished Abilities                  | Bst                               | Polished Bst   | Egg Groups   |
@@ -69,4 +69,4 @@
 
 
 
-&#8592;&nbsp;[Entei](Entei.md)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Entei](Entei)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar)&nbsp;&#8594;

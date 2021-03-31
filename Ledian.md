@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Ledyba](Ledyba.md)&nbsp;&nbsp;&nbsp;&nbsp;[Spinarak](Spinarak.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ledyba](Ledyba)&nbsp;&nbsp;&nbsp;&nbsp;[Spinarak](Spinarak)&nbsp;&#8594;
 ## Ledian
 
 | Type        | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[Ledyba](Ledyba.md)&nbsp;&nbsp;&nbsp;&nbsp;[Spinarak](Spinarak.md)&nbsp;&#8594;
+&#8592;&nbsp;[Ledyba](Ledyba)&nbsp;&nbsp;&nbsp;&nbsp;[Spinarak](Spinarak)&nbsp;&#8594;

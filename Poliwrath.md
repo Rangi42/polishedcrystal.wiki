@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Poliwhirl](Poliwhirl.md)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](Abra.md)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](Abra)&nbsp;&#8594;
 ## Poliwrath
 
 | Type            | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Poliwhirl](Poliwhirl.md)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](Abra.md)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](Abra)&nbsp;&#8594;

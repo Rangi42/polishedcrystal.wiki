@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Rhyhorn](Rhyhorn.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey.md)&nbsp;&#8594;
+&#8592;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey)&nbsp;&#8594;
 ## Rhydon
 
 | Type         | Polished Type   | Abilities                          | Polished Abilities              | Bst                               | Polished Bst                      | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method    | Evolution                 |
 |:-----------------|:----------|:--------------------------|
-| Evolve Holding   | Protector | [Rhyperior](Rhyperior.md) |
+| Evolve Holding   | Protector | [Rhyperior](Rhyperior) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -91,4 +91,4 @@
 
 
 
-&#8592;&nbsp;[Rhyhorn](Rhyhorn.md)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey.md)&nbsp;&#8594;
+&#8592;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey)&nbsp;&#8594;

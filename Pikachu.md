@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Arbok](Arbok.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuPlain](RaichuPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Arbok](Arbok)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&#8594;
 ## Pikachu
 
 | Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups    |
@@ -7,8 +7,8 @@
 
 | Evolution Type   | Method       | Evolution           |
 |:-----------------|:-------------|:--------------------|
-| Evolve Item      | Thunderstone | [Raichu](Raichu.md) |
-| Evolve Item      | Odd Souvenir | [Raichu](Raichu.md) |
+| Evolve Item      | Thunderstone | [Raichu](Raichu) |
+| Evolve Item      | Odd Souvenir | [Raichu](Raichu) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -77,4 +77,4 @@
 
 
 
-&#8592;&nbsp;[Arbok](Arbok.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuPlain](RaichuPlain.md)&nbsp;&#8594;
+&#8592;&nbsp;[Arbok](Arbok)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&#8594;

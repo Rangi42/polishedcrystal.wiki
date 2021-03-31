@@ -1,4 +1,4 @@
-&#8592;&nbsp;[PersianAlolan](PersianAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Golduck](Golduck.md)&nbsp;&#8594;
+&#8592;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Golduck](Golduck)&nbsp;&#8594;
 ## Psyduck
 
 | Type   | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       33 | [Golduck](Golduck.md) |
+| Evolve Level     |       33 | [Golduck](Golduck) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -86,4 +86,4 @@
 
 
 
-&#8592;&nbsp;[PersianAlolan](PersianAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[Golduck](Golduck.md)&nbsp;&#8594;
+&#8592;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Golduck](Golduck)&nbsp;&#8594;

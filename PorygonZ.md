@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Porygon2](Porygon2.md)&nbsp;&nbsp;&nbsp;&nbsp;[Smeargle](Smeargle.md)&nbsp;&#8594;
+&#8592;&nbsp;[Porygon2](Porygon2)&nbsp;&nbsp;&nbsp;&nbsp;[Smeargle](Smeargle)&nbsp;&#8594;
 ## PorygonZ
 
 | Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
@@ -63,4 +63,4 @@
 
 
 
-&#8592;&nbsp;[Porygon2](Porygon2.md)&nbsp;&nbsp;&nbsp;&nbsp;[Smeargle](Smeargle.md)&nbsp;&#8594;
+&#8592;&nbsp;[Porygon2](Porygon2)&nbsp;&nbsp;&nbsp;&nbsp;[Smeargle](Smeargle)&nbsp;&#8594;

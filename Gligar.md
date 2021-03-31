@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Dunsparce](Dunsparce.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gliscor](Gliscor.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dunsparce](Dunsparce)&nbsp;&nbsp;&nbsp;&nbsp;[Gliscor](Gliscor)&nbsp;&#8594;
 ## Gligar
 
 | Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Razor Fang | [Gliscor](Gliscor.md) |
+| Evolve Holding   | Razor Fang | [Gliscor](Gliscor) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -83,4 +83,4 @@
 
 
 
-&#8592;&nbsp;[Dunsparce](Dunsparce.md)&nbsp;&nbsp;&nbsp;&nbsp;[Gliscor](Gliscor.md)&nbsp;&#8594;
+&#8592;&nbsp;[Dunsparce](Dunsparce)&nbsp;&nbsp;&nbsp;&nbsp;[Gliscor](Gliscor)&nbsp;&#8594;

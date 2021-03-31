@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Jynx](Jynx.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](Magmar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Jynx](Jynx)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](Magmar)&nbsp;&#8594;
 ## Electabuzz
 
 | Type     | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups             |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method      | Evolution                   |
 |:-----------------|:------------|:----------------------------|
-| Evolve Holding   | Electirizer | [Electivire](Electivire.md) |
+| Evolve Holding   | Electirizer | [Electivire](Electivire) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -70,4 +70,4 @@
 
 
 
-&#8592;&nbsp;[Jynx](Jynx.md)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](Magmar.md)&nbsp;&#8594;
+&#8592;&nbsp;[Jynx](Jynx)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](Magmar)&nbsp;&#8594;

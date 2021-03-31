@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Honchkrow](Honchkrow.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingGalarian](SlowkingGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[Honchkrow](Honchkrow)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingGalarian](SlowkingGalarian)&nbsp;&#8594;
 ## SlowkingPlain
 
 | Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
@@ -86,4 +86,4 @@
 
 
 
-&#8592;&nbsp;[Honchkrow](Honchkrow.md)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingGalarian](SlowkingGalarian.md)&nbsp;&#8594;
+&#8592;&nbsp;[Honchkrow](Honchkrow)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingGalarian](SlowkingGalarian)&nbsp;&#8594;

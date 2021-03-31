@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Natu](Natu.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mareep](Mareep.md)&nbsp;&#8594;
+&#8592;&nbsp;[Natu](Natu)&nbsp;&nbsp;&nbsp;&nbsp;[Mareep](Mareep)&nbsp;&#8594;
 ## Xatu
 
 | Type            | Polished Type   | Abilities                             | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
@@ -67,4 +67,4 @@
 
 
 
-&#8592;&nbsp;[Natu](Natu.md)&nbsp;&nbsp;&nbsp;&nbsp;[Mareep](Mareep.md)&nbsp;&#8594;
+&#8592;&nbsp;[Natu](Natu)&nbsp;&nbsp;&nbsp;&nbsp;[Mareep](Mareep)&nbsp;&#8594;

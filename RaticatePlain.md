@@ -1,4 +1,4 @@
-&#8592;&nbsp;[RattataAlolan](RattataAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](RaticateAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&#8594;
 ## RaticatePlain
 
 | Type   | Polished Type   | Abilities              | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[RattataAlolan](RattataAlolan.md)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](RaticateAlolan.md)&nbsp;&#8594;
+&#8592;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&#8594;

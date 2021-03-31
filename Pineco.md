@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Girafarig](Girafarig.md)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](Forretress.md)&nbsp;&#8594;
+&#8592;&nbsp;[Girafarig](Girafarig)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](Forretress)&nbsp;&#8594;
 ## Pineco
 
 | Type   | Polished Type   | Abilities                | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       31 | [Forretress](Forretress.md) |
+| Evolve Level     |       31 | [Forretress](Forretress) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Girafarig](Girafarig.md)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](Forretress.md)&nbsp;&#8594;
+&#8592;&nbsp;[Girafarig](Girafarig)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](Forretress)&nbsp;&#8594;

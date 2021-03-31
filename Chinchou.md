@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Crobat](Crobat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Lanturn](Lanturn.md)&nbsp;&#8594;
+&#8592;&nbsp;[Crobat](Crobat)&nbsp;&nbsp;&nbsp;&nbsp;[Lanturn](Lanturn)&nbsp;&#8594;
 ## Chinchou
 
 | Type            | Polished Type   | Abilities                             | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       27 | [Lanturn](Lanturn.md) |
+| Evolve Level     |       27 | [Lanturn](Lanturn) |
 
 | Level    | Move                       |
 |:---------|:---------------------------|
@@ -71,4 +71,4 @@
 
 
 
-&#8592;&nbsp;[Crobat](Crobat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Lanturn](Lanturn.md)&nbsp;&#8594;
+&#8592;&nbsp;[Crobat](Crobat)&nbsp;&nbsp;&nbsp;&nbsp;[Lanturn](Lanturn)&nbsp;&#8594;

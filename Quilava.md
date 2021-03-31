@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Cyndaquil](Cyndaquil.md)&nbsp;&nbsp;&nbsp;&nbsp;[Typhlosion](Typhlosion.md)&nbsp;&#8594;
+&#8592;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&nbsp;&nbsp;&nbsp;[Typhlosion](Typhlosion)&nbsp;&#8594;
 ## Quilava
 
 | Type   | Polished Type   | Abilities                | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       36 | [Typhlosion](Typhlosion.md) |
+| Evolve Level     |       36 | [Typhlosion](Typhlosion) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Cyndaquil](Cyndaquil.md)&nbsp;&nbsp;&nbsp;&nbsp;[Typhlosion](Typhlosion.md)&nbsp;&#8594;
+&#8592;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&nbsp;&nbsp;&nbsp;[Typhlosion](Typhlosion)&nbsp;&#8594;

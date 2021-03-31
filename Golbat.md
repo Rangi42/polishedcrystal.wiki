@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Zubat](Zubat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](Oddish.md)&nbsp;&#8594;
+&#8592;&nbsp;[Zubat](Zubat)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](Oddish)&nbsp;&#8594;
 ## Golbat
 
 | Type           | Polished Type   | Abilities                             | Polished Abilities                     | Bst                              | Polished Bst   | Egg Groups     |
@@ -7,7 +7,7 @@
 
 | Evolution Type   | Method     | Evolution           |
 |:-----------------|:-----------|:--------------------|
-| Evolve Happiness | Tr Anytime | [Crobat](Crobat.md) |
+| Evolve Happiness | Tr Anytime | [Crobat](Crobat) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,4 +64,4 @@
 
 
 
-&#8592;&nbsp;[Zubat](Zubat.md)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](Oddish.md)&nbsp;&#8594;
+&#8592;&nbsp;[Zubat](Zubat)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](Oddish)&nbsp;&#8594;

@@ -1,4 +1,4 @@
-&#8592;&nbsp;[Rhyperior](Rhyperior.md)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Rhyperior](Rhyperior)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu)&nbsp;&#8594;
 ## Tangrowth
 
 | Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups   |
@@ -68,4 +68,4 @@
 
 
 
-&#8592;&nbsp;[Rhyperior](Rhyperior.md)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu.md)&nbsp;&#8594;
+&#8592;&nbsp;[Rhyperior](Rhyperior)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu)&nbsp;&#8594;
