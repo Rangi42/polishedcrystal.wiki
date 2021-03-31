@@ -1,0 +1,79 @@
+&#8592;&nbsp;[Cloyster](Cloyster.md)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter.md)&nbsp;&#8594;
+## Gastly
+
+| Type          | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
+|:--------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------------|
+| Ghost, Poison | ---             | Levitate, Levitate, Levitate | ---                  | 30,   35,   30,  100,   35,   80 | ---            | Indeterminate, Indeterminate |
+
+| Evolution Type   |   Method | Evolution             |
+|:-----------------|---------:|:----------------------|
+| Evolve Level     |       25 | [Haunter](Haunter.md) |
+
+| Level    | Move         |
+|:---------|:-------------|
+| 1        | Hypnosis     |
+| 1        | Lick         |
+| 5        | Disable      |
+| 8        | Mean Look    |
+| 12       | Curse        |
+| 15       | Night Shade  |
+| 19       | Confuse Ray  |
+| 22       | Sucker Punch |
+| 26       | Pain Split   |
+| 29       | Shadow Ball  |
+| 33       | Dream Eater  |
+| 36       | Dark Pulse   |
+| 40       | Destiny Bond |
+| 43       | Hex          |
+| 47       | Perish Song  |
+| ---      | ---          |
+| TM       | Attract      |
+| TM       | Curse        |
+| TM       | Dark Pulse   |
+| TM       | Dazzlingleam |
+| TM       | Double Team  |
+| TM       | Dream Eater  |
+| TM       | Endure       |
+| TM       | Energy Ball  |
+| TM       | Explosion    |
+| TM       | Facade       |
+| TM       | Fire Punch   |
+| TM       | Giga Drain   |
+| TM       | Hidden Power |
+| TM       | Ice Punch    |
+| TM       | Icy Wind     |
+| TM       | Knock Off    |
+| TM       | Leech Life   |
+| TM       | Protect      |
+| TM       | Psychic      |
+| TM       | Rain Dance   |
+| TM       | Rest         |
+| TM       | Return       |
+| TM       | Shadow Ball  |
+| TM       | Skill Swap   |
+| TM       | Sleep Talk   |
+| TM       | Sludge Bomb  |
+| TM       | Substitute   |
+| TM       | Sucker Punch |
+| TM       | Sunny Day    |
+| TM       | Swagger      |
+| TM       | Thief        |
+| TM       | Thunder      |
+| TM       | Thunderbolt  |
+| TM       | Thunderpunch |
+| TM       | Toxic        |
+| TM       | Trick        |
+| TM       | Will O Wisp  |
+| TM       | Zap Cannon   |
+| ---      | ---          |
+| Egg Move | Astonish     |
+| Egg Move | Disable      |
+| Egg Move | Haze         |
+| Egg Move | Perish Song  |
+| Egg Move | Scary Face   |
+| Egg Move | Nasty Plot   |
+| Egg Move | Feint Attack |
+
+
+
+&#8592;&nbsp;[Cloyster](Cloyster.md)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter.md)&nbsp;&#8594;

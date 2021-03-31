@@ -1,564 +1,562 @@
-## Pokemon Level Up, TM, HM, and Egg Moves
+[Bulbasaur](Bulbasaur.md)
 
-[Bulbasaur](pokemon_learnsets/Bulbasaur.md)
+[Ivysaur](Ivysaur.md)
 
-[Ivysaur](pokemon_learnsets/Ivysaur.md)
+[Venusaur](Venusaur.md)
 
-[Venusaur](pokemon_learnsets/Venusaur.md)
+[Charmander](Charmander.md)
 
-[Charmander](pokemon_learnsets/Charmander.md)
+[Charmeleon](Charmeleon.md)
 
-[Charmeleon](pokemon_learnsets/Charmeleon.md)
+[Charizard](Charizard.md)
 
-[Charizard](pokemon_learnsets/Charizard.md)
+[Squirtle](Squirtle.md)
 
-[Squirtle](pokemon_learnsets/Squirtle.md)
+[Wartortle](Wartortle.md)
 
-[Wartortle](pokemon_learnsets/Wartortle.md)
+[Blastoise](Blastoise.md)
 
-[Blastoise](pokemon_learnsets/Blastoise.md)
+[Caterpie](Caterpie.md)
 
-[Caterpie](pokemon_learnsets/Caterpie.md)
+[Metapod](Metapod.md)
 
-[Metapod](pokemon_learnsets/Metapod.md)
+[Butterfree](Butterfree.md)
 
-[Butterfree](pokemon_learnsets/Butterfree.md)
+[Weedle](Weedle.md)
 
-[Weedle](pokemon_learnsets/Weedle.md)
+[Kakuna](Kakuna.md)
 
-[Kakuna](pokemon_learnsets/Kakuna.md)
+[Beedrill](Beedrill.md)
 
-[Beedrill](pokemon_learnsets/Beedrill.md)
+[Pidgey](Pidgey.md)
 
-[Pidgey](pokemon_learnsets/Pidgey.md)
+[Pidgeotto](Pidgeotto.md)
 
-[Pidgeotto](pokemon_learnsets/Pidgeotto.md)
+[Pidgeot](Pidgeot.md)
 
-[Pidgeot](pokemon_learnsets/Pidgeot.md)
+[RattataPlain](RattataPlain.md)
 
-[RattataPlain](pokemon_learnsets/RattataPlain.md)
+[RattataAlolan](RattataAlolan.md)
 
-[RattataAlolan](pokemon_learnsets/RattataAlolan.md)
+[RaticatePlain](RaticatePlain.md)
 
-[RaticatePlain](pokemon_learnsets/RaticatePlain.md)
+[RaticateAlolan](RaticateAlolan.md)
 
-[RaticateAlolan](pokemon_learnsets/RaticateAlolan.md)
+[Marill](Marill.md)
 
-[Marill](pokemon_learnsets/Marill.md)
+[Azumarill](Azumarill.md)
 
-[Azumarill](pokemon_learnsets/Azumarill.md)
+[Ekans](Ekans.md)
 
-[Ekans](pokemon_learnsets/Ekans.md)
+[Arbok](Arbok.md)
 
-[Arbok](pokemon_learnsets/Arbok.md)
+[Pikachu](Pikachu.md)
 
-[Pikachu](pokemon_learnsets/Pikachu.md)
+[RaichuPlain](RaichuPlain.md)
 
-[RaichuPlain](pokemon_learnsets/RaichuPlain.md)
+[RaichuAlolan](RaichuAlolan.md)
 
-[RaichuAlolan](pokemon_learnsets/RaichuAlolan.md)
+[SandshrewPlain](SandshrewPlain.md)
 
-[SandshrewPlain](pokemon_learnsets/SandshrewPlain.md)
+[SandshrewAlolan](SandshrewAlolan.md)
 
-[SandshrewAlolan](pokemon_learnsets/SandshrewAlolan.md)
+[SandslashPlain](SandslashPlain.md)
 
-[SandslashPlain](pokemon_learnsets/SandslashPlain.md)
+[SandslashAlolan](SandslashAlolan.md)
 
-[SandslashAlolan](pokemon_learnsets/SandslashAlolan.md)
+[NidoranF](NidoranF.md)
 
-[NidoranF](pokemon_learnsets/NidoranF.md)
+[Nidorina](Nidorina.md)
 
-[Nidorina](pokemon_learnsets/Nidorina.md)
+[Nidoqueen](Nidoqueen.md)
 
-[Nidoqueen](pokemon_learnsets/Nidoqueen.md)
+[NidoranM](NidoranM.md)
 
-[NidoranM](pokemon_learnsets/NidoranM.md)
+[Nidorino](Nidorino.md)
 
-[Nidorino](pokemon_learnsets/Nidorino.md)
+[Nidoking](Nidoking.md)
 
-[Nidoking](pokemon_learnsets/Nidoking.md)
+[Clefairy](Clefairy.md)
 
-[Clefairy](pokemon_learnsets/Clefairy.md)
+[Clefable](Clefable.md)
 
-[Clefable](pokemon_learnsets/Clefable.md)
+[VulpixPlain](VulpixPlain.md)
 
-[VulpixPlain](pokemon_learnsets/VulpixPlain.md)
+[VulpixAlolan](VulpixAlolan.md)
 
-[VulpixAlolan](pokemon_learnsets/VulpixAlolan.md)
+[NinetalesPlain](NinetalesPlain.md)
 
-[NinetalesPlain](pokemon_learnsets/NinetalesPlain.md)
+[NinetalesAlolan](NinetalesAlolan.md)
 
-[NinetalesAlolan](pokemon_learnsets/NinetalesAlolan.md)
+[Jigglypuff](Jigglypuff.md)
 
-[Jigglypuff](pokemon_learnsets/Jigglypuff.md)
+[Wigglytuff](Wigglytuff.md)
 
-[Wigglytuff](pokemon_learnsets/Wigglytuff.md)
+[Zubat](Zubat.md)
 
-[Zubat](pokemon_learnsets/Zubat.md)
+[Golbat](Golbat.md)
 
-[Golbat](pokemon_learnsets/Golbat.md)
+[Oddish](Oddish.md)
 
-[Oddish](pokemon_learnsets/Oddish.md)
+[Gloom](Gloom.md)
 
-[Gloom](pokemon_learnsets/Gloom.md)
+[Vileplume](Vileplume.md)
 
-[Vileplume](pokemon_learnsets/Vileplume.md)
+[Paras](Paras.md)
 
-[Paras](pokemon_learnsets/Paras.md)
+[Parasect](Parasect.md)
 
-[Parasect](pokemon_learnsets/Parasect.md)
+[Venonat](Venonat.md)
 
-[Venonat](pokemon_learnsets/Venonat.md)
+[Venomoth](Venomoth.md)
 
-[Venomoth](pokemon_learnsets/Venomoth.md)
+[DiglettPlain](DiglettPlain.md)
 
-[DiglettPlain](pokemon_learnsets/DiglettPlain.md)
+[DiglettAlolan](DiglettAlolan.md)
 
-[DiglettAlolan](pokemon_learnsets/DiglettAlolan.md)
+[DugtrioPlain](DugtrioPlain.md)
 
-[DugtrioPlain](pokemon_learnsets/DugtrioPlain.md)
+[DugtrioAlolan](DugtrioAlolan.md)
 
-[DugtrioAlolan](pokemon_learnsets/DugtrioAlolan.md)
+[MeowthPlain](MeowthPlain.md)
 
-[MeowthPlain](pokemon_learnsets/MeowthPlain.md)
+[MeowthAlolan](MeowthAlolan.md)
 
-[MeowthAlolan](pokemon_learnsets/MeowthAlolan.md)
+[PersianPlain](PersianPlain.md)
 
-[PersianPlain](pokemon_learnsets/PersianPlain.md)
+[PersianAlolan](PersianAlolan.md)
 
-[PersianAlolan](pokemon_learnsets/PersianAlolan.md)
+[Psyduck](Psyduck.md)
 
-[Psyduck](pokemon_learnsets/Psyduck.md)
+[Golduck](Golduck.md)
 
-[Golduck](pokemon_learnsets/Golduck.md)
+[Mankey](Mankey.md)
 
-[Mankey](pokemon_learnsets/Mankey.md)
+[Primeape](Primeape.md)
 
-[Primeape](pokemon_learnsets/Primeape.md)
+[Growlithe](Growlithe.md)
 
-[Growlithe](pokemon_learnsets/Growlithe.md)
+[Arcanine](Arcanine.md)
 
-[Arcanine](pokemon_learnsets/Arcanine.md)
+[Poliwag](Poliwag.md)
 
-[Poliwag](pokemon_learnsets/Poliwag.md)
+[Poliwhirl](Poliwhirl.md)
 
-[Poliwhirl](pokemon_learnsets/Poliwhirl.md)
+[Poliwrath](Poliwrath.md)
 
-[Poliwrath](pokemon_learnsets/Poliwrath.md)
+[Abra](Abra.md)
 
-[Abra](pokemon_learnsets/Abra.md)
+[Kadabra](Kadabra.md)
 
-[Kadabra](pokemon_learnsets/Kadabra.md)
+[Alakazam](Alakazam.md)
 
-[Alakazam](pokemon_learnsets/Alakazam.md)
+[Machop](Machop.md)
 
-[Machop](pokemon_learnsets/Machop.md)
+[Machoke](Machoke.md)
 
-[Machoke](pokemon_learnsets/Machoke.md)
+[Machamp](Machamp.md)
 
-[Machamp](pokemon_learnsets/Machamp.md)
+[Bellsprout](Bellsprout.md)
 
-[Bellsprout](pokemon_learnsets/Bellsprout.md)
+[Weepinbell](Weepinbell.md)
 
-[Weepinbell](pokemon_learnsets/Weepinbell.md)
+[Victreebel](Victreebel.md)
 
-[Victreebel](pokemon_learnsets/Victreebel.md)
+[Tentacool](Tentacool.md)
 
-[Tentacool](pokemon_learnsets/Tentacool.md)
+[Tentacruel](Tentacruel.md)
 
-[Tentacruel](pokemon_learnsets/Tentacruel.md)
+[GeodudePlain](GeodudePlain.md)
 
-[GeodudePlain](pokemon_learnsets/GeodudePlain.md)
+[GravelerPlain](GravelerPlain.md)
 
-[GravelerPlain](pokemon_learnsets/GravelerPlain.md)
+[GolemPlain](GolemPlain.md)
 
-[GolemPlain](pokemon_learnsets/GolemPlain.md)
+[GeodudeAlolan](GeodudeAlolan.md)
 
-[GeodudeAlolan](pokemon_learnsets/GeodudeAlolan.md)
+[GravelerAlolan](GravelerAlolan.md)
 
-[GravelerAlolan](pokemon_learnsets/GravelerAlolan.md)
+[GolemAlolan](GolemAlolan.md)
 
-[GolemAlolan](pokemon_learnsets/GolemAlolan.md)
+[PonytaPlain](PonytaPlain.md)
 
-[PonytaPlain](pokemon_learnsets/PonytaPlain.md)
+[PonytaGalarian](PonytaGalarian.md)
 
-[PonytaGalarian](pokemon_learnsets/PonytaGalarian.md)
+[RapidashPlain](RapidashPlain.md)
 
-[RapidashPlain](pokemon_learnsets/RapidashPlain.md)
+[RapidashGalarian](RapidashGalarian.md)
 
-[RapidashGalarian](pokemon_learnsets/RapidashGalarian.md)
+[SlowpokePlain](SlowpokePlain.md)
 
-[SlowpokePlain](pokemon_learnsets/SlowpokePlain.md)
+[SlowpokeGalarian](SlowpokeGalarian.md)
 
-[SlowpokeGalarian](pokemon_learnsets/SlowpokeGalarian.md)
+[SlowbroPlain](SlowbroPlain.md)
 
-[SlowbroPlain](pokemon_learnsets/SlowbroPlain.md)
+[SlowbroGalarian](SlowbroGalarian.md)
 
-[SlowbroGalarian](pokemon_learnsets/SlowbroGalarian.md)
+[Magnemite](Magnemite.md)
 
-[Magnemite](pokemon_learnsets/Magnemite.md)
+[Magneton](Magneton.md)
 
-[Magneton](pokemon_learnsets/Magneton.md)
+[FarfetchD](FarfetchD.md)
 
-[FarfetchD](pokemon_learnsets/FarfetchD.md)
+[Doduo](Doduo.md)
 
-[Doduo](pokemon_learnsets/Doduo.md)
+[Dodrio](Dodrio.md)
 
-[Dodrio](pokemon_learnsets/Dodrio.md)
+[Seel](Seel.md)
 
-[Seel](pokemon_learnsets/Seel.md)
+[Dewgong](Dewgong.md)
 
-[Dewgong](pokemon_learnsets/Dewgong.md)
+[GrimerPlain](GrimerPlain.md)
 
-[GrimerPlain](pokemon_learnsets/GrimerPlain.md)
+[GrimerAlolan](GrimerAlolan.md)
 
-[GrimerAlolan](pokemon_learnsets/GrimerAlolan.md)
+[MukPlain](MukPlain.md)
 
-[MukPlain](pokemon_learnsets/MukPlain.md)
+[MukAlolan](MukAlolan.md)
 
-[MukAlolan](pokemon_learnsets/MukAlolan.md)
+[Shellder](Shellder.md)
 
-[Shellder](pokemon_learnsets/Shellder.md)
+[Cloyster](Cloyster.md)
 
-[Cloyster](pokemon_learnsets/Cloyster.md)
+[Gastly](Gastly.md)
 
-[Gastly](pokemon_learnsets/Gastly.md)
+[Haunter](Haunter.md)
 
-[Haunter](pokemon_learnsets/Haunter.md)
+[Gengar](Gengar.md)
 
-[Gengar](pokemon_learnsets/Gengar.md)
+[Onix](Onix.md)
 
-[Onix](pokemon_learnsets/Onix.md)
+[Drowzee](Drowzee.md)
 
-[Drowzee](pokemon_learnsets/Drowzee.md)
+[Hypno](Hypno.md)
 
-[Hypno](pokemon_learnsets/Hypno.md)
+[Krabby](Krabby.md)
 
-[Krabby](pokemon_learnsets/Krabby.md)
+[Kingler](Kingler.md)
 
-[Kingler](pokemon_learnsets/Kingler.md)
+[Voltorb](Voltorb.md)
 
-[Voltorb](pokemon_learnsets/Voltorb.md)
+[Electrode](Electrode.md)
 
-[Electrode](pokemon_learnsets/Electrode.md)
+[Exeggcute](Exeggcute.md)
 
-[Exeggcute](pokemon_learnsets/Exeggcute.md)
+[ExeggutorPlain](ExeggutorPlain.md)
 
-[ExeggutorPlain](pokemon_learnsets/ExeggutorPlain.md)
+[ExeggutorPlain](ExeggutorPlain.md)
 
-[ExeggutorPlain](pokemon_learnsets/ExeggutorPlain.md)
+[Cubone](Cubone.md)
 
-[Cubone](pokemon_learnsets/Cubone.md)
+[MarowakPlain](MarowakPlain.md)
 
-[MarowakPlain](pokemon_learnsets/MarowakPlain.md)
+[MarowakAlolan](MarowakAlolan.md)
 
-[MarowakAlolan](pokemon_learnsets/MarowakAlolan.md)
+[Hitmonlee](Hitmonlee.md)
 
-[Hitmonlee](pokemon_learnsets/Hitmonlee.md)
+[Hitmonchan](Hitmonchan.md)
 
-[Hitmonchan](pokemon_learnsets/Hitmonchan.md)
+[Koffing](Koffing.md)
 
-[Koffing](pokemon_learnsets/Koffing.md)
+[WeezingPlain](WeezingPlain.md)
 
-[WeezingPlain](pokemon_learnsets/WeezingPlain.md)
+[WeezingGalarian](WeezingGalarian.md)
 
-[WeezingGalarian](pokemon_learnsets/WeezingGalarian.md)
+[Rhyhorn](Rhyhorn.md)
 
-[Rhyhorn](pokemon_learnsets/Rhyhorn.md)
+[Rhydon](Rhydon.md)
 
-[Rhydon](pokemon_learnsets/Rhydon.md)
+[Chansey](Chansey.md)
 
-[Chansey](pokemon_learnsets/Chansey.md)
+[Tangela](Tangela.md)
 
-[Tangela](pokemon_learnsets/Tangela.md)
+[Kangaskhan](Kangaskhan.md)
 
-[Kangaskhan](pokemon_learnsets/Kangaskhan.md)
+[Horsea](Horsea.md)
 
-[Horsea](pokemon_learnsets/Horsea.md)
+[Seadra](Seadra.md)
 
-[Seadra](pokemon_learnsets/Seadra.md)
+[Togepi](Togepi.md)
 
-[Togepi](pokemon_learnsets/Togepi.md)
+[Togetic](Togetic.md)
 
-[Togetic](pokemon_learnsets/Togetic.md)
+[Togekiss](Togekiss.md)
 
-[Togekiss](pokemon_learnsets/Togekiss.md)
+[Staryu](Staryu.md)
 
-[Staryu](pokemon_learnsets/Staryu.md)
+[Starmie](Starmie.md)
 
-[Starmie](pokemon_learnsets/Starmie.md)
+[MrMime](MrMime.md)
 
-[MrMime](pokemon_learnsets/MrMime.md)
+[Scyther](Scyther.md)
 
-[Scyther](pokemon_learnsets/Scyther.md)
+[Jynx](Jynx.md)
 
-[Jynx](pokemon_learnsets/Jynx.md)
+[Electabuzz](Electabuzz.md)
 
-[Electabuzz](pokemon_learnsets/Electabuzz.md)
+[Magmar](Magmar.md)
 
-[Magmar](pokemon_learnsets/Magmar.md)
+[Pinsir](Pinsir.md)
 
-[Pinsir](pokemon_learnsets/Pinsir.md)
+[Tauros](Tauros.md)
 
-[Tauros](pokemon_learnsets/Tauros.md)
+[Magikarp](Magikarp.md)
 
-[Magikarp](pokemon_learnsets/Magikarp.md)
+[Gyarados](Gyarados.md)
 
-[Gyarados](pokemon_learnsets/Gyarados.md)
+[Lapras](Lapras.md)
 
-[Lapras](pokemon_learnsets/Lapras.md)
+[Ditto](Ditto.md)
 
-[Ditto](pokemon_learnsets/Ditto.md)
+[Eevee](Eevee.md)
 
-[Eevee](pokemon_learnsets/Eevee.md)
+[Vaporeon](Vaporeon.md)
 
-[Vaporeon](pokemon_learnsets/Vaporeon.md)
+[Jolteon](Jolteon.md)
 
-[Jolteon](pokemon_learnsets/Jolteon.md)
+[Flareon](Flareon.md)
 
-[Flareon](pokemon_learnsets/Flareon.md)
+[Porygon](Porygon.md)
 
-[Porygon](pokemon_learnsets/Porygon.md)
+[Omanyte](Omanyte.md)
 
-[Omanyte](pokemon_learnsets/Omanyte.md)
+[Omastar](Omastar.md)
 
-[Omastar](pokemon_learnsets/Omastar.md)
+[Kabuto](Kabuto.md)
 
-[Kabuto](pokemon_learnsets/Kabuto.md)
+[Kabutops](Kabutops.md)
 
-[Kabutops](pokemon_learnsets/Kabutops.md)
+[Aerodactyl](Aerodactyl.md)
 
-[Aerodactyl](pokemon_learnsets/Aerodactyl.md)
+[Snorlax](Snorlax.md)
 
-[Snorlax](pokemon_learnsets/Snorlax.md)
+[ArticunoPlain](ArticunoPlain.md)
 
-[ArticunoPlain](pokemon_learnsets/ArticunoPlain.md)
+[ArticunoGalarian](ArticunoGalarian.md)
 
-[ArticunoGalarian](pokemon_learnsets/ArticunoGalarian.md)
+[ZapdosPlain](ZapdosPlain.md)
 
-[ZapdosPlain](pokemon_learnsets/ZapdosPlain.md)
+[ZapdosGalarian](ZapdosGalarian.md)
 
-[ZapdosGalarian](pokemon_learnsets/ZapdosGalarian.md)
+[MoltresPlain](MoltresPlain.md)
 
-[MoltresPlain](pokemon_learnsets/MoltresPlain.md)
+[MoltresGalarian](MoltresGalarian.md)
 
-[MoltresGalarian](pokemon_learnsets/MoltresGalarian.md)
+[Dratini](Dratini.md)
 
-[Dratini](pokemon_learnsets/Dratini.md)
+[Dragonair](Dragonair.md)
 
-[Dragonair](pokemon_learnsets/Dragonair.md)
+[Dragonite](Dragonite.md)
 
-[Dragonite](pokemon_learnsets/Dragonite.md)
+[Mewtwo](Mewtwo.md)
 
-[Mewtwo](pokemon_learnsets/Mewtwo.md)
+[Mew](Mew.md)
 
-[Mew](pokemon_learnsets/Mew.md)
+[Chikorita](Chikorita.md)
 
-[Chikorita](pokemon_learnsets/Chikorita.md)
+[Bayleef](Bayleef.md)
 
-[Bayleef](pokemon_learnsets/Bayleef.md)
+[Meganium](Meganium.md)
 
-[Meganium](pokemon_learnsets/Meganium.md)
+[Cyndaquil](Cyndaquil.md)
 
-[Cyndaquil](pokemon_learnsets/Cyndaquil.md)
+[Quilava](Quilava.md)
 
-[Quilava](pokemon_learnsets/Quilava.md)
+[Typhlosion](Typhlosion.md)
 
-[Typhlosion](pokemon_learnsets/Typhlosion.md)
+[Totodile](Totodile.md)
 
-[Totodile](pokemon_learnsets/Totodile.md)
+[Croconaw](Croconaw.md)
 
-[Croconaw](pokemon_learnsets/Croconaw.md)
+[Feraligatr](Feraligatr.md)
 
-[Feraligatr](pokemon_learnsets/Feraligatr.md)
+[Sentret](Sentret.md)
 
-[Sentret](pokemon_learnsets/Sentret.md)
+[Furret](Furret.md)
 
-[Furret](pokemon_learnsets/Furret.md)
+[Hoothoot](Hoothoot.md)
 
-[Hoothoot](pokemon_learnsets/Hoothoot.md)
+[Noctowl](Noctowl.md)
 
-[Noctowl](pokemon_learnsets/Noctowl.md)
+[Ledyba](Ledyba.md)
 
-[Ledyba](pokemon_learnsets/Ledyba.md)
+[Ledian](Ledian.md)
 
-[Ledian](pokemon_learnsets/Ledian.md)
+[Spinarak](Spinarak.md)
 
-[Spinarak](pokemon_learnsets/Spinarak.md)
+[Ariados](Ariados.md)
 
-[Ariados](pokemon_learnsets/Ariados.md)
+[Crobat](Crobat.md)
 
-[Crobat](pokemon_learnsets/Crobat.md)
+[Chinchou](Chinchou.md)
 
-[Chinchou](pokemon_learnsets/Chinchou.md)
+[Lanturn](Lanturn.md)
 
-[Lanturn](pokemon_learnsets/Lanturn.md)
+[Pichu](Pichu.md)
 
-[Pichu](pokemon_learnsets/Pichu.md)
+[Munchlax](Munchlax.md)
 
-[Munchlax](pokemon_learnsets/Munchlax.md)
+[Magnezone](Magnezone.md)
 
-[Magnezone](pokemon_learnsets/Magnezone.md)
+[Rhyperior](Rhyperior.md)
 
-[Rhyperior](pokemon_learnsets/Rhyperior.md)
+[Tangrowth](Tangrowth.md)
 
-[Tangrowth](pokemon_learnsets/Tangrowth.md)
+[Natu](Natu.md)
 
-[Natu](pokemon_learnsets/Natu.md)
+[Xatu](Xatu.md)
 
-[Xatu](pokemon_learnsets/Xatu.md)
+[Mareep](Mareep.md)
 
-[Mareep](pokemon_learnsets/Mareep.md)
+[Flaaffy](Flaaffy.md)
 
-[Flaaffy](pokemon_learnsets/Flaaffy.md)
+[Ampharos](Ampharos.md)
 
-[Ampharos](pokemon_learnsets/Ampharos.md)
+[Bellossom](Bellossom.md)
 
-[Bellossom](pokemon_learnsets/Bellossom.md)
+[Sudowoodo](Sudowoodo.md)
 
-[Sudowoodo](pokemon_learnsets/Sudowoodo.md)
+[Politoed](Politoed.md)
 
-[Politoed](pokemon_learnsets/Politoed.md)
+[Sunkern](Sunkern.md)
 
-[Sunkern](pokemon_learnsets/Sunkern.md)
+[Sunflora](Sunflora.md)
 
-[Sunflora](pokemon_learnsets/Sunflora.md)
+[Yanma](Yanma.md)
 
-[Yanma](pokemon_learnsets/Yanma.md)
+[Yanmega](Yanmega.md)
 
-[Yanmega](pokemon_learnsets/Yanmega.md)
+[Wooper](Wooper.md)
 
-[Wooper](pokemon_learnsets/Wooper.md)
+[Quagsire](Quagsire.md)
 
-[Quagsire](pokemon_learnsets/Quagsire.md)
+[Espeon](Espeon.md)
 
-[Espeon](pokemon_learnsets/Espeon.md)
+[Umbreon](Umbreon.md)
 
-[Umbreon](pokemon_learnsets/Umbreon.md)
+[Murkrow](Murkrow.md)
 
-[Murkrow](pokemon_learnsets/Murkrow.md)
+[Honchkrow](Honchkrow.md)
 
-[Honchkrow](pokemon_learnsets/Honchkrow.md)
+[SlowkingPlain](SlowkingPlain.md)
 
-[SlowkingPlain](pokemon_learnsets/SlowkingPlain.md)
+[SlowkingGalarian](SlowkingGalarian.md)
 
-[SlowkingGalarian](pokemon_learnsets/SlowkingGalarian.md)
+[Misdreavus](Misdreavus.md)
 
-[Misdreavus](pokemon_learnsets/Misdreavus.md)
+[Mismagius](Mismagius.md)
 
-[Mismagius](pokemon_learnsets/Mismagius.md)
+[Unown](Unown.md)
 
-[Unown](pokemon_learnsets/Unown.md)
+[Wobbuffet](Wobbuffet.md)
 
-[Wobbuffet](pokemon_learnsets/Wobbuffet.md)
+[Girafarig](Girafarig.md)
 
-[Girafarig](pokemon_learnsets/Girafarig.md)
+[Pineco](Pineco.md)
 
-[Pineco](pokemon_learnsets/Pineco.md)
+[Forretress](Forretress.md)
 
-[Forretress](pokemon_learnsets/Forretress.md)
+[Dunsparce](Dunsparce.md)
 
-[Dunsparce](pokemon_learnsets/Dunsparce.md)
+[Gligar](Gligar.md)
 
-[Gligar](pokemon_learnsets/Gligar.md)
+[Gliscor](Gliscor.md)
 
-[Gliscor](pokemon_learnsets/Gliscor.md)
+[Steelix](Steelix.md)
 
-[Steelix](pokemon_learnsets/Steelix.md)
+[Snubbull](Snubbull.md)
 
-[Snubbull](pokemon_learnsets/Snubbull.md)
+[Granbull](Granbull.md)
 
-[Granbull](pokemon_learnsets/Granbull.md)
+[Qwilfish](Qwilfish.md)
 
-[Qwilfish](pokemon_learnsets/Qwilfish.md)
+[Scizor](Scizor.md)
 
-[Scizor](pokemon_learnsets/Scizor.md)
+[Shuckle](Shuckle.md)
 
-[Shuckle](pokemon_learnsets/Shuckle.md)
+[Heracross](Heracross.md)
 
-[Heracross](pokemon_learnsets/Heracross.md)
+[Sneasel](Sneasel.md)
 
-[Sneasel](pokemon_learnsets/Sneasel.md)
+[Weavile](Weavile.md)
 
-[Weavile](pokemon_learnsets/Weavile.md)
+[Teddiursa](Teddiursa.md)
 
-[Teddiursa](pokemon_learnsets/Teddiursa.md)
+[Ursaring](Ursaring.md)
 
-[Ursaring](pokemon_learnsets/Ursaring.md)
+[Slugma](Slugma.md)
 
-[Slugma](pokemon_learnsets/Slugma.md)
+[Magcargo](Magcargo.md)
 
-[Magcargo](pokemon_learnsets/Magcargo.md)
+[Swinub](Swinub.md)
 
-[Swinub](pokemon_learnsets/Swinub.md)
+[Piloswine](Piloswine.md)
 
-[Piloswine](pokemon_learnsets/Piloswine.md)
+[Mamoswine](Mamoswine.md)
 
-[Mamoswine](pokemon_learnsets/Mamoswine.md)
+[Corsola](Corsola.md)
 
-[Corsola](pokemon_learnsets/Corsola.md)
+[Remoraid](Remoraid.md)
 
-[Remoraid](pokemon_learnsets/Remoraid.md)
+[Octillery](Octillery.md)
 
-[Octillery](pokemon_learnsets/Octillery.md)
+[Mantine](Mantine.md)
 
-[Mantine](pokemon_learnsets/Mantine.md)
+[Skarmory](Skarmory.md)
 
-[Skarmory](pokemon_learnsets/Skarmory.md)
+[Houndour](Houndour.md)
 
-[Houndour](pokemon_learnsets/Houndour.md)
+[Houndoom](Houndoom.md)
 
-[Houndoom](pokemon_learnsets/Houndoom.md)
+[Kingdra](Kingdra.md)
 
-[Kingdra](pokemon_learnsets/Kingdra.md)
+[Phanpy](Phanpy.md)
 
-[Phanpy](pokemon_learnsets/Phanpy.md)
+[Donphan](Donphan.md)
 
-[Donphan](pokemon_learnsets/Donphan.md)
+[Porygon2](Porygon2.md)
 
-[Porygon2](pokemon_learnsets/Porygon2.md)
+[PorygonZ](PorygonZ.md)
 
-[PorygonZ](pokemon_learnsets/PorygonZ.md)
+[Smeargle](Smeargle.md)
 
-[Smeargle](pokemon_learnsets/Smeargle.md)
+[Tyrogue](Tyrogue.md)
 
-[Tyrogue](pokemon_learnsets/Tyrogue.md)
+[Hitmontop](Hitmontop.md)
 
-[Hitmontop](pokemon_learnsets/Hitmontop.md)
+[Elekid](Elekid.md)
 
-[Elekid](pokemon_learnsets/Elekid.md)
+[Electivire](Electivire.md)
 
-[Electivire](pokemon_learnsets/Electivire.md)
+[Magby](Magby.md)
 
-[Magby](pokemon_learnsets/Magby.md)
+[Magmortar](Magmortar.md)
 
-[Magmortar](pokemon_learnsets/Magmortar.md)
+[Miltank](Miltank.md)
 
-[Miltank](pokemon_learnsets/Miltank.md)
+[Blissey](Blissey.md)
 
-[Blissey](pokemon_learnsets/Blissey.md)
+[Raikou](Raikou.md)
 
-[Raikou](pokemon_learnsets/Raikou.md)
+[Entei](Entei.md)
 
-[Entei](pokemon_learnsets/Entei.md)
+[Suicune](Suicune.md)
 
-[Suicune](pokemon_learnsets/Suicune.md)
+[Larvitar](Larvitar.md)
 
-[Larvitar](pokemon_learnsets/Larvitar.md)
+[Pupitar](Pupitar.md)
 
-[Pupitar](pokemon_learnsets/Pupitar.md)
+[Tyranitar](Tyranitar.md)
 
-[Tyranitar](pokemon_learnsets/Tyranitar.md)
+[Lugia](Lugia.md)
 
-[Lugia](pokemon_learnsets/Lugia.md)
+[HoOh](HoOh.md)
 
-[HoOh](pokemon_learnsets/HoOh.md)
+[Celebi](Celebi.md)
 
-[Celebi](pokemon_learnsets/Celebi.md)
+[Leafeon](Leafeon.md)
 
-[Leafeon](pokemon_learnsets/Leafeon.md)
+[Glaceon](Glaceon.md)
 
-[Glaceon](pokemon_learnsets/Glaceon.md)
-
-[Sylveon](pokemon_learnsets/Sylveon.md)
+[Sylveon](Sylveon.md)
 
