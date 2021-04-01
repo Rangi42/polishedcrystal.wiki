@@ -10,67 +10,68 @@
 |:-----------------|---------:|:-----------------|
 | Evolve Level     |       18 | [Ledian](Ledian) |
 
-| Level    | Move                      |
-|:---------|:--------------------------|
-| 1        | Tackle                    |
-| 5        | Supersonic                |
-| 8        | Swift                     |
-| 12       | Light Screen              |
-| 12       | Reflect                   |
-| 12       | Safeguard                 |
-| 15       | Mach Punch                |
-| 19       | Barrier                   |
-| 22       | Dizzy Punch               |
-| 26       | Baton Pass                |
-| 29       | Agility                   |
-| 33       | Bug Buzz                  |
-| 36       | Air Slash                 |
-| 40       | Double Edge               |
-| ---      | ---                       |
-| TM       | Acrobatics                |
-| TM       | Aerial Ace                |
-| TM       | Attract                   |
-| TM       | Curse                     |
-| TM       | Dig                       |
-| TM       | Double Edge               |
-| TM       | Double Team               |
-| TM       | Drain Punch               |
-| TM       | Dynamicpunch              |
-| TM       | Endure                    |
-| TM       | Facade                    |
-| TM       | Flash                     |
-| TM       | Giga Drain                |
-| TM       | Headbutt                  |
-| TM       | Hidden Power              |
-| TM       | Ice Punch                 |
-| TM       | Knock Off                 |
-| TM       | Light Screen              |
-| TM       | Protect                   |
-| TM       | Reflect                   |
-| TM       | Rest                      |
-| TM       | Return                    |
-| TM       | Rock Smash                |
-| TM       | Rollout                   |
-| TM       | Roost                     |
-| TM       | Safeguard                 |
-| TM       | Sleep Talk                |
-| TM       | Solar Beam                |
-| TM       | Substitute                |
-| TM       | Sunny Day                 |
-| TM       | Swagger                   |
-| TM       | Swift                     |
-| TM       | Swords Dance              |
-| TM       | Thief                     |
-| TM       | Thunderpunch              |
-| TM       | Toxic                     |
-| TM       | U Turn                    |
-| ---      | ---                       |
-| Egg Move | Dizzy Punch               |
-| Egg Move | Encore ; Requires Shuckle |
-| Egg Move | Psybeam                   |
-| Egg Move | Screech                   |
-| Egg Move | Light Screen              |
-| Egg Move | Knock Off                 |
-| Egg Move | Drain Punch               |
+| Level      | Move                      |
+|:-----------|:--------------------------|
+| 1          | Tackle                    |
+| 5          | Supersonic                |
+| 8          | Swift                     |
+| 12         | Light Screen              |
+| 12         | Reflect                   |
+| 12         | Safeguard                 |
+| 15         | Mach Punch                |
+| 19         | Barrier                   |
+| 22         | Dizzy Punch               |
+| 26         | Baton Pass                |
+| 29         | Agility                   |
+| 33         | Bug Buzz                  |
+| 36         | Air Slash                 |
+| 40         | Double Edge               |
+| ---        | ---                       |
+| TM         | Acrobatics                |
+| TM         | Aerial Ace                |
+| TM         | Attract                   |
+| TM         | Curse                     |
+| TM         | Dig                       |
+| TM         | Double Team               |
+| TM         | Drain Punch               |
+| TM         | Dynamicpunch              |
+| TM         | Facade                    |
+| TM         | Flash                     |
+| TM         | Giga Drain                |
+| TM         | Hidden Power              |
+| TM         | Knock Off                 |
+| TM         | Light Screen              |
+| TM         | Protect                   |
+| TM         | Reflect                   |
+| TM         | Rest                      |
+| TM         | Return                    |
+| TM         | Rock Smash                |
+| TM         | Roost                     |
+| TM         | Safeguard                 |
+| TM         | Solar Beam                |
+| TM         | Substitute                |
+| TM         | Sunny Day                 |
+| TM         | Swift                     |
+| TM         | Swords Dance              |
+| TM         | Thief                     |
+| TM         | Toxic                     |
+| TM         | U Turn                    |
+| ---        | ---                       |
+| Move Tutor | Double Edge               |
+| Move Tutor | Endure                    |
+| Move Tutor | Headbutt                  |
+| Move Tutor | Ice Punch                 |
+| Move Tutor | Rollout                   |
+| Move Tutor | Sleep Talk                |
+| Move Tutor | Swagger                   |
+| Move Tutor | Thunderpunch              |
+| ---        | ---                       |
+| Egg Move   | Dizzy Punch               |
+| Egg Move   | Encore ; Requires Shuckle |
+| Egg Move   | Psybeam                   |
+| Egg Move   | Screech                   |
+| Egg Move   | Light Screen              |
+| Egg Move   | Knock Off                 |
+| Egg Move   | Drain Punch               |
 
 &#8592;&nbsp;[Noctowl](Noctowl)&nbsp;&nbsp;&nbsp;&nbsp;[Ledian](Ledian)&nbsp;&#8594;

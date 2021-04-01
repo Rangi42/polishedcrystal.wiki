@@ -17,52 +17,53 @@
 | Evolve Happiness | Tr Mornday   | [Espeon](Espeon)     |
 | Evolve Happiness | Tr Evenite   | [Umbreon](Umbreon)   |
 
-| Level    | Move         |
-|:---------|:-------------|
-| 1        | Growl        |
-| 1        | Tackle       |
-| 1        | Leer         |
-| 5        | Mud Slap     |
-| 9        | Double Kick  |
-| 10       | Swift        |
-| 13       | Quick Attack |
-| 17       | Bite         |
-| 20       | Heal Bell    |
-| 23       | Thief        |
-| 25       | Take Down    |
-| 29       | Charm        |
-| 33       | Baton Pass   |
-| 37       | Double Edge  |
-| 41       | Growth       |
-| 45       | Reversal     |
-| ---      | ---          |
-| TM       | Attract      |
-| TM       | Body Slam    |
-| TM       | Curse        |
-| TM       | Dig          |
-| TM       | Double Edge  |
-| TM       | Double Team  |
-| TM       | Earth Power  |
-| TM       | Endure       |
-| TM       | Facade       |
-| TM       | Headbutt     |
-| TM       | Hidden Power |
-| TM       | Hyper Voice  |
-| TM       | Iron Tail    |
-| TM       | Pay Day      |
-| TM       | Protect      |
-| TM       | Rain Dance   |
-| TM       | Rest         |
-| TM       | Return       |
-| TM       | Shadow Ball  |
-| TM       | Sleep Talk   |
-| TM       | Substitute   |
-| TM       | Sunny Day    |
-| TM       | Swagger      |
-| TM       | Swift        |
-| TM       | Thief        |
-| TM       | Toxic        |
-| ---      | ---          |
-| Egg Move | Charm        |
+| Level      | Move         |
+|:-----------|:-------------|
+| 1          | Growl        |
+| 1          | Tackle       |
+| 1          | Leer         |
+| 5          | Mud Slap     |
+| 9          | Double Kick  |
+| 10         | Swift        |
+| 13         | Quick Attack |
+| 17         | Bite         |
+| 20         | Heal Bell    |
+| 23         | Thief        |
+| 25         | Take Down    |
+| 29         | Charm        |
+| 33         | Baton Pass   |
+| 37         | Double Edge  |
+| 41         | Growth       |
+| 45         | Reversal     |
+| ---        | ---          |
+| TM         | Attract      |
+| TM         | Curse        |
+| TM         | Dig          |
+| TM         | Double Team  |
+| TM         | Endure       |
+| TM         | Facade       |
+| TM         | Hidden Power |
+| TM         | Iron Tail    |
+| TM         | Protect      |
+| TM         | Rain Dance   |
+| TM         | Rest         |
+| TM         | Return       |
+| TM         | Shadow Ball  |
+| TM         | Substitute   |
+| TM         | Sunny Day    |
+| TM         | Swift        |
+| TM         | Thief        |
+| TM         | Toxic        |
+| ---        | ---          |
+| Move Tutor | Body Slam    |
+| Move Tutor | Double Edge  |
+| Move Tutor | Earth Power  |
+| Move Tutor | Headbutt     |
+| Move Tutor | Hyper Voice  |
+| Move Tutor | Pay Day      |
+| Move Tutor | Sleep Talk   |
+| Move Tutor | Swagger      |
+| ---        | ---          |
+| Egg Move   | Charm        |
 
 &#8592;&nbsp;[Ditto](Ditto)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](Vaporeon)&nbsp;&#8594;

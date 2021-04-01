@@ -6,74 +6,75 @@
 | Faithful  | Dark, Ice | Pressure, Pressure, Pickpocket   | 70,  120,   65,   45,   85,  125      | Ground, Ground |
 | Modified  | ---       | Pressure, Technician, Pickpocket | ---                                   | ---            |
 
-| Level   | Move         |
-|:--------|:-------------|
-| 1       | Scratch      |
-| 1       | Leer         |
-| 1       | Bite         |
-| 8       | Quick Attack |
-| 10      | Feint Attack |
-| 14      | Ice Shard    |
-| 16      | Fury Strikes |
-| 20      | Nasty Plot   |
-| 22      | Metal Claw   |
-| 25      | Hone Claws   |
-| 28      | Icicle Crash |
-| 32      | Screech      |
-| 35      | Night Slash  |
-| 40      | Healinglight |
-| 44      | X Scissor    |
-| 47      | Crunch       |
-| ---     | ---          |
-| TM      | Aerial Ace   |
-| TM      | Attract      |
-| TM      | Avalanche    |
-| TM      | Blizzard     |
-| TM      | Calm Mind    |
-| TM      | Counter      |
-| TM      | Curse        |
-| TM      | Cut          |
-| TM      | Dark Pulse   |
-| TM      | Defense Curl |
-| TM      | Dig          |
-| TM      | Double Edge  |
-| TM      | Double Team  |
-| TM      | Dream Eater  |
-| TM      | Endure       |
-| TM      | Facade       |
-| TM      | False Swipe  |
-| TM      | Focus Blast  |
-| TM      | Giga Impact  |
-| TM      | Hail         |
-| TM      | Headbutt     |
-| TM      | Hidden Power |
-| TM      | Hone Claws   |
-| TM      | Hyper Beam   |
-| TM      | Ice Beam     |
-| TM      | Ice Punch    |
-| TM      | Icy Wind     |
-| TM      | Iron Tail    |
-| TM      | Knock Off    |
-| TM      | Poison Jab   |
-| TM      | Protect      |
-| TM      | Rain Dance   |
-| TM      | Reflect      |
-| TM      | Rest         |
-| TM      | Return       |
-| TM      | Rock Smash   |
-| TM      | Shadow Ball  |
-| TM      | Shadow Claw  |
-| TM      | Sleep Talk   |
-| TM      | Strength     |
-| TM      | Substitute   |
-| TM      | Sunny Day    |
-| TM      | Surf         |
-| TM      | Swagger      |
-| TM      | Swift        |
-| TM      | Swords Dance |
-| TM      | Thief        |
-| TM      | Toxic        |
-| TM      | Whirlpool    |
-| TM      | X Scissor    |
+| Level      | Move         |
+|:-----------|:-------------|
+| 1          | Scratch      |
+| 1          | Leer         |
+| 1          | Bite         |
+| 8          | Quick Attack |
+| 10         | Feint Attack |
+| 14         | Ice Shard    |
+| 16         | Fury Strikes |
+| 20         | Nasty Plot   |
+| 22         | Metal Claw   |
+| 25         | Hone Claws   |
+| 28         | Icicle Crash |
+| 32         | Screech      |
+| 35         | Night Slash  |
+| 40         | Healinglight |
+| 44         | X Scissor    |
+| 47         | Crunch       |
+| ---        | ---          |
+| TM         | Aerial Ace   |
+| TM         | Attract      |
+| TM         | Avalanche    |
+| TM         | Blizzard     |
+| TM         | Calm Mind    |
+| TM         | Curse        |
+| TM         | Cut          |
+| TM         | Dark Pulse   |
+| TM         | Dig          |
+| TM         | Double Team  |
+| TM         | Endure       |
+| TM         | Facade       |
+| TM         | False Swipe  |
+| TM         | Focus Blast  |
+| TM         | Giga Impact  |
+| TM         | Hail         |
+| TM         | Hidden Power |
+| TM         | Hone Claws   |
+| TM         | Hyper Beam   |
+| TM         | Ice Beam     |
+| TM         | Icy Wind     |
+| TM         | Iron Tail    |
+| TM         | Poison Jab   |
+| TM         | Protect      |
+| TM         | Rain Dance   |
+| TM         | Reflect      |
+| TM         | Rest         |
+| TM         | Return       |
+| TM         | Rock Smash   |
+| TM         | Shadow Ball  |
+| TM         | Shadow Claw  |
+| TM         | Strength     |
+| TM         | Substitute   |
+| TM         | Sunny Day    |
+| TM         | Surf         |
+| TM         | Swift        |
+| TM         | Swords Dance |
+| TM         | Thief        |
+| TM         | Toxic        |
+| TM         | Whirlpool    |
+| TM         | X Scissor    |
+| ---        | ---          |
+| Move Tutor | Counter      |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double Edge  |
+| Move Tutor | Dream Eater  |
+| Move Tutor | Headbutt     |
+| Move Tutor | Ice Punch    |
+| Move Tutor | Knock Off    |
+| Move Tutor | Sleep Talk   |
+| Move Tutor | Swagger      |
 
 &#8592;&nbsp;[Sneasel](Sneasel)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](Teddiursa)&nbsp;&#8594;
