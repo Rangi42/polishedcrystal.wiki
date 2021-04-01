@@ -6,9 +6,9 @@
 | Faithful  | Fire   | Blaze, Solar Power, Flame Body | 58,   64,   58,   80,   65,   80      | Monster, Dragon |
 | Modified  | ---    | ---                            | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       36 | [Charizard](Charizard.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       36 | [Charizard](Charizard) |
 
 | Level   | Move         |
 |:--------|:-------------|

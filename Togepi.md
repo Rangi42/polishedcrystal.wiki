@@ -6,9 +6,9 @@
 | Faithful  | Fairy  | Hustle, Serene Grace, Super Luck | 35,   20,   65,   40,   65,   20      | None, None   |
 | Modified  | ---    | ---                              | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution             |
-|:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Togetic](Togetic.md) |
+| Evolution Type   | Method     | Evolution          |
+|:-----------------|:-----------|:-------------------|
+| Evolve Happiness | Tr Anytime | [Togetic](Togetic) |
 
 | Level    | Move         |
 |:---------|:-------------|

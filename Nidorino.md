@@ -6,9 +6,9 @@
 | Faithful  | Poison | Poison Point, Rivalry, Hustle | 61,   72,   57,   55,   55,   65      | Monster, Ground |
 | Modified  | ---    | ---                           | ---                                   | ---             |
 
-| Evolution Type   | Method     | Evolution               |
-|:-----------------|:-----------|:------------------------|
-| Evolve Item      | Moon Stone | [Nidoking](Nidoking.md) |
+| Evolution Type   | Method     | Evolution            |
+|:-----------------|:-----------|:---------------------|
+| Evolve Item      | Moon Stone | [Nidoking](Nidoking) |
 
 | Level   | Move         |
 |:--------|:-------------|

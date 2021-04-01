@@ -6,9 +6,9 @@
 | Faithful  | Grass  | Chlorophyll, Solar Power, Early Bird | 30,   30,   30,   30,   30,   30      | Plant, Plant |
 | Modified  | ---    | ---                                  | ---                                   | ---          |
 
-| Evolution Type   | Method    | Evolution               |
-|:-----------------|:----------|:------------------------|
-| Evolve Item      | Sun Stone | [Sunflora](Sunflora.md) |
+| Evolution Type   | Method    | Evolution            |
+|:-----------------|:----------|:---------------------|
+| Evolve Item      | Sun Stone | [Sunflora](Sunflora) |
 
 | Level   | Move         |
 |:--------|:-------------|

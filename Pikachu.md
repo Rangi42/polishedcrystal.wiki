@@ -6,10 +6,10 @@
 | Faithful  | Electric | Static, Static, Lightning Rod | 35,   55,   40,   50,   50,   90      | Ground, Fairy |
 | Modified  | ---      | ---                           | 35,   65,   40,   60,   50,   95      | ---           |
 
-| Evolution Type   | Method       | Evolution           |
-|:-----------------|:-------------|:--------------------|
-| Evolve Item      | Thunderstone | [Raichu](Raichu.md) |
-| Evolve Item      | Odd Souvenir | [Raichu](Raichu.md) |
+| Evolution Type   | Method       | Evolution        |
+|:-----------------|:-------------|:-----------------|
+| Evolve Item      | Thunderstone | [Raichu](Raichu) |
+| Evolve Item      | Odd Souvenir | [Raichu](Raichu) |
 
 | Level   | Move         |
 |:--------|:-------------|

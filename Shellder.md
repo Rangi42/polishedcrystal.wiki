@@ -6,9 +6,9 @@
 | Faithful  | Water  | Shell Armor, Skill Link, Overcoat | 30,   65,  100,   45,   25,   40      | Water 3, Water 3 |
 | Modified  | ---    | ---                               | ---                                   | ---              |
 
-| Evolution Type   | Method      | Evolution               |
-|:-----------------|:------------|:------------------------|
-| Evolve Item      | Water Stone | [Cloyster](Cloyster.md) |
+| Evolution Type   | Method      | Evolution            |
+|:-----------------|:------------|:---------------------|
+| Evolve Item      | Water Stone | [Cloyster](Cloyster) |
 
 | Level    | Move         |
 |:---------|:-------------|

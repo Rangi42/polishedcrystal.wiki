@@ -6,11 +6,11 @@
 | Faithful  | Fighting | Guts, Steadfast, Vital Spirit | 35,   35,   35,   35,   35,   35      | None, None   |
 | Modified  | ---      | ---                           | ---                                   | ---          |
 
-| Evolution Type              |   Method | Evolution   |
-|:----------------------------|---------:|:------------|
-| [Atk Lt Def](Atk Lt Def.md) |       20 | Hitmonchan  |
-| [Atk Gt Def](Atk Gt Def.md) |       20 | Hitmonlee   |
-| [Atk Eq Def](Atk Eq Def.md) |       20 | Hitmontop   |
+| Evolution Type           |   Method | Evolution   |
+|:-------------------------|---------:|:------------|
+| [Atk Lt Def](Atk Lt Def) |       20 | Hitmonchan  |
+| [Atk Gt Def](Atk Gt Def) |       20 | Hitmonlee   |
+| [Atk Eq Def](Atk Eq Def) |       20 | Hitmontop   |
 
 | Level    | Move         |
 |:---------|:-------------|

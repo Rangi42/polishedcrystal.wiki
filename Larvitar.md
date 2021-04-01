@@ -6,9 +6,9 @@
 | Faithful  | Rock, Ground | Guts, Guts, Sand Veil         | 50,   64,   50,   45,   50,   41      | Monster, Monster |
 | Modified  | ---          | Guts, Battle Armor, Sand Veil | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       30 | [Pupitar](Pupitar.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       30 | [Pupitar](Pupitar) |
 
 | Level    | Move         |
 |:---------|:-------------|

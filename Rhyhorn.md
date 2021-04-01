@@ -6,9 +6,9 @@
 | Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless | 80,   85,   95,   30,   30,   25      | Monster, Ground |
 | Modified  | ---          | Rock Head, Solid Rock, Reckless    | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution           |
-|:-----------------|---------:|:--------------------|
-| Evolve Level     |       42 | [Rhydon](Rhydon.md) |
+| Evolution Type   |   Method | Evolution        |
+|:-----------------|---------:|:-----------------|
+| Evolve Level     |       42 | [Rhydon](Rhydon) |
 
 | Level    | Move         |
 |:---------|:-------------|

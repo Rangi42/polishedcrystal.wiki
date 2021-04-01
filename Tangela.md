@@ -6,9 +6,9 @@
 | Faithful  | Grass  | Chlorophyll, Leaf Guard, Regenerator | 65,   55,  115,  100,   40,   60      | Plant, Plant |
 | Modified  | ---    | ---                                  | ---                                   | ---          |
 
-| Evolution Type   | Method       | Evolution                 |
-|:-----------------|:-------------|:--------------------------|
-| Evolve Move      | Ancientpower | [Tangrowth](Tangrowth.md) |
+| Evolution Type   | Method       | Evolution              |
+|:-----------------|:-------------|:-----------------------|
+| Evolve Move      | Ancientpower | [Tangrowth](Tangrowth) |
 
 | Level    | Move                      |
 |:---------|:--------------------------|

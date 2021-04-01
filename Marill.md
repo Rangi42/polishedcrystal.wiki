@@ -6,9 +6,9 @@
 | Faithful  | Water, Fairy | Thick Fat, Huge Power, Sap Sipper | 70,   20,   50,   20,   50,   40      | Water 1, Fairy |
 | Modified  | ---          | ---                               | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       18 | [Azumarill](Azumarill.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       18 | [Azumarill](Azumarill) |
 
 | Level    | Move         |
 |:---------|:-------------|

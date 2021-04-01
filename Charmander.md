@@ -6,9 +6,9 @@
 | Faithful  | Fire   | Blaze, Solar Power, Flame Body | 39,   52,   43,   60,   50,   65      | Monster, Dragon |
 | Modified  | ---    | ---                            | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution                   |
-|:-----------------|---------:|:----------------------------|
-| Evolve Level     |       16 | [Charmeleon](Charmeleon.md) |
+| Evolution Type   |   Method | Evolution                |
+|:-----------------|---------:|:-------------------------|
+| Evolve Level     |       16 | [Charmeleon](Charmeleon) |
 
 | Level    | Move         |
 |:---------|:-------------|

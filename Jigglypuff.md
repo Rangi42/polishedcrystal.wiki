@@ -6,9 +6,9 @@
 | Faithful  | Normal, Fairy | Cute Charm, Competitive, Frisk      | 115,   45,   20,   45,   25,   20     | Fairy, Fairy |
 | Modified  | ---           | Cute Charm, Competitive, Soundproof | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution                   |
-|:-----------------|:-----------|:----------------------------|
-| Evolve Item      | Moon Stone | [Wigglytuff](Wigglytuff.md) |
+| Evolution Type   | Method     | Evolution                |
+|:-----------------|:-----------|:-------------------------|
+| Evolve Item      | Moon Stone | [Wigglytuff](Wigglytuff) |
 
 | Level    | Move         |
 |:---------|:-------------|

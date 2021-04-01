@@ -6,9 +6,9 @@
 | Faithful  | Fighting | Vital Spirit, Anger Point, Defiant | 40,   80,   35,   35,   45,   70      | Ground, Ground |
 | Modified  | ---      | ---                                | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       28 | [Primeape](Primeape.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       28 | [Primeape](Primeape) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Run Away | 45,   50,   55,   75,   65,   30      | Plant, Plant |
 | Modified  | ---           | ---                                | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution         |
-|:-----------------|---------:|:------------------|
-| Evolve Level     |       21 | [Gloom](Gloom.md) |
+| Evolution Type   |   Method | Evolution      |
+|:-----------------|---------:|:---------------|
+| Evolve Level     |       21 | [Gloom](Gloom) |
 
 | Level    | Move         |
 |:---------|:-------------|

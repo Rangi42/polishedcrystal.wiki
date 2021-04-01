@@ -6,9 +6,9 @@
 | Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony | 65,   90,   50,   85,   45,   55      | Plant, Plant |
 | Modified  | ---           | ---                                | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution                   |
-|:-----------------|:-----------|:----------------------------|
-| Evolve Item      | Leaf Stone | [Victreebel](Victreebel.md) |
+| Evolution Type   | Method     | Evolution                |
+|:-----------------|:-----------|:-------------------------|
+| Evolve Item      | Leaf Stone | [Victreebel](Victreebel) |
 
 | Level   | Move         |
 |:--------|:-------------|

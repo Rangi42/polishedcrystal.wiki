@@ -6,9 +6,9 @@
 | Faithful  | Grass  | Overgrow, Overgrow, Leaf Guard     | 60,   62,   80,   63,   80,   60      | Monster, Plant |
 | Modified  | ---    | Overgrow, Natural Cure, Leaf Guard | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       32 | [Meganium](Meganium.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       32 | [Meganium](Meganium) |
 
 | Level   | Move         |
 |:--------|:-------------|

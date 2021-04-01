@@ -6,9 +6,9 @@
 | Faithful  | Fire   | Blaze, Blaze, Flash Fire      | 58,   64,   58,   80,   65,   80      | Ground, Ground |
 | Modified  | ---    | Blaze, Flame Body, Flash Fire | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution                   |
-|:-----------------|---------:|:----------------------------|
-| Evolve Level     |       36 | [Typhlosion](Typhlosion.md) |
+| Evolution Type   |   Method | Evolution                |
+|:-----------------|---------:|:-------------------------|
+| Evolve Level     |       36 | [Typhlosion](Typhlosion) |
 
 | Level   | Move         |
 |:--------|:-------------|

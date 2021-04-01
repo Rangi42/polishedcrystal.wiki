@@ -6,9 +6,9 @@
 | Faithful  | Rock, Ground | Rock Head, Sturdy, Weak Armor | 35,   45,  160,   30,   45,   70      | Mineral, Mineral |
 | Modified  | ---          | ---                           | 35,   80,  160,   30,   45,   70      | ---              |
 
-| Evolution Type   | Method     | Evolution             |
-|:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Metal Coat | [Steelix](Steelix.md) |
+| Evolution Type   | Method     | Evolution          |
+|:-----------------|:-----------|:-------------------|
+| Evolve Holding   | Metal Coat | [Steelix](Steelix) |
 
 | Level    | Move         |
 |:---------|:-------------|

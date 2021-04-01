@@ -6,9 +6,9 @@
 | Faithful  | Fire   | Intimidate, Flash Fire, Justified | 55,   70,   45,   70,   50,   60      | Ground, Ground |
 | Modified  | ---    | ---                               | ---                                   | ---            |
 
-| Evolution Type   | Method     | Evolution               |
-|:-----------------|:-----------|:------------------------|
-| Evolve Item      | Fire Stone | [Arcanine](Arcanine.md) |
+| Evolution Type   | Method     | Evolution            |
+|:-----------------|:-----------|:---------------------|
+| Evolve Item      | Fire Stone | [Arcanine](Arcanine) |
 
 | Level    | Move         |
 |:---------|:-------------|

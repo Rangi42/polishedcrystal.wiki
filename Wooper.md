@@ -6,9 +6,9 @@
 | Faithful  | Water, Ground | Damp, Water Absorb, Unaware | 55,   45,   45,   25,   25,   15      | Water 1, Ground |
 | Modified  | ---           | ---                         | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Quagsire](Quagsire.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       20 | [Quagsire](Quagsire) |
 
 | Level    | Move         |
 |:---------|:-------------|

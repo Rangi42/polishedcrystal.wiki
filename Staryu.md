@@ -6,9 +6,9 @@
 | Faithful  | Water  | Illuminate, Natural Cure, Analytic | 30,   45,   55,   70,   55,   85      | Water 3, Water 3 |
 | Modified  | ---    | ---                                | ---                                   | ---              |
 
-| Evolution Type   | Method      | Evolution             |
-|:-----------------|:------------|:----------------------|
-| Evolve Item      | Water Stone | [Starmie](Starmie.md) |
+| Evolution Type   | Method      | Evolution          |
+|:-----------------|:------------|:-------------------|
+| Evolve Item      | Water Stone | [Starmie](Starmie) |
 
 | Level   | Move         |
 |:--------|:-------------|

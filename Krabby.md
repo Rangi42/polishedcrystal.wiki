@@ -6,9 +6,9 @@
 | Faithful  | Water  | Hyper Cutter, Shell Armor, Sheer Force | 30,  105,   90,   25,   25,   50      | Water 3, Water 3 |
 | Modified  | ---    | ---                                    | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Kingler](Kingler.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       28 | [Kingler](Kingler) |
 
 | Level    | Move         |
 |:---------|:-------------|

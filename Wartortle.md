@@ -6,9 +6,9 @@
 | Faithful  | Water  | Torrent, Rain Dish, Shell Armor | 59,   63,   80,   65,   80,   58      | Monster, Water 1 |
 | Modified  | ---    | ---                             | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       36 | [Blastoise](Blastoise.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       36 | [Blastoise](Blastoise) |
 
 | Level   | Move         |
 |:--------|:-------------|

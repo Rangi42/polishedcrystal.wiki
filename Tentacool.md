@@ -6,9 +6,9 @@
 | Faithful  | Water, Poison | Clear Body, Liquid Ooze, Rain Dish | 40,   40,   35,   50,  100,   70      | Water 3, Water 3 |
 | Modified  | ---           | ---                                | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution                   |
-|:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Tentacruel](Tentacruel.md) |
+| Evolution Type   |   Method | Evolution                |
+|:-----------------|---------:|:-------------------------|
+| Evolve Level     |       30 | [Tentacruel](Tentacruel) |
 
 | Level    | Move         |
 |:---------|:-------------|

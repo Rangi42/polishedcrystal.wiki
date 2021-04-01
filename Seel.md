@@ -6,9 +6,9 @@
 | Faithful  | Water  | Thick Fat, Hydration, Ice Body | 65,   45,   55,   45,   70,   45      | Water 1, Ground |
 | Modified  | ---    | ---                            | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       34 | [Dewgong](Dewgong.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       34 | [Dewgong](Dewgong) |
 
 | Level    | Move         |
 |:---------|:-------------|

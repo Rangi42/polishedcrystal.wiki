@@ -6,9 +6,9 @@
 | Faithful  | Electric | Static, Static, Vital Spirit | 45,   63,   37,   65,   55,   95      | None, None   |
 | Modified  | ---      | ---                          | 50,   63,   37,   65,   55,  100      | ---          |
 
-| Evolution Type   |   Method | Evolution                   |
-|:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Electabuzz](Electabuzz.md) |
+| Evolution Type   |   Method | Evolution                |
+|:-----------------|---------:|:-------------------------|
+| Evolve Level     |       30 | [Electabuzz](Electabuzz) |
 
 | Level    | Move         |
 |:---------|:-------------|

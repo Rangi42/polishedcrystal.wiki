@@ -6,9 +6,9 @@
 | Faithful  | Poison | Poison Point, Rivalry, Hustle | 46,   57,   40,   40,   40,   50      | Monster, Ground |
 | Modified  | ---    | ---                           | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       16 | [Nidorino](Nidorino.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       16 | [Nidorino](Nidorino) |
 
 | Level    | Move                            |
 |:---------|:--------------------------------|

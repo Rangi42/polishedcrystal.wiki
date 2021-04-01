@@ -6,9 +6,9 @@
 | Faithful  | Water  | Torrent, Torrent, Sheer Force | 65,   80,   80,   59,   63,   58      | Monster, Water 1 |
 | Modified  | ---    | Torrent, Guts, Sheer Force    | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution                   |
-|:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Feraligatr](Feraligatr.md) |
+| Evolution Type   |   Method | Evolution                |
+|:-----------------|---------:|:-------------------------|
+| Evolve Level     |       30 | [Feraligatr](Feraligatr) |
 
 | Level   | Move         |
 |:--------|:-------------|

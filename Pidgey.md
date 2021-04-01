@@ -6,9 +6,9 @@
 | Faithful  | Normal, Flying | Keen Eye, Tangled Feet, Big Pecks | 40,   45,   40,   35,   35,   56      | Flying, Flying |
 | Modified  | ---            | ---                               | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       18 | [Pidgeotto](Pidgeotto.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       18 | [Pidgeotto](Pidgeotto) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Electric | Soundproof, Static, Aftermath | 40,   30,   50,   55,   55,  100      | Mineral, Mineral |
 | Modified  | ---      | ---                           | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       30 | [Electrode](Electrode.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       30 | [Electrode](Electrode) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Ghost  | Levitate, Levitate, Levitate | 60,   60,   60,   85,   85,   85      | Indeterminate, Indeterminate |
 | Modified  | ---    | ---                          | ---                                   | ---                          |
 
-| Evolution Type   | Method     | Evolution                 |
-|:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Dusk Stone | [Mismagius](Mismagius.md) |
+| Evolution Type   | Method     | Evolution              |
+|:-----------------|:-----------|:-----------------------|
+| Evolve Item      | Dusk Stone | [Mismagius](Mismagius) |
 
 | Level    | Move         |
 |:---------|:-------------|

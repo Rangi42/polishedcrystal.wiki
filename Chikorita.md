@@ -6,9 +6,9 @@
 | Faithful  | Grass  | Overgrow, Overgrow, Leaf Guard     | 45,   49,   65,   49,   65,   45      | Monster, Plant |
 | Modified  | ---    | Overgrow, Natural Cure, Leaf Guard | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Bayleef](Bayleef.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       16 | [Bayleef](Bayleef) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Normal | Run Away, Keen Eye, Frisk | 35,   46,   34,   35,   45,   20      | Ground, Ground |
 | Modified  | ---    | ---                       | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution           |
-|:-----------------|---------:|:--------------------|
-| Evolve Level     |       15 | [Furret](Furret.md) |
+| Evolution Type   |   Method | Evolution        |
+|:-----------------|---------:|:-----------------|
+| Evolve Level     |       15 | [Furret](Furret) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Fairy, Flying | Hustle, Serene Grace, Super Luck | 55,   40,   85,   80,  105,   40      | Flying, Fairy |
 | Modified  | ---           | ---                              | ---                                   | ---           |
 
-| Evolution Type   | Method      | Evolution               |
-|:-----------------|:------------|:------------------------|
-| Evolve Item      | Shiny Stone | [Togekiss](Togekiss.md) |
+| Evolution Type   | Method      | Evolution            |
+|:-----------------|:------------|:---------------------|
+| Evolve Item      | Shiny Stone | [Togekiss](Togekiss) |
 
 | Level   | Move         |
 |:--------|:-------------|

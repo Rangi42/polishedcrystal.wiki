@@ -6,9 +6,9 @@
 | Faithful  | Water  | Water Absorb, Damp, Swift Swim | 40,   50,   40,   40,   40,   90      | Water 1, Water 1 |
 | Modified  | ---    | ---                            | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       25 | [Poliwhirl](Poliwhirl.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       25 | [Poliwhirl](Poliwhirl) |
 
 | Level    | Move         |
 |:---------|:-------------|

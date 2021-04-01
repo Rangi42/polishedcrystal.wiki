@@ -6,9 +6,9 @@
 | Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 50,   50,   40,   30,   30,   50      | Ground, Ground |
 | Modified  | ---         | ---                              | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       33 | [Piloswine](Piloswine.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       33 | [Piloswine](Piloswine) |
 
 | Level    | Move         |
 |:---------|:-------------|

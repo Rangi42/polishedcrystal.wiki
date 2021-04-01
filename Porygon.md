@@ -6,9 +6,9 @@
 | Faithful  | Normal | Trace, Download, Analytic | 65,   60,   70,   85,   75,   40      | Mineral, Mineral |
 | Modified  | ---    | ---                       | ---                                   | ---              |
 
-| Evolution Type   | Method   | Evolution               |
-|:-----------------|:---------|:------------------------|
-| Evolve Holding   | Up Grade | [Porygon2](Porygon2.md) |
+| Evolution Type   | Method   | Evolution            |
+|:-----------------|:---------|:---------------------|
+| Evolve Holding   | Up Grade | [Porygon2](Porygon2) |
 
 | Level   | Move         |
 |:--------|:-------------|

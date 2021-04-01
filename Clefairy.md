@@ -6,9 +6,9 @@
 | Faithful  | Fairy  | Cute Charm, Magic Guard, Cute Charm | 70,   45,   48,   60,   65,   35      | Fairy, Fairy |
 | Modified  | ---    | ---                                 | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution               |
-|:-----------------|:-----------|:------------------------|
-| Evolve Item      | Moon Stone | [Clefable](Clefable.md) |
+| Evolution Type   | Method     | Evolution            |
+|:-----------------|:-----------|:---------------------|
+| Evolve Item      | Moon Stone | [Clefable](Clefable) |
 
 | Level    | Move                     |
 |:---------|:-------------------------|

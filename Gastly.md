@@ -6,9 +6,9 @@
 | Faithful  | Ghost, Poison | Levitate, Levitate, Levitate | 30,   35,   30,  100,   35,   80      | Indeterminate, Indeterminate |
 | Modified  | ---           | ---                          | ---                                   | ---                          |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       25 | [Haunter](Haunter.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       25 | [Haunter](Haunter) |
 
 | Level    | Move         |
 |:---------|:-------------|

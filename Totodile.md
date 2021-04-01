@@ -6,9 +6,9 @@
 | Faithful  | Water  | Torrent, Torrent, Sheer Force | 50,   65,   64,   44,   48,   43      | Monster, Water 1 |
 | Modified  | ---    | Torrent, Guts, Sheer Force    | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       18 | [Croconaw](Croconaw.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       18 | [Croconaw](Croconaw) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Bug    | Sturdy, Sturdy, Overcoat | 50,   65,   90,   35,   35,   15      | Bug, Bug     |
 | Modified  | ---    | ---                      | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution                   |
-|:-----------------|---------:|:----------------------------|
-| Evolve Level     |       31 | [Forretress](Forretress.md) |
+| Evolution Type   |   Method | Evolution                |
+|:-----------------|---------:|:-------------------------|
+| Evolve Level     |       31 | [Forretress](Forretress) |
 
 | Level    | Move         |
 |:---------|:-------------|

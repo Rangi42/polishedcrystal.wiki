@@ -6,9 +6,9 @@
 | Faithful  | Bug    | Shield Dust, Shield Dust, Run Away | 45,   30,   35,   20,   20,   45      | Bug, Bug     |
 | Modified  | ---    | ---                                | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |        7 | [Metapod](Metapod.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |        7 | [Metapod](Metapod) |
 
 |   Level | Move        |
 |--------:|:------------|

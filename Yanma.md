@@ -6,9 +6,9 @@
 | Faithful  | Bug, Flying | Speed Boost, Compound Eyes, Frisk | 65,   65,   45,   75,   45,   95      | Bug, Bug     |
 | Modified  | ---         | ---                               | ---                                   | ---          |
 
-| Evolution Type   | Method       | Evolution             |
-|:-----------------|:-------------|:----------------------|
-| Evolve Move      | Ancientpower | [Yanmega](Yanmega.md) |
+| Evolution Type   | Method       | Evolution          |
+|:-----------------|:-------------|:-------------------|
+| Evolve Move      | Ancientpower | [Yanmega](Yanmega) |
 
 | Level    | Move                    |
 |:---------|:------------------------|

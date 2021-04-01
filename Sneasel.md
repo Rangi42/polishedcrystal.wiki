@@ -6,9 +6,9 @@
 | Faithful  | Dark, Ice | Inner Focus, Keen Eye, Pickpocket | 55,   95,   55,   35,   75,  115      | Ground, Ground |
 | Modified  | ---       | ---                               | ---                                   | ---            |
 
-| Evolution Type   | Method     | Evolution             |
-|:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Razor Claw | [Weavile](Weavile.md) |
+| Evolution Type   | Method     | Evolution          |
+|:-----------------|:-----------|:-------------------|
+| Evolve Holding   | Razor Claw | [Weavile](Weavile) |
 
 | Level    | Move         |
 |:---------|:-------------|

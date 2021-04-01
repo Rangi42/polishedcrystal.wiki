@@ -6,16 +6,16 @@
 | Faithful  | Normal | Run Away, Adaptability, Anticipation | 55,   55,   50,   45,   65,   55      | Ground, Ground |
 | Modified  | ---    | ---                                  | ---                                   | ---            |
 
-| Evolution Type   | Method       | Evolution               |
-|:-----------------|:-------------|:------------------------|
-| Evolve Item      | Thunderstone | [Jolteon](Jolteon.md)   |
-| Evolve Item      | Water Stone  | [Vaporeon](Vaporeon.md) |
-| Evolve Item      | Fire Stone   | [Flareon](Flareon.md)   |
-| Evolve Item      | Shiny Stone  | [Sylveon](Sylveon.md)   |
-| Evolve Location  | Ilex Forest  | [Leafeon](Leafeon.md)   |
-| Evolve Location  | Ice Path     | [Glaceon](Glaceon.md)   |
-| Evolve Happiness | Tr Mornday   | [Espeon](Espeon.md)     |
-| Evolve Happiness | Tr Evenite   | [Umbreon](Umbreon.md)   |
+| Evolution Type   | Method       | Evolution            |
+|:-----------------|:-------------|:---------------------|
+| Evolve Item      | Thunderstone | [Jolteon](Jolteon)   |
+| Evolve Item      | Water Stone  | [Vaporeon](Vaporeon) |
+| Evolve Item      | Fire Stone   | [Flareon](Flareon)   |
+| Evolve Item      | Shiny Stone  | [Sylveon](Sylveon)   |
+| Evolve Location  | Ilex Forest  | [Leafeon](Leafeon)   |
+| Evolve Location  | Ice Path     | [Glaceon](Glaceon)   |
+| Evolve Happiness | Tr Mornday   | [Espeon](Espeon)     |
+| Evolve Happiness | Tr Evenite   | [Umbreon](Umbreon)   |
 
 | Level    | Move         |
 |:---------|:-------------|

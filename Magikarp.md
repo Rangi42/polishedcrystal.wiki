@@ -6,9 +6,9 @@
 | Faithful  | Water  | Swift Swim, Swift Swim, Rattled | 20,   10,   55,   15,   20,   80      | Water 2, Dragon |
 | Modified  | ---    | ---                             | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Gyarados](Gyarados.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       20 | [Gyarados](Gyarados) |
 
 |   Level | Move     |
 |--------:|:---------|

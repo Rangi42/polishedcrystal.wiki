@@ -6,10 +6,10 @@
 | Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Stench | 60,   65,   70,   85,   75,   40      | Plant, Plant |
 | Modified  | ---           | ---                              | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution                 |
-|:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Leaf Stone | [Vileplume](Vileplume.md) |
-| Evolve Item      | Sun Stone  | [Bellossom](Bellossom.md) |
+| Evolution Type   | Method     | Evolution              |
+|:-----------------|:-----------|:-----------------------|
+| Evolve Item      | Leaf Stone | [Vileplume](Vileplume) |
+| Evolve Item      | Sun Stone  | [Bellossom](Bellossom) |
 
 | Level   | Move         |
 |:--------|:-------------|

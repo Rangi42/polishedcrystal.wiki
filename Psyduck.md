@@ -6,9 +6,9 @@
 | Faithful  | Water  | Damp, Cloud Nine, Swift Swim | 50,   52,   48,   65,   50,   55      | Water 1, Ground |
 | Modified  | ---    | ---                          | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       33 | [Golduck](Golduck.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       33 | [Golduck](Golduck) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Fire   | Flame Body, Flame Body, Vital Spirit | 65,   95,   57,  100,   85,   93      | Humanshape, Humanshape |
 | Modified  | ---    | ---                                  | ---                                   | ---                    |
 
-| Evolution Type   | Method     | Evolution                 |
-|:-----------------|:-----------|:--------------------------|
-| Evolve Holding   | Magmarizer | [Magmortar](Magmortar.md) |
+| Evolution Type   | Method     | Evolution              |
+|:-----------------|:-----------|:-----------------------|
+| Evolve Holding   | Magmarizer | [Magmortar](Magmortar) |
 
 | Level   | Move         |
 |:--------|:-------------|

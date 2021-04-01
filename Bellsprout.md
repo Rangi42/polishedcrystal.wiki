@@ -6,9 +6,9 @@
 | Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony | 50,   75,   35,   70,   30,   40      | Plant, Plant |
 | Modified  | ---           | ---                                | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution                   |
-|:-----------------|---------:|:----------------------------|
-| Evolve Level     |       21 | [Weepinbell](Weepinbell.md) |
+| Evolution Type   |   Method | Evolution                |
+|:-----------------|---------:|:-------------------------|
+| Evolve Level     |       21 | [Weepinbell](Weepinbell) |
 
 | Level    | Move                     |
 |:---------|:-------------------------|

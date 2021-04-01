@@ -6,9 +6,9 @@
 | Faithful  | Bug, Poison | Shed Skin, Shed Skin, Shed Skin | 45,   25,   50,   25,   25,   35      | Bug, Bug     |
 | Modified  | ---         | ---                             | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       10 | [Beedrill](Beedrill.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       10 | [Beedrill](Beedrill) |
 
 |   Level | Move         |
 |--------:|:-------------|

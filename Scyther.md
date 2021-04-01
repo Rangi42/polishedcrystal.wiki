@@ -6,9 +6,9 @@
 | Faithful  | Bug, Flying | Swarm, Technician, Steadfast | 70,  110,   80,   55,   80,  105      | Bug, Bug     |
 | Modified  | ---         | ---                          | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution           |
-|:-----------------|:-----------|:--------------------|
-| Evolve Holding   | Metal Coat | [Scizor](Scizor.md) |
+| Evolution Type   | Method     | Evolution        |
+|:-----------------|:-----------|:-----------------|
+| Evolve Holding   | Metal Coat | [Scizor](Scizor) |
 
 | Level    | Move         |
 |:---------|:-------------|

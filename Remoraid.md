@@ -6,9 +6,9 @@
 | Faithful  | Water  | Hustle, Sniper, Moody | 35,   65,   35,   65,   35,   65      | Water 1, Water 2 |
 | Modified  | ---    | ---                   | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       25 | [Octillery](Octillery.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       25 | [Octillery](Octillery) |
 
 | Level    | Move         |
 |:---------|:-------------|

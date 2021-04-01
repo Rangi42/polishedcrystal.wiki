@@ -6,10 +6,10 @@
 | Faithful  | Water  | Water Absorb, Damp, Swift Swim | 65,   65,   65,   50,   50,   90      | Water 1, Water 1 |
 | Modified  | ---    | ---                            | ---                                   | ---              |
 
-| Evolution Type   | Method      | Evolution                 |
-|:-----------------|:------------|:--------------------------|
-| Evolve Item      | Water Stone | [Poliwrath](Poliwrath.md) |
-| Evolve Holding   | Kings Rock  | [Politoed](Politoed.md)   |
+| Evolution Type   | Method      | Evolution              |
+|:-----------------|:------------|:-----------------------|
+| Evolve Item      | Water Stone | [Poliwrath](Poliwrath) |
+| Evolve Holding   | Kings Rock  | [Politoed](Politoed)   |
 
 | Level   | Move         |
 |:--------|:-------------|

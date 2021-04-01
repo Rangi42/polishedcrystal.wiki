@@ -6,9 +6,9 @@
 | Faithful  | Ground, Flying | Hyper Cutter, Sand Veil, Immunity | 65,   75,  105,   35,   65,   85      | Bug, Bug     |
 | Modified  | ---            | ---                               | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution             |
-|:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Razor Fang | [Gliscor](Gliscor.md) |
+| Evolution Type   | Method     | Evolution          |
+|:-----------------|:-----------|:-------------------|
+| Evolve Holding   | Razor Fang | [Gliscor](Gliscor) |
 
 | Level    | Move         |
 |:---------|:-------------|

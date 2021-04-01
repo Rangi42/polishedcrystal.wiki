@@ -6,9 +6,9 @@
 | Faithful  | Rock, Ground | Shed Skin, Shed Skin, Shed Skin    | 70,   84,   70,   65,   70,   51      | Monster, Monster |
 | Modified  | ---          | Shed Skin, Shed Skin, Battle Armor | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       55 | [Tyranitar](Tyranitar.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       55 | [Tyranitar](Tyranitar) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Dark, Flying | Insomnia, Super Luck, Prankster | 60,   85,   42,   85,   42,   91      | Flying, Flying |
 | Modified  | ---          | ---                             | ---                                   | ---            |
 
-| Evolution Type   | Method     | Evolution                 |
-|:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Dusk Stone | [Honchkrow](Honchkrow.md) |
+| Evolution Type   | Method     | Evolution              |
+|:-----------------|:-----------|:-----------------------|
+| Evolve Item      | Dusk Stone | [Honchkrow](Honchkrow) |
 
 | Level    | Move         |
 |:---------|:-------------|

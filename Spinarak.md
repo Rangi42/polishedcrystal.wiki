@@ -6,9 +6,9 @@
 | Faithful  | Bug, Poison | Swarm, Insomnia, Sniper | 40,   60,   40,   40,   40,   30      | Bug, Bug     |
 | Modified  | ---         | ---                     | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       22 | [Ariados](Ariados.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       22 | [Ariados](Ariados) |
 
 | Level    | Move         |
 |:---------|:-------------|

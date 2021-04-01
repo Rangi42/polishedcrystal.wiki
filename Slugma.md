@@ -6,9 +6,9 @@
 | Faithful  | Fire   | Magma Armor, Flame Body, Weak Armor | 40,   40,   40,   70,   40,   20      | Indeterminate, Indeterminate |
 | Modified  | ---    | ---                                 | ---                                   | ---                          |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       38 | [Magcargo](Magcargo.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       38 | [Magcargo](Magcargo) |
 
 | Level    | Move         |
 |:---------|:-------------|

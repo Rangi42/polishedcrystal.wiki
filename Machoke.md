@@ -6,9 +6,9 @@
 | Faithful  | Fighting | Guts, No Guard, Steadfast | 80,  100,   70,   50,   60,   45      | Humanshape, Humanshape |
 | Modified  | ---      | ---                       | ---                                   | ---                    |
 
-| Evolution Type   | Method     | Evolution             |
-|:-----------------|:-----------|:----------------------|
-| Evolve Evs       | Mon Atk Ev | [Machamp](Machamp.md) |
+| Evolution Type   | Method     | Evolution          |
+|:-----------------|:-----------|:-------------------|
+| Evolve Evs       | Mon Atk Ev | [Machamp](Machamp) |
 
 | Level   | Move         |
 |:--------|:-------------|

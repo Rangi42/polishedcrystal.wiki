@@ -6,9 +6,9 @@
 | Faithful  | Rock, Ground | Rock Head, Sturdy, Sand Veil | 55,   95,  115,   45,   45,   35      | Mineral, Mineral |
 | Modified  | ---          | ---                          | ---                                   | ---              |
 
-| Evolution Type   | Method     | Evolution         |
-|:-----------------|:-----------|:------------------|
-| Evolve Evs       | Mon Def Ev | [Golem](Golem.md) |
+| Evolution Type   | Method     | Evolution      |
+|:-----------------|:-----------|:---------------|
+| Evolve Evs       | Mon Def Ev | [Golem](Golem) |
 
 | Level   | Move         |
 |:--------|:-------------|

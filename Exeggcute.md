@@ -6,10 +6,10 @@
 | Faithful  | Grass, Psychic | Chlorophyll, Chlorophyll, Harvest | 60,   40,   80,   60,   45,   40      | Plant, Plant |
 | Modified  | ---            | ---                               | ---                                   | ---          |
 
-| Evolution Type   | Method       | Evolution                 |
-|:-----------------|:-------------|:--------------------------|
-| Evolve Item      | Leaf Stone   | [Exeggutor](Exeggutor.md) |
-| Evolve Item      | Odd Souvenir | [Exeggutor](Exeggutor.md) |
+| Evolution Type   | Method       | Evolution              |
+|:-----------------|:-------------|:-----------------------|
+| Evolve Item      | Leaf Stone   | [Exeggutor](Exeggutor) |
+| Evolve Item      | Odd Souvenir | [Exeggutor](Exeggutor) |
 
 | Level    | Move         |
 |:---------|:-------------|

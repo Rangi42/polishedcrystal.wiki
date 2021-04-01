@@ -6,9 +6,9 @@
 | Faithful  | Psychic | Synchronize, Magic Guard, Trace | 25,   20,   15,  105,   55,   90      | Humanshape, Humanshape |
 | Modified  | ---     | ---                             | ---                                   | ---                    |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Kadabra](Kadabra.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       16 | [Kadabra](Kadabra) |
 
 | Level    | Move         |
 |:---------|:-------------|

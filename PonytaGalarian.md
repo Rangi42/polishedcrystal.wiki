@@ -6,9 +6,9 @@
 | Faithful  | Psychic | Run Away, Pastel Veil, Anticipation | 50,   85,   55,   65,   65,   90      | Ground, Ground |
 | Modified  | ---     | ---                                 | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Rapidash](Rapidash.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       40 | [Rapidash](Rapidash) |
 
 | Level    | Move         |
 |:---------|:-------------|

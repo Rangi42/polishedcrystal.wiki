@@ -6,9 +6,9 @@
 | Faithful  | Water, Electric | Volt Absorb, Illuminate, Water Absorb | 75,   38,   38,   56,   56,   67      | Water 2, Water 2 |
 | Modified  | ---             | ---                                   | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       27 | [Lanturn](Lanturn.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       27 | [Lanturn](Lanturn) |
 
 | Level    | Move                       |
 |:---------|:---------------------------|

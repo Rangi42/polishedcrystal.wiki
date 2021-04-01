@@ -6,9 +6,9 @@
 | Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 75,   80,   70,   65,   75,   90      | Flying, Flying |
 | Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---                                   | ---            |
 
-| Evolution Type   | Method     | Evolution           |
-|:-----------------|:-----------|:--------------------|
-| Evolve Happiness | Tr Anytime | [Crobat](Crobat.md) |
+| Evolution Type   | Method     | Evolution        |
+|:-----------------|:-----------|:-----------------|
+| Evolve Happiness | Tr Anytime | [Crobat](Crobat) |
 
 | Level   | Move         |
 |:--------|:-------------|

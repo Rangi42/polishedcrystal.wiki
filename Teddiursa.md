@@ -6,9 +6,9 @@
 | Faithful  | Normal | Pickup, Quick Feet, Pickup | 60,   80,   50,   50,   50,   40      | Ground, Ground |
 | Modified  | ---    | ---                        | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       30 | [Ursaring](Ursaring.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       30 | [Ursaring](Ursaring) |
 
 | Level    | Move         |
 |:---------|:-------------|

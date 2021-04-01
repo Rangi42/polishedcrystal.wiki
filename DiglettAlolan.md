@@ -6,9 +6,9 @@
 | Faithful  | Ground, Steel | Sand Veil, Tangling Hair, Sand Force | 10,   55,   30,   35,   45,   90      | Ground, Ground |
 | Modified  | ---           | ---                                  | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       26 | [Dugtrio](Dugtrio.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       26 | [Dugtrio](Dugtrio) |
 
 | Level    | Move         |
 |:---------|:-------------|

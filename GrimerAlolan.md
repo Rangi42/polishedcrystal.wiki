@@ -6,9 +6,9 @@
 | Faithful  | Poison, Dark | Poison Touch, Gluttony, Corrosion | 80,   80,   50,   40,   50,   25      | Indeterminate, Indeterminate |
 | Modified  | ---          | ---                               | ---                                   | ---                          |
 
-| Evolution Type   |   Method | Evolution     |
-|:-----------------|---------:|:--------------|
-| Evolve Level     |       38 | [Muk](Muk.md) |
+| Evolution Type   |   Method | Evolution   |
+|:-----------------|---------:|:------------|
+| Evolve Level     |       38 | [Muk](Muk)  |
 
 | Level    | Move         |
 |:---------|:-------------|

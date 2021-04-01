@@ -6,9 +6,9 @@
 | Faithful  | Bug, Poison | Shield Dust, Shield Dust, Run Away | 40,   35,   30,   20,   20,   50      | Bug, Bug     |
 | Modified  | ---         | ---                                | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution           |
-|:-----------------|---------:|:--------------------|
-| Evolve Level     |        7 | [Kakuna](Kakuna.md) |
+| Evolution Type   |   Method | Evolution        |
+|:-----------------|---------:|:-----------------|
+| Evolve Level     |        7 | [Kakuna](Kakuna) |
 
 |   Level | Move         |
 |--------:|:-------------|

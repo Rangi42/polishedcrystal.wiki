@@ -6,9 +6,9 @@
 | Faithful  | Water  | Poison Point, Sniper, Damp | 55,   65,   95,   95,   45,   85      | Water 1, Dragon |
 | Modified  | ---    | ---                        | ---                                   | ---             |
 
-| Evolution Type   | Method       | Evolution             |
-|:-----------------|:-------------|:----------------------|
-| Evolve Holding   | Dragon Scale | [Kingdra](Kingdra.md) |
+| Evolution Type   | Method       | Evolution          |
+|:-----------------|:-------------|:-------------------|
+| Evolve Holding   | Dragon Scale | [Kingdra](Kingdra) |
 
 | Level   | Move         |
 |:--------|:-------------|

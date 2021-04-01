@@ -6,9 +6,9 @@
 | Faithful  | Bug    | Shed Skin, Shed Skin, Shed Skin | 50,   20,   55,   25,   25,   30      | Bug, Bug     |
 | Modified  | ---    | ---                             | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution                   |
-|:-----------------|---------:|:----------------------------|
-| Evolve Level     |       10 | [Butterfree](Butterfree.md) |
+| Evolution Type   |   Method | Evolution                |
+|:-----------------|---------:|:-------------------------|
+| Evolve Level     |       10 | [Butterfree](Butterfree) |
 
 |   Level | Move         |
 |--------:|:-------------|

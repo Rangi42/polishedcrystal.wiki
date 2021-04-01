@@ -6,9 +6,9 @@
 | Faithful  | Electric | Static, Static, Lightning Rod | 20,   40,   15,   35,   35,   60      | None, None   |
 | Modified  | ---      | ---                           | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution             |
-|:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Pikachu](Pikachu.md) |
+| Evolution Type   | Method     | Evolution          |
+|:-----------------|:-----------|:-------------------|
+| Evolve Happiness | Tr Anytime | [Pikachu](Pikachu) |
 
 | Level    | Move         |
 |:---------|:-------------|

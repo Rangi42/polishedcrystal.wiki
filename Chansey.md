@@ -6,9 +6,9 @@
 | Faithful  | Normal | Natural Cure, Serene Grace, Natural Cure | 250,   05,   05,   35,  105,   50     | Fairy, Fairy |
 | Modified  | ---    | ---                                      | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution             |
-|:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Blissey](Blissey.md) |
+| Evolution Type   | Method     | Evolution          |
+|:-----------------|:-----------|:-------------------|
+| Evolve Happiness | Tr Anytime | [Blissey](Blissey) |
 
 | Level    | Move         |
 |:---------|:-------------|

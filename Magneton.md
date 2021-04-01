@@ -6,10 +6,10 @@
 | Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 50,   60,   95,  120,   70,   70      | Mineral, Mineral |
 | Modified  | ---             | Magnet Pull, Levitate, Analytic | ---                                   | ---              |
 
-| Evolution Type   | Method        | Evolution                 |
-|:-----------------|:--------------|:--------------------------|
-| Evolve Location  | Magnet Tunnel | [Magnezone](Magnezone.md) |
-| Evolve Location  | Rock Tunnel   | [Magnezone](Magnezone.md) |
+| Evolution Type   | Method        | Evolution              |
+|:-----------------|:--------------|:-----------------------|
+| Evolve Location  | Magnet Tunnel | [Magnezone](Magnezone) |
+| Evolve Location  | Rock Tunnel   | [Magnezone](Magnezone) |
 
 | Level   | Move         |
 |:--------|:-------------|

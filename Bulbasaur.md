@@ -6,9 +6,9 @@
 | Faithful  | Grass, Poison | Overgrow, Chlorophyll, Effect Spore | 45,   49,   49,   65,   65,   45      | Monster, Plant |
 | Modified  | ---           | ---                                 | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Ivysaur](Ivysaur.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       16 | [Ivysaur](Ivysaur) |
 
 | Level    | Move         |
 |:---------|:-------------|

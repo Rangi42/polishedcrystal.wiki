@@ -6,9 +6,9 @@
 | Faithful  | Electric | Static, Static, Static      | 55,   40,   40,   65,   45,   35      | Monster, Ground |
 | Modified  | ---      | Static, Static, Motor Drive | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       15 | [Flaaffy](Flaaffy.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       15 | [Flaaffy](Flaaffy) |
 
 | Level    | Move         |
 |:---------|:-------------|

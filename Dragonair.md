@@ -6,9 +6,9 @@
 | Faithful  | Dragon | Shed Skin, Shed Skin, Marvel Scale | 61,   84,   65,   70,   70,   70      | Water 1, Dragon |
 | Modified  | ---    | ---                                | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       55 | [Dragonite](Dragonite.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       55 | [Dragonite](Dragonite) |
 
 | Level   | Move         |
 |:--------|:-------------|

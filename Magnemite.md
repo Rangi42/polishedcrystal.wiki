@@ -6,9 +6,9 @@
 | Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 25,   35,   70,   95,   55,   45      | Mineral, Mineral |
 | Modified  | ---             | Magnet Pull, Levitate, Analytic | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       30 | [Magneton](Magneton.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       30 | [Magneton](Magneton) |
 
 | Level   | Move         |
 |:--------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Normal, Flying | Run Away, Early Bird, Tangled Feet | 35,   85,   45,   35,   35,   75      | Flying, Flying |
 | Modified  | ---            | ---                                | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution           |
-|:-----------------|---------:|:--------------------|
-| Evolve Level     |       31 | [Dodrio](Dodrio.md) |
+| Evolution Type   |   Method | Evolution        |
+|:-----------------|---------:|:-----------------|
+| Evolve Level     |       31 | [Dodrio](Dodrio) |
 
 | Level    | Move         |
 |:---------|:-------------|

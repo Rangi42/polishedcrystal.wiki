@@ -6,9 +6,9 @@
 | Faithful  | Rock, Water | Swift Swim, Shell Armor, Weak Armor | 35,   40,  100,   90,   55,   35      | Water 1, Water 3 |
 | Modified  | ---         | ---                                 | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       40 | [Omastar](Omastar.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       40 | [Omastar](Omastar) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Psychic | Insomnia, Forewarn, Inner Focus | 60,   48,   45,   43,   90,   42      | Humanshape, Humanshape |
 | Modified  | ---     | ---                             | ---                                   | ---                    |
 
-| Evolution Type   |   Method | Evolution         |
-|:-----------------|---------:|:------------------|
-| Evolve Level     |       26 | [Hypno](Hypno.md) |
+| Evolution Type   |   Method | Evolution      |
+|:-----------------|---------:|:---------------|
+| Evolve Level     |       26 | [Hypno](Hypno) |
 
 | Level    | Move         |
 |:---------|:-------------|

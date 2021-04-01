@@ -6,9 +6,9 @@
 | Faithful  | Dark, Fire | Early Bird, Flash Fire, Unnerve | 45,   60,   30,   80,   50,   65      | Ground, Ground |
 | Modified  | ---        | ---                             | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       24 | [Houndoom](Houndoom.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       24 | [Houndoom](Houndoom) |
 
 | Level    | Move         |
 |:---------|:-------------|

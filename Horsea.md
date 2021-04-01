@@ -6,9 +6,9 @@
 | Faithful  | Water  | Swift Swim, Sniper, Damp | 30,   40,   70,   70,   25,   60      | Water 1, Dragon |
 | Modified  | ---    | ---                      | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution           |
-|:-----------------|---------:|:--------------------|
-| Evolve Level     |       32 | [Seadra](Seadra.md) |
+| Evolution Type   |   Method | Evolution        |
+|:-----------------|---------:|:-----------------|
+| Evolve Level     |       32 | [Seadra](Seadra) |
 
 | Level    | Move         |
 |:---------|:-------------|

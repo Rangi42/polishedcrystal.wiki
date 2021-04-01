@@ -6,9 +6,9 @@
 | Faithful  | Psychic, Flying | Synchronize, Early Bird, Magic Bounce | 40,   50,   45,   70,   45,   70      | Flying, Flying |
 | Modified  | ---             | ---                                   | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution       |
-|:-----------------|---------:|:----------------|
-| Evolve Level     |       25 | [Xatu](Xatu.md) |
+| Evolution Type   |   Method | Evolution    |
+|:-----------------|---------:|:-------------|
+| Evolve Level     |       25 | [Xatu](Xatu) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Rock, Water | Swift Swim, Battle Armor, Weak Armor | 30,   80,   90,   55,   45,   55      | Water 1, Water 3 |
 | Modified  | ---         | ---                                  | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Kabutops](Kabutops.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       40 | [Kabutops](Kabutops) |
 
 | Level    | Move         |
 |:---------|:-------------|

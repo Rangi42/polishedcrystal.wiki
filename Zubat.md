@@ -6,9 +6,9 @@
 | Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 40,   45,   35,   30,   40,   55      | Flying, Flying |
 | Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution           |
-|:-----------------|---------:|:--------------------|
-| Evolve Level     |       22 | [Golbat](Golbat.md) |
+| Evolution Type   |   Method | Evolution        |
+|:-----------------|---------:|:-----------------|
+| Evolve Level     |       22 | [Golbat](Golbat) |
 
 | Level    | Move         |
 |:---------|:-------------|

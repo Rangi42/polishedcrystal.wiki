@@ -6,9 +6,9 @@
 | Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 100,  100,   80,   60,   60,   50     | Ground, Ground |
 | Modified  | ---         | ---                              | ---                                   | ---            |
 
-| Evolution Type   | Method       | Evolution                 |
-|:-----------------|:-------------|:--------------------------|
-| Evolve Move      | Ancientpower | [Mamoswine](Mamoswine.md) |
+| Evolution Type   | Method       | Evolution              |
+|:-----------------|:-------------|:-----------------------|
+| Evolve Move      | Ancientpower | [Mamoswine](Mamoswine) |
 
 | Level   | Move         |
 |:--------|:-------------|

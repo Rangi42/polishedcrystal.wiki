@@ -6,9 +6,9 @@
 | Faithful  | Normal | Pickup, Thick Fat, Gluttony | 135,   85,   45,   40,   85,    5     | None, None   |
 | Modified  | ---    | ---                         | ---                                   | ---          |
 
-| Evolution Type   | Method     | Evolution             |
-|:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Snorlax](Snorlax.md) |
+| Evolution Type   | Method     | Evolution          |
+|:-----------------|:-----------|:-------------------|
+| Evolve Happiness | Tr Anytime | [Snorlax](Snorlax) |
 
 | Level    | Move         |
 |:---------|:-------------|

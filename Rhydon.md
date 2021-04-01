@@ -6,9 +6,9 @@
 | Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless | 105,  130,  120,   45,   45,   40     | Monster, Ground |
 | Modified  | ---          | Rock Head, Solid Rock, Reckless    | 110,  135,  125,   48,   48,   40     | ---             |
 
-| Evolution Type   | Method    | Evolution                 |
-|:-----------------|:----------|:--------------------------|
-| Evolve Holding   | Protector | [Rhyperior](Rhyperior.md) |
+| Evolution Type   | Method    | Evolution              |
+|:-----------------|:----------|:-----------------------|
+| Evolve Holding   | Protector | [Rhyperior](Rhyperior) |
 
 | Level   | Move         |
 |:--------|:-------------|

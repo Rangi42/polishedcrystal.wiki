@@ -6,9 +6,9 @@
 | Faithful  | Normal, Flying | Insomnia, Keen Eye, Tinted Lens | 60,   30,   30,   36,   56,   50      | Flying, Flying |
 | Modified  | ---            | ---                             | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       20 | [Noctowl](Noctowl.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       20 | [Noctowl](Noctowl) |
 
 | Level    | Move         |
 |:---------|:-------------|

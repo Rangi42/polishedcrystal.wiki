@@ -6,10 +6,10 @@
 | Faithful  | Ground | Rock Head, Lightning Rod, Battle Armor | 50,   50,   95,   40,   50,   35      | Monster, Monster |
 | Modified  | ---    | Rock Head, Cursed Body, Battle Armor   | ---                                   | ---              |
 
-| Evolution Type   | Method       | Evolution             |
-|:-----------------|:-------------|:----------------------|
-| Evolve Level     | 28           | [Marowak](Marowak.md) |
-| Evolve Item      | Odd Souvenir | [Marowak](Marowak.md) |
+| Evolution Type   | Method       | Evolution          |
+|:-----------------|:-------------|:-------------------|
+| Evolve Level     | 28           | [Marowak](Marowak) |
+| Evolve Item      | Odd Souvenir | [Marowak](Marowak) |
 
 | Level    | Move         |
 |:---------|:-------------|

@@ -6,9 +6,9 @@
 | Faithful  | Bug, Grass | Effect Spore, Dry Skin, Damp | 35,   70,   55,   45,   55,   25      | Bug, Plant   |
 | Modified  | ---        | ---                          | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       24 | [Parasect](Parasect.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       24 | [Parasect](Parasect) |
 
 | Level    | Move         |
 |:---------|:-------------|

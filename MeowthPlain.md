@@ -6,9 +6,9 @@
 | Faithful  | Normal | Pickup, Technician, Unnerve | 40,   45,   35,   40,   40,   90      | Ground, Ground |
 | Modified  | ---    | ---                         | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Persian](Persian.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       28 | [Persian](Persian) |
 
 | Level    | Move         |
 |:---------|:-------------|

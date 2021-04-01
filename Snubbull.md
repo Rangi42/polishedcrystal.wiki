@@ -6,9 +6,9 @@
 | Faithful  | Fairy  | Intimidate, Run Away, Rattled | 60,   80,   50,   40,   40,   30      | Ground, Fairy |
 | Modified  | ---    | ---                           | ---                                   | ---           |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       23 | [Granbull](Granbull.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       23 | [Granbull](Granbull) |
 
 | Level    | Move         |
 |:---------|:-------------|

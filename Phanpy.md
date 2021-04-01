@@ -6,9 +6,9 @@
 | Faithful  | Ground | Pickup, Pickup, Sand Veil | 90,   60,   60,   40,   40,   40      | Ground, Ground |
 | Modified  | ---    | ---                       | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       25 | [Donphan](Donphan.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       25 | [Donphan](Donphan) |
 
 | Level    | Move         |
 |:---------|:-------------|

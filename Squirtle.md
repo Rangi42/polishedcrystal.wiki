@@ -6,9 +6,9 @@
 | Faithful  | Water  | Torrent, Rain Dish, Shell Armor | 44,   48,   65,   50,   64,   43      | Monster, Water 1 |
 | Modified  | ---    | ---                             | ---                                   | ---              |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       16 | [Wartortle](Wartortle.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       16 | [Wartortle](Wartortle) |
 
 | Level    | Move         |
 |:---------|:-------------|

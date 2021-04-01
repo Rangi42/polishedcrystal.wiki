@@ -6,9 +6,9 @@
 | Faithful  | Bug, Flying | Swarm, Early Bird, Rattled | 40,   20,   30,   40,   80,   55      | Bug, Bug     |
 | Modified  | ---         | ---                        | 40,   40,   30,   20,   80,   55      | ---          |
 
-| Evolution Type   |   Method | Evolution           |
-|:-----------------|---------:|:--------------------|
-| Evolve Level     |       18 | [Ledian](Ledian.md) |
+| Evolution Type   |   Method | Evolution        |
+|:-----------------|---------:|:-----------------|
+| Evolve Level     |       18 | [Ledian](Ledian) |
 
 | Level    | Move                      |
 |:---------|:--------------------------|

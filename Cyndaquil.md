@@ -6,9 +6,9 @@
 | Faithful  | Fire   | Blaze, Blaze, Flash Fire      | 39,   52,   43,   60,   50,   65      | Ground, Ground |
 | Modified  | ---    | Blaze, Flame Body, Flash Fire | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       14 | [Quilava](Quilava.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       14 | [Quilava](Quilava) |
 
 | Level    | Move         |
 |:---------|:-------------|

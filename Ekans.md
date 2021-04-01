@@ -6,9 +6,9 @@
 | Faithful  | Poison | Intimidate, Shed Skin, Unnerve | 35,   60,   44,   40,   54,   55      | Ground, Dragon |
 | Modified  | ---    | ---                            | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution         |
-|:-----------------|---------:|:------------------|
-| Evolve Level     |       22 | [Arbok](Arbok.md) |
+| Evolution Type   |   Method | Evolution      |
+|:-----------------|---------:|:---------------|
+| Evolve Level     |       22 | [Arbok](Arbok) |
 
 | Level    | Move         |
 |:---------|:-------------|

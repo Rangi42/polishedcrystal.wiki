@@ -6,9 +6,9 @@
 | Faithful  | Fire   | Flame Body, Flame Body, Vital Spirit | 45,   75,   37,   70,   55,   83      | None, None   |
 | Modified  | ---    | ---                                  | 50,   75,   37,   70,   55,   83      | ---          |
 
-| Evolution Type   |   Method | Evolution           |
-|:-----------------|---------:|:--------------------|
-| Evolve Level     |       30 | [Magmar](Magmar.md) |
+| Evolution Type   |   Method | Evolution        |
+|:-----------------|---------:|:-----------------|
+| Evolve Level     |       30 | [Magmar](Magmar) |
 
 | Level    | Move         |
 |:---------|:-------------|

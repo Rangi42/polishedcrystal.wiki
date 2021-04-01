@@ -6,9 +6,9 @@
 | Faithful  | Dragon | Shed Skin, Shed Skin, Marvel Scale | 41,   64,   45,   50,   50,   50      | Water 1, Dragon |
 | Modified  | ---    | ---                                | ---                                   | ---             |
 
-| Evolution Type   |   Method | Evolution                 |
-|:-----------------|---------:|:--------------------------|
-| Evolve Level     |       30 | [Dragonair](Dragonair.md) |
+| Evolution Type   |   Method | Evolution              |
+|:-----------------|---------:|:-----------------------|
+| Evolve Level     |       30 | [Dragonair](Dragonair) |
 
 | Level    | Move                                          |
 |:---------|:----------------------------------------------|

@@ -6,9 +6,9 @@
 | Faithful  | Electric | Static, Static, Vital Spirit | 65,   83,   57,   95,   85,  105      | Humanshape, Humanshape |
 | Modified  | ---      | ---                          | 65,   88,   57,   95,   85,  105      | ---                    |
 
-| Evolution Type   | Method      | Evolution                   |
-|:-----------------|:------------|:----------------------------|
-| Evolve Holding   | Electirizer | [Electivire](Electivire.md) |
+| Evolution Type   | Method      | Evolution                |
+|:-----------------|:------------|:-------------------------|
+| Evolve Holding   | Electirizer | [Electivire](Electivire) |
 
 | Level   | Move         |
 |:--------|:-------------|

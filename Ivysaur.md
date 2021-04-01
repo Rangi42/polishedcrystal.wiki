@@ -6,9 +6,9 @@
 | Faithful  | Grass, Poison | Overgrow, Chlorophyll, Effect Spore | 60,   62,   63,   80,   80,   60      | Monster, Plant |
 | Modified  | ---           | ---                                 | ---                                   | ---            |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       32 | [Venusaur](Venusaur.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       32 | [Venusaur](Venusaur) |
 
 | Level   | Move         |
 |:--------|:-------------|

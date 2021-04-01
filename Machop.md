@@ -6,9 +6,9 @@
 | Faithful  | Fighting | Guts, No Guard, Steadfast | 70,   80,   50,   35,   35,   35      | Humanshape, Humanshape |
 | Modified  | ---      | ---                       | ---                                   | ---                    |
 
-| Evolution Type   |   Method | Evolution             |
-|:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Machoke](Machoke.md) |
+| Evolution Type   |   Method | Evolution          |
+|:-----------------|---------:|:-------------------|
+| Evolve Level     |       28 | [Machoke](Machoke) |
 
 | Level    | Move         |
 |:---------|:-------------|

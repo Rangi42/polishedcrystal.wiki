@@ -6,9 +6,9 @@
 | Faithful  | Bug, Poison | Compound Eyes, Tinted Lens, Run Away | 60,   55,   50,   40,   55,   45      | Bug, Bug     |
 | Modified  | ---         | ---                                  | ---                                   | ---          |
 
-| Evolution Type   |   Method | Evolution               |
-|:-----------------|---------:|:------------------------|
-| Evolve Level     |       31 | [Venomoth](Venomoth.md) |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       31 | [Venomoth](Venomoth) |
 
 | Level    | Move         |
 |:---------|:-------------|
