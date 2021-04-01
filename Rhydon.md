@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey)&nbsp;&#8594;
 ## Rhydon
 
-| Type         | Polished Type   | Abilities                          | Polished Abilities              | Bst                               | Polished Bst                      | Egg Groups      |
-|:-------------|:----------------|:-----------------------------------|:--------------------------------|:----------------------------------|:----------------------------------|:----------------|
-| Ground, Rock | ---             | Lightning Rod, Rock Head, Reckless | Rock Head, Solid Rock, Reckless | 105,  130,  120,   45,   45,   40 | 110,  135,  125,   48,   48,   40 | Monster, Ground |
+| Version   | Type         | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------------|:-----------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless | 105,  130,  120,   45,   45,   40     | Monster, Ground |
+| Modified  | ---          | Rock Head, Solid Rock, Reckless    | 110,  135,  125,   48,   48,   40     | ---             |
 
 | Evolution Type   | Method    | Evolution                 |
 |:-----------------|:----------|:--------------------------|
-| Evolve Holding   | Protector | [Rhyperior](Rhyperior) |
+| Evolve Holding   | Protector | [Rhyperior](Rhyperior.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -88,7 +89,5 @@
 | TM      | Toxic        |
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey)&nbsp;&#8594;

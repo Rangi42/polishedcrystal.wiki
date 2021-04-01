@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Munchlax](Munchlax)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior)&nbsp;&#8594;
 ## Magnezone
 
-| Type            | Polished Type   | Abilities                     | Polished Abilities              | Bst                              | Polished Bst   | Egg Groups       |
-|:----------------|:----------------|:------------------------------|:--------------------------------|:---------------------------------|:---------------|:-----------------|
-| Electric, Steel | ---             | Magnet Pull, Sturdy, Analytic | Magnet Pull, Levitate, Analytic | 70,   70,  115,  130,   90,   60 | ---            | Mineral, Mineral |
+| Version   | Type            | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:----------------|:--------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 70,   70,  115,  130,   90,   60      | Mineral, Mineral |
+| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Munchlax](Munchlax)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior)&nbsp;&#8594;

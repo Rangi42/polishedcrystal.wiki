@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Gloom](Gloom)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras)&nbsp;&#8594;
 ## Vileplume
 
-| Type          | Polished Type   | Abilities                              | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
-|:--------------|:----------------|:---------------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-------------|
-| Grass, Poison | ---             | Chlorophyll, Chlorophyll, Effect Spore | ---                  | 75,   80,   85,  110,   90,   50 | 75,   80,   85,  110,  100,   50 | Plant, Plant |
+| Version   | Type          | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------------|:---------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Effect Spore | 75,   80,   85,  110,   90,   50      | Plant, Plant |
+| Modified  | ---           | ---                                    | 75,   80,   85,  110,  100,   50      | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -47,7 +48,5 @@
 | TM      | Swagger      |
 | TM      | Swords Dance |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Gloom](Gloom)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras)&nbsp;&#8594;

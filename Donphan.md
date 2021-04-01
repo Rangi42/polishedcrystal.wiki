@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Phanpy](Phanpy)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon2](Porygon2)&nbsp;&#8594;
 ## Donphan
 
-| Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Ground | ---             | Sturdy, Sturdy, Sand Veil | ---                  | 90,  120,  120,   60,   60,   50 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ground | Sturdy, Sturdy, Sand Veil | 90,  120,  120,   60,   60,   50      | Ground, Ground |
+| Modified  | ---    | ---                       | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +61,5 @@
 | TM      | Sunny Day    |
 | TM      | Swagger      |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Phanpy](Phanpy)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon2](Porygon2)&nbsp;&#8594;

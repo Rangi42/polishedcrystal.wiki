@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Vileplume](Vileplume)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect)&nbsp;&#8594;
 ## Paras
 
-| Type       | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:-----------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug, Grass | ---             | Effect Spore, Dry Skin, Damp | ---                  | 35,   70,   55,   45,   55,   25 | ---            | Bug, Plant   |
+| Version   | Type       | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-----------|:-----------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Grass | Effect Spore, Dry Skin, Damp | 35,   70,   55,   45,   55,   25      | Bug, Plant   |
+| Modified  | ---        | ---                          | ---                                   | ---          |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       24 | [Parasect](Parasect) |
+| Evolve Level     |       24 | [Parasect](Parasect.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,7 +69,5 @@
 | Egg Move | Pursuit      |
 | Egg Move | Screech      |
 | Egg Move | Shadow Claw  |
-
-
 
 &#8592;&nbsp;[Vileplume](Vileplume)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect)&nbsp;&#8594;

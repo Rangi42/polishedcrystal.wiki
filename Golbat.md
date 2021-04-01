@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Zubat](Zubat)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](Oddish)&nbsp;&#8594;
 ## Golbat
 
-| Type           | Polished Type   | Abilities                             | Polished Abilities                     | Bst                              | Polished Bst   | Egg Groups     |
-|:---------------|:----------------|:--------------------------------------|:---------------------------------------|:---------------------------------|:---------------|:---------------|
-| Poison, Flying | ---             | Inner Focus, Inner Focus, Infiltrator | Inner Focus, Anticipation, Infiltrator | 75,   80,   70,   65,   75,   90 | ---            | Flying, Flying |
+| Version   | Type           | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:---------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 75,   80,   70,   65,   75,   90      | Flying, Flying |
+| Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---                                   | ---            |
 
 | Evolution Type   | Method     | Evolution           |
 |:-----------------|:-----------|:--------------------|
-| Evolve Happiness | Tr Anytime | [Crobat](Crobat) |
+| Evolve Happiness | Tr Anytime | [Crobat](Crobat.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Zubat](Zubat)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](Oddish)&nbsp;&#8594;

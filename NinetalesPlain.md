@@ -1,9 +1,10 @@
 &#8592;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&#8594;
 ## NinetalesPlain
 
-| Type   | Polished Type   | Abilities                       | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:--------------------------------|:------------------------------|:---------------------------------|:---------------|:---------------|
-| Fire   | Fire, Ghost     | Flash Fire, Flash Fire, Drought | Flash Fire, Forewarn, Drought | 73,   76,   75,   81,  100,  100 | ---            | Ground, Ground |
+| Version   | Type        | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:------------|:--------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fire        | Flash Fire, Flash Fire, Drought | 73,   76,   75,   81,  100,  100      | Ground, Ground |
+| Modified  | Fire, Ghost | Flash Fire, Forewarn, Drought   | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -49,7 +50,5 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&#8594;

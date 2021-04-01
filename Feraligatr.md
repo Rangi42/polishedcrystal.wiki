@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Croconaw](Croconaw)&nbsp;&nbsp;&nbsp;&nbsp;[Sentret](Sentret)&nbsp;&#8594;
 ## Feraligatr
 
-| Type   | Polished Type   | Abilities                     | Polished Abilities               | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:------------------------------|:---------------------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | Water, Dark     | Torrent, Torrent, Sheer Force | Torrent, Intimidate, Sheer Force | 85,  105,  100,   79,   83,   78 | ---            | Monster, Water 1 |
+| Version   | Type        | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:------------|:---------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water       | Torrent, Torrent, Sheer Force    | 85,  105,  100,   79,   83,   78      | Monster, Water 1 |
+| Modified  | Water, Dark | Torrent, Intimidate, Sheer Force | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -77,7 +78,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Croconaw](Croconaw)&nbsp;&nbsp;&nbsp;&nbsp;[Sentret](Sentret)&nbsp;&#8594;

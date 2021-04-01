@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Nidorina](Nidorina)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranM](NidoranM)&nbsp;&#8594;
 ## Nidoqueen
 
-| Type           | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:---------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Poison, Ground | ---             | Poison Point, Rivalry, Sheer Force | ---                  | 90,   92,   87,   75,   85,   76 | ---            | Monster, Ground |
+| Version   | Type           | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:---------------|:-----------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Poison, Ground | Poison Point, Rivalry, Sheer Force | 90,   92,   87,   75,   85,   76      | Monster, Ground |
+| Modified  | ---            | ---                                | ---                                   | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -78,7 +79,5 @@
 | TM      | Toxic        |
 | TM      | Water Pulse  |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Nidorina](Nidorina)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranM](NidoranM)&nbsp;&#8594;

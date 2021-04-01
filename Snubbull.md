@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Steelix](Steelix)&nbsp;&nbsp;&nbsp;&nbsp;[Granbull](Granbull)&nbsp;&#8594;
 ## Snubbull
 
-| Type   | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups    |
-|:-------|:----------------|:------------------------------|:---------------------|:---------------------------------|:---------------|:--------------|
-| Fairy  | ---             | Intimidate, Run Away, Rattled | ---                  | 60,   80,   50,   40,   40,   30 | ---            | Ground, Fairy |
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups    |
+|:----------|:-------|:------------------------------|:--------------------------------------|:--------------|
+| Faithful  | Fairy  | Intimidate, Run Away, Rattled | 60,   80,   50,   40,   40,   30      | Ground, Fairy |
+| Modified  | ---    | ---                           | ---                                   | ---           |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       23 | [Granbull](Granbull) |
+| Evolve Level     |       23 | [Granbull](Granbull.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -80,7 +81,5 @@
 | Egg Move | Heal Bell    |
 | Egg Move | Lick         |
 | Egg Move | Close Combat |
-
-
 
 &#8592;&nbsp;[Steelix](Steelix)&nbsp;&nbsp;&nbsp;&nbsp;[Granbull](Granbull)&nbsp;&#8594;

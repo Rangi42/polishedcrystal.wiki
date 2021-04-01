@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Crobat](Crobat)&nbsp;&nbsp;&nbsp;&nbsp;[Lanturn](Lanturn)&nbsp;&#8594;
 ## Chinchou
 
-| Type            | Polished Type   | Abilities                             | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:----------------|:----------------|:--------------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water, Electric | ---             | Volt Absorb, Illuminate, Water Absorb | ---                  | 75,   38,   38,   56,   56,   67 | ---            | Water 2, Water 2 |
+| Version   | Type            | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:----------------|:--------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Electric | Volt Absorb, Illuminate, Water Absorb | 75,   38,   38,   56,   56,   67      | Water 2, Water 2 |
+| Modified  | ---             | ---                                   | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       27 | [Lanturn](Lanturn) |
+| Evolve Level     |       27 | [Lanturn](Lanturn.md) |
 
 | Level    | Move                       |
 |:---------|:---------------------------|
@@ -68,7 +69,5 @@
 | Egg Move | Screech                    |
 | Egg Move | Supersonic                 |
 | Egg Move | Water Pulse                |
-
-
 
 &#8592;&nbsp;[Crobat](Crobat)&nbsp;&nbsp;&nbsp;&nbsp;[Lanturn](Lanturn)&nbsp;&#8594;

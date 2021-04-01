@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Magmar](Magmar)&nbsp;&nbsp;&nbsp;&nbsp;[Tauros](Tauros)&nbsp;&#8594;
 ## Pinsir
 
-| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug    | ---             | Hyper Cutter, Mold Breaker, Moxie | ---                  | 65,  125,  100,   55,   70,   85 | ---            | Bug, Bug     |
+| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug    | Hyper Cutter, Mold Breaker, Moxie | 65,  125,  100,   55,   70,   85      | Bug, Bug     |
+| Modified  | ---    | ---                               | ---                                   | ---          |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -65,7 +66,5 @@
 | Egg Move | Fury Strikes |
 | Egg Move | Quick Attack |
 | Egg Move | Close Combat |
-
-
 
 &#8592;&nbsp;[Magmar](Magmar)&nbsp;&nbsp;&nbsp;&nbsp;[Tauros](Tauros)&nbsp;&#8594;

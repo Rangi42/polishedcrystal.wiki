@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Larvitar](Larvitar)&nbsp;&nbsp;&nbsp;&nbsp;[Tyranitar](Tyranitar)&nbsp;&#8594;
 ## Pupitar
 
-| Type         | Polished Type   | Abilities                       | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups       |
-|:-------------|:----------------|:--------------------------------|:-----------------------------------|:---------------------------------|:---------------|:-----------------|
-| Rock, Ground | ---             | Shed Skin, Shed Skin, Shed Skin | Shed Skin, Shed Skin, Battle Armor | 70,   84,   70,   65,   70,   51 | ---            | Monster, Monster |
+| Version   | Type         | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------------|:-----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Ground | Shed Skin, Shed Skin, Shed Skin    | 70,   84,   70,   65,   70,   51      | Monster, Monster |
+| Modified  | ---          | Shed Skin, Shed Skin, Battle Armor | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       55 | [Tyranitar](Tyranitar) |
+| Evolve Level     |       55 | [Tyranitar](Tyranitar.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +61,5 @@
 | TM      | Sunny Day    |
 | TM      | Swagger      |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Larvitar](Larvitar)&nbsp;&nbsp;&nbsp;&nbsp;[Tyranitar](Tyranitar)&nbsp;&#8594;

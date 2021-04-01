@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Celebi](Celebi)&nbsp;&nbsp;&nbsp;&nbsp;[Glaceon](Glaceon)&nbsp;&#8594;
 ## Leafeon
 
-| Type   | Polished Type   | Abilities                           | Polished Abilities                    | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:------------------------------------|:--------------------------------------|:---------------------------------|:---------------|:---------------|
-| Grass  | ---             | Leaf Guard, Leaf Guard, Chlorophyll | Leaf Guard, Natural Cure, Chlorophyll | 65,  110,  130,   60,   65,   95 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Grass  | Leaf Guard, Leaf Guard, Chlorophyll   | 65,  110,  130,   60,   65,   95      | Ground, Ground |
+| Modified  | ---    | Leaf Guard, Natural Cure, Chlorophyll | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Swords Dance |
 | TM      | Toxic        |
 | TM      | X Scissor    |
-
-
 
 &#8592;&nbsp;[Celebi](Celebi)&nbsp;&nbsp;&nbsp;&nbsp;[Glaceon](Glaceon)&nbsp;&#8594;

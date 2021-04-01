@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Spinarak](Spinarak)&nbsp;&nbsp;&nbsp;&nbsp;[Crobat](Crobat)&nbsp;&#8594;
 ## Ariados
 
-| Type        | Polished Type   | Abilities               | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
-|:------------|:----------------|:------------------------|:---------------------|:---------------------------------|:---------------------------------|:-------------|
-| Bug, Poison | Bug, Dark       | Swarm, Insomnia, Sniper | ---                  | 70,   90,   70,   60,   70,   40 | 70,   90,   70,   60,   70,   80 | Bug, Bug     |
+| Version   | Type        | Abilities               | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Poison | Swarm, Insomnia, Sniper | 70,   90,   70,   60,   70,   40      | Bug, Bug     |
+| Modified  | Bug, Dark   | ---                     | 70,   90,   70,   60,   70,   80      | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -59,7 +60,5 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 | TM      | X Scissor    |
-
-
 
 &#8592;&nbsp;[Spinarak](Spinarak)&nbsp;&nbsp;&nbsp;&nbsp;[Crobat](Crobat)&nbsp;&#8594;

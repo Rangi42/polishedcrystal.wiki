@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Entei](Entei)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar)&nbsp;&#8594;
 ## Suicune
 
-| Type   | Polished Type   | Abilities                       | Polished Abilities                  | Bst                               | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:--------------------------------|:------------------------------------|:----------------------------------|:---------------|:-------------|
-| Water  | ---             | Pressure, Pressure, Inner Focus | Pressure, Inner Focus, Water Absorb | 100,   75,  115,   90,  115,   85 | ---            | None, None   |
+| Version   | Type   | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Water  | Pressure, Pressure, Inner Focus     | 100,   75,  115,   90,  115,   85     | None, None   |
+| Modified  | ---    | Pressure, Inner Focus, Water Absorb | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -66,7 +67,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Entei](Entei)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar)&nbsp;&#8594;

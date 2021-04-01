@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Pidgey](Pidgey)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](Pidgeot)&nbsp;&#8594;
 ## Pidgeotto
 
-| Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:---------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal, Flying | ---             | Keen Eye, Tangled Feet, Big Pecks | ---                  | 63,   60,   55,   50,   50,   71 | ---            | Flying, Flying |
+| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal, Flying | Keen Eye, Tangled Feet, Big Pecks | 63,   60,   55,   50,   50,   71      | Flying, Flying |
+| Modified  | ---            | ---                               | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       36 | [Pidgeot](Pidgeot) |
+| Evolve Level     |       36 | [Pidgeot](Pidgeot.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -50,7 +51,5 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 | TM      | U Turn       |
-
-
 
 &#8592;&nbsp;[Pidgey](Pidgey)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](Pidgeot)&nbsp;&#8594;

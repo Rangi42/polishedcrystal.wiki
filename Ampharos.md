@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Flaaffy](Flaaffy)&nbsp;&nbsp;&nbsp;&nbsp;[Bellossom](Bellossom)&nbsp;&#8594;
 ## Ampharos
 
-| Type     | Polished Type    | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups      |
-|:---------|:-----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------------------------|:----------------|
-| Electric | Electric, Dragon | Static, Static, Mold Breaker | ---                  | 90,   75,   85,  115,   90,   55 | 95,   75,   90,  125,   95,   65 | Monster, Ground |
+| Version   | Type             | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-----------------|:-----------------------------|:--------------------------------------|:----------------|
+| Faithful  | Electric         | Static, Static, Mold Breaker | 90,   75,   85,  115,   90,   55      | Monster, Ground |
+| Modified  | Electric, Dragon | ---                          | 95,   75,   90,  125,   95,   65      | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,7 +72,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Flaaffy](Flaaffy)&nbsp;&nbsp;&nbsp;&nbsp;[Bellossom](Bellossom)&nbsp;&#8594;

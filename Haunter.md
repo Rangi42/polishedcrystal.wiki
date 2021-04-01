@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Gastly](Gastly)&nbsp;&nbsp;&nbsp;&nbsp;[Gengar](Gengar)&nbsp;&#8594;
 ## Haunter
 
-| Type          | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
-|:--------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------------|
-| Ghost, Poison | ---             | Levitate, Levitate, Levitate | ---                  | 45,   50,   45,  115,   55,   95 | ---            | Indeterminate, Indeterminate |
+| Version   | Type          | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:--------------|:-----------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Ghost, Poison | Levitate, Levitate, Levitate | 45,   50,   45,  115,   55,   95      | Indeterminate, Indeterminate |
+| Modified  | ---           | ---                          | ---                                   | ---                          |
 
 | Evolution Type   | Method     | Evolution           |
 |:-----------------|:-----------|:--------------------|
-| Evolve Evs       | Mon Spd Ev | [Gengar](Gengar) |
+| Evolve Evs       | Mon Spd Ev | [Gengar](Gengar.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -68,7 +69,5 @@
 | TM      | Trick        |
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Gastly](Gastly)&nbsp;&nbsp;&nbsp;&nbsp;[Gengar](Gengar)&nbsp;&#8594;

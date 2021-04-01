@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Magnezone](Magnezone)&nbsp;&nbsp;&nbsp;&nbsp;[Tangrowth](Tangrowth)&nbsp;&#8594;
 ## Rhyperior
 
-| Type         | Polished Type   | Abilities                           | Polished Abilities   | Bst                               | Polished Bst                      | Egg Groups      |
-|:-------------|:----------------|:------------------------------------|:---------------------|:----------------------------------|:----------------------------------|:----------------|
-| Ground, Rock | Steel, Rock     | Lightning Rod, Solid Rock, Reckless | ---                  | 115,  140,  130,   55,   55,   40 | 120,  145,  135,   58,   58,   40 | Monster, Ground |
+| Version   | Type         | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------------|:------------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Ground, Rock | Lightning Rod, Solid Rock, Reckless | 115,  140,  130,   55,   55,   40     | Monster, Ground |
+| Modified  | Steel, Rock  | ---                                 | 120,  145,  135,   58,   58,   40     | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -88,7 +89,5 @@
 | TM      | Toxic        |
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Magnezone](Magnezone)&nbsp;&nbsp;&nbsp;&nbsp;[Tangrowth](Tangrowth)&nbsp;&#8594;

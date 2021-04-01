@@ -1,13 +1,14 @@
 &#8592;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Magneton](Magneton)&nbsp;&#8594;
 ## Magnemite
 
-| Type            | Polished Type   | Abilities                     | Polished Abilities              | Bst                              | Polished Bst   | Egg Groups       |
-|:----------------|:----------------|:------------------------------|:--------------------------------|:---------------------------------|:---------------|:-----------------|
-| Electric, Steel | ---             | Magnet Pull, Sturdy, Analytic | Magnet Pull, Levitate, Analytic | 25,   35,   70,   95,   55,   45 | ---            | Mineral, Mineral |
+| Version   | Type            | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:----------------|:--------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 25,   35,   70,   95,   55,   45      | Mineral, Mineral |
+| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       30 | [Magneton](Magneton) |
+| Evolve Level     |       30 | [Magneton](Magneton.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -59,7 +60,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Magneton](Magneton)&nbsp;&#8594;

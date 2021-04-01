@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Hoothoot](Hoothoot)&nbsp;&nbsp;&nbsp;&nbsp;[Ledyba](Ledyba)&nbsp;&#8594;
 ## Noctowl
 
-| Type           | Polished Type   | Abilities                       | Polished Abilities   | Bst                               | Polished Bst                      | Egg Groups     |
-|:---------------|:----------------|:--------------------------------|:---------------------|:----------------------------------|:----------------------------------|:---------------|
-| Normal, Flying | Ghost, Flying   | Insomnia, Keen Eye, Tinted Lens | ---                  | 100,   50,   50,   86,   96,   70 | 100,   50,   50,   96,   96,   70 | Flying, Flying |
+| Version   | Type           | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:--------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal, Flying | Insomnia, Keen Eye, Tinted Lens | 100,   50,   50,   86,   96,   70     | Flying, Flying |
+| Modified  | Ghost, Flying  | ---                             | 100,   50,   50,   96,   96,   70     | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -59,7 +60,5 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Hoothoot](Hoothoot)&nbsp;&nbsp;&nbsp;&nbsp;[Ledyba](Ledyba)&nbsp;&#8594;

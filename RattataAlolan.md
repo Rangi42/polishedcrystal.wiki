@@ -1,12 +1,14 @@
 &#8592;&nbsp;[RattataPlain](RattataPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&#8594;
 ## RattataAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type         | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------------|:----------------------------|:--------------------------------------|:---------------|
+| Faithful  | Dark, Normal | Gluttony, Hustle, Thick Fat | 30,   56,   35,   25,   35,   72      | Ground, Ground |
+| Modified  | ---          | ---                         | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Raticate](Raticate) |
+| Evolve Level     |       20 | [Raticate](Raticate.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -66,7 +68,5 @@
 | Egg Move | Screech      |
 | Egg Move | Bite         |
 | Egg Move | Counter      |
-
-
 
 &#8592;&nbsp;[RattataPlain](RattataPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&#8594;

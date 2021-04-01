@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Girafarig](Girafarig)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](Forretress)&nbsp;&#8594;
 ## Pineco
 
-| Type   | Polished Type   | Abilities                | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:-------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug    | ---             | Sturdy, Sturdy, Overcoat | ---                  | 50,   65,   90,   35,   35,   15 | ---            | Bug, Bug     |
+| Version   | Type   | Abilities                | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:-------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug    | Sturdy, Sturdy, Overcoat | 50,   65,   90,   35,   35,   15      | Bug, Bug     |
+| Modified  | ---    | ---                      | ---                                   | ---          |
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       31 | [Forretress](Forretress) |
+| Evolve Level     |       31 | [Forretress](Forretress.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -65,7 +66,5 @@
 | Egg Move | Swift        |
 | Egg Move | Reflect      |
 | Egg Move | Toxic Spikes |
-
-
 
 &#8592;&nbsp;[Girafarig](Girafarig)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](Forretress)&nbsp;&#8594;

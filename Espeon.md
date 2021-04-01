@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Quagsire](Quagsire)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon)&nbsp;&#8594;
 ## Espeon
 
-| Type    | Polished Type   | Abilities                              | Polished Abilities                     | Bst                              | Polished Bst   | Egg Groups     |
-|:--------|:----------------|:---------------------------------------|:---------------------------------------|:---------------------------------|:---------------|:---------------|
-| Psychic | ---             | Synchronize, Synchronize, Magic Bounce | Synchronize, Magic Guard, Magic Bounce | 65,   65,   60,  130,   95,  110 | ---            | Ground, Ground |
+| Version   | Type    | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:--------|:---------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Psychic | Synchronize, Synchronize, Magic Bounce | 65,   65,   60,  130,   95,  110      | Ground, Ground |
+| Modified  | ---     | Synchronize, Magic Guard, Magic Bounce | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Trick        |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Quagsire](Quagsire)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon)&nbsp;&#8594;

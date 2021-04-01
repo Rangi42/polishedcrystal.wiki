@@ -1,9 +1,10 @@
 &#8592;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](MukAlolan)&nbsp;&#8594;
 ## MukPlain
 
-| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups                   |
-|:-------|:----------------|:----------------------------------|:---------------------|:----------------------------------|:---------------|:-----------------------------|
-| Poison | ---             | Stench, Sticky Hold, Poison Touch | ---                  | 105,  105,   75,   65,  100,   50 | ---            | Indeterminate, Indeterminate |
+| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:-------|:----------------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Poison | Stench, Sticky Hold, Poison Touch | 105,  105,   75,   65,  100,   50     | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                               | ---                                   | ---                          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,7 +65,5 @@
 | TM      | Toxic        |
 | TM      | Venoshock    |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](MukAlolan)&nbsp;&#8594;

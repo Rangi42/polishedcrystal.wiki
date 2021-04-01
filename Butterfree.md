@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Metapod](Metapod)&nbsp;&nbsp;&nbsp;&nbsp;[Weedle](Weedle)&nbsp;&#8594;
 ## Butterfree
 
-| Type        | Polished Type   | Abilities                                 | Polished Abilities                   | Bst                              | Polished Bst                     | Egg Groups   |
-|:------------|:----------------|:------------------------------------------|:-------------------------------------|:---------------------------------|:---------------------------------|:-------------|
-| Bug, Flying | Bug, Psychic    | Compound Eyes, Compound Eyes, Tinted Lens | Compound Eyes, Levitate, Tinted Lens | 60,   45,   50,   90,   80,   70 | 60,   45,   50,  110,  110,   80 | Bug, Bug     |
+| Version   | Type         | Abilities                                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------------|:------------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Flying  | Compound Eyes, Compound Eyes, Tinted Lens | 60,   45,   50,   90,   80,   70      | Bug, Bug     |
+| Modified  | Bug, Psychic | Compound Eyes, Levitate, Tinted Lens      | 60,   45,   50,  110,  110,   80      | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -59,7 +60,5 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 | TM      | U Turn       |
-
-
 
 &#8592;&nbsp;[Metapod](Metapod)&nbsp;&nbsp;&nbsp;&nbsp;[Weedle](Weedle)&nbsp;&#8594;

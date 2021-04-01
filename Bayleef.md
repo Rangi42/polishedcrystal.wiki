@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Chikorita](Chikorita)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](Meganium)&nbsp;&#8594;
 ## Bayleef
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------------|:-----------------------------------|:---------------------------------|:---------------|:---------------|
-| Grass  | ---             | Overgrow, Overgrow, Leaf Guard | Overgrow, Natural Cure, Leaf Guard | 60,   62,   80,   63,   80,   60 | ---            | Monster, Plant |
+| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Grass  | Overgrow, Overgrow, Leaf Guard     | 60,   62,   80,   63,   80,   60      | Monster, Plant |
+| Modified  | ---    | Overgrow, Natural Cure, Leaf Guard | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       32 | [Meganium](Meganium) |
+| Evolve Level     |       32 | [Meganium](Meganium.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Swagger      |
 | TM      | Swords Dance |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Chikorita](Chikorita)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](Meganium)&nbsp;&#8594;

@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Furret](Furret)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl)&nbsp;&#8594;
 ## Hoothoot
 
-| Type           | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:---------------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal, Flying | ---             | Insomnia, Keen Eye, Tinted Lens | ---                  | 60,   30,   30,   36,   56,   50 | ---            | Flying, Flying |
+| Version   | Type           | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:--------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal, Flying | Insomnia, Keen Eye, Tinted Lens | 60,   30,   30,   36,   56,   50      | Flying, Flying |
+| Modified  | ---            | ---                             | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       20 | [Noctowl](Noctowl) |
+| Evolve Level     |       20 | [Noctowl](Noctowl.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,7 +69,5 @@
 | Egg Move | Wing Attack  |
 | Egg Move | Brave Bird   |
 | Egg Move | Hurricane    |
-
-
 
 &#8592;&nbsp;[Furret](Furret)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl)&nbsp;&#8594;

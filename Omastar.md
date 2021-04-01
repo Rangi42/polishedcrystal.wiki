@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Omanyte](Omanyte)&nbsp;&nbsp;&nbsp;&nbsp;[Kabuto](Kabuto)&nbsp;&#8594;
 ## Omastar
 
-| Type        | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:------------|:----------------|:------------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Rock, Water | ---             | Swift Swim, Shell Armor, Weak Armor | ---                  | 70,   60,  125,  115,   70,   55 | ---            | Water 1, Water 3 |
+| Version   | Type        | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:------------|:------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Water | Swift Swim, Shell Armor, Weak Armor | 70,   60,  125,  115,   70,   55      | Water 1, Water 3 |
+| Modified  | ---         | ---                                 | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -62,7 +63,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Omanyte](Omanyte)&nbsp;&nbsp;&nbsp;&nbsp;[Kabuto](Kabuto)&nbsp;&#8594;

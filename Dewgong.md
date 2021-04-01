@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Seel](Seel)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&#8594;
 ## Dewgong
 
-| Type       | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups      |
-|:-----------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------------------------|:----------------|
-| Water, Ice | ---             | Thick Fat, Hydration, Ice Body | ---                  | 90,   70,   80,   70,   95,   70 | 90,   70,   80,   80,   95,   70 | Water 1, Ground |
+| Version   | Type       | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-----------|:-------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water, Ice | Thick Fat, Hydration, Ice Body | 90,   70,   80,   70,   95,   70      | Water 1, Ground |
+| Modified  | ---        | ---                            | 90,   70,   80,   80,   95,   70      | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +61,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Seel](Seel)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&#8594;

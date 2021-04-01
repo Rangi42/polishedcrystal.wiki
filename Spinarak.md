@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Ledian](Ledian)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](Ariados)&nbsp;&#8594;
 ## Spinarak
 
-| Type        | Polished Type   | Abilities               | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:------------|:----------------|:------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug, Poison | ---             | Swarm, Insomnia, Sniper | ---                  | 40,   60,   40,   40,   40,   30 | ---            | Bug, Bug     |
+| Version   | Type        | Abilities               | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Poison | Swarm, Insomnia, Sniper | 40,   60,   40,   40,   40,   30      | Bug, Bug     |
+| Modified  | ---         | ---                     | ---                                   | ---          |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       22 | [Ariados](Ariados) |
+| Evolve Level     |       22 | [Ariados](Ariados.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,7 +69,5 @@
 | Egg Move | Poison Jab   |
 | Egg Move | Night Slash  |
 | Egg Move | Toxic Spikes |
-
-
 
 &#8592;&nbsp;[Ledian](Ledian)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](Ariados)&nbsp;&#8594;

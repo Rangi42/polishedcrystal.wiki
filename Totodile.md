@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Typhlosion](Typhlosion)&nbsp;&nbsp;&nbsp;&nbsp;[Croconaw](Croconaw)&nbsp;&#8594;
 ## Totodile
 
-| Type   | Polished Type   | Abilities                     | Polished Abilities         | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:------------------------------|:---------------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | ---             | Torrent, Torrent, Sheer Force | Torrent, Guts, Sheer Force | 50,   65,   64,   44,   48,   43 | ---            | Monster, Water 1 |
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water  | Torrent, Torrent, Sheer Force | 50,   65,   64,   44,   48,   43      | Monster, Water 1 |
+| Modified  | ---    | Torrent, Guts, Sheer Force    | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       18 | [Croconaw](Croconaw) |
+| Evolve Level     |       18 | [Croconaw](Croconaw.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -80,7 +81,5 @@
 | Egg Move | Rock Slide   |
 | Egg Move | Water Pulse  |
 | Egg Move | Aqua Jet     |
-
-
 
 &#8592;&nbsp;[Typhlosion](Typhlosion)&nbsp;&nbsp;&nbsp;&nbsp;[Croconaw](Croconaw)&nbsp;&#8594;

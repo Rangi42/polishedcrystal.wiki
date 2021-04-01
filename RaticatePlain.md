@@ -1,9 +1,10 @@
 &#8592;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&#8594;
 ## RaticatePlain
 
-| Type   | Polished Type   | Abilities              | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
-|:-------|:----------------|:-----------------------|:---------------------|:---------------------------------|:---------------------------------|:---------------|
-| Normal | ---             | Run Away, Guts, Hustle | ---                  | 55,   81,   60,   50,   70,   97 | 65,   91,   60,   50,   70,  107 | Ground, Ground |
+| Version   | Type   | Abilities              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-----------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Run Away, Guts, Hustle | 55,   81,   60,   50,   70,   97      | Ground, Ground |
+| Modified  | ---    | ---                    | 65,   91,   60,   50,   70,  107      | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -65,7 +66,5 @@
 | TM      | U Turn       |
 | TM      | Wild Charge  |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&#8594;

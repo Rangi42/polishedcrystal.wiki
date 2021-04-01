@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Beedrill](Beedrill)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&#8594;
 ## Pidgey
 
-| Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:---------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal, Flying | ---             | Keen Eye, Tangled Feet, Big Pecks | ---                  | 40,   45,   40,   35,   35,   56 | ---            | Flying, Flying |
+| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal, Flying | Keen Eye, Tangled Feet, Big Pecks | 40,   45,   40,   35,   35,   56      | Flying, Flying |
+| Modified  | ---            | ---                               | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       18 | [Pidgeotto](Pidgeotto) |
+| Evolve Level     |       18 | [Pidgeotto](Pidgeotto.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -60,7 +61,5 @@
 | Egg Move | Charm        |
 | Egg Move | Extremespeed |
 | Egg Move | Brave Bird   |
-
-
 
 &#8592;&nbsp;[Beedrill](Beedrill)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&#8594;

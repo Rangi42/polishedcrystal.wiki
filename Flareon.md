@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Jolteon](Jolteon)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](Porygon)&nbsp;&#8594;
 ## Flareon
 
-| Type   | Polished Type   | Abilities                    | Polished Abilities        | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-----------------------------|:--------------------------|:---------------------------------|:---------------|:---------------|
-| Fire   | ---             | Flash Fire, Flash Fire, Guts | Flash Fire, Drought, Guts | 65,  130,   60,   95,  110,   65 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-----------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fire   | Flash Fire, Flash Fire, Guts | 65,  130,   60,   95,  110,   65      | Ground, Ground |
+| Modified  | ---    | Flash Fire, Drought, Guts    | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -57,7 +58,5 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Jolteon](Jolteon)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](Porygon)&nbsp;&#8594;

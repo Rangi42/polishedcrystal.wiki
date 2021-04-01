@@ -1,12 +1,14 @@
 &#8592;&nbsp;[Nidoqueen](Nidoqueen)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorino](Nidorino)&nbsp;&#8594;
 ## NidoranM
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Poison | Poison Point, Rivalry, Hustle | 46,   57,   40,   40,   40,   50      | Monster, Ground |
+| Modified  | ---    | ---                           | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       16 | [Nidorino](Nidorino) |
+| Evolve Level     |       16 | [Nidorino](Nidorino.md) |
 
 | Level    | Move                            |
 |:---------|:--------------------------------|
@@ -68,7 +70,5 @@
 | Egg Move | Take Down                       |
 | Egg Move | Calm Mind                       |
 | Egg Move | Counter                         |
-
-
 
 &#8592;&nbsp;[Nidoqueen](Nidoqueen)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorino](Nidorino)&nbsp;&#8594;

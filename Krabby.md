@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Hypno](Hypno)&nbsp;&nbsp;&nbsp;&nbsp;[Kingler](Kingler)&nbsp;&#8594;
 ## Krabby
 
-| Type   | Polished Type   | Abilities                              | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:---------------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | ---             | Hyper Cutter, Shell Armor, Sheer Force | ---                  | 30,  105,   90,   25,   25,   50 | ---            | Water 3, Water 3 |
+| Version   | Type   | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:---------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water  | Hyper Cutter, Shell Armor, Sheer Force | 30,  105,   90,   25,   25,   50      | Water 3, Water 3 |
+| Modified  | ---    | ---                                    | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Kingler](Kingler) |
+| Evolve Level     |       28 | [Kingler](Kingler.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -69,7 +70,5 @@
 | Egg Move | Dig          |
 | Egg Move | Calm Mind    |
 | Egg Move | Knock Off    |
-
-
 
 &#8592;&nbsp;[Hypno](Hypno)&nbsp;&nbsp;&nbsp;&nbsp;[Kingler](Kingler)&nbsp;&#8594;

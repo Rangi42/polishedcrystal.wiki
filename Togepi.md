@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Seadra](Seadra)&nbsp;&nbsp;&nbsp;&nbsp;[Togetic](Togetic)&nbsp;&#8594;
 ## Togepi
 
-| Type   | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Fairy  | ---             | Hustle, Serene Grace, Super Luck | ---                  | 35,   20,   65,   40,   65,   20 | ---            | None, None   |
+| Version   | Type   | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:---------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Fairy  | Hustle, Serene Grace, Super Luck | 35,   20,   65,   40,   65,   20      | None, None   |
+| Modified  | ---    | ---                              | ---                                   | ---          |
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Togetic](Togetic) |
+| Evolve Happiness | Tr Anytime | [Togetic](Togetic.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -75,7 +76,5 @@
 | Egg Move | Healinglight |
 | Egg Move | Nasty Plot   |
 | Egg Move | Peck         |
-
-
 
 &#8592;&nbsp;[Seadra](Seadra)&nbsp;&nbsp;&nbsp;&nbsp;[Togetic](Togetic)&nbsp;&#8594;

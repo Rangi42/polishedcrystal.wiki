@@ -1,12 +1,14 @@
 &#8592;&nbsp;[SandslashAlolan](SandslashAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorina](Nidorina)&nbsp;&#8594;
 ## NidoranF
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Poison | Poison Point, Rivalry, Hustle | 55,   47,   52,   40,   40,   41      | Monster, Ground |
+| Modified  | ---    | ---                           | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       16 | [Nidorina](Nidorina) |
+| Evolve Level     |       16 | [Nidorina](Nidorina.md) |
 
 | Level    | Move                            |
 |:---------|:--------------------------------|
@@ -68,7 +70,5 @@
 | Egg Move | Pursuit                         |
 | Egg Move | Supersonic ; Requires Lickitung |
 | Egg Move | Take Down                       |
-
-
 
 &#8592;&nbsp;[SandslashAlolan](SandslashAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorina](Nidorina)&nbsp;&#8594;

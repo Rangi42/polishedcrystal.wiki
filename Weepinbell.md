@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Bellsprout](Bellsprout)&nbsp;&nbsp;&nbsp;&nbsp;[Victreebel](Victreebel)&nbsp;&#8594;
 ## Weepinbell
 
-| Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:--------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Grass, Poison | ---             | Chlorophyll, Chlorophyll, Gluttony | ---                  | 65,   90,   50,   85,   45,   55 | ---            | Plant, Plant |
+| Version   | Type          | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------------|:-----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony | 65,   90,   50,   85,   45,   55      | Plant, Plant |
+| Modified  | ---           | ---                                | ---                                   | ---          |
 
 | Evolution Type   | Method     | Evolution                   |
 |:-----------------|:-----------|:----------------------------|
-| Evolve Item      | Leaf Stone | [Victreebel](Victreebel) |
+| Evolve Item      | Leaf Stone | [Victreebel](Victreebel.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -54,7 +55,5 @@
 | TM      | Swords Dance |
 | TM      | Thief        |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Bellsprout](Bellsprout)&nbsp;&nbsp;&nbsp;&nbsp;[Victreebel](Victreebel)&nbsp;&#8594;

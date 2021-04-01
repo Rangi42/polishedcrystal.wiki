@@ -1,8 +1,10 @@
 &#8592;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Dratini](Dratini)&nbsp;&#8594;
 ## MoltresGalarian
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type         | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------------|:--------------------------|:--------------------------------------|:-------------|
+| Faithful  | Dark, Flying | Berserk, Berserk, Berserk | 90,   85,   90,  100,  125,   90      | None, None   |
+| Modified  | ---          | ---                       | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -52,7 +54,5 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 | TM      | U Turn       |
-
-
 
 &#8592;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Dratini](Dratini)&nbsp;&#8594;

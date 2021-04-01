@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Drowzee](Drowzee)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](Krabby)&nbsp;&#8594;
 ## Hypno
 
-| Type    | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:--------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Psychic | ---             | Insomnia, Forewarn, Inner Focus | ---                  | 85,   73,   70,   73,  115,   67 | ---            | Humanshape, Humanshape |
+| Version   | Type    | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:--------|:--------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Psychic | Insomnia, Forewarn, Inner Focus | 85,   73,   70,   73,  115,   67      | Humanshape, Humanshape |
+| Modified  | ---     | ---                             | ---                                   | ---                    |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -106,7 +107,5 @@
 | Egg Move | Play Rough   |
 | Egg Move | Nasty Plot   |
 | Egg Move | Trick        |
-
-
 
 &#8592;&nbsp;[Drowzee](Drowzee)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](Krabby)&nbsp;&#8594;

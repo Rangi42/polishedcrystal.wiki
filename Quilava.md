@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&nbsp;&nbsp;&nbsp;[Typhlosion](Typhlosion)&nbsp;&#8594;
 ## Quilava
 
-| Type   | Polished Type   | Abilities                | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------|:------------------------------|:---------------------------------|:---------------|:---------------|
-| Fire   | ---             | Blaze, Blaze, Flash Fire | Blaze, Flame Body, Flash Fire | 58,   64,   58,   80,   65,   80 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fire   | Blaze, Blaze, Flash Fire      | 58,   64,   58,   80,   65,   80      | Ground, Ground |
+| Modified  | ---    | Blaze, Flame Body, Flash Fire | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       36 | [Typhlosion](Typhlosion) |
+| Evolve Level     |       36 | [Typhlosion](Typhlosion.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Toxic        |
 | TM      | Wild Charge  |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&nbsp;&nbsp;&nbsp;[Typhlosion](Typhlosion)&nbsp;&#8594;

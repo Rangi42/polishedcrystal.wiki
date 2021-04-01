@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Venusaur](Venusaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon)&nbsp;&#8594;
 ## Charmander
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Fire   | ---             | Blaze, Solar Power, Flame Body | ---                  | 39,   52,   43,   60,   50,   65 | ---            | Monster, Dragon |
+| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:-------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Fire   | Blaze, Solar Power, Flame Body | 39,   52,   43,   60,   50,   65      | Monster, Dragon |
+| Modified  | ---    | ---                            | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       16 | [Charmeleon](Charmeleon) |
+| Evolve Level     |       16 | [Charmeleon](Charmeleon.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,7 +74,5 @@
 | Egg Move | Dragonbreath |
 | Egg Move | Flare Blitz  |
 | Egg Move | Outrage      |
-
-
 
 &#8592;&nbsp;[Venusaur](Venusaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon)&nbsp;&#8594;

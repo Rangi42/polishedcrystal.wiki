@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&nbsp;&nbsp;&nbsp;[Golbat](Golbat)&nbsp;&#8594;
 ## Zubat
 
-| Type           | Polished Type   | Abilities                             | Polished Abilities                     | Bst                              | Polished Bst   | Egg Groups     |
-|:---------------|:----------------|:--------------------------------------|:---------------------------------------|:---------------------------------|:---------------|:---------------|
-| Poison, Flying | ---             | Inner Focus, Inner Focus, Infiltrator | Inner Focus, Anticipation, Infiltrator | 40,   45,   35,   30,   40,   55 | ---            | Flying, Flying |
+| Version   | Type           | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:---------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 40,   45,   35,   30,   40,   55      | Flying, Flying |
+| Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       22 | [Golbat](Golbat) |
+| Evolve Level     |       22 | [Golbat](Golbat.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -66,7 +67,5 @@
 | Egg Move | Quick Attack |
 | Egg Move | Zen Headbutt |
 | Egg Move | Brave Bird   |
-
-
 
 &#8592;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&nbsp;&nbsp;&nbsp;[Golbat](Golbat)&nbsp;&#8594;

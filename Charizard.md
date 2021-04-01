@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Charmeleon](Charmeleon)&nbsp;&nbsp;&nbsp;&nbsp;[Squirtle](Squirtle)&nbsp;&#8594;
 ## Charizard
 
-| Type         | Polished Type   | Abilities                   | Polished Abilities              | Bst                              | Polished Bst                     | Egg Groups      |
-|:-------------|:----------------|:----------------------------|:--------------------------------|:---------------------------------|:---------------------------------|:----------------|
-| Fire, Flying | Fire, Dragon    | Blaze, Solar Power, Drought | Blaze, Solar Power, Tough Claws | 78,   84,   78,  109,   85,  100 | 78,   94,   78,   99,   85,  100 | Monster, Dragon |
+| Version   | Type         | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------------|:--------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Fire, Flying | Blaze, Solar Power, Drought     | 78,   84,   78,  109,   85,  100      | Monster, Dragon |
+| Modified  | Fire, Dragon | Blaze, Solar Power, Tough Claws | 78,   94,   78,   99,   85,  100      | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -79,7 +80,5 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[Charmeleon](Charmeleon)&nbsp;&nbsp;&nbsp;&nbsp;[Squirtle](Squirtle)&nbsp;&#8594;

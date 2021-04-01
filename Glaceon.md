@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Leafeon](Leafeon)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon)&nbsp;&#8594;
 ## Glaceon
 
-| Type   | Polished Type   | Abilities                        | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:---------------------------------|:-----------------------------------|:---------------------------------|:---------------|:---------------|
-| Ice    | ---             | Snow Cloak, Snow Cloak, Ice Body | Snow Cloak, Snow Warning, Ice Body | 65,   60,  110,  130,   95,   65 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ice    | Snow Cloak, Snow Cloak, Ice Body   | 65,   60,  110,  130,   95,   65      | Ground, Ground |
+| Modified  | ---    | Snow Cloak, Snow Warning, Ice Body | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -58,7 +59,5 @@
 | TM      | Swift        |
 | TM      | Toxic        |
 | TM      | Water Pulse  |
-
-
 
 &#8592;&nbsp;[Leafeon](Leafeon)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon)&nbsp;&#8594;

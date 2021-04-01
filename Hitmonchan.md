@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&nbsp;&nbsp;&nbsp;[Koffing](Koffing)&nbsp;&#8594;
 ## Hitmonchan
 
-| Type     | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:---------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Fighting | ---             | Keen Eye, Iron Fist, Inner Focus | ---                  | 50,  105,   79,   35,  110,   76 | ---            | Humanshape, Humanshape |
+| Version   | Type     | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:---------|:---------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Fighting | Keen Eye, Iron Fist, Inner Focus | 50,  105,   79,   35,  110,   76      | Humanshape, Humanshape |
+| Modified  | ---      | ---                              | ---                                   | ---                    |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -63,7 +64,5 @@
 | TM      | Thief        |
 | TM      | Thunderpunch |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&nbsp;&nbsp;&nbsp;[Koffing](Koffing)&nbsp;&#8594;

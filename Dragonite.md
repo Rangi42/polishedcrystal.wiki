@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Dragonair](Dragonair)&nbsp;&nbsp;&nbsp;&nbsp;[Mewtwo](Mewtwo)&nbsp;&#8594;
 ## Dragonite
 
-| Type           | Polished Type   | Abilities                            | Polished Abilities                    | Bst                              | Polished Bst   | Egg Groups      |
-|:---------------|:----------------|:-------------------------------------|:--------------------------------------|:---------------------------------|:---------------|:----------------|
-| Dragon, Flying | ---             | Inner Focus, Inner Focus, Multiscale | Inner Focus, Marvel Scale, Multiscale | 91,  134,   95,  100,  100,   80 | ---            | Water 1, Dragon |
+| Version   | Type           | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:---------------|:--------------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Dragon, Flying | Inner Focus, Inner Focus, Multiscale  | 91,  134,   95,  100,  100,   80      | Water 1, Dragon |
+| Modified  | ---            | Inner Focus, Marvel Scale, Multiscale | ---                                   | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -91,7 +92,5 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Dragonair](Dragonair)&nbsp;&nbsp;&nbsp;&nbsp;[Mewtwo](Mewtwo)&nbsp;&#8594;

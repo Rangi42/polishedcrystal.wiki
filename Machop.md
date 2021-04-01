@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Alakazam](Alakazam)&nbsp;&nbsp;&nbsp;&nbsp;[Machoke](Machoke)&nbsp;&#8594;
 ## Machop
 
-| Type     | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:---------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Fighting | ---             | Guts, No Guard, Steadfast | ---                  | 70,   80,   50,   35,   35,   35 | ---            | Humanshape, Humanshape |
+| Version   | Type     | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:---------|:--------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Fighting | Guts, No Guard, Steadfast | 70,   80,   50,   35,   35,   35      | Humanshape, Humanshape |
+| Modified  | ---      | ---                       | ---                                   | ---                    |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Machoke](Machoke) |
+| Evolve Level     |       28 | [Machoke](Machoke.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -76,7 +77,5 @@
 | Egg Move | Mach Punch   |
 | Egg Move | Close Combat |
 | Egg Move | Knock Off    |
-
-
 
 &#8592;&nbsp;[Alakazam](Alakazam)&nbsp;&nbsp;&nbsp;&nbsp;[Machoke](Machoke)&nbsp;&#8594;

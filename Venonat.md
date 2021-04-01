@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Parasect](Parasect)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth)&nbsp;&#8594;
 ## Venonat
 
-| Type        | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:------------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug, Poison | ---             | Compound Eyes, Tinted Lens, Run Away | ---                  | 60,   55,   50,   40,   55,   45 | ---            | Bug, Bug     |
+| Version   | Type        | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:-------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Poison | Compound Eyes, Tinted Lens, Run Away | 60,   55,   50,   40,   55,   45      | Bug, Bug     |
+| Modified  | ---         | ---                                  | ---                                   | ---          |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       31 | [Venomoth](Venomoth) |
+| Evolve Level     |       31 | [Venomoth](Venomoth.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -57,7 +58,5 @@
 | Egg Move | Healinglight |
 | Egg Move | Screech      |
 | Egg Move | Toxic Spikes |
-
-
 
 &#8592;&nbsp;[Parasect](Parasect)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth)&nbsp;&#8594;

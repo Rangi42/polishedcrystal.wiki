@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Pikachu](Pikachu)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuAlolan](RaichuAlolan)&nbsp;&#8594;
 ## RaichuPlain
 
-| Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups    |
-|:---------|:----------------|:------------------------------|:---------------------|:---------------------------------|:---------------------------------|:--------------|
-| Electric | ---             | Static, Static, Lightning Rod | ---                  | 60,   90,   55,   90,   80,  110 | 60,  100,   55,  100,   80,  121 | Ground, Fairy |
+| Version   | Type     | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups    |
+|:----------|:---------|:------------------------------|:--------------------------------------|:--------------|
+| Faithful  | Electric | Static, Static, Lightning Rod | 60,   90,   55,   90,   80,  110      | Ground, Fairy |
+| Modified  | ---      | ---                           | 60,  100,   55,  100,   80,  121      | ---           |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +61,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Pikachu](Pikachu)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuAlolan](RaichuAlolan)&nbsp;&#8594;

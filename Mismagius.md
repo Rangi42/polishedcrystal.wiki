@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Misdreavus](Misdreavus)&nbsp;&nbsp;&nbsp;&nbsp;[Unown](Unown)&nbsp;&#8594;
 ## Mismagius
 
-| Type   | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups                   |
-|:-------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------------------|
-| Ghost  | Ghost, Fairy    | Levitate, Levitate, Levitate | ---                  | 60,   60,   60,  105,  105,  105 | 60,   60,   60,  110,  110,  110 | Indeterminate, Indeterminate |
+| Version   | Type         | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:-------------|:-----------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Ghost        | Levitate, Levitate, Levitate | 60,   60,   60,  105,  105,  105      | Indeterminate, Indeterminate |
+| Modified  | Ghost, Fairy | ---                          | 60,   60,   60,  110,  110,  110      | ---                          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -58,7 +59,5 @@
 | TM      | Toxic        |
 | TM      | Trick        |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[Misdreavus](Misdreavus)&nbsp;&nbsp;&nbsp;&nbsp;[Unown](Unown)&nbsp;&#8594;

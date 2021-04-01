@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Gyarados](Gyarados)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](Ditto)&nbsp;&#8594;
 ## Lapras
 
-| Type       | Polished Type   | Abilities                            | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups       |
-|:-----------|:----------------|:-------------------------------------|:---------------------|:----------------------------------|:---------------|:-----------------|
-| Water, Ice | ---             | Water Absorb, Shell Armor, Hydration | ---                  | 130,   85,   80,   85,   95,   60 | ---            | Monster, Water 1 |
+| Version   | Type       | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-----------|:-------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Ice | Water Absorb, Shell Armor, Hydration | 130,   85,   80,   85,   95,   60     | Monster, Water 1 |
+| Modified  | ---        | ---                                  | ---                                   | ---              |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -78,7 +79,5 @@
 | Egg Move | Foresight    |
 | Egg Move | Future Sight |
 | Egg Move | Heal Bell    |
-
-
 
 &#8592;&nbsp;[Gyarados](Gyarados)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](Ditto)&nbsp;&#8594;

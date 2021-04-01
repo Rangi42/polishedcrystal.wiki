@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Onix](Onix)&nbsp;&nbsp;&nbsp;&nbsp;[Hypno](Hypno)&nbsp;&#8594;
 ## Drowzee
 
-| Type    | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:--------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Psychic | ---             | Insomnia, Forewarn, Inner Focus | ---                  | 60,   48,   45,   43,   90,   42 | ---            | Humanshape, Humanshape |
+| Version   | Type    | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:--------|:--------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Psychic | Insomnia, Forewarn, Inner Focus | 60,   48,   45,   43,   90,   42      | Humanshape, Humanshape |
+| Modified  | ---     | ---                             | ---                                   | ---                    |
 
 | Evolution Type   |   Method | Evolution         |
 |:-----------------|---------:|:------------------|
-| Evolve Level     |       26 | [Hypno](Hypno) |
+| Evolve Level     |       26 | [Hypno](Hypno.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -74,7 +75,5 @@
 | Egg Move | Barrier      |
 | Egg Move | Light Screen |
 | Egg Move | Belly Drum   |
-
-
 
 &#8592;&nbsp;[Onix](Onix)&nbsp;&nbsp;&nbsp;&nbsp;[Hypno](Hypno)&nbsp;&#8594;

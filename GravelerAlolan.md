@@ -1,12 +1,14 @@
 &#8592;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&#8594;
 ## GravelerAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type           | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:---------------|:-------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 55,   95,  115,   45,   45,   35      | Mineral, Mineral |
+| Modified  | ---            | ---                            | ---                                   | ---              |
 
 | Evolution Type   | Method     | Evolution         |
 |:-----------------|:-----------|:------------------|
-| Evolve Evs       | Mon Def Ev | [Golem](Golem) |
+| Evolve Evs       | Mon Def Ev | [Golem](Golem.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -70,7 +72,5 @@
 | TM      | Toxic        |
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
-
-
 
 &#8592;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&#8594;

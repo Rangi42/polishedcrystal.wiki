@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Rhyperior](Rhyperior)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu)&nbsp;&#8594;
 ## Tangrowth
 
-| Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:-------------------------------------|:---------------------|:----------------------------------|:---------------|:-------------|
-| Grass  | ---             | Chlorophyll, Leaf Guard, Regenerator | ---                  | 100,  100,  125,  110,   50,   50 | ---            | Plant, Plant |
+| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:-------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass  | Chlorophyll, Leaf Guard, Regenerator | 100,  100,  125,  110,   50,   50     | Plant, Plant |
+| Modified  | ---    | ---                                  | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -65,7 +66,5 @@
 | TM      | Swords Dance |
 | TM      | Thief        |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Rhyperior](Rhyperior)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu)&nbsp;&#8594;

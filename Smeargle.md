@@ -1,9 +1,10 @@
 &#8592;&nbsp;[PorygonZ](PorygonZ)&nbsp;&nbsp;&nbsp;&nbsp;[Tyrogue](Tyrogue)&nbsp;&#8594;
 ## Smeargle
 
-| Type   | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
-|:-------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------------------------|:---------------|
-| Normal | ---             | Own Tempo, Technician, Moody | ---                  | 55,   20,   35,   20,   45,   75 | 55,   20,   35,   20,   45,  100 | Ground, Ground |
+| Version   | Type   | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-----------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Own Tempo, Technician, Moody | 55,   20,   35,   20,   45,   75      | Ground, Ground |
+| Modified  | ---    | ---                          | 55,   20,   35,   20,   45,  100      | ---            |
 
 |   Level | Move   |
 |--------:|:-------|
@@ -17,7 +18,5 @@
 |      71 | Sketch |
 |      81 | Sketch |
 |      91 | Sketch |
-
-
 
 &#8592;&nbsp;[PorygonZ](PorygonZ)&nbsp;&nbsp;&nbsp;&nbsp;[Tyrogue](Tyrogue)&nbsp;&#8594;

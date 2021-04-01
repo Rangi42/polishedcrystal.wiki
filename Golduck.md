@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Psyduck](Psyduck)&nbsp;&nbsp;&nbsp;&nbsp;[Mankey](Mankey)&nbsp;&#8594;
 ## Golduck
 
-| Type   | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Water  | Water, Psychic  | Damp, Cloud Nine, Swift Swim | ---                  | 80,   82,   78,   95,   80,   85 | ---            | Water 1, Ground |
+| Version   | Type           | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:---------------|:-----------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water          | Damp, Cloud Nine, Swift Swim | 80,   82,   78,   95,   80,   85      | Water 1, Ground |
+| Modified  | Water, Psychic | ---                          | ---                                   | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -72,7 +73,5 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Psyduck](Psyduck)&nbsp;&nbsp;&nbsp;&nbsp;[Mankey](Mankey)&nbsp;&#8594;

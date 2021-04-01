@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Togekiss](Togekiss)&nbsp;&nbsp;&nbsp;&nbsp;[Starmie](Starmie)&nbsp;&#8594;
 ## Staryu
 
-| Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | ---             | Illuminate, Natural Cure, Analytic | ---                  | 30,   45,   55,   70,   55,   85 | ---            | Water 3, Water 3 |
+| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:-----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water  | Illuminate, Natural Cure, Analytic | 30,   45,   55,   70,   55,   85      | Water 3, Water 3 |
+| Modified  | ---    | ---                                | ---                                   | ---              |
 
 | Evolution Type   | Method      | Evolution             |
 |:-----------------|:------------|:----------------------|
-| Evolve Item      | Water Stone | [Starmie](Starmie) |
+| Evolve Item      | Water Stone | [Starmie](Starmie.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -68,7 +69,5 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Togekiss](Togekiss)&nbsp;&nbsp;&nbsp;&nbsp;[Starmie](Starmie)&nbsp;&#8594;

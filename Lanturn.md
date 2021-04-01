@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Chinchou](Chinchou)&nbsp;&nbsp;&nbsp;&nbsp;[Pichu](Pichu)&nbsp;&#8594;
 ## Lanturn
 
-| Type            | Polished Type   | Abilities                             | Polished Abilities   | Bst                               | Polished Bst                      | Egg Groups       |
-|:----------------|:----------------|:--------------------------------------|:---------------------|:----------------------------------|:----------------------------------|:-----------------|
-| Water, Electric | ---             | Volt Absorb, Illuminate, Water Absorb | ---                  | 125,   58,   58,   76,   76,   67 | 125,   58,   58,   86,   86,   67 | Water 2, Water 2 |
+| Version   | Type            | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:----------------|:--------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Electric | Volt Absorb, Illuminate, Water Absorb | 125,   58,   58,   76,   76,   67     | Water 2, Water 2 |
+| Modified  | ---             | ---                                   | 125,   58,   58,   86,   86,   67     | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Whirlpool    |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Chinchou](Chinchou)&nbsp;&nbsp;&nbsp;&nbsp;[Pichu](Pichu)&nbsp;&#8594;

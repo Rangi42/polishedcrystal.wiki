@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Scyther](Scyther)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](Electabuzz)&nbsp;&#8594;
 ## Jynx
 
-| Type         | Polished Type   | Abilities                     | Polished Abilities          | Bst                              | Polished Bst                     | Egg Groups             |
-|:-------------|:----------------|:------------------------------|:----------------------------|:---------------------------------|:---------------------------------|:-----------------------|
-| Ice, Psychic | ---             | Oblivious, Forewarn, Dry Skin | Oblivious, Filter, Dry Skin | 65,   50,   35,  115,   95,   95 | 70,   60,   40,  120,  100,   95 | Humanshape, Humanshape |
+| Version   | Type         | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:-------------|:------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Ice, Psychic | Oblivious, Forewarn, Dry Skin | 65,   50,   35,  115,   95,   95      | Humanshape, Humanshape |
+| Modified  | ---          | Oblivious, Filter, Dry Skin   | 70,   60,   40,  120,  100,   95      | ---                    |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -75,7 +76,5 @@
 | ---      | ---          |
 | Egg Move | Bulk Up      |
 | Egg Move | Nasty Plot   |
-
-
 
 &#8592;&nbsp;[Scyther](Scyther)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](Electabuzz)&nbsp;&#8594;

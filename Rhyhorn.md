@@ -1,13 +1,14 @@
 &#8592;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon)&nbsp;&#8594;
 ## Rhyhorn
 
-| Type         | Polished Type   | Abilities                          | Polished Abilities              | Bst                              | Polished Bst   | Egg Groups      |
-|:-------------|:----------------|:-----------------------------------|:--------------------------------|:---------------------------------|:---------------|:----------------|
-| Ground, Rock | ---             | Lightning Rod, Rock Head, Reckless | Rock Head, Solid Rock, Reckless | 80,   85,   95,   30,   30,   25 | ---            | Monster, Ground |
+| Version   | Type         | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------------|:-----------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless | 80,   85,   95,   30,   30,   25      | Monster, Ground |
+| Modified  | ---          | Rock Head, Solid Rock, Reckless    | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       42 | [Rhydon](Rhydon) |
+| Evolve Level     |       42 | [Rhydon](Rhydon.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -81,7 +82,5 @@
 | Egg Move | Thrash       |
 | Egg Move | Rock Slide   |
 | Egg Move | Counter      |
-
-
 
 &#8592;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon)&nbsp;&#8594;

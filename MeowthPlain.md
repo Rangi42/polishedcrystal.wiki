@@ -1,13 +1,14 @@
 &#8592;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](MeowthAlolan)&nbsp;&#8594;
 ## MeowthPlain
 
-| Type   | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:----------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal | ---             | Pickup, Technician, Unnerve | ---                  | 40,   45,   35,   40,   40,   90 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:----------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Pickup, Technician, Unnerve | 40,   45,   35,   40,   40,   90      | Ground, Ground |
+| Modified  | ---    | ---                         | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       28 | [Persian](Persian) |
+| Evolve Level     |       28 | [Persian](Persian.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -75,7 +76,5 @@
 | Egg Move | Amnesia      |
 | Egg Move | Leer         |
 | Egg Move | Night Slash  |
-
-
 
 &#8592;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](MeowthAlolan)&nbsp;&#8594;

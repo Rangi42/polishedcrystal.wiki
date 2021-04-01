@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Sneasel](Sneasel)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](Teddiursa)&nbsp;&#8594;
 ## Weavile
 
-| Type      | Polished Type   | Abilities                      | Polished Abilities               | Bst                              | Polished Bst   | Egg Groups     |
-|:----------|:----------------|:-------------------------------|:---------------------------------|:---------------------------------|:---------------|:---------------|
-| Dark, Ice | ---             | Pressure, Pressure, Pickpocket | Pressure, Technician, Pickpocket | 70,  120,   65,   45,   85,  125 | ---            | Ground, Ground |
+| Version   | Type      | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:----------|:---------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Dark, Ice | Pressure, Pressure, Pickpocket   | 70,  120,   65,   45,   85,  125      | Ground, Ground |
+| Modified  | ---       | Pressure, Technician, Pickpocket | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -74,7 +75,5 @@
 | TM      | Toxic        |
 | TM      | Whirlpool    |
 | TM      | X Scissor    |
-
-
 
 &#8592;&nbsp;[Sneasel](Sneasel)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](Teddiursa)&nbsp;&#8594;

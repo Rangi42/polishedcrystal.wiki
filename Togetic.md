@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Togepi](Togepi)&nbsp;&nbsp;&nbsp;&nbsp;[Togekiss](Togekiss)&nbsp;&#8594;
 ## Togetic
 
-| Type          | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups    |
-|:--------------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:--------------|
-| Fairy, Flying | ---             | Hustle, Serene Grace, Super Luck | ---                  | 55,   40,   85,   80,  105,   40 | ---            | Flying, Fairy |
+| Version   | Type          | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups    |
+|:----------|:--------------|:---------------------------------|:--------------------------------------|:--------------|
+| Faithful  | Fairy, Flying | Hustle, Serene Grace, Super Luck | 55,   40,   85,   80,  105,   40      | Flying, Fairy |
+| Modified  | ---           | ---                              | ---                                   | ---           |
 
 | Evolution Type   | Method      | Evolution               |
 |:-----------------|:------------|:------------------------|
-| Evolve Item      | Shiny Stone | [Togekiss](Togekiss) |
+| Evolve Item      | Shiny Stone | [Togekiss](Togekiss.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -76,7 +77,5 @@
 | TM      | Water Pulse  |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Togepi](Togepi)&nbsp;&nbsp;&nbsp;&nbsp;[Togekiss](Togekiss)&nbsp;&#8594;

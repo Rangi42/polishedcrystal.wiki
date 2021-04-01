@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](Sunkern)&nbsp;&#8594;
 ## Politoed
 
-| Type   | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
-|:-------|:----------------|:----------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------|
-| Water  | Water, Grass    | Water Absorb, Damp, Drizzle | ---                  | 90,   75,   75,   90,  100,   70 | 90,   75,   80,   90,  100,   80 | Water 1, Water 1 |
+| Version   | Type         | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------------|:----------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water        | Water Absorb, Damp, Drizzle | 90,   75,   75,   90,  100,   70      | Water 1, Water 1 |
+| Modified  | Water, Grass | ---                         | 90,   75,   80,   90,  100,   80      | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](Sunkern)&nbsp;&#8594;

@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Machamp](Machamp)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](Weepinbell)&nbsp;&#8594;
 ## Bellsprout
 
-| Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:--------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Grass, Poison | ---             | Chlorophyll, Chlorophyll, Gluttony | ---                  | 50,   75,   35,   70,   30,   40 | ---            | Plant, Plant |
+| Version   | Type          | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------------|:-----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony | 50,   75,   35,   70,   30,   40      | Plant, Plant |
+| Modified  | ---           | ---                                | ---                                   | ---          |
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       21 | [Weepinbell](Weepinbell) |
+| Evolve Level     |       21 | [Weepinbell](Weepinbell.md) |
 
 | Level    | Move                     |
 |:---------|:-------------------------|
@@ -61,7 +62,5 @@
 | Egg Move | Reflect                  |
 | Egg Move | Healinglight             |
 | Egg Move | Power Whip               |
-
-
 
 &#8592;&nbsp;[Machamp](Machamp)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](Weepinbell)&nbsp;&#8594;

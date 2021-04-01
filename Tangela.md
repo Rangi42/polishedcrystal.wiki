@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Chansey](Chansey)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&#8594;
 ## Tangela
 
-| Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Grass  | ---             | Chlorophyll, Leaf Guard, Regenerator | ---                  | 65,   55,  115,  100,   40,   60 | ---            | Plant, Plant |
+| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:-------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass  | Chlorophyll, Leaf Guard, Regenerator | 65,   55,  115,  100,   40,   60      | Plant, Plant |
+| Modified  | ---    | ---                                  | ---                                   | ---          |
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Move      | Ancientpower | [Tangrowth](Tangrowth) |
+| Evolve Move      | Ancientpower | [Tangrowth](Tangrowth.md) |
 
 | Level    | Move                      |
 |:---------|:--------------------------|
@@ -68,7 +69,5 @@
 | Egg Move | Confusion                 |
 | Egg Move | Amnesia ; Requires Hoppip |
 | Egg Move | Leech Seed                |
-
-
 
 &#8592;&nbsp;[Chansey](Chansey)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&#8594;

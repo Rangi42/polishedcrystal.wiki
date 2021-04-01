@@ -1,14 +1,15 @@
 &#8592;&nbsp;[Arbok](Arbok)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&#8594;
 ## Pikachu
 
-| Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups    |
-|:---------|:----------------|:------------------------------|:---------------------|:---------------------------------|:---------------------------------|:--------------|
-| Electric | ---             | Static, Static, Lightning Rod | ---                  | 35,   55,   40,   50,   50,   90 | 35,   65,   40,   60,   50,   95 | Ground, Fairy |
+| Version   | Type     | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups    |
+|:----------|:---------|:------------------------------|:--------------------------------------|:--------------|
+| Faithful  | Electric | Static, Static, Lightning Rod | 35,   55,   40,   50,   50,   90      | Ground, Fairy |
+| Modified  | ---      | ---                           | 35,   65,   40,   60,   50,   95      | ---           |
 
 | Evolution Type   | Method       | Evolution           |
 |:-----------------|:-------------|:--------------------|
-| Evolve Item      | Thunderstone | [Raichu](Raichu) |
-| Evolve Item      | Odd Souvenir | [Raichu](Raichu) |
+| Evolve Item      | Thunderstone | [Raichu](Raichu.md) |
+| Evolve Item      | Odd Souvenir | [Raichu](Raichu.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -74,7 +75,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Arbok](Arbok)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&#8594;

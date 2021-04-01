@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Sunkern](Sunkern)&nbsp;&nbsp;&nbsp;&nbsp;[Yanma](Yanma)&nbsp;&#8594;
 ## Sunflora
 
-| Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
-|:-------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-------------|
-| Grass  | Grass, Fire     | Chlorophyll, Solar Power, Early Bird | ---                  | 75,   75,   55,  105,   85,   30 | 75,   55,   75,  105,   85,   85 | Plant, Plant |
+| Version   | Type        | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:-------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass       | Chlorophyll, Solar Power, Early Bird | 75,   75,   55,  105,   85,   30      | Plant, Plant |
+| Modified  | Grass, Fire | ---                                  | 75,   55,   75,  105,   85,   85      | ---          |
 
 | Level   | Move                    |
 |:--------|:------------------------|
@@ -60,7 +61,5 @@
 | TM      | Swagger                 |
 | TM      | Swords Dance            |
 | TM      | Toxic                   |
-
-
 
 &#8592;&nbsp;[Sunkern](Sunkern)&nbsp;&nbsp;&nbsp;&nbsp;[Yanma](Yanma)&nbsp;&#8594;

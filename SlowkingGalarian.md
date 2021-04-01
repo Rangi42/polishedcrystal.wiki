@@ -1,8 +1,10 @@
 &#8592;&nbsp;[SlowkingPlain](SlowkingPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Misdreavus](Misdreavus)&nbsp;&#8594;
 ## SlowkingGalarian
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type            | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:----------------|:---------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Poison, Psychic | Gluttony, Own Tempo, Regenerator | 95,   65,   80,  110,  110,   30      | Monster, Water 1 |
+| Modified  | ---             | ---                              | 95,   65,   80,  110,  120,   30      | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -86,7 +88,5 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[SlowkingPlain](SlowkingPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Misdreavus](Misdreavus)&nbsp;&#8594;

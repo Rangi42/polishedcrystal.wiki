@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Politoed](Politoed)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora)&nbsp;&#8594;
 ## Sunkern
 
-| Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Grass  | ---             | Chlorophyll, Solar Power, Early Bird | ---                  | 30,   30,   30,   30,   30,   30 | ---            | Plant, Plant |
+| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:-------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass  | Chlorophyll, Solar Power, Early Bird | 30,   30,   30,   30,   30,   30      | Plant, Plant |
+| Modified  | ---    | ---                                  | ---                                   | ---          |
 
 | Evolution Type   | Method    | Evolution               |
 |:-----------------|:----------|:------------------------|
-| Evolve Item      | Sun Stone | [Sunflora](Sunflora) |
+| Evolve Item      | Sun Stone | [Sunflora](Sunflora.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -56,7 +57,5 @@
 | TM      | Swagger      |
 | TM      | Swords Dance |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Politoed](Politoed)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora)&nbsp;&#8594;

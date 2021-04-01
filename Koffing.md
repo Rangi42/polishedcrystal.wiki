@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&#8594;
 ## Koffing
 
-| Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
-|:-------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------------|
-| Poison | ---             | Levitate, Neutralizing Gas, Stench | ---                  | 40,   65,   95,   60,   45,   35 | ---            | Indeterminate, Indeterminate |
+| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:-------|:-----------------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Poison | Levitate, Neutralizing Gas, Stench | 40,   65,   95,   60,   45,   35      | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                                | ---                                   | ---                          |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       35 | [Weezing](Weezing) |
+| Evolve Level     |       35 | [Weezing](Weezing.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -60,7 +61,5 @@
 | Egg Move | Screech      |
 | Egg Move | Destiny Bond |
 | Egg Move | Pain Split   |
-
-
 
 &#8592;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&#8594;

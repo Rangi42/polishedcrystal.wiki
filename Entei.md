@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Raikou](Raikou)&nbsp;&nbsp;&nbsp;&nbsp;[Suicune](Suicune)&nbsp;&#8594;
 ## Entei
 
-| Type   | Polished Type   | Abilities                       | Polished Abilities                | Bst                               | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:--------------------------------|:----------------------------------|:----------------------------------|:---------------|:-------------|
-| Fire   | ---             | Pressure, Pressure, Inner Focus | Pressure, Inner Focus, Flash Fire | 115,  115,   85,   90,   75,  100 | ---            | None, None   |
+| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Fire   | Pressure, Pressure, Inner Focus   | 115,  115,   85,   90,   75,  100     | None, None   |
+| Modified  | ---    | Pressure, Inner Focus, Flash Fire | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,7 +65,5 @@
 | TM      | Swift        |
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[Raikou](Raikou)&nbsp;&nbsp;&nbsp;&nbsp;[Suicune](Suicune)&nbsp;&#8594;

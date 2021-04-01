@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Sunflora](Sunflora)&nbsp;&nbsp;&nbsp;&nbsp;[Yanmega](Yanmega)&nbsp;&#8594;
 ## Yanma
 
-| Type        | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug, Flying | ---             | Speed Boost, Compound Eyes, Frisk | ---                  | 65,   65,   45,   75,   45,   95 | ---            | Bug, Bug     |
+| Version   | Type        | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Flying | Speed Boost, Compound Eyes, Frisk | 65,   65,   45,   75,   45,   95      | Bug, Bug     |
+| Modified  | ---         | ---                               | ---                                   | ---          |
 
 | Evolution Type   | Method       | Evolution             |
 |:-----------------|:-------------|:----------------------|
-| Evolve Move      | Ancientpower | [Yanmega](Yanmega) |
+| Evolve Move      | Ancientpower | [Yanmega](Yanmega.md) |
 
 | Level    | Move                    |
 |:---------|:------------------------|
@@ -64,7 +65,5 @@
 | Egg Move | Feint Attack            |
 | Egg Move | Leech Life              |
 | Egg Move | Reversal                |
-
-
 
 &#8592;&nbsp;[Sunflora](Sunflora)&nbsp;&nbsp;&nbsp;&nbsp;[Yanmega](Yanmega)&nbsp;&#8594;

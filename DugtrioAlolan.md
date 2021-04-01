@@ -1,8 +1,10 @@
 &#8592;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](MeowthPlain)&nbsp;&#8594;
 ## DugtrioAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type          | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:--------------|:-------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ground, Steel | Sand Veil, Tangling Hair, Sand Force | 35,  100,   60,   50,   70,  110      | Ground, Ground |
+| Modified  | ---           | ---                                  | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +63,5 @@
 | TM      | Swagger      |
 | TM      | Thief        |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](MeowthPlain)&nbsp;&#8594;

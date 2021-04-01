@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Charizard](Charizard)&nbsp;&nbsp;&nbsp;&nbsp;[Wartortle](Wartortle)&nbsp;&#8594;
 ## Squirtle
 
-| Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | ---             | Torrent, Rain Dish, Shell Armor | ---                  | 44,   48,   65,   50,   64,   43 | ---            | Monster, Water 1 |
+| Version   | Type   | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:--------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water  | Torrent, Rain Dish, Shell Armor | 44,   48,   65,   50,   64,   43      | Monster, Water 1 |
+| Modified  | ---    | ---                             | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       16 | [Wartortle](Wartortle) |
+| Evolve Level     |       16 | [Wartortle](Wartortle.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,7 +74,5 @@
 | Egg Move | Haze         |
 | Egg Move | Mirror Coat  |
 | Egg Move | Aqua Jet     |
-
-
 
 &#8592;&nbsp;[Charizard](Charizard)&nbsp;&nbsp;&nbsp;&nbsp;[Wartortle](Wartortle)&nbsp;&#8594;

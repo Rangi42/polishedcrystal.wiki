@@ -1,12 +1,14 @@
 &#8592;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&#8594;
 ## DiglettAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type          | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:--------------|:-------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ground, Steel | Sand Veil, Tangling Hair, Sand Force | 10,   55,   30,   35,   45,   90      | Ground, Ground |
+| Modified  | ---           | ---                                  | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       26 | [Dugtrio](Dugtrio) |
+| Evolve Level     |       26 | [Dugtrio](Dugtrio.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -67,7 +69,5 @@
 | Egg Move | Pursuit      |
 | Egg Move | Reversal     |
 | Egg Move | Screech      |
-
-
 
 &#8592;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&#8594;

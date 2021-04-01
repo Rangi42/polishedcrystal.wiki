@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Arcanine](Arcanine)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&#8594;
 ## Poliwag
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | ---             | Water Absorb, Damp, Swift Swim | ---                  | 40,   50,   40,   40,   40,   90 | ---            | Water 1, Water 1 |
+| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:-------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water  | Water Absorb, Damp, Swift Swim | 40,   50,   40,   40,   40,   90      | Water 1, Water 1 |
+| Modified  | ---    | ---                            | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       25 | [Poliwhirl](Poliwhirl) |
+| Evolve Level     |       25 | [Poliwhirl](Poliwhirl.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -63,7 +64,5 @@
 | Egg Move | Splash       |
 | Egg Move | Bubble Beam  |
 | Egg Move | Water Pulse  |
-
-
 
 &#8592;&nbsp;[Arcanine](Arcanine)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&#8594;

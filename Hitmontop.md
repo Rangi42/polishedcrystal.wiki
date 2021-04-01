@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Tyrogue](Tyrogue)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](Elekid)&nbsp;&#8594;
 ## Hitmontop
 
-| Type     | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:---------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Fighting | ---             | Intimidate, Technician, Steadfast | ---                  | 50,   95,   95,   35,  110,   70 | ---            | Humanshape, Humanshape |
+| Version   | Type     | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:---------|:----------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Fighting | Intimidate, Technician, Steadfast | 50,   95,   95,   35,  110,   70      | Humanshape, Humanshape |
+| Modified  | ---      | ---                               | ---                                   | ---                    |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -59,7 +60,5 @@
 | TM      | Swift        |
 | TM      | Thief        |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Tyrogue](Tyrogue)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](Elekid)&nbsp;&#8594;

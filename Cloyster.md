@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Shellder](Shellder)&nbsp;&nbsp;&nbsp;&nbsp;[Gastly](Gastly)&nbsp;&#8594;
 ## Cloyster
 
-| Type       | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-----------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water, Ice | ---             | Shell Armor, Skill Link, Overcoat | ---                  | 50,   95,  180,   85,   45,   70 | ---            | Water 3, Water 3 |
+| Version   | Type       | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-----------|:----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Ice | Shell Armor, Skill Link, Overcoat | 50,   95,  180,   85,   45,   70      | Water 3, Water 3 |
+| Modified  | ---        | ---                               | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -52,7 +53,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Shellder](Shellder)&nbsp;&nbsp;&nbsp;&nbsp;[Gastly](Gastly)&nbsp;&#8594;

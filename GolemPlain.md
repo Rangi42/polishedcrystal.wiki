@@ -1,9 +1,10 @@
 &#8592;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&#8594;
 ## GolemPlain
 
-| Type         | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Rock, Ground | ---             | Rock Head, Sturdy, Sand Veil | ---                  | 80,  120,  130,   55,   65,   45 | ---            | Mineral, Mineral |
+| Version   | Type         | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------------|:-----------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Ground | Rock Head, Sturdy, Sand Veil | 80,  120,  130,   55,   65,   45      | Mineral, Mineral |
+| Modified  | ---          | ---                          | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -68,7 +69,5 @@
 | TM      | Swagger      |
 | TM      | Thunderpunch |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&#8594;

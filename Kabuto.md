@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Omastar](Omastar)&nbsp;&nbsp;&nbsp;&nbsp;[Kabutops](Kabutops)&nbsp;&#8594;
 ## Kabuto
 
-| Type        | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:------------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Rock, Water | ---             | Swift Swim, Battle Armor, Weak Armor | ---                  | 30,   80,   90,   55,   45,   55 | ---            | Water 1, Water 3 |
+| Version   | Type        | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:------------|:-------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Water | Swift Swim, Battle Armor, Weak Armor | 30,   80,   90,   55,   45,   55      | Water 1, Water 3 |
+| Modified  | ---         | ---                                  | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Kabutops](Kabutops) |
+| Evolve Level     |       40 | [Kabutops](Kabutops.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -74,7 +75,5 @@
 | Egg Move | Take Down    |
 | Egg Move | Dig          |
 | Egg Move | Knock Off    |
-
-
 
 &#8592;&nbsp;[Omastar](Omastar)&nbsp;&nbsp;&nbsp;&nbsp;[Kabutops](Kabutops)&nbsp;&#8594;

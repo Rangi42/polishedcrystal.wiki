@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Meganium](Meganium)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava)&nbsp;&#8594;
 ## Cyndaquil
 
-| Type   | Polished Type   | Abilities                | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------|:------------------------------|:---------------------------------|:---------------|:---------------|
-| Fire   | ---             | Blaze, Blaze, Flash Fire | Blaze, Flame Body, Flash Fire | 39,   52,   43,   60,   50,   65 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fire   | Blaze, Blaze, Flash Fire      | 39,   52,   43,   60,   50,   65      | Ground, Ground |
+| Modified  | ---    | Blaze, Flame Body, Flash Fire | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       14 | [Quilava](Quilava) |
+| Evolve Level     |       14 | [Quilava](Quilava.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,7 +69,5 @@
 | Egg Move | Close Combat |
 | Egg Move | Thrash       |
 | Egg Move | Quick Attack |
-
-
 
 &#8592;&nbsp;[Meganium](Meganium)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava)&nbsp;&#8594;

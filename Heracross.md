@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Shuckle](Shuckle)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel)&nbsp;&#8594;
 ## Heracross
 
-| Type          | Polished Type   | Abilities               | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:--------------|:----------------|:------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug, Fighting | ---             | Moxie, Guts, Skill Link | ---                  | 80,  125,   75,   40,   95,   85 | ---            | Bug, Bug     |
+| Version   | Type          | Abilities               | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------------|:------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Fighting | Moxie, Guts, Skill Link | 80,  125,   75,   40,   95,   85      | Bug, Bug     |
+| Modified  | ---           | ---                     | ---                                   | ---          |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -66,7 +67,5 @@
 | Egg Move | Rock Blast   |
 | Egg Move | Defense Curl |
 | Egg Move | Pursuit      |
-
-
 
 &#8592;&nbsp;[Shuckle](Shuckle)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel)&nbsp;&#8594;

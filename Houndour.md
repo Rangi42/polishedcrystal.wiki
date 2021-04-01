@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Skarmory](Skarmory)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom)&nbsp;&#8594;
 ## Houndour
 
-| Type       | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-----------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Dark, Fire | ---             | Early Bird, Flash Fire, Unnerve | ---                  | 45,   60,   30,   80,   50,   65 | ---            | Ground, Ground |
+| Version   | Type       | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-----------|:--------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Dark, Fire | Early Bird, Flash Fire, Unnerve | 45,   60,   30,   80,   50,   65      | Ground, Ground |
+| Modified  | ---        | ---                             | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       24 | [Houndoom](Houndoom) |
+| Evolve Level     |       24 | [Houndoom](Houndoom.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -70,7 +71,5 @@
 | Egg Move | Reversal     |
 | Egg Move | Counter      |
 | Egg Move | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[Skarmory](Skarmory)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom)&nbsp;&#8594;

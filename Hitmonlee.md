@@ -1,9 +1,10 @@
 &#8592;&nbsp;[MarowakAlolan](MarowakAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&#8594;
 ## Hitmonlee
 
-| Type     | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:---------|:----------------|:---------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Fighting | ---             | Limber, Reckless, Unburden | ---                  | 50,  120,   53,   35,  110,   87 | ---            | Humanshape, Humanshape |
+| Version   | Type     | Abilities                  | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:---------|:---------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Fighting | Limber, Reckless, Unburden | 50,  120,   53,   35,  110,   87      | Humanshape, Humanshape |
+| Modified  | ---      | ---                        | ---                                   | ---                    |
 
 | Level   | Move                  |
 |:--------|:----------------------|
@@ -61,7 +62,5 @@
 | TM      | Swift                 |
 | TM      | Thief                 |
 | TM      | Toxic                 |
-
-
 
 &#8592;&nbsp;[MarowakAlolan](MarowakAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&#8594;

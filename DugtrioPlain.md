@@ -1,9 +1,10 @@
 &#8592;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&#8594;
 ## DugtrioPlain
 
-| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Ground | ---             | Sand Veil, Arena Trap, Sand Force | ---                  | 35,  100,   50,   50,   70,  120 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ground | Sand Veil, Arena Trap, Sand Force | 35,  100,   50,   50,   70,  120      | Ground, Ground |
+| Modified  | ---    | ---                               | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +61,5 @@
 | TM      | Swagger      |
 | TM      | Thief        |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&#8594;

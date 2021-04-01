@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Kadabra](Kadabra)&nbsp;&nbsp;&nbsp;&nbsp;[Machop](Machop)&nbsp;&#8594;
 ## Alakazam
 
-| Type    | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:--------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Psychic | ---             | Synchronize, Magic Guard, Trace | ---                  | 55,   50,   45,  135,   95,  120 | ---            | Humanshape, Humanshape |
+| Version   | Type    | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:--------|:--------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Psychic | Synchronize, Magic Guard, Trace | 55,   50,   45,  135,   95,  120      | Humanshape, Humanshape |
+| Modified  | ---     | ---                             | ---                                   | ---                    |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,7 +72,5 @@
 | TM      | Trick        |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Kadabra](Kadabra)&nbsp;&nbsp;&nbsp;&nbsp;[Machop](Machop)&nbsp;&#8594;

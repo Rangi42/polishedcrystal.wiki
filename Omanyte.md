@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Porygon](Porygon)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](Omastar)&nbsp;&#8594;
 ## Omanyte
 
-| Type        | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:------------|:----------------|:------------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Rock, Water | ---             | Swift Swim, Shell Armor, Weak Armor | ---                  | 35,   40,  100,   90,   55,   35 | ---            | Water 1, Water 3 |
+| Version   | Type        | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:------------|:------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Water | Swift Swim, Shell Armor, Weak Armor | 35,   40,  100,   90,   55,   35      | Water 1, Water 3 |
+| Modified  | ---         | ---                                 | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       40 | [Omastar](Omastar) |
+| Evolve Level     |       40 | [Omastar](Omastar.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -70,7 +71,5 @@
 | Egg Move | Supersonic   |
 | Egg Move | Water Pulse  |
 | Egg Move | Knock Off    |
-
-
 
 &#8592;&nbsp;[Porygon](Porygon)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](Omastar)&nbsp;&#8594;

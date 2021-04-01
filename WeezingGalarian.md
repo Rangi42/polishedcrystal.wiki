@@ -1,8 +1,10 @@
 &#8592;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&#8594;
 ## WeezingGalarian
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type          | Abilities                               | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:--------------|:----------------------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Poison, Fairy | Levitate, Neutralizing Gas, White Smoke | 65,   90,  120,   85,   70,   60      | Indeterminate, Indeterminate |
+| Modified  | ---           | ---                                     | ---                                   | ---                          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -53,7 +55,5 @@
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&#8594;

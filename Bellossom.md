@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Ampharos](Ampharos)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&#8594;
 ## Bellossom
 
-| Type   | Polished Type   | Abilities                             | Polished Abilities                  | Bst                              | Polished Bst                     | Egg Groups   |
-|:-------|:----------------|:--------------------------------------|:------------------------------------|:---------------------------------|:---------------------------------|:-------------|
-| Grass  | Grass, Fairy    | Chlorophyll, Chlorophyll, Chlorophyll | Chlorophyll, Chlorophyll, Own Tempo | 75,   80,   95,   90,  100,   50 | 75,   80,   95,  100,  110,   50 | Plant, Plant |
+| Version   | Type         | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------------|:--------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass        | Chlorophyll, Chlorophyll, Chlorophyll | 75,   80,   95,   90,  100,   50      | Plant, Plant |
+| Modified  | Grass, Fairy | Chlorophyll, Chlorophyll, Own Tempo   | 75,   80,   95,  100,  110,   50      | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -46,7 +47,5 @@
 | TM      | Swagger      |
 | TM      | Swords Dance |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Ampharos](Ampharos)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&#8594;

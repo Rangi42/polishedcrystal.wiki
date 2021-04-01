@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Magikarp](Magikarp)&nbsp;&nbsp;&nbsp;&nbsp;[Lapras](Lapras)&nbsp;&#8594;
 ## Gyarados
 
-| Type          | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:--------------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Water, Flying | ---             | Intimidate, Moxie, Mold Breaker | ---                  | 95,  125,   79,   60,  100,   81 | ---            | Water 2, Dragon |
+| Version   | Type          | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:--------------|:--------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water, Flying | Intimidate, Moxie, Mold Breaker | 95,  125,   79,   60,  100,   81      | Water 2, Dragon |
+| Modified  | ---           | ---                             | ---                                   | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -74,7 +75,5 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Magikarp](Magikarp)&nbsp;&nbsp;&nbsp;&nbsp;[Lapras](Lapras)&nbsp;&#8594;

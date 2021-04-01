@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Doduo](Doduo)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](Seel)&nbsp;&#8594;
 ## Dodrio
 
-| Type           | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:---------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal, Flying | ---             | Run Away, Early Bird, Tangled Feet | ---                  | 60,  110,   70,   60,   60,  110 | ---            | Flying, Flying |
+| Version   | Type           | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:-----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal, Flying | Run Away, Early Bird, Tangled Feet | 60,  110,   70,   60,   60,  110      | Flying, Flying |
+| Modified  | ---            | ---                                | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -52,7 +53,5 @@
 | TM      | Swords Dance |
 | TM      | Thief        |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Doduo](Doduo)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](Seel)&nbsp;&#8594;

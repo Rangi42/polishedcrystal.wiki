@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Golbat](Golbat)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](Gloom)&nbsp;&#8594;
 ## Oddish
 
-| Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:--------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Grass, Poison | ---             | Chlorophyll, Chlorophyll, Run Away | ---                  | 45,   50,   55,   75,   65,   30 | ---            | Plant, Plant |
+| Version   | Type          | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------------|:-----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Run Away | 45,   50,   55,   75,   65,   30      | Plant, Plant |
+| Modified  | ---           | ---                                | ---                                   | ---          |
 
 | Evolution Type   |   Method | Evolution         |
 |:-----------------|---------:|:------------------|
-| Evolve Level     |       21 | [Gloom](Gloom) |
+| Evolve Level     |       21 | [Gloom](Gloom.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -58,7 +59,5 @@
 | Egg Move | Razor Leaf   |
 | Egg Move | Healinglight |
 | Egg Move | Swords Dance |
-
-
 
 &#8592;&nbsp;[Golbat](Golbat)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](Gloom)&nbsp;&#8594;

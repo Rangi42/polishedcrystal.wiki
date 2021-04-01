@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Vaporeon](Vaporeon)&nbsp;&nbsp;&nbsp;&nbsp;[Flareon](Flareon)&nbsp;&#8594;
 ## Jolteon
 
-| Type     | Polished Type   | Abilities                            | Polished Abilities              | Bst                              | Polished Bst   | Egg Groups     |
-|:---------|:----------------|:-------------------------------------|:--------------------------------|:---------------------------------|:---------------|:---------------|
-| Electric | ---             | Volt Absorb, Volt Absorb, Quick Feet | Volt Absorb, Static, Quick Feet | 65,   65,   60,  110,   95,  130 | ---            | Ground, Ground |
+| Version   | Type     | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------|:-------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Electric | Volt Absorb, Volt Absorb, Quick Feet | 65,   65,   60,  110,   95,  130      | Ground, Ground |
+| Modified  | ---      | Volt Absorb, Static, Quick Feet      | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +61,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Vaporeon](Vaporeon)&nbsp;&nbsp;&nbsp;&nbsp;[Flareon](Flareon)&nbsp;&#8594;

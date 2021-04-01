@@ -1,13 +1,14 @@
 &#8592;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Azumarill](Azumarill)&nbsp;&#8594;
 ## Marill
 
-| Type         | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Water, Fairy | ---             | Thick Fat, Huge Power, Sap Sipper | ---                  | 70,   20,   50,   20,   50,   40 | ---            | Water 1, Fairy |
+| Version   | Type         | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------------|:----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Water, Fairy | Thick Fat, Huge Power, Sap Sipper | 70,   20,   50,   20,   50,   40      | Water 1, Fairy |
+| Modified  | ---          | ---                               | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       18 | [Azumarill](Azumarill) |
+| Evolve Level     |       18 | [Azumarill](Azumarill.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -77,7 +78,5 @@
 | Egg Move | Amnesia      |
 | Egg Move | Calm Mind    |
 | Egg Move | Aqua Jet     |
-
-
 
 &#8592;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Azumarill](Azumarill)&nbsp;&#8594;

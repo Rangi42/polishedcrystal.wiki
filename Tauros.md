@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Pinsir](Pinsir)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp)&nbsp;&#8594;
 ## Tauros
 
-| Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal | ---             | Intimidate, Anger Point, Sheer Force | ---                  | 75,  100,   95,   40,   70,  110 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Intimidate, Anger Point, Sheer Force | 75,  100,   95,   40,   70,  110      | Ground, Ground |
+| Modified  | ---    | ---                                  | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -68,7 +69,5 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Pinsir](Pinsir)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Snorlax](Snorlax)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoGalarian](ArticunoGalarian)&nbsp;&#8594;
 ## ArticunoPlain
 
-| Type        | Polished Type   | Abilities                      | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups   |
-|:------------|:----------------|:-------------------------------|:-----------------------------------|:---------------------------------|:---------------|:-------------|
-| Ice, Flying | ---             | Pressure, Pressure, Snow Cloak | Pressure, Snow Warning, Snow Cloak | 90,   85,  100,   95,  125,   85 | ---            | None, None   |
+| Version   | Type        | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:-----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Ice, Flying | Pressure, Pressure, Snow Cloak     | 90,   85,  100,   95,  125,   85      | None, None   |
+| Modified  | ---         | Pressure, Snow Warning, Snow Cloak | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -59,7 +60,5 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 | TM      | Water Pulse  |
-
-
 
 &#8592;&nbsp;[Snorlax](Snorlax)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoGalarian](ArticunoGalarian)&nbsp;&#8594;

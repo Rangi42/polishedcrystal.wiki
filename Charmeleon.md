@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Charmander](Charmander)&nbsp;&nbsp;&nbsp;&nbsp;[Charizard](Charizard)&nbsp;&#8594;
 ## Charmeleon
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Fire   | ---             | Blaze, Solar Power, Flame Body | ---                  | 58,   64,   58,   80,   65,   80 | ---            | Monster, Dragon |
+| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:-------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Fire   | Blaze, Solar Power, Flame Body | 58,   64,   58,   80,   65,   80      | Monster, Dragon |
+| Modified  | ---    | ---                            | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       36 | [Charizard](Charizard) |
+| Evolve Level     |       36 | [Charizard](Charizard.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,7 +65,5 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[Charmander](Charmander)&nbsp;&nbsp;&nbsp;&nbsp;[Charizard](Charizard)&nbsp;&#8594;

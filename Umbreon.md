@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Espeon](Espeon)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](Murkrow)&nbsp;&#8594;
 ## Umbreon
 
-| Type   | Polished Type   | Abilities                             | Polished Abilities                    | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:--------------------------------------|:--------------------------------------|:---------------------------------|:---------------|:---------------|
-| Dark   | ---             | Synchronize, Synchronize, Inner Focus | Synchronize, Magic Guard, Inner Focus | 95,   65,  110,   60,  130,   65 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Dark   | Synchronize, Synchronize, Inner Focus | 95,   65,  110,   60,  130,   65      | Ground, Ground |
+| Modified  | ---    | Synchronize, Magic Guard, Inner Focus | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -56,7 +57,5 @@
 | TM      | Swift        |
 | TM      | Toxic        |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Espeon](Espeon)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](Murkrow)&nbsp;&#8594;

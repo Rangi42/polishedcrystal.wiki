@@ -1,13 +1,14 @@
 &#8592;&nbsp;[NidoranM](NidoranM)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](Nidoking)&nbsp;&#8594;
 ## Nidorino
 
-| Type   | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:------------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Poison | ---             | Poison Point, Rivalry, Hustle | ---                  | 61,   72,   57,   55,   55,   65 | ---            | Monster, Ground |
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Poison | Poison Point, Rivalry, Hustle | 61,   72,   57,   55,   55,   65      | Monster, Ground |
+| Modified  | ---    | ---                           | ---                                   | ---             |
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Item      | Moon Stone | [Nidoking](Nidoking) |
+| Evolve Item      | Moon Stone | [Nidoking](Nidoking.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Thunderbolt  |
 | TM      | Toxic        |
 | TM      | Water Pulse  |
-
-
 
 &#8592;&nbsp;[NidoranM](NidoranM)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](Nidoking)&nbsp;&#8594;

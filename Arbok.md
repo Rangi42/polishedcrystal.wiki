@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Ekans](Ekans)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](Pikachu)&nbsp;&#8594;
 ## Arbok
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Poison | ---             | Intimidate, Shed Skin, Unnerve | ---                  | 60,   95,   69,   65,   79,   80 | ---            | Ground, Dragon |
+| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Poison | Intimidate, Shed Skin, Unnerve | 60,   95,   69,   65,   79,   80      | Ground, Dragon |
+| Modified  | ---    | ---                            | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -59,7 +60,5 @@
 | TM      | Swagger      |
 | TM      | Thief        |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Ekans](Ekans)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](Pikachu)&nbsp;&#8594;

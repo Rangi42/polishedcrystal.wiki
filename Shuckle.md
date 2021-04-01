@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Scizor](Scizor)&nbsp;&nbsp;&nbsp;&nbsp;[Heracross](Heracross)&nbsp;&#8594;
 ## Shuckle
 
-| Type      | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:----------|:----------------|:---------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug, Rock | ---             | Sturdy, Gluttony, Contrary | ---                  | 20,   10,  230,   10,  230,   05 | ---            | Bug, Bug     |
+| Version   | Type      | Abilities                  | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:----------|:---------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Rock | Sturdy, Gluttony, Contrary | 20,   10,  230,   10,  230,   05      | Bug, Bug     |
+| Modified  | ---       | ---                        | ---                                   | ---          |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -69,7 +70,5 @@
 | Egg Move | Knock Off    |
 | Egg Move | Mud Slap     |
 | Egg Move | Rock Blast   |
-
-
 
 &#8592;&nbsp;[Scizor](Scizor)&nbsp;&nbsp;&nbsp;&nbsp;[Heracross](Heracross)&nbsp;&#8594;

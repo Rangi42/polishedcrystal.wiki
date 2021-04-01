@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Kingdra](Kingdra)&nbsp;&nbsp;&nbsp;&nbsp;[Donphan](Donphan)&nbsp;&#8594;
 ## Phanpy
 
-| Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Ground | ---             | Pickup, Pickup, Sand Veil | ---                  | 90,   60,   60,   40,   40,   40 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ground | Pickup, Pickup, Sand Veil | 90,   60,   60,   40,   40,   40      | Ground, Ground |
+| Modified  | ---    | ---                       | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       25 | [Donphan](Donphan) |
+| Evolve Level     |       25 | [Donphan](Donphan.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -65,7 +66,5 @@
 | Egg Move | Ancientpower |
 | Egg Move | Gunk Shot    |
 | Egg Move | Ice Shard    |
-
-
 
 &#8592;&nbsp;[Kingdra](Kingdra)&nbsp;&nbsp;&nbsp;&nbsp;[Donphan](Donphan)&nbsp;&#8594;

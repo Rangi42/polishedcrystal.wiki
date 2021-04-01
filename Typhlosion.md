@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Quilava](Quilava)&nbsp;&nbsp;&nbsp;&nbsp;[Totodile](Totodile)&nbsp;&#8594;
 ## Typhlosion
 
-| Type   | Polished Type   | Abilities                | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------|:------------------------------|:---------------------------------|:---------------|:---------------|
-| Fire   | Fire, Ground    | Blaze, Blaze, Flash Fire | Blaze, Flame Body, Flash Fire | 78,   84,   78,  109,   85,  100 | ---            | Ground, Ground |
+| Version   | Type         | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------------|:------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fire         | Blaze, Blaze, Flash Fire      | 78,   84,   78,  109,   85,  100      | Ground, Ground |
+| Modified  | Fire, Ground | Blaze, Flame Body, Flash Fire | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -72,7 +73,5 @@
 | TM      | Toxic        |
 | TM      | Wild Charge  |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[Quilava](Quilava)&nbsp;&nbsp;&nbsp;&nbsp;[Totodile](Totodile)&nbsp;&#8594;

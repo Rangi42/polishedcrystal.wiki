@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Golduck](Golduck)&nbsp;&nbsp;&nbsp;&nbsp;[Primeape](Primeape)&nbsp;&#8594;
 ## Mankey
 
-| Type     | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:---------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Fighting | ---             | Vital Spirit, Anger Point, Defiant | ---                  | 40,   80,   35,   35,   45,   70 | ---            | Ground, Ground |
+| Version   | Type     | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------|:-----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fighting | Vital Spirit, Anger Point, Defiant | 40,   80,   35,   35,   45,   70      | Ground, Ground |
+| Modified  | ---      | ---                                | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       28 | [Primeape](Primeape) |
+| Evolve Level     |       28 | [Primeape](Primeape.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -84,7 +85,5 @@
 | Egg Move | Gunk Shot    |
 | Egg Move | Night Slash  |
 | Egg Move | Close Combat |
-
-
 
 &#8592;&nbsp;[Golduck](Golduck)&nbsp;&nbsp;&nbsp;&nbsp;[Primeape](Primeape)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Weepinbell](Weepinbell)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacool](Tentacool)&nbsp;&#8594;
 ## Victreebel
 
-| Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
-|:--------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-------------|
-| Grass, Poison | ---             | Chlorophyll, Chlorophyll, Gluttony | ---                  | 80,  105,   65,  100,   70,   70 | 80,  115,   65,  110,   70,   70 | Plant, Plant |
+| Version   | Type          | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------------|:-----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony | 80,  105,   65,  100,   70,   70      | Plant, Plant |
+| Modified  | ---           | ---                                | 80,  115,   65,  110,   70,   70      | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -46,7 +47,5 @@
 | TM      | Swords Dance |
 | TM      | Thief        |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Weepinbell](Weepinbell)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacool](Tentacool)&nbsp;&#8594;

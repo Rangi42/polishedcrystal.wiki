@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Eevee](Eevee)&nbsp;&nbsp;&nbsp;&nbsp;[Jolteon](Jolteon)&nbsp;&#8594;
 ## Vaporeon
 
-| Type   | Polished Type   | Abilities                             | Polished Abilities               | Bst                               | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:--------------------------------------|:---------------------------------|:----------------------------------|:---------------|:---------------|
-| Water  | ---             | Water Absorb, Water Absorb, Hydration | Water Absorb, Drizzle, Hydration | 130,   65,   60,  110,   95,   65 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Water  | Water Absorb, Water Absorb, Hydration | 130,   65,   60,  110,   95,   65     | Ground, Ground |
+| Modified  | ---    | Water Absorb, Drizzle, Hydration      | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -62,7 +63,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Eevee](Eevee)&nbsp;&nbsp;&nbsp;&nbsp;[Jolteon](Jolteon)&nbsp;&#8594;

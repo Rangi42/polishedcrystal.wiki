@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Mew](Mew)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef)&nbsp;&#8594;
 ## Chikorita
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------------|:-----------------------------------|:---------------------------------|:---------------|:---------------|
-| Grass  | ---             | Overgrow, Overgrow, Leaf Guard | Overgrow, Natural Cure, Leaf Guard | 45,   49,   65,   49,   65,   45 | ---            | Monster, Plant |
+| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Grass  | Overgrow, Overgrow, Leaf Guard     | 45,   49,   65,   49,   65,   45      | Monster, Plant |
+| Modified  | ---    | Overgrow, Natural Cure, Leaf Guard | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       16 | [Bayleef](Bayleef) |
+| Evolve Level     |       16 | [Bayleef](Bayleef.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -67,7 +68,5 @@
 | Egg Move | Swords Dance |
 | Egg Move | Charm        |
 | Egg Move | Heal Bell    |
-
-
 
 &#8592;&nbsp;[Mew](Mew)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef)&nbsp;&#8594;

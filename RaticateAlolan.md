@@ -1,8 +1,10 @@
 &#8592;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&nbsp;&nbsp;&nbsp;[Marill](Marill)&nbsp;&#8594;
 ## RaticateAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type         | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------------|:----------------------------|:--------------------------------------|:---------------|
+| Faithful  | Dark, Normal | Gluttony, Hustle, Thick Fat | 75,   71,   70,   40,   80,   77      | Ground, Ground |
+| Modified  | ---          | ---                         | 85,   81,   70,   40,   80,   87      | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,7 +66,5 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&nbsp;&nbsp;&nbsp;[Marill](Marill)&nbsp;&#8594;

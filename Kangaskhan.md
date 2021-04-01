@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Tangela](Tangela)&nbsp;&nbsp;&nbsp;&nbsp;[Horsea](Horsea)&nbsp;&#8594;
 ## Kangaskhan
 
-| Type   | Polished Type   | Abilities                        | Polished Abilities                 | Bst                               | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:---------------------------------|:-----------------------------------|:----------------------------------|:---------------|:-----------------|
-| Normal | ---             | Early Bird, Scrappy, Inner Focus | Early Bird, Scrappy, Parental Bond | 105,   95,   80,   40,   80,   90 | ---            | Monster, Monster |
+| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:-----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Normal | Early Bird, Scrappy, Inner Focus   | 105,   95,   80,   40,   80,   90     | Monster, Monster |
+| Modified  | ---    | Early Bird, Scrappy, Parental Bond | ---                                   | ---              |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -88,7 +89,5 @@
 | Egg Move | Foresight    |
 | Egg Move | Stomp        |
 | Egg Move | Safeguard    |
-
-
 
 &#8592;&nbsp;[Tangela](Tangela)&nbsp;&nbsp;&nbsp;&nbsp;[Horsea](Horsea)&nbsp;&#8594;

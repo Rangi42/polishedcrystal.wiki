@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Snubbull](Snubbull)&nbsp;&nbsp;&nbsp;&nbsp;[Qwilfish](Qwilfish)&nbsp;&#8594;
 ## Granbull
 
-| Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups    |
-|:-------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:--------------|
-| Fairy  | ---             | Intimidate, Quick Feet, Rattled | ---                  | 90,  120,   75,   60,   60,   45 | ---            | Ground, Fairy |
+| Version   | Type   | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups    |
+|:----------|:-------|:--------------------------------|:--------------------------------------|:--------------|
+| Faithful  | Fairy  | Intimidate, Quick Feet, Rattled | 90,  120,   75,   60,   60,   45      | Ground, Fairy |
+| Modified  | ---    | ---                             | ---                                   | ---           |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -74,7 +75,5 @@
 | TM      | Water Pulse  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Snubbull](Snubbull)&nbsp;&nbsp;&nbsp;&nbsp;[Qwilfish](Qwilfish)&nbsp;&#8594;

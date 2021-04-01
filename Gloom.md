@@ -1,14 +1,15 @@
 &#8592;&nbsp;[Oddish](Oddish)&nbsp;&nbsp;&nbsp;&nbsp;[Vileplume](Vileplume)&nbsp;&#8594;
 ## Gloom
 
-| Type          | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:--------------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Grass, Poison | ---             | Chlorophyll, Chlorophyll, Stench | ---                  | 60,   65,   70,   85,   75,   40 | ---            | Plant, Plant |
+| Version   | Type          | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------------|:---------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Stench | 60,   65,   70,   85,   75,   40      | Plant, Plant |
+| Modified  | ---           | ---                              | ---                                   | ---          |
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Leaf Stone | [Vileplume](Vileplume) |
-| Evolve Item      | Sun Stone  | [Bellossom](Bellossom) |
+| Evolve Item      | Leaf Stone | [Vileplume](Vileplume.md) |
+| Evolve Item      | Sun Stone  | [Bellossom](Bellossom.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -54,7 +55,5 @@
 | TM      | Swagger      |
 | TM      | Swords Dance |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Oddish](Oddish)&nbsp;&nbsp;&nbsp;&nbsp;[Vileplume](Vileplume)&nbsp;&#8594;

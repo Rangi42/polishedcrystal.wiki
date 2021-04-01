@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Miltank](Miltank)&nbsp;&nbsp;&nbsp;&nbsp;[Raikou](Raikou)&nbsp;&#8594;
 ## Blissey
 
-| Type   | Polished Type   | Abilities                                | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:-----------------------------------------|:---------------------|:----------------------------------|:---------------|:-------------|
-| Normal | ---             | Natural Cure, Serene Grace, Natural Cure | ---                  | 255,   10,   10,   75,  135,   55 | ---            | Fairy, Fairy |
+| Version   | Type   | Abilities                                | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:-----------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Normal | Natural Cure, Serene Grace, Natural Cure | 255,   10,   10,   75,  135,   55     | Fairy, Fairy |
+| Modified  | ---    | ---                                      | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -87,7 +88,5 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Miltank](Miltank)&nbsp;&nbsp;&nbsp;&nbsp;[Raikou](Raikou)&nbsp;&#8594;

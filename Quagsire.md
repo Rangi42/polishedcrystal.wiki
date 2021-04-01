@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Wooper](Wooper)&nbsp;&nbsp;&nbsp;&nbsp;[Espeon](Espeon)&nbsp;&#8594;
 ## Quagsire
 
-| Type          | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups      |
-|:--------------|:----------------|:----------------------------|:---------------------|:---------------------------------|:---------------------------------|:----------------|
-| Water, Ground | ---             | Damp, Water Absorb, Unaware | ---                  | 95,   85,   85,   65,   65,   35 | 95,   95,   95,   65,   65,   35 | Water 1, Ground |
+| Version   | Type          | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:--------------|:----------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water, Ground | Damp, Water Absorb, Unaware | 95,   85,   85,   65,   65,   35      | Water 1, Ground |
+| Modified  | ---           | ---                         | 95,   95,   95,   65,   65,   35      | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,7 +72,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Wooper](Wooper)&nbsp;&nbsp;&nbsp;&nbsp;[Espeon](Espeon)&nbsp;&#8594;

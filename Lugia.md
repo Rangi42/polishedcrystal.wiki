@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Tyranitar](Tyranitar)&nbsp;&nbsp;&nbsp;&nbsp;[HoOh](HoOh)&nbsp;&#8594;
 ## Lugia
 
-| Type            | Polished Type   | Abilities                      | Polished Abilities               | Bst                               | Polished Bst   | Egg Groups   |
-|:----------------|:----------------|:-------------------------------|:---------------------------------|:----------------------------------|:---------------|:-------------|
-| Psychic, Flying | Flying, Psychic | Pressure, Pressure, Multiscale | Pressure, Cloud Nine, Multiscale | 106,   90,  130,   90,  154,  110 | ---            | None, None   |
+| Version   | Type            | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:----------------|:---------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Psychic, Flying | Pressure, Pressure, Multiscale   | 106,   90,  130,   90,  154,  110     | None, None   |
+| Modified  | Flying, Psychic | Pressure, Cloud Nine, Multiscale | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -84,7 +85,5 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Tyranitar](Tyranitar)&nbsp;&nbsp;&nbsp;&nbsp;[HoOh](HoOh)&nbsp;&#8594;

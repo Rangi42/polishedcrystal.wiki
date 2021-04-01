@@ -1,13 +1,14 @@
 &#8592;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Golduck](Golduck)&nbsp;&#8594;
 ## Psyduck
 
-| Type   | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Water  | ---             | Damp, Cloud Nine, Swift Swim | ---                  | 50,   52,   48,   65,   50,   55 | ---            | Water 1, Ground |
+| Version   | Type   | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:-----------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water  | Damp, Cloud Nine, Swift Swim | 50,   52,   48,   65,   50,   55      | Water 1, Ground |
+| Modified  | ---    | ---                          | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       33 | [Golduck](Golduck) |
+| Evolve Level     |       33 | [Golduck](Golduck.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -83,7 +84,5 @@
 | Egg Move | Ice Beam     |
 | Egg Move | Light Screen |
 | Egg Move | Psychic M    |
-
-
 
 &#8592;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Golduck](Golduck)&nbsp;&#8594;

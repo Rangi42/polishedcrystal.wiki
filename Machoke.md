@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Machop](Machop)&nbsp;&nbsp;&nbsp;&nbsp;[Machamp](Machamp)&nbsp;&#8594;
 ## Machoke
 
-| Type     | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:---------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Fighting | ---             | Guts, No Guard, Steadfast | ---                  | 80,  100,   70,   50,   60,   45 | ---            | Humanshape, Humanshape |
+| Version   | Type     | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:---------|:--------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Fighting | Guts, No Guard, Steadfast | 80,  100,   70,   50,   60,   45      | Humanshape, Humanshape |
+| Modified  | ---      | ---                       | ---                                   | ---                    |
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Evs       | Mon Atk Ev | [Machamp](Machamp) |
+| Evolve Evs       | Mon Atk Ev | [Machamp](Machamp.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -68,7 +69,5 @@
 | TM      | Thief        |
 | TM      | Thunderpunch |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Machop](Machop)&nbsp;&nbsp;&nbsp;&nbsp;[Machamp](Machamp)&nbsp;&#8594;

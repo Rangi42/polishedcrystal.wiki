@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Slugma](Slugma)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](Swinub)&nbsp;&#8594;
 ## Magcargo
 
-| Type       | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups                   |
-|:-----------|:----------------|:------------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------------------|
-| Fire, Rock | ---             | Magma Armor, Flame Body, Weak Armor | ---                  | 60,   50,  120,   90,   80,   30 | 60,   50,  135,  115,  115,   30 | Indeterminate, Indeterminate |
+| Version   | Type       | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:-----------|:------------------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Fire, Rock | Magma Armor, Flame Body, Weak Armor | 60,   50,  120,   90,   80,   30      | Indeterminate, Indeterminate |
+| Modified  | ---        | ---                                 | 60,   50,  135,  115,  115,   30      | ---                          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -62,7 +63,5 @@
 | TM      | Swagger      |
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[Slugma](Slugma)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](Swinub)&nbsp;&#8594;

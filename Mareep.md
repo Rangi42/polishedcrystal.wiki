@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Xatu](Xatu)&nbsp;&nbsp;&nbsp;&nbsp;[Flaaffy](Flaaffy)&nbsp;&#8594;
 ## Mareep
 
-| Type     | Polished Type   | Abilities              | Polished Abilities          | Bst                              | Polished Bst   | Egg Groups      |
-|:---------|:----------------|:-----------------------|:----------------------------|:---------------------------------|:---------------|:----------------|
-| Electric | ---             | Static, Static, Static | Static, Static, Motor Drive | 55,   40,   40,   65,   45,   35 | ---            | Monster, Ground |
+| Version   | Type     | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:---------|:----------------------------|:--------------------------------------|:----------------|
+| Faithful  | Electric | Static, Static, Static      | 55,   40,   40,   65,   45,   35      | Monster, Ground |
+| Modified  | ---      | Static, Static, Motor Drive | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       15 | [Flaaffy](Flaaffy) |
+| Evolve Level     |       15 | [Flaaffy](Flaaffy.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -64,7 +65,5 @@
 | Egg Move | Take Down    |
 | Egg Move | Body Slam    |
 | Egg Move | Safeguard    |
-
-
 
 &#8592;&nbsp;[Xatu](Xatu)&nbsp;&nbsp;&nbsp;&nbsp;[Flaaffy](Flaaffy)&nbsp;&#8594;

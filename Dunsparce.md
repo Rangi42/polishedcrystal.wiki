@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Forretress](Forretress)&nbsp;&nbsp;&nbsp;&nbsp;[Gligar](Gligar)&nbsp;&#8594;
 ## Dunsparce
 
-| Type   | Polished Type   | Abilities                       | Polished Abilities                  | Bst                               | Polished Bst                      | Egg Groups     |
-|:-------|:----------------|:--------------------------------|:------------------------------------|:----------------------------------|:----------------------------------|:---------------|
-| Normal | Normal, Ground  | Serene Grace, Run Away, Rattled | Serene Grace, Run Away, Sand Stream | 100,   70,   70,   65,   65,   45 | 105,   80,   70,   65,   65,   45 | Ground, Ground |
+| Version   | Type           | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal         | Serene Grace, Run Away, Rattled     | 100,   70,   70,   65,   65,   45     | Ground, Ground |
+| Modified  | Normal, Ground | Serene Grace, Run Away, Sand Stream | 105,   80,   70,   65,   65,   45     | ---            |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -87,7 +88,5 @@
 | Egg Move | Ancientpower |
 | Egg Move | Rock Slide   |
 | Egg Move | Hex          |
-
-
 
 &#8592;&nbsp;[Forretress](Forretress)&nbsp;&nbsp;&nbsp;&nbsp;[Gligar](Gligar)&nbsp;&#8594;

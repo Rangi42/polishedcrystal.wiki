@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Dodrio](Dodrio)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](Dewgong)&nbsp;&#8594;
 ## Seel
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Water  | ---             | Thick Fat, Hydration, Ice Body | ---                  | 65,   45,   55,   45,   70,   45 | ---            | Water 1, Ground |
+| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:-------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water  | Thick Fat, Hydration, Ice Body | 65,   45,   55,   45,   70,   45      | Water 1, Ground |
+| Modified  | ---    | ---                            | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       34 | [Dewgong](Dewgong) |
+| Evolve Level     |       34 | [Dewgong](Dewgong.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -67,7 +68,5 @@
 | Egg Move | Encore       |
 | Egg Move | Water Pulse  |
 | Egg Move | Icicle Spear |
-
-
 
 &#8592;&nbsp;[Dodrio](Dodrio)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](Dewgong)&nbsp;&#8594;

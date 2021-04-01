@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Paras](Paras)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat)&nbsp;&#8594;
 ## Parasect
 
-| Type       | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
-|:-----------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------------------------|:-------------|
-| Bug, Grass | ---             | Effect Spore, Dry Skin, Damp | ---                  | 60,   95,   80,   60,   80,   30 | 60,  115,  100,   60,   80,   30 | Bug, Plant   |
+| Version   | Type       | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-----------|:-----------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Grass | Effect Spore, Dry Skin, Damp | 60,   95,   80,   60,   80,   30      | Bug, Plant   |
+| Modified  | ---        | ---                          | 60,  115,  100,   60,   80,   30      | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 | TM      | X Scissor    |
-
-
 
 &#8592;&nbsp;[Paras](Paras)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat)&nbsp;&#8594;

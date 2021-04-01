@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&nbsp;&nbsp;&nbsp;[RattataPlain](RattataPlain)&nbsp;&#8594;
 ## Pidgeot
 
-| Type           | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
-|:---------------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------------------------|:---------------|
-| Normal, Flying | ---             | Keen Eye, Tangled Feet, No Guard | ---                  | 83,   80,   75,   70,   70,  101 | 93,   81,   75,   90,   70,  101 | Flying, Flying |
+| Version   | Type           | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:---------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal, Flying | Keen Eye, Tangled Feet, No Guard | 83,   80,   75,   70,   70,  101      | Flying, Flying |
+| Modified  | ---            | ---                              | 93,   81,   75,   90,   70,  101      | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -48,7 +49,5 @@
 | TM      | Thief        |
 | TM      | Toxic        |
 | TM      | U Turn       |
-
-
 
 &#8592;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&nbsp;&nbsp;&nbsp;[RattataPlain](RattataPlain)&nbsp;&#8594;

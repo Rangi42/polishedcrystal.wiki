@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Elekid](Elekid)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;
 ## Electivire
 
-| Type     | Polished Type      | Abilities                              | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups             |
-|:---------|:-------------------|:---------------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------------|
-| Electric | Electric, Fighting | Motor Drive, Motor Drive, Vital Spirit | ---                  | 75,  123,   67,   95,   85,   95 | 75,  123,   67,   95,   85,  105 | Humanshape, Humanshape |
+| Version   | Type               | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:-------------------|:---------------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Electric           | Motor Drive, Motor Drive, Vital Spirit | 75,  123,   67,   95,   85,   95      | Humanshape, Humanshape |
+| Modified  | Electric, Fighting | ---                                    | 75,  123,   67,   95,   85,  105      | ---                    |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,7 +72,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Elekid](Elekid)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;

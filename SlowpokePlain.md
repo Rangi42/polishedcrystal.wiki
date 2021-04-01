@@ -1,14 +1,15 @@
 &#8592;&nbsp;[RapidashGalarian](RapidashGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&#8594;
 ## SlowpokePlain
 
-| Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:---------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water, Psychic | ---             | Oblivious, Own Tempo, Regenerator | ---                  | 90,   65,   65,   40,   40,   15 | ---            | Monster, Water 1 |
+| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:---------------|:----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Psychic | Oblivious, Own Tempo, Regenerator | 90,   65,   65,   40,   40,   15      | Monster, Water 1 |
+| Modified  | ---            | ---                               | ---                                   | ---              |
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Holding   | Kings Rock | [Slowking](Slowking) |
-| Evolve Level     | 37         | [Slowbro](Slowbro)   |
+| Evolve Holding   | Kings Rock | [Slowking](Slowking.md) |
+| Evolve Level     | 37         | [Slowbro](Slowbro.md)   |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -82,7 +83,5 @@
 | Egg Move | Stomp        |
 | Egg Move | Safeguard    |
 | Egg Move | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[RapidashGalarian](RapidashGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[MeowthAlolan](MeowthAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&#8594;
 ## PersianPlain
 
-| Type   | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:----------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal | ---             | Limber, Technician, Unnerve | ---                  | 65,   70,   60,   65,   65,  115 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:----------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Limber, Technician, Unnerve | 65,   70,   60,   65,   65,  115      | Ground, Ground |
+| Modified  | ---    | ---                         | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,7 +72,5 @@
 | TM      | U Turn       |
 | TM      | Water Pulse  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[MeowthAlolan](MeowthAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&#8594;

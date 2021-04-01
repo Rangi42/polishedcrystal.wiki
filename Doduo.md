@@ -1,13 +1,14 @@
 &#8592;&nbsp;[FarfetchD](FarfetchD)&nbsp;&nbsp;&nbsp;&nbsp;[Dodrio](Dodrio)&nbsp;&#8594;
 ## Doduo
 
-| Type           | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:---------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal, Flying | ---             | Run Away, Early Bird, Tangled Feet | ---                  | 35,   85,   45,   35,   35,   75 | ---            | Flying, Flying |
+| Version   | Type           | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:---------------|:-----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal, Flying | Run Away, Early Bird, Tangled Feet | 35,   85,   45,   35,   35,   75      | Flying, Flying |
+| Modified  | ---            | ---                                | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       31 | [Dodrio](Dodrio) |
+| Evolve Level     |       31 | [Dodrio](Dodrio.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -58,7 +59,5 @@
 | Egg Move | Supersonic   |
 | Egg Move | Quick Attack |
 | Egg Move | Brave Bird   |
-
-
 
 &#8592;&nbsp;[FarfetchD](FarfetchD)&nbsp;&nbsp;&nbsp;&nbsp;[Dodrio](Dodrio)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Magby](Magby)&nbsp;&nbsp;&nbsp;&nbsp;[Miltank](Miltank)&nbsp;&#8594;
 ## Magmortar
 
-| Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups             |
-|:-------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------------|
-| Fire   | Fire, Fighting  | Flame Body, Flame Body, Vital Spirit | ---                  | 75,   95,   67,  125,   95,   83 | 75,   95,   67,  125,   95,   93 | Humanshape, Humanshape |
+| Version   | Type           | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:---------------|:-------------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Fire           | Flame Body, Flame Body, Vital Spirit | 75,   95,   67,  125,   95,   83      | Humanshape, Humanshape |
+| Modified  | Fire, Fighting | ---                                  | 75,   95,   67,  125,   95,   93      | ---                    |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -65,7 +66,5 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[Magby](Magby)&nbsp;&nbsp;&nbsp;&nbsp;[Miltank](Miltank)&nbsp;&#8594;

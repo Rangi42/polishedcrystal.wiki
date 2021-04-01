@@ -1,13 +1,14 @@
 &#8592;&nbsp;[MrMime](MrMime)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx)&nbsp;&#8594;
 ## Scyther
 
-| Type        | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug, Flying | ---             | Swarm, Technician, Steadfast | ---                  | 70,  110,   80,   55,   80,  105 | ---            | Bug, Bug     |
+| Version   | Type        | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:-----------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Flying | Swarm, Technician, Steadfast | 70,  110,   80,   55,   80,  105      | Bug, Bug     |
+| Modified  | ---         | ---                          | ---                                   | ---          |
 
 | Evolution Type   | Method     | Evolution           |
 |:-----------------|:-----------|:--------------------|
-| Evolve Holding   | Metal Coat | [Scizor](Scizor) |
+| Evolve Holding   | Metal Coat | [Scizor](Scizor.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -71,7 +72,5 @@
 | Egg Move | Safeguard    |
 | Egg Move | Light Screen |
 | Egg Move | Night Slash  |
-
-
 
 &#8592;&nbsp;[MrMime](MrMime)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx)&nbsp;&#8594;

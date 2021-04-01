@@ -1,12 +1,14 @@
 &#8592;&nbsp;[GolemPlain](GolemPlain)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&#8594;
 ## GeodudeAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type           | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:---------------|:-------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 40,   80,  100,   30,   30,   20      | Mineral, Mineral |
+| Modified  | ---            | ---                            | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       25 | [Graveler](Graveler) |
+| Evolve Level     |       25 | [Graveler](Graveler.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -72,7 +74,5 @@
 | TM       | Wild Charge  |
 | ---      | ---          |
 | Egg Move | Rock Slide   |
-
-
 
 &#8592;&nbsp;[GolemPlain](GolemPlain)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&#8594;

@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Clefable](Clefable)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&#8594;
 ## VulpixPlain
 
-| Type   | Polished Type   | Abilities                       | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:--------------------------------|:------------------------------|:---------------------------------|:---------------|:---------------|
-| Fire   | ---             | Flash Fire, Flash Fire, Drought | Flash Fire, Forewarn, Drought | 38,   41,   40,   50,   65,   65 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fire   | Flash Fire, Flash Fire, Drought | 38,   41,   40,   50,   65,   65      | Ground, Ground |
+| Modified  | ---    | Flash Fire, Forewarn, Drought   | ---                                   | ---            |
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Fire Stone | [Ninetales](Ninetales) |
+| Evolve Item      | Fire Stone | [Ninetales](Ninetales.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,7 +74,5 @@
 | Egg Move | Charm        |
 | Egg Move | Energy Ball  |
 | Egg Move | Roar         |
-
-
 
 &#8592;&nbsp;[Clefable](Clefable)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&#8594;

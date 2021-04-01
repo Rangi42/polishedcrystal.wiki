@@ -1,14 +1,15 @@
 &#8592;&nbsp;[Mareep](Mareep)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos)&nbsp;&#8594;
 ## Flaaffy
 
-| Type     | Polished Type   | Abilities              | Polished Abilities          | Bst                              | Polished Bst                     | Egg Groups      |
-|:---------|:----------------|:-----------------------|:----------------------------|:---------------------------------|:---------------------------------|:----------------|
-| Electric | ---             | Static, Static, Static | Static, Static, Motor Drive | 70,   55,   55,   80,   60,   45 | 70,   60,   60,   85,   65,   50 | Monster, Ground |
+| Version   | Type     | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:---------|:----------------------------|:--------------------------------------|:----------------|
+| Faithful  | Electric | Static, Static, Static      | 70,   55,   55,   80,   60,   45      | Monster, Ground |
+| Modified  | ---      | Static, Static, Motor Drive | 70,   60,   60,   85,   65,   50      | ---             |
 
 | Evolution Type   | Method         | Evolution               |
 |:-----------------|:---------------|:------------------------|
-| Evolve Level     | (Faithful)  30 | [Ampharos](Ampharos) |
-| Evolve Level     | (Polished)  36 | [Ampharos](Ampharos) |
+| Evolve Level     | (Faithful)  30 | [Ampharos](Ampharos.md) |
+| Evolve Level     | (Polished)  36 | [Ampharos](Ampharos.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -65,7 +66,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Mareep](Mareep)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos)&nbsp;&#8594;

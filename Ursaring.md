@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Teddiursa](Teddiursa)&nbsp;&nbsp;&nbsp;&nbsp;[Slugma](Slugma)&nbsp;&#8594;
 ## Ursaring
 
-| Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal | ---             | Guts, Quick Feet, Unnerve | ---                  | 90,  130,   75,   75,   75,   55 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Guts, Quick Feet, Unnerve | 90,  130,   75,   75,   75,   55      | Ground, Ground |
+| Modified  | ---    | ---                       | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -74,7 +75,5 @@
 | TM      | Thunderpunch |
 | TM      | Toxic        |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Teddiursa](Teddiursa)&nbsp;&nbsp;&nbsp;&nbsp;[Slugma](Slugma)&nbsp;&#8594;

@@ -1,8 +1,10 @@
 &#8592;&nbsp;[PersianPlain](PersianPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Psyduck](Psyduck)&nbsp;&#8594;
 ## PersianAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Dark   | Fur Coat, Technician, Rattled | 65,   60,   60,   75,   65,  115      | Ground, Ground |
+| Modified  | ---    | ---                           | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,7 +73,5 @@
 | TM      | U Turn       |
 | TM      | Water Pulse  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[PersianPlain](PersianPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Psyduck](Psyduck)&nbsp;&#8594;

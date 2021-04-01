@@ -1,14 +1,15 @@
 &#8592;&nbsp;[Magnemite](Magnemite)&nbsp;&nbsp;&nbsp;&nbsp;[FarfetchD](FarfetchD)&nbsp;&#8594;
 ## Magneton
 
-| Type            | Polished Type   | Abilities                     | Polished Abilities              | Bst                              | Polished Bst   | Egg Groups       |
-|:----------------|:----------------|:------------------------------|:--------------------------------|:---------------------------------|:---------------|:-----------------|
-| Electric, Steel | ---             | Magnet Pull, Sturdy, Analytic | Magnet Pull, Levitate, Analytic | 50,   60,   95,  120,   70,   70 | ---            | Mineral, Mineral |
+| Version   | Type            | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:----------------|:--------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 50,   60,   95,  120,   70,   70      | Mineral, Mineral |
+| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---                                   | ---              |
 
 | Evolution Type   | Method        | Evolution                 |
 |:-----------------|:--------------|:--------------------------|
-| Evolve Location  | Magnet Tunnel | [Magnezone](Magnezone) |
-| Evolve Location  | Rock Tunnel   | [Magnezone](Magnezone) |
+| Evolve Location  | Magnet Tunnel | [Magnezone](Magnezone.md) |
+| Evolve Location  | Rock Tunnel   | [Magnezone](Magnezone.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -63,7 +64,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Magnemite](Magnemite)&nbsp;&nbsp;&nbsp;&nbsp;[FarfetchD](FarfetchD)&nbsp;&#8594;

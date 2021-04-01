@@ -1,8 +1,10 @@
 &#8592;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewPlain](SandshrewPlain)&nbsp;&#8594;
 ## RaichuAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type              | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups    |
+|:----------|:------------------|:----------------------------|:--------------------------------------|:--------------|
+| Faithful  | Electric, Psychic | Static, Static, Motor Drive | 60,   85,   50,   95,   80,  110      | Ground, Fairy |
+| Modified  | ---               | ---                         | 60,   95,   50,  105,   85,  121      | ---           |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -62,7 +64,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewPlain](SandshrewPlain)&nbsp;&#8594;

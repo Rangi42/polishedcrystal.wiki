@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Houndoom](Houndoom)&nbsp;&nbsp;&nbsp;&nbsp;[Phanpy](Phanpy)&nbsp;&#8594;
 ## Kingdra
 
-| Type          | Polished Type   | Abilities                | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:--------------|:----------------|:-------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Water, Dragon | ---             | Swift Swim, Sniper, Damp | ---                  | 75,   95,   95,   95,   95,   85 | ---            | Water 1, Dragon |
+| Version   | Type          | Abilities                | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:--------------|:-------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water, Dragon | Swift Swim, Sniper, Damp | 75,   95,   95,   95,   95,   85      | Water 1, Dragon |
+| Modified  | ---           | ---                      | ---                                   | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -53,7 +54,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Houndoom](Houndoom)&nbsp;&nbsp;&nbsp;&nbsp;[Phanpy](Phanpy)&nbsp;&#8594;

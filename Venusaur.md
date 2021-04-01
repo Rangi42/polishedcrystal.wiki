@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Ivysaur](Ivysaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmander](Charmander)&nbsp;&#8594;
 ## Venusaur
 
-| Type          | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:--------------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Grass, Poison | ---             | Overgrow, Chlorophyll, Thick Fat | ---                  | 80,   82,   83,  100,  100,   80 | ---            | Monster, Plant |
+| Version   | Type          | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:--------------|:---------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Grass, Poison | Overgrow, Chlorophyll, Thick Fat | 80,   82,   83,  100,  100,   80      | Monster, Plant |
+| Modified  | ---           | ---                              | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -63,7 +64,5 @@
 | TM      | Swagger      |
 | TM      | Swords Dance |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Ivysaur](Ivysaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmander](Charmander)&nbsp;&#8594;

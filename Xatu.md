@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Natu](Natu)&nbsp;&nbsp;&nbsp;&nbsp;[Mareep](Mareep)&nbsp;&#8594;
 ## Xatu
 
-| Type            | Polished Type   | Abilities                             | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
-|:----------------|:----------------|:--------------------------------------|:---------------------|:---------------------------------|:---------------------------------|:---------------|
-| Psychic, Flying | ---             | Synchronize, Early Bird, Magic Bounce | ---                  | 65,   75,   70,   95,   70,   95 | 65,   75,   70,  100,   70,  100 | Flying, Flying |
+| Version   | Type            | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:----------------|:--------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Psychic, Flying | Synchronize, Early Bird, Magic Bounce | 65,   75,   70,   95,   70,   95      | Flying, Flying |
+| Modified  | ---             | ---                                   | 65,   75,   70,  100,   70,  100      | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,7 +65,5 @@
 | TM      | Trick        |
 | TM      | U Turn       |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Natu](Natu)&nbsp;&nbsp;&nbsp;&nbsp;[Mareep](Mareep)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Qwilfish](Qwilfish)&nbsp;&nbsp;&nbsp;&nbsp;[Shuckle](Shuckle)&nbsp;&#8594;
 ## Scizor
 
-| Type       | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:-----------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Bug, Steel | ---             | Swarm, Technician, Light Metal | ---                  | 70,  130,  100,   55,   80,   65 | ---            | Bug, Bug     |
+| Version   | Type       | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-----------|:-------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Steel | Swarm, Technician, Light Metal | 70,  130,  100,   55,   80,   65      | Bug, Bug     |
+| Modified  | ---        | ---                            | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -69,7 +70,5 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 | TM      | X Scissor    |
-
-
 
 &#8592;&nbsp;[Qwilfish](Qwilfish)&nbsp;&nbsp;&nbsp;&nbsp;[Shuckle](Shuckle)&nbsp;&#8594;

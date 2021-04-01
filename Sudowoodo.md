@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Bellossom](Bellossom)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](Politoed)&nbsp;&#8594;
 ## Sudowoodo
 
-| Type   | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
-|:-------|:----------------|:---------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------|
-| Rock   | ---             | Sturdy, Rock Head, Rattled | ---                  | 70,  100,  115,   30,   65,   30 | 75,  115,  130,   30,   80,   30 | Mineral, Mineral |
+| Version   | Type   | Abilities                  | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:---------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock   | Sturdy, Rock Head, Rattled | 70,  100,  115,   30,   65,   30      | Mineral, Mineral |
+| Modified  | ---    | ---                        | 75,  115,  130,   30,   80,   30      | ---              |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -65,7 +66,5 @@
 | ---      | ---          |
 | Egg Move | Defense Curl |
 | Egg Move | Explosion    |
-
-
 
 &#8592;&nbsp;[Bellossom](Bellossom)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](Politoed)&nbsp;&#8594;

@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Heracross](Heracross)&nbsp;&nbsp;&nbsp;&nbsp;[Weavile](Weavile)&nbsp;&#8594;
 ## Sneasel
 
-| Type      | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:----------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Dark, Ice | ---             | Inner Focus, Keen Eye, Pickpocket | ---                  | 55,   95,   55,   35,   75,  115 | ---            | Ground, Ground |
+| Version   | Type      | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:----------|:----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Dark, Ice | Inner Focus, Keen Eye, Pickpocket | 55,   95,   55,   35,   75,  115      | Ground, Ground |
+| Modified  | ---       | ---                               | ---                                   | ---            |
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Razor Claw | [Weavile](Weavile) |
+| Evolve Holding   | Razor Claw | [Weavile](Weavile.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -84,7 +85,5 @@
 | Egg Move | Reflect      |
 | Egg Move | Icicle Crash |
 | Egg Move | Ice Shard    |
-
-
 
 &#8592;&nbsp;[Heracross](Heracross)&nbsp;&nbsp;&nbsp;&nbsp;[Weavile](Weavile)&nbsp;&#8594;

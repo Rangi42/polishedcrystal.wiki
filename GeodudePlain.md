@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Tentacruel](Tentacruel)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&#8594;
 ## GeodudePlain
 
-| Type         | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Rock, Ground | ---             | Rock Head, Sturdy, Sand Veil | ---                  | 40,   80,  100,   30,   30,   20 | ---            | Mineral, Mineral |
+| Version   | Type         | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------------|:-----------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Ground | Rock Head, Sturdy, Sand Veil | 40,   80,  100,   30,   30,   20      | Mineral, Mineral |
+| Modified  | ---          | ---                          | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       25 | [Graveler](Graveler) |
+| Evolve Level     |       25 | [Graveler](Graveler.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,7 +69,5 @@
 | TM       | Toxic        |
 | ---      | ---          |
 | Egg Move | Rock Slide   |
-
-
 
 &#8592;&nbsp;[Tentacruel](Tentacruel)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Staryu](Staryu)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime)&nbsp;&#8594;
 ## Starmie
 
-| Type           | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:---------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water, Psychic | ---             | Illuminate, Natural Cure, Analytic | ---                  | 60,   75,   85,  100,   85,  115 | ---            | Water 3, Water 3 |
+| Version   | Type           | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:---------------|:-----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Psychic | Illuminate, Natural Cure, Analytic | 60,   75,   85,  100,   85,  115      | Water 3, Water 3 |
+| Modified  | ---            | ---                                | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -67,7 +68,5 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Staryu](Staryu)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime)&nbsp;&#8594;

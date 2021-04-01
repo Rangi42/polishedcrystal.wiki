@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Kabuto](Kabuto)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&#8594;
 ## Kabutops
 
-| Type        | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:------------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Rock, Water | ---             | Swift Swim, Battle Armor, Weak Armor | ---                  | 60,  115,  105,   65,   70,   80 | ---            | Water 1, Water 3 |
+| Version   | Type        | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:------------|:-------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Water | Swift Swim, Battle Armor, Weak Armor | 60,  115,  105,   65,   70,   80      | Water 1, Water 3 |
+| Modified  | ---         | ---                                  | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,7 +72,5 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 | TM      | X Scissor    |
-
-
 
 &#8592;&nbsp;[Kabuto](Kabuto)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&#8594;

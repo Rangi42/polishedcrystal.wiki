@@ -1,8 +1,10 @@
 &#8592;&nbsp;[Starmie](Starmie)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](Scyther)&nbsp;&#8594;
 ## MrMime
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type           | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:---------------|:-------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Psychic, Fairy | Soundproof, Filter, Technician | 40,   45,   65,  100,  120,   90      | Humanshape, Humanshape |
+| Modified  | ---            | ---                            | 50,   45,   65,  100,  125,  100      | ---                    |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -81,7 +83,5 @@
 | Egg Move | Hypnosis     |
 | Egg Move | Nasty Plot   |
 | Egg Move | Trick        |
-
-
 
 &#8592;&nbsp;[Starmie](Starmie)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](Scyther)&nbsp;&#8594;

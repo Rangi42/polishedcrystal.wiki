@@ -1,8 +1,10 @@
 &#8592;&nbsp;[Dragonite](Dragonite)&nbsp;&nbsp;&nbsp;&nbsp;[Mew](Mew)&nbsp;&#8594;
 ## Mewtwo
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type    | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------|:----------------------------|:--------------------------------------|:-------------|
+| Faithful  | Psychic | Pressure, Insomnia, Unnerve | 106,  110,   90,  154,   90,  130     | None, None   |
+| Modified  | ---     | ---                         | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -90,7 +92,5 @@
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Dragonite](Dragonite)&nbsp;&nbsp;&nbsp;&nbsp;[Mew](Mew)&nbsp;&#8594;

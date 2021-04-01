@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Electivire](Electivire)&nbsp;&nbsp;&nbsp;&nbsp;[Magmortar](Magmortar)&nbsp;&#8594;
 ## Magby
 
-| Type   | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
-|:-------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-------------|
-| Fire   | ---             | Flame Body, Flame Body, Vital Spirit | ---                  | 45,   75,   37,   70,   55,   83 | 50,   75,   37,   70,   55,   83 | None, None   |
+| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:-------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Fire   | Flame Body, Flame Body, Vital Spirit | 45,   75,   37,   70,   55,   83      | None, None   |
+| Modified  | ---    | ---                                  | 50,   75,   37,   70,   55,   83      | ---          |
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       30 | [Magmar](Magmar) |
+| Evolve Level     |       30 | [Magmar](Magmar.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -65,7 +66,5 @@
 | Egg Move | Karate Chop  |
 | Egg Move | Mach Punch   |
 | Egg Move | Screech      |
-
-
 
 &#8592;&nbsp;[Electivire](Electivire)&nbsp;&nbsp;&nbsp;&nbsp;[Magmortar](Magmortar)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Yanma](Yanma)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](Wooper)&nbsp;&#8594;
 ## Yanmega
 
-| Type        | Polished Type   | Abilities                       | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups   |
-|:------------|:----------------|:--------------------------------|:-----------------------------------|:---------------------------------|:---------------|:-------------|
-| Bug, Flying | Bug, Dragon     | Speed Boost, Tinted Lens, Frisk | Speed Boost, Tinted Lens, Levitate | 86,   76,   86,  116,   56,   95 | ---            | Bug, Bug     |
+| Version   | Type        | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:-----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Flying | Speed Boost, Tinted Lens, Frisk    | 86,   76,   86,  116,   56,   95      | Bug, Bug     |
+| Modified  | Bug, Dragon | Speed Boost, Tinted Lens, Levitate | ---                                   | ---          |
 
 | Level   | Move                    |
 |:--------|:------------------------|
@@ -63,7 +64,5 @@
 | TM      | Thief                   |
 | TM      | Toxic                   |
 | TM      | U Turn                  |
-
-
 
 &#8592;&nbsp;[Yanma](Yanma)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](Wooper)&nbsp;&#8594;

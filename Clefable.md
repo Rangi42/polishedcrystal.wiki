@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Clefairy](Clefairy)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&#8594;
 ## Clefable
 
-| Type   | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Fairy  | ---             | Cute Charm, Magic Guard, Unaware | ---                  | 95,   70,   73,   95,   90,   60 | ---            | Fairy, Fairy |
+| Version   | Type   | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:---------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Fairy  | Cute Charm, Magic Guard, Unaware | 95,   70,   73,   95,   90,   60      | Fairy, Fairy |
+| Modified  | ---    | ---                              | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -73,7 +74,5 @@
 | TM      | Water Pulse  |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Clefairy](Clefairy)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&#8594;

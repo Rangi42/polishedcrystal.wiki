@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Octillery](Octillery)&nbsp;&nbsp;&nbsp;&nbsp;[Skarmory](Skarmory)&nbsp;&#8594;
 ## Mantine
 
-| Type          | Polished Type   | Abilities                            | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:--------------|:----------------|:-------------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water, Flying | ---             | Swift Swim, Water Absorb, Water Veil | ---                  | 85,   40,   70,   80,  140,   70 | ---            | Water 1, Water 1 |
+| Version   | Type          | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:--------------|:-------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Flying | Swift Swim, Water Absorb, Water Veil | 85,   40,   70,   80,  140,   70      | Water 1, Water 1 |
+| Modified  | ---           | ---                                  | ---                                   | ---              |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -69,7 +70,5 @@
 | Egg Move | Splash       |
 | Egg Move | Hydro Pump   |
 | Egg Move | Gunk Shot    |
-
-
 
 &#8592;&nbsp;[Octillery](Octillery)&nbsp;&nbsp;&nbsp;&nbsp;[Skarmory](Skarmory)&nbsp;&#8594;

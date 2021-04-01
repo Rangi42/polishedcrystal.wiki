@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Cloyster](Cloyster)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter)&nbsp;&#8594;
 ## Gastly
 
-| Type          | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
-|:--------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------------|
-| Ghost, Poison | ---             | Levitate, Levitate, Levitate | ---                  | 30,   35,   30,  100,   35,   80 | ---            | Indeterminate, Indeterminate |
+| Version   | Type          | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:--------------|:-----------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Ghost, Poison | Levitate, Levitate, Levitate | 30,   35,   30,  100,   35,   80      | Indeterminate, Indeterminate |
+| Modified  | ---           | ---                          | ---                                   | ---                          |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       25 | [Haunter](Haunter) |
+| Evolve Level     |       25 | [Haunter](Haunter.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,7 +74,5 @@
 | Egg Move | Scary Face   |
 | Egg Move | Nasty Plot   |
 | Egg Move | Feint Attack |
-
-
 
 &#8592;&nbsp;[Cloyster](Cloyster)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter)&nbsp;&#8594;

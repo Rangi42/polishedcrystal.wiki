@@ -1,9 +1,10 @@
 &#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](Cubone)&nbsp;&#8594;
 ## ExeggutorPlain
 
-| Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:---------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Grass, Psychic | ---             | Chlorophyll, Chlorophyll, Harvest | ---                  | 95,   95,   85,  125,   75,   55 | ---            | Plant, Plant |
+| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:---------------|:----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Grass, Psychic | Chlorophyll, Chlorophyll, Harvest | 95,   95,   85,  125,   75,   55      | Plant, Plant |
+| Modified  | ---            | ---                               | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -97,7 +98,5 @@
 | TM      | Toxic        |
 | TM      | Trick Room   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](Cubone)&nbsp;&#8594;

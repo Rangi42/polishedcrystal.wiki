@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Dratini](Dratini)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite)&nbsp;&#8594;
 ## Dragonair
 
-| Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Dragon | ---             | Shed Skin, Shed Skin, Marvel Scale | ---                  | 61,   84,   65,   70,   70,   70 | ---            | Water 1, Dragon |
+| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:-----------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Dragon | Shed Skin, Shed Skin, Marvel Scale | 61,   84,   65,   70,   70,   70      | Water 1, Dragon |
+| Modified  | ---    | ---                                | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       55 | [Dragonite](Dragonite) |
+| Evolve Level     |       55 | [Dragonite](Dragonite.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -66,7 +67,5 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Dratini](Dratini)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite)&nbsp;&#8594;

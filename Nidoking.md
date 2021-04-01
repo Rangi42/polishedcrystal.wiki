@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Nidorino](Nidorino)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy)&nbsp;&#8594;
 ## Nidoking
 
-| Type           | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:---------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Poison, Ground | ---             | Poison Point, Rivalry, Sheer Force | ---                  | 81,  102,   77,   85,   75,   85 | ---            | Monster, Ground |
+| Version   | Type           | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:---------------|:-----------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Poison, Ground | Poison Point, Rivalry, Sheer Force | 81,  102,   77,   85,   75,   85      | Monster, Ground |
+| Modified  | ---            | ---                                | ---                                   | ---             |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -77,7 +78,5 @@
 | TM      | Toxic        |
 | TM      | Water Pulse  |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Nidorino](Nidorino)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy)&nbsp;&#8594;

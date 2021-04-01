@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Totodile](Totodile)&nbsp;&nbsp;&nbsp;&nbsp;[Feraligatr](Feraligatr)&nbsp;&#8594;
 ## Croconaw
 
-| Type   | Polished Type   | Abilities                     | Polished Abilities         | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:------------------------------|:---------------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | ---             | Torrent, Torrent, Sheer Force | Torrent, Guts, Sheer Force | 65,   80,   80,   59,   63,   58 | ---            | Monster, Water 1 |
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water  | Torrent, Torrent, Sheer Force | 65,   80,   80,   59,   63,   58      | Monster, Water 1 |
+| Modified  | ---    | Torrent, Guts, Sheer Force    | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Feraligatr](Feraligatr) |
+| Evolve Level     |       30 | [Feraligatr](Feraligatr.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -72,7 +73,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Totodile](Totodile)&nbsp;&nbsp;&nbsp;&nbsp;[Feraligatr](Feraligatr)&nbsp;&#8594;

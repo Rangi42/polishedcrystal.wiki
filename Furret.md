@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Sentret](Sentret)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](Hoothoot)&nbsp;&#8594;
 ## Furret
 
-| Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
-|:-------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------------------------|:---------------|
-| Normal | ---             | Run Away, Keen Eye, Frisk | ---                  | 85,   76,   64,   45,   55,   90 | 85,   86,   64,   45,   55,  108 | Ground, Ground |
+| Version   | Type   | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Run Away, Keen Eye, Frisk | 85,   76,   64,   45,   55,   90      | Ground, Ground |
+| Modified  | ---    | ---                       | 85,   86,   64,   45,   55,  108      | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -76,7 +77,5 @@
 | TM      | U Turn       |
 | TM      | Water Pulse  |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Sentret](Sentret)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](Hoothoot)&nbsp;&#8594;

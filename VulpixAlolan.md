@@ -1,12 +1,14 @@
 &#8592;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&#8594;
 ## VulpixAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ice    | Snow Cloak, Snow Cloak, Snow Warning | 38,   41,   40,   50,   65,   65      | Ground, Ground |
+| Modified  | ---    | ---                                  | ---                                   | ---            |
 
 | Evolution Type   | Method    | Evolution                 |
 |:-----------------|:----------|:--------------------------|
-| Evolve Item      | Ice Stone | [Ninetales](Ninetales) |
+| Evolve Item      | Ice Stone | [Ninetales](Ninetales.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -69,7 +71,5 @@
 | Egg Move | Charm        |
 | Egg Move | Ice Beam     |
 | Egg Move | Roar         |
-
-
 
 &#8592;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&#8594;

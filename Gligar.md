@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Dunsparce](Dunsparce)&nbsp;&nbsp;&nbsp;&nbsp;[Gliscor](Gliscor)&nbsp;&#8594;
 ## Gligar
 
-| Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:---------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Ground, Flying | ---             | Hyper Cutter, Sand Veil, Immunity | ---                  | 65,   75,  105,   35,   65,   85 | ---            | Bug, Bug     |
+| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:---------------|:----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Ground, Flying | Hyper Cutter, Sand Veil, Immunity | 65,   75,  105,   35,   65,   85      | Bug, Bug     |
+| Modified  | ---            | ---                               | ---                                   | ---          |
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Razor Fang | [Gliscor](Gliscor) |
+| Evolve Holding   | Razor Fang | [Gliscor](Gliscor.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -80,7 +81,5 @@
 | Egg Move | Wing Attack  |
 | Egg Move | Counter      |
 | Egg Move | Night Slash  |
-
-
 
 &#8592;&nbsp;[Dunsparce](Dunsparce)&nbsp;&nbsp;&nbsp;&nbsp;[Gliscor](Gliscor)&nbsp;&#8594;

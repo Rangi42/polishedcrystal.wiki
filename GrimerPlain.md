@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Dewgong](Dewgong)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&#8594;
 ## GrimerPlain
 
-| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
-|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------------|
-| Poison | ---             | Stench, Sticky Hold, Poison Touch | ---                  | 80,   80,   50,   40,   50,   25 | ---            | Indeterminate, Indeterminate |
+| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:-------|:----------------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Poison | Stench, Sticky Hold, Poison Touch | 80,   80,   50,   40,   50,   25      | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                               | ---                                   | ---                          |
 
 | Evolution Type   |   Method | Evolution     |
 |:-----------------|---------:|:--------------|
-| Evolve Level     |       38 | [Muk](Muk) |
+| Evolve Level     |       38 | [Muk](Muk.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,7 +69,5 @@
 | Egg Move | Mean Look    |
 | Egg Move | Scary Face   |
 | Egg Move | Shadow Claw  |
-
-
 
 &#8592;&nbsp;[Dewgong](Dewgong)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&#8594;

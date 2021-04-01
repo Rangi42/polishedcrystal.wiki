@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Bulbasaur](Bulbasaur)&nbsp;&nbsp;&nbsp;&nbsp;[Venusaur](Venusaur)&nbsp;&#8594;
 ## Ivysaur
 
-| Type          | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:--------------|:----------------|:------------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Grass, Poison | ---             | Overgrow, Chlorophyll, Effect Spore | ---                  | 60,   62,   63,   80,   80,   60 | ---            | Monster, Plant |
+| Version   | Type          | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:--------------|:------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Grass, Poison | Overgrow, Chlorophyll, Effect Spore | 60,   62,   63,   80,   80,   60      | Monster, Plant |
+| Modified  | ---           | ---                                 | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       32 | [Venusaur](Venusaur) |
+| Evolve Level     |       32 | [Venusaur](Venusaur.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -58,7 +59,5 @@
 | TM      | Swagger      |
 | TM      | Swords Dance |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Bulbasaur](Bulbasaur)&nbsp;&nbsp;&nbsp;&nbsp;[Venusaur](Venusaur)&nbsp;&#8594;

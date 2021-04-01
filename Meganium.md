@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Bayleef](Bayleef)&nbsp;&nbsp;&nbsp;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&#8594;
 ## Meganium
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------------|:-----------------------------------|:---------------------------------|:---------------|:---------------|
-| Grass  | Grass, Fairy    | Overgrow, Overgrow, Leaf Guard | Overgrow, Natural Cure, Leaf Guard | 80,   82,  100,   83,  100,   80 | ---            | Monster, Plant |
+| Version   | Type         | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------------|:-----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Grass        | Overgrow, Overgrow, Leaf Guard     | 80,   82,  100,   83,  100,   80      | Monster, Plant |
+| Modified  | Grass, Fairy | Overgrow, Natural Cure, Leaf Guard | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,7 +65,5 @@
 | TM      | Swagger      |
 | TM      | Swords Dance |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Bayleef](Bayleef)&nbsp;&nbsp;&nbsp;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&#8594;

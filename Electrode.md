@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Voltorb](Voltorb)&nbsp;&nbsp;&nbsp;&nbsp;[Exeggcute](Exeggcute)&nbsp;&#8594;
 ## Electrode
 
-| Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:---------|:----------------|:------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Electric | ---             | Soundproof, Static, Aftermath | ---                  | 60,   50,   70,   80,   80,  150 | ---            | Mineral, Mineral |
+| Version   | Type     | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:---------|:------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Electric | Soundproof, Static, Aftermath | 60,   50,   70,   80,   80,  150      | Mineral, Mineral |
+| Modified  | ---      | ---                           | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -55,7 +56,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Voltorb](Voltorb)&nbsp;&nbsp;&nbsp;&nbsp;[Exeggcute](Exeggcute)&nbsp;&#8594;

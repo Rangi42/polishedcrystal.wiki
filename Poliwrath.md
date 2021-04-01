@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](Abra)&nbsp;&#8594;
 ## Poliwrath
 
-| Type            | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
-|:----------------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------|
-| Water, Fighting | ---             | Water Absorb, Damp, Swift Swim | ---                  | 90,   95,   95,   70,   90,   70 | 90,   95,  100,   70,   90,   70 | Water 1, Water 1 |
+| Version   | Type            | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:----------------|:-------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Fighting | Water Absorb, Damp, Swift Swim | 90,   95,   95,   70,   90,   70      | Water 1, Water 1 |
+| Modified  | ---             | ---                            | 90,   95,  100,   70,   90,   70      | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +61,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](Abra)&nbsp;&#8594;

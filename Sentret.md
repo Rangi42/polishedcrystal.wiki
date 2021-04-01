@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Feraligatr](Feraligatr)&nbsp;&nbsp;&nbsp;&nbsp;[Furret](Furret)&nbsp;&#8594;
 ## Sentret
 
-| Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal | ---             | Run Away, Keen Eye, Frisk | ---                  | 35,   46,   34,   35,   45,   20 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Run Away, Keen Eye, Frisk | 35,   46,   34,   35,   45,   20      | Ground, Ground |
+| Modified  | ---    | ---                       | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       15 | [Furret](Furret) |
+| Evolve Level     |       15 | [Furret](Furret.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -81,7 +82,5 @@
 | Egg Move | Slash        |
 | Egg Move | Double Edge  |
 | Egg Move | Trick        |
-
-
 
 &#8592;&nbsp;[Feraligatr](Feraligatr)&nbsp;&nbsp;&nbsp;&nbsp;[Furret](Furret)&nbsp;&#8594;

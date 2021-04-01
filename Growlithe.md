@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Primeape](Primeape)&nbsp;&nbsp;&nbsp;&nbsp;[Arcanine](Arcanine)&nbsp;&#8594;
 ## Growlithe
 
-| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Fire   | ---             | Intimidate, Flash Fire, Justified | ---                  | 55,   70,   45,   70,   50,   60 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fire   | Intimidate, Flash Fire, Justified | 55,   70,   45,   70,   50,   60      | Ground, Ground |
+| Modified  | ---    | ---                               | ---                                   | ---            |
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Item      | Fire Stone | [Arcanine](Arcanine) |
+| Evolve Item      | Fire Stone | [Arcanine](Arcanine.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,7 +74,5 @@
 | Egg Move | Body Slam    |
 | Egg Move | Safeguard    |
 | Egg Move | Close Combat |
-
-
 
 &#8592;&nbsp;[Primeape](Primeape)&nbsp;&nbsp;&nbsp;&nbsp;[Arcanine](Arcanine)&nbsp;&#8594;

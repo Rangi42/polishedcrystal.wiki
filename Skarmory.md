@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Mantine](Mantine)&nbsp;&nbsp;&nbsp;&nbsp;[Houndour](Houndour)&nbsp;&#8594;
 ## Skarmory
 
-| Type          | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:--------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Steel, Flying | ---             | Keen Eye, Sturdy, Weak Armor | ---                  | 65,   80,  140,   40,   70,   70 | ---            | Flying, Flying |
+| Version   | Type          | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:--------------|:-----------------------------|:--------------------------------------|:---------------|
+| Faithful  | Steel, Flying | Keen Eye, Sturdy, Weak Armor | 65,   80,  140,   40,   70,   70      | Flying, Flying |
+| Modified  | ---           | ---                          | ---                                   | ---            |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -62,7 +63,5 @@
 | Egg Move | Drill Peck   |
 | Egg Move | Pursuit      |
 | Egg Move | Brave Bird   |
-
-
 
 &#8592;&nbsp;[Mantine](Mantine)&nbsp;&nbsp;&nbsp;&nbsp;[Houndour](Houndour)&nbsp;&#8594;

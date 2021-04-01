@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Magneton](Magneton)&nbsp;&nbsp;&nbsp;&nbsp;[Doduo](Doduo)&nbsp;&#8594;
 ## FarfetchD
 
-| Type           | Polished Type    | Abilities                      | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
-|:---------------|:-----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------------------------|:---------------|
-| Normal, Flying | Flying, Fighting | Keen Eye, Inner Focus, Defiant | ---                  | 52,   90,   55,   58,   62,   60 | 55,  110,   55,   60,   65,  105 | Flying, Ground |
+| Version   | Type             | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-----------------|:-------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal, Flying   | Keen Eye, Inner Focus, Defiant | 52,   90,   55,   58,   62,   60      | Flying, Ground |
+| Modified  | Flying, Fighting | ---                            | 55,  110,   55,   60,   65,  105      | ---            |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,7 +69,5 @@
 | Egg Move | Steel Wing   |
 | Egg Move | Night Slash  |
 | Egg Move | Roost        |
-
-
 
 &#8592;&nbsp;[Magneton](Magneton)&nbsp;&nbsp;&nbsp;&nbsp;[Doduo](Doduo)&nbsp;&#8594;

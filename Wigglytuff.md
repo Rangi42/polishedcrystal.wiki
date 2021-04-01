@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&nbsp;&nbsp;&nbsp;[Zubat](Zubat)&nbsp;&#8594;
 ## Wigglytuff
 
-| Type          | Polished Type   | Abilities                      | Polished Abilities                  | Bst                               | Polished Bst                      | Egg Groups   |
-|:--------------|:----------------|:-------------------------------|:------------------------------------|:----------------------------------|:----------------------------------|:-------------|
-| Normal, Fairy | ---             | Cute Charm, Competitive, Frisk | Cute Charm, Competitive, Soundproof | 140,   70,   45,   85,   50,   45 | 148,   70,   55,   85,   65,   45 | Fairy, Fairy |
+| Version   | Type          | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------------|:------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Normal, Fairy | Cute Charm, Competitive, Frisk      | 140,   70,   45,   85,   50,   45     | Fairy, Fairy |
+| Modified  | ---           | Cute Charm, Competitive, Soundproof | 148,   70,   55,   85,   65,   45     | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,7 +72,5 @@
 | TM      | Water Pulse  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&nbsp;&nbsp;&nbsp;[Zubat](Zubat)&nbsp;&#8594;

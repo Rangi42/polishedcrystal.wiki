@@ -1,12 +1,14 @@
 &#8592;&nbsp;[SandshrewPlain](SandshrewPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashPlain](SandslashPlain)&nbsp;&#8594;
 ## SandshrewAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type       | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-----------|:-----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ice, Steel | Snow Cloak, Snow Cloak, Slush Rush | 50,   75,   90,   10,   35,   40      | Ground, Ground |
+| Modified  | ---        | ---                                | ---                                   | ---            |
 
 | Evolution Type   | Method    | Evolution                 |
 |:-----------------|:----------|:--------------------------|
-| Evolve Item      | Ice Stone | [Sandslash](Sandslash) |
+| Evolve Item      | Ice Stone | [Sandslash](Sandslash.md) |
 
 | Level    | Move                            |
 |:---------|:--------------------------------|
@@ -85,7 +87,5 @@
 | Egg Move | Icicle Crash                    |
 | Egg Move | Icicle Spear                    |
 | Egg Move | Night Slash                     |
-
-
 
 &#8592;&nbsp;[SandshrewPlain](SandshrewPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashPlain](SandslashPlain)&nbsp;&#8594;

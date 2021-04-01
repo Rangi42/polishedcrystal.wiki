@@ -1,13 +1,14 @@
 &#8592;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&#8594;
 ## PonytaPlain
 
-| Type   | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Fire   | ---             | Run Away, Flash Fire, Flame Body | ---                  | 50,   85,   55,   65,   65,   90 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:---------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fire   | Run Away, Flash Fire, Flame Body | 50,   85,   55,   65,   65,   90      | Ground, Ground |
+| Modified  | ---    | ---                              | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Rapidash](Rapidash) |
+| Evolve Level     |       40 | [Rapidash](Rapidash.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -65,7 +66,5 @@
 | Egg Move | Quick Attack |
 | Egg Move | Extremespeed |
 | Egg Move | Play Rough   |
-
-
 
 &#8592;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&#8594;

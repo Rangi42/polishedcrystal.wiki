@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Jynx](Jynx)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](Magmar)&nbsp;&#8594;
 ## Electabuzz
 
-| Type     | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups             |
-|:---------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------------|
-| Electric | ---             | Static, Static, Vital Spirit | ---                  | 65,   83,   57,   95,   85,  105 | 65,   88,   57,   95,   85,  105 | Humanshape, Humanshape |
+| Version   | Type     | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:---------|:-----------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Electric | Static, Static, Vital Spirit | 65,   83,   57,   95,   85,  105      | Humanshape, Humanshape |
+| Modified  | ---      | ---                          | 65,   88,   57,   95,   85,  105      | ---                    |
 
 | Evolution Type   | Method      | Evolution                   |
 |:-----------------|:------------|:----------------------------|
-| Evolve Holding   | Electirizer | [Electivire](Electivire) |
+| Evolve Holding   | Electirizer | [Electivire](Electivire.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -67,7 +68,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Jynx](Jynx)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](Magmar)&nbsp;&#8594;

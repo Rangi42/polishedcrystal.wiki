@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Machoke](Machoke)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](Bellsprout)&nbsp;&#8594;
 ## Machamp
 
-| Type     | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:---------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Fighting | ---             | Guts, No Guard, Steadfast | ---                  | 90,  130,   80,   65,   85,   55 | ---            | Humanshape, Humanshape |
+| Version   | Type     | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:---------|:--------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Fighting | Guts, No Guard, Steadfast | 90,  130,   80,   65,   85,   55      | Humanshape, Humanshape |
+| Modified  | ---      | ---                       | ---                                   | ---                    |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -69,7 +70,5 @@
 | TM      | Thief        |
 | TM      | Thunderpunch |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Machoke](Machoke)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](Bellsprout)&nbsp;&#8594;

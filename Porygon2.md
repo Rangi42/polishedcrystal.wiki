@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Donphan](Donphan)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ)&nbsp;&#8594;
 ## Porygon2
 
-| Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Normal | ---             | Trace, Download, Analytic | ---                  | 85,   80,   90,  105,   95,   60 | ---            | Mineral, Mineral |
+| Version   | Type   | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:--------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Normal | Trace, Download, Analytic | 85,   80,   90,  105,   95,   60      | Mineral, Mineral |
+| Modified  | ---    | ---                       | ---                                   | ---              |
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Holding   | Dubious Disc | [Porygon Z](Porygon Z) |
+| Evolve Holding   | Dubious Disc | [Porygon Z](Porygon Z.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -63,7 +64,5 @@
 | TM      | Trick        |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Donphan](Donphan)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ)&nbsp;&#8594;

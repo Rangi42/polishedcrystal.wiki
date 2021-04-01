@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco)&nbsp;&#8594;
 ## Girafarig
 
-| Type            | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups     |
-|:----------------|:----------------|:------------------------------------|:---------------------|:---------------------------------|:---------------------------------|:---------------|
-| Normal, Psychic | ---             | Inner Focus, Early Bird, Sap Sipper | ---                  | 70,   80,   65,   90,   65,   85 | 70,   80,   65,  110,   65,  105 | Ground, Ground |
+| Version   | Type            | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:----------------|:------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal, Psychic | Inner Focus, Early Bird, Sap Sipper | 70,   80,   65,   90,   65,   85      | Ground, Ground |
+| Modified  | ---             | ---                                 | 70,   80,   65,  110,   65,  105      | ---            |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -75,7 +76,5 @@
 | Egg Move | Take Down    |
 | Egg Move | Amnesia      |
 | Egg Move | Calm Mind    |
-
-
 
 &#8592;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco)&nbsp;&#8594;

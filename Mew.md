@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Mewtwo](Mewtwo)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](Chikorita)&nbsp;&#8594;
 ## Mew
 
-| Type    | Polished Type   | Abilities                             | Polished Abilities                    | Bst                               | Polished Bst   | Egg Groups   |
-|:--------|:----------------|:--------------------------------------|:--------------------------------------|:----------------------------------|:---------------|:-------------|
-| Psychic | ---             | Synchronize, Synchronize, Synchronize | Synchronize, Synchronize, Magic Guard | 100,  100,  100,  100,  100,  100 | ---            | None, None   |
+| Version   | Type    | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------|:--------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Psychic | Synchronize, Synchronize, Synchronize | 100,  100,  100,  100,  100,  100     | None, None   |
+| Modified  | ---     | Synchronize, Synchronize, Magic Guard | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -135,7 +136,5 @@
 | TM      | X Scissor    |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Mewtwo](Mewtwo)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](Chikorita)&nbsp;&#8594;

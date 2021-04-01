@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Yanmega](Yanmega)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](Quagsire)&nbsp;&#8594;
 ## Wooper
 
-| Type          | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:--------------|:----------------|:----------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Water, Ground | ---             | Damp, Water Absorb, Unaware | ---                  | 55,   45,   45,   25,   25,   15 | ---            | Water 1, Ground |
+| Version   | Type          | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:--------------|:----------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water, Ground | Damp, Water Absorb, Unaware | 55,   45,   45,   25,   25,   15      | Water 1, Ground |
+| Modified  | ---           | ---                         | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Quagsire](Quagsire) |
+| Evolve Level     |       20 | [Quagsire](Quagsire.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -73,7 +74,5 @@
 | Egg Move | Body Slam    |
 | Egg Move | Ancientpower |
 | Egg Move | Safeguard    |
-
-
 
 &#8592;&nbsp;[Yanmega](Yanmega)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](Quagsire)&nbsp;&#8594;

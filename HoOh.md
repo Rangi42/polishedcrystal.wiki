@@ -1,8 +1,10 @@
 &#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi)&nbsp;&#8594;
 ## HoOh
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type         | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------------|:----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Fire, Flying | Pressure, Pressure, Regenerator   | 106,  130,   90,  110,  154,   90     | None, None   |
+| Modified  | ---          | Pressure, Cloud Nine, Regenerator | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -72,7 +74,5 @@
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi)&nbsp;&#8594;

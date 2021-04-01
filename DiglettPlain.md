@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Venomoth](Venomoth)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&#8594;
 ## DiglettPlain
 
-| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Ground | ---             | Sand Veil, Arena Trap, Sand Force | ---                  | 10,   55,   25,   35,   45,   95 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ground | Sand Veil, Arena Trap, Sand Force | 10,   55,   25,   35,   45,   95      | Ground, Ground |
+| Modified  | ---    | ---                               | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       26 | [Dugtrio](Dugtrio) |
+| Evolve Level     |       26 | [Dugtrio](Dugtrio.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -66,7 +67,5 @@
 | Egg Move | Pursuit      |
 | Egg Move | Reversal     |
 | Egg Move | Screech      |
-
-
 
 &#8592;&nbsp;[Venomoth](Venomoth)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&#8594;

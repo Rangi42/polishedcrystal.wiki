@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Hitmontop](Hitmontop)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](Electivire)&nbsp;&#8594;
 ## Elekid
 
-| Type     | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
-|:---------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------------------------|:-------------|
-| Electric | ---             | Static, Static, Vital Spirit | ---                  | 45,   63,   37,   65,   55,   95 | 50,   63,   37,   65,   55,  100 | None, None   |
+| Version   | Type     | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:---------|:-----------------------------|:--------------------------------------|:-------------|
+| Faithful  | Electric | Static, Static, Vital Spirit | 45,   63,   37,   65,   55,   95      | None, None   |
+| Modified  | ---      | ---                          | 50,   63,   37,   65,   55,  100      | ---          |
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Electabuzz](Electabuzz) |
+| Evolve Level     |       30 | [Electabuzz](Electabuzz.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -67,7 +68,5 @@
 | Egg Move | Cross Chop   |
 | Egg Move | Karate Chop  |
 | Egg Move | Bulk Up      |
-
-
 
 &#8592;&nbsp;[Hitmontop](Hitmontop)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](Electivire)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Kakuna](Kakuna)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey)&nbsp;&#8594;
 ## Beedrill
 
-| Type        | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
-|:------------|:----------------|:----------------------------|:---------------------|:---------------------------------|:---------------------------------|:-------------|
-| Bug, Poison | ---             | Swarm, Sniper, Adaptability | ---                  | 65,   90,   40,   45,   80,   75 | 65,  100,   40,   45,   90,  115 | Bug, Bug     |
+| Version   | Type        | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:----------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Poison | Swarm, Sniper, Adaptability | 65,   90,   40,   45,   80,   75      | Bug, Bug     |
+| Modified  | ---         | ---                         | 65,  100,   40,   45,   90,  115      | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -58,7 +59,5 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 | TM      | X Scissor    |
-
-
 
 &#8592;&nbsp;[Kakuna](Kakuna)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey)&nbsp;&#8594;

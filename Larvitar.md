@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Suicune](Suicune)&nbsp;&nbsp;&nbsp;&nbsp;[Pupitar](Pupitar)&nbsp;&#8594;
 ## Larvitar
 
-| Type         | Polished Type   | Abilities             | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups       |
-|:-------------|:----------------|:----------------------|:------------------------------|:---------------------------------|:---------------|:-----------------|
-| Rock, Ground | ---             | Guts, Guts, Sand Veil | Guts, Battle Armor, Sand Veil | 50,   64,   50,   45,   50,   41 | ---            | Monster, Monster |
+| Version   | Type         | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------------|:------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Ground | Guts, Guts, Sand Veil         | 50,   64,   50,   45,   50,   41      | Monster, Monster |
+| Modified  | ---          | Guts, Battle Armor, Sand Veil | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution             |
 |:-----------------|---------:|:----------------------|
-| Evolve Level     |       30 | [Pupitar](Pupitar) |
+| Evolve Level     |       30 | [Pupitar](Pupitar.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -67,7 +68,5 @@
 | Egg Move | Outrage      |
 | Egg Move | Ancientpower |
 | Egg Move | Iron Head    |
-
-
 
 &#8592;&nbsp;[Suicune](Suicune)&nbsp;&nbsp;&nbsp;&nbsp;[Pupitar](Pupitar)&nbsp;&#8594;

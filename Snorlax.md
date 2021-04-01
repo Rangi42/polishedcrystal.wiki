@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&#8594;
 ## Snorlax
 
-| Type   | Polished Type   | Abilities                     | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:------------------------------|:---------------------|:----------------------------------|:---------------|:-----------------|
-| Normal | ---             | Immunity, Thick Fat, Gluttony | ---                  | 160,  110,   65,   65,  110,   30 | ---            | Monster, Monster |
+| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Normal | Immunity, Thick Fat, Gluttony | 160,  110,   65,   65,  110,   30     | Monster, Monster |
+| Modified  | ---    | ---                           | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -79,7 +80,5 @@
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&#8594;

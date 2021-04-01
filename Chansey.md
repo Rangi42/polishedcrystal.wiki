@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Rhydon](Rhydon)&nbsp;&nbsp;&nbsp;&nbsp;[Tangela](Tangela)&nbsp;&#8594;
 ## Chansey
 
-| Type   | Polished Type   | Abilities                                | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups   |
-|:-------|:----------------|:-----------------------------------------|:---------------------|:----------------------------------|:---------------|:-------------|
-| Normal | ---             | Natural Cure, Serene Grace, Natural Cure | ---                  | 250,   05,   05,   35,  105,   50 | ---            | Fairy, Fairy |
+| Version   | Type   | Abilities                                | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------|:-----------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Normal | Natural Cure, Serene Grace, Natural Cure | 250,   05,   05,   35,  105,   50     | Fairy, Fairy |
+| Modified  | ---    | ---                                      | ---                                   | ---          |
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Blissey](Blissey) |
+| Evolve Happiness | Tr Anytime | [Blissey](Blissey.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -92,7 +93,5 @@
 | ---      | ---          |
 | Egg Move | Metronome    |
 | Egg Move | Heal Bell    |
-
-
 
 &#8592;&nbsp;[Rhydon](Rhydon)&nbsp;&nbsp;&nbsp;&nbsp;[Tangela](Tangela)&nbsp;&#8594;

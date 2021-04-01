@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Unown](Unown)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](Girafarig)&nbsp;&#8594;
 ## Wobbuffet
 
-| Type    | Polished Type   | Abilities                          | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups                   |
-|:--------|:----------------|:-----------------------------------|:---------------------|:----------------------------------|:---------------|:-----------------------------|
-| Psychic | ---             | Shadow Tag, Shadow Tag, Shadow Tag | ---                  | 190,   33,   58,   33,   58,   33 | ---            | Indeterminate, Indeterminate |
+| Version   | Type    | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:--------|:-----------------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Psychic | Shadow Tag, Shadow Tag, Shadow Tag | 190,   33,   58,   33,   58,   33     | Indeterminate, Indeterminate |
+| Modified  | ---     | ---                                | ---                                   | ---                          |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -22,7 +23,5 @@
 | ---      | ---          |
 | Egg Move | Charm        |
 | Egg Move | Encore       |
-
-
 
 &#8592;&nbsp;[Unown](Unown)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](Girafarig)&nbsp;&#8594;

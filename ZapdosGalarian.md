@@ -1,8 +1,10 @@
 &#8592;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&#8594;
 ## ZapdosGalarian
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type             | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-----------------|:--------------------------|:--------------------------------------|:-------------|
+| Faithful  | Fighting, Flying | Defiant, Defiant, Defiant | 90,  125,   90,   85,   90,  100      | None, None   |
+| Modified  | ---              | ---                       | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -55,7 +57,5 @@
 | TM      | Swift        |
 | TM      | Toxic        |
 | TM      | U Turn       |
-
-
 
 &#8592;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&#8594;

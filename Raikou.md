@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Blissey](Blissey)&nbsp;&nbsp;&nbsp;&nbsp;[Entei](Entei)&nbsp;&#8594;
 ## Raikou
 
-| Type     | Polished Type   | Abilities                       | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups   |
-|:---------|:----------------|:--------------------------------|:-----------------------------------|:---------------------------------|:---------------|:-------------|
-| Electric | ---             | Pressure, Pressure, Inner Focus | Pressure, Inner Focus, Volt Absorb | 90,   85,   75,  115,  100,  115 | ---            | None, None   |
+| Version   | Type     | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:---------|:-----------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Electric | Pressure, Pressure, Inner Focus    | 90,   85,   75,  115,  100,  115      | None, None   |
+| Modified  | ---      | Pressure, Inner Focus, Volt Absorb | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -64,7 +65,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Blissey](Blissey)&nbsp;&nbsp;&nbsp;&nbsp;[Entei](Entei)&nbsp;&#8594;

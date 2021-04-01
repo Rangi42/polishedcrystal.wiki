@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Wartortle](Wartortle)&nbsp;&nbsp;&nbsp;&nbsp;[Caterpie](Caterpie)&nbsp;&#8594;
 ## Blastoise
 
-| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | Water, Steel    | Torrent, Rain Dish, Mega Launcher | ---                  | 79,   83,  100,   85,  105,   78 | ---            | Monster, Water 1 |
+| Version   | Type         | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------------|:----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water        | Torrent, Rain Dish, Mega Launcher | 79,   83,  100,   85,  105,   78      | Monster, Water 1 |
+| Modified  | Water, Steel | ---                               | ---                                   | ---              |
 
 | Level   | Move                 |
 |:--------|:---------------------|
@@ -80,7 +81,5 @@
 | TM      | Whirlpool            |
 | TM      | Zap Cannon           |
 | TM      | Zen Headbutt         |
-
-
 
 &#8592;&nbsp;[Wartortle](Wartortle)&nbsp;&nbsp;&nbsp;&nbsp;[Caterpie](Caterpie)&nbsp;&#8594;

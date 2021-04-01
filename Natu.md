@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Tangrowth](Tangrowth)&nbsp;&nbsp;&nbsp;&nbsp;[Xatu](Xatu)&nbsp;&#8594;
 ## Natu
 
-| Type            | Polished Type   | Abilities                             | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:----------------|:----------------|:--------------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Psychic, Flying | ---             | Synchronize, Early Bird, Magic Bounce | ---                  | 40,   50,   45,   70,   45,   70 | ---            | Flying, Flying |
+| Version   | Type            | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:----------------|:--------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Psychic, Flying | Synchronize, Early Bird, Magic Bounce | 40,   50,   45,   70,   45,   70      | Flying, Flying |
+| Modified  | ---             | ---                                   | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution       |
 |:-----------------|---------:|:----------------|
-| Evolve Level     |       25 | [Xatu](Xatu) |
+| Evolve Level     |       25 | [Xatu](Xatu.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -72,7 +73,5 @@
 | Egg Move | Steel Wing   |
 | Egg Move | Zen Headbutt |
 | Egg Move | Roost        |
-
-
 
 &#8592;&nbsp;[Tangrowth](Tangrowth)&nbsp;&nbsp;&nbsp;&nbsp;[Xatu](Xatu)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[ZapdosGalarian](ZapdosGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&#8594;
 ## MoltresPlain
 
-| Type         | Polished Type   | Abilities                      | Polished Abilities            | Bst                              | Polished Bst   | Egg Groups   |
-|:-------------|:----------------|:-------------------------------|:------------------------------|:---------------------------------|:---------------|:-------------|
-| Fire, Flying | ---             | Pressure, Pressure, Flame Body | Pressure, Drought, Flame Body | 90,  100,   90,  125,   85,   90 | ---            | None, None   |
+| Version   | Type         | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:-------------|:-------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Fire, Flying | Pressure, Pressure, Flame Body | 90,  100,   90,  125,   85,   90      | None, None   |
+| Modified  | ---          | Pressure, Drought, Flame Body  | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -58,7 +59,5 @@
 | TM      | Toxic        |
 | TM      | U Turn       |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[ZapdosGalarian](ZapdosGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&#8594;

@@ -1,8 +1,10 @@
 &#8592;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&#8594;
 ## GolemAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type           | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:---------------|:-------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 80,  120,  130,   55,   65,   45      | Mineral, Mineral |
+| Modified  | ---            | ---                            | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -72,7 +74,5 @@
 | TM      | Toxic        |
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
-
-
 
 &#8592;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&#8594;

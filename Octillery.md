@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Remoraid](Remoraid)&nbsp;&nbsp;&nbsp;&nbsp;[Mantine](Mantine)&nbsp;&#8594;
 ## Octillery
 
-| Type   | Polished Type   | Abilities                   | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | Water, Fire     | Suction Cups, Sniper, Moody | ---                  | 75,  105,   75,  105,   75,   45 | ---            | Water 1, Water 2 |
+| Version   | Type        | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:------------|:----------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water       | Suction Cups, Sniper, Moody | 75,  105,   75,  105,   75,   45      | Water 1, Water 2 |
+| Modified  | Water, Fire | ---                         | ---                                   | ---              |
 
 | Level   | Move                  |
 |:--------|:----------------------|
@@ -65,7 +66,5 @@
 | TM      | Water Pulse           |
 | TM      | Waterfall             |
 | TM      | Whirlpool             |
-
-
 
 &#8592;&nbsp;[Remoraid](Remoraid)&nbsp;&nbsp;&nbsp;&nbsp;[Mantine](Mantine)&nbsp;&#8594;

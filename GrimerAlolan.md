@@ -1,12 +1,14 @@
 &#8592;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain)&nbsp;&#8594;
 ## GrimerAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type         | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:-------------|:----------------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Poison, Dark | Poison Touch, Gluttony, Corrosion | 80,   80,   50,   40,   50,   25      | Indeterminate, Indeterminate |
+| Modified  | ---          | ---                               | ---                                   | ---                          |
 
 | Evolution Type   |   Method | Evolution     |
 |:-----------------|---------:|:--------------|
-| Evolve Level     |       38 | [Muk](Muk) |
+| Evolve Level     |       38 | [Muk](Muk.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -66,7 +68,5 @@
 | Egg Move | Mean Look    |
 | Egg Move | Scary Face   |
 | Egg Move | Pursuit      |
-
-
 
 &#8592;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain)&nbsp;&#8594;

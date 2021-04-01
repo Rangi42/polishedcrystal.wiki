@@ -1,13 +1,14 @@
 &#8592;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&#8594;
 ## Jigglypuff
 
-| Type          | Polished Type   | Abilities                      | Polished Abilities                  | Bst                               | Polished Bst   | Egg Groups   |
-|:--------------|:----------------|:-------------------------------|:------------------------------------|:----------------------------------|:---------------|:-------------|
-| Normal, Fairy | ---             | Cute Charm, Competitive, Frisk | Cute Charm, Competitive, Soundproof | 115,   45,   20,   45,   25,   20 | ---            | Fairy, Fairy |
+| Version   | Type          | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:--------------|:------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Normal, Fairy | Cute Charm, Competitive, Frisk      | 115,   45,   20,   45,   25,   20     | Fairy, Fairy |
+| Modified  | ---           | Cute Charm, Competitive, Soundproof | ---                                   | ---          |
 
 | Evolution Type   | Method     | Evolution                   |
 |:-----------------|:-----------|:----------------------------|
-| Evolve Item      | Moon Stone | [Wigglytuff](Wigglytuff) |
+| Evolve Item      | Moon Stone | [Wigglytuff](Wigglytuff.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -86,7 +87,5 @@
 | Egg Move | Feint Attack |
 | Egg Move | Perish Song  |
 | Egg Move | Moonblast    |
-
-
 
 &#8592;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&#8594;

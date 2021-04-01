@@ -1,14 +1,15 @@
 &#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;
 ## Cubone
 
-| Type   | Polished Type   | Abilities                              | Polished Abilities                   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:---------------------------------------|:-------------------------------------|:---------------------------------|:---------------|:-----------------|
-| Ground | ---             | Rock Head, Lightning Rod, Battle Armor | Rock Head, Cursed Body, Battle Armor | 50,   50,   95,   40,   50,   35 | ---            | Monster, Monster |
+| Version   | Type   | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:---------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Ground | Rock Head, Lightning Rod, Battle Armor | 50,   50,   95,   40,   50,   35      | Monster, Monster |
+| Modified  | ---    | Rock Head, Cursed Body, Battle Armor   | ---                                   | ---              |
 
 | Evolution Type   | Method       | Evolution             |
 |:-----------------|:-------------|:----------------------|
-| Evolve Level     | 28           | [Marowak](Marowak) |
-| Evolve Item      | Odd Souvenir | [Marowak](Marowak) |
+| Evolve Level     | 28           | [Marowak](Marowak.md) |
+| Evolve Item      | Odd Souvenir | [Marowak](Marowak.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -82,7 +83,5 @@
 | Egg Move | Rock Slide   |
 | Egg Move | Swords Dance |
 | Egg Move | Iron Head    |
-
-
 
 &#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;

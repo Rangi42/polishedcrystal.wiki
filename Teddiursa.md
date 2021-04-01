@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Weavile](Weavile)&nbsp;&nbsp;&nbsp;&nbsp;[Ursaring](Ursaring)&nbsp;&#8594;
 ## Teddiursa
 
-| Type   | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:---------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal | ---             | Pickup, Quick Feet, Pickup | ---                  | 60,   80,   50,   50,   50,   40 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                  | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:---------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Pickup, Quick Feet, Pickup | 60,   80,   50,   50,   50,   40      | Ground, Ground |
+| Modified  | ---    | ---                        | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       30 | [Ursaring](Ursaring) |
+| Evolve Level     |       30 | [Ursaring](Ursaring.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -85,7 +86,5 @@
 | Egg Move | Gunk Shot    |
 | Egg Move | Night Slash  |
 | Egg Move | Close Combat |
-
-
 
 &#8592;&nbsp;[Weavile](Weavile)&nbsp;&nbsp;&nbsp;&nbsp;[Ursaring](Ursaring)&nbsp;&#8594;

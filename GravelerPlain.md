@@ -1,13 +1,14 @@
 &#8592;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&nbsp;&nbsp;&nbsp;[GolemPlain](GolemPlain)&nbsp;&#8594;
 ## GravelerPlain
 
-| Type         | Polished Type   | Abilities                    | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------------|:----------------|:-----------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Rock, Ground | ---             | Rock Head, Sturdy, Sand Veil | ---                  | 55,   95,  115,   45,   45,   35 | ---            | Mineral, Mineral |
+| Version   | Type         | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------------|:-----------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Ground | Rock Head, Sturdy, Sand Veil | 55,   95,  115,   45,   45,   35      | Mineral, Mineral |
+| Modified  | ---          | ---                          | ---                                   | ---              |
 
 | Evolution Type   | Method     | Evolution         |
 |:-----------------|:-----------|:------------------|
-| Evolve Evs       | Mon Def Ev | [Golem](Golem) |
+| Evolve Evs       | Mon Def Ev | [Golem](Golem.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -66,7 +67,5 @@
 | TM      | Swagger      |
 | TM      | Thunderpunch |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&nbsp;&nbsp;&nbsp;[GolemPlain](GolemPlain)&nbsp;&#8594;

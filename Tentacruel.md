@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Tentacool](Tentacool)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&#8594;
 ## Tentacruel
 
-| Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:--------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water, Poison | ---             | Clear Body, Liquid Ooze, Rain Dish | ---                  | 80,   70,   65,   80,  120,  100 | ---            | Water 3, Water 3 |
+| Version   | Type          | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:--------------|:-----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Poison | Clear Body, Liquid Ooze, Rain Dish | 80,   70,   65,   80,  120,  100      | Water 3, Water 3 |
+| Modified  | ---           | ---                                | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Tentacool](Tentacool)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&#8594;

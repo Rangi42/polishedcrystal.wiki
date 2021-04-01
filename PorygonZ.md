@@ -1,8 +1,10 @@
 &#8592;&nbsp;[Porygon2](Porygon2)&nbsp;&nbsp;&nbsp;&nbsp;[Smeargle](Smeargle)&nbsp;&#8594;
 ## PorygonZ
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type   | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:---------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Normal | Adaptability, Download, Analytic | 85,   80,   70,  135,   75,   90      | Mineral, Mineral |
+| Modified  | ---    | ---                              | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +62,5 @@
 | TM      | Trick        |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Porygon2](Porygon2)&nbsp;&nbsp;&nbsp;&nbsp;[Smeargle](Smeargle)&nbsp;&#8594;

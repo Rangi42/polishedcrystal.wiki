@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Magcargo](Magcargo)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine)&nbsp;&#8594;
 ## Swinub
 
-| Type        | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:------------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Ice, Ground | ---             | Oblivious, Snow Cloak, Thick Fat | ---                  | 50,   50,   40,   30,   30,   50 | ---            | Ground, Ground |
+| Version   | Type        | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:------------|:---------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 50,   50,   40,   30,   30,   50      | Ground, Ground |
+| Modified  | ---         | ---                              | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       33 | [Piloswine](Piloswine) |
+| Evolve Level     |       33 | [Piloswine](Piloswine.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -70,7 +71,5 @@
 | Egg Move | Ancientpower |
 | Egg Move | Icicle Crash |
 | Egg Move | Icicle Spear |
-
-
 
 &#8592;&nbsp;[Magcargo](Magcargo)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine)&nbsp;&#8594;

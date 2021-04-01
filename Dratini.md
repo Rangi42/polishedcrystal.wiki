@@ -1,13 +1,14 @@
 &#8592;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonair](Dragonair)&nbsp;&#8594;
 ## Dratini
 
-| Type   | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Dragon | ---             | Shed Skin, Shed Skin, Marvel Scale | ---                  | 41,   64,   45,   50,   50,   50 | ---            | Water 1, Dragon |
+| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:-----------------------------------|:--------------------------------------|:----------------|
+| Faithful  | Dragon | Shed Skin, Shed Skin, Marvel Scale | 41,   64,   45,   50,   50,   50      | Water 1, Dragon |
+| Modified  | ---    | ---                                | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       30 | [Dragonair](Dragonair) |
+| Evolve Level     |       30 | [Dragonair](Dragonair.md) |
 
 | Level    | Move                                          |
 |:---------|:----------------------------------------------|
@@ -71,7 +72,5 @@
 | Egg Move | Supersonic                                    |
 | Egg Move | Water Pulse                                   |
 | Egg Move | Aqua Jet                                      |
-
-
 
 &#8592;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonair](Dragonair)&nbsp;&#8594;

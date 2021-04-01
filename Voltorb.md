@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Kingler](Kingler)&nbsp;&nbsp;&nbsp;&nbsp;[Electrode](Electrode)&nbsp;&#8594;
 ## Voltorb
 
-| Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:---------|:----------------|:------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Electric | ---             | Soundproof, Static, Aftermath | ---                  | 40,   30,   50,   55,   55,  100 | ---            | Mineral, Mineral |
+| Version   | Type     | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:---------|:------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Electric | Soundproof, Static, Aftermath | 40,   30,   50,   55,   55,  100      | Mineral, Mineral |
+| Modified  | ---      | ---                           | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       30 | [Electrode](Electrode) |
+| Evolve Level     |       30 | [Electrode](Electrode.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -57,7 +58,5 @@
 | TM      | Volt Switch  |
 | TM      | Wild Charge  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Kingler](Kingler)&nbsp;&nbsp;&nbsp;&nbsp;[Electrode](Electrode)&nbsp;&#8594;

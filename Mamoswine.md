@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Piloswine](Piloswine)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](Corsola)&nbsp;&#8594;
 ## Mamoswine
 
-| Type        | Polished Type   | Abilities                        | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups     |
-|:------------|:----------------|:---------------------------------|:---------------------|:----------------------------------|:---------------|:---------------|
-| Ice, Ground | ---             | Oblivious, Snow Cloak, Thick Fat | ---                  | 110,  130,   80,   70,   60,   80 | ---            | Ground, Ground |
+| Version   | Type        | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:------------|:---------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 110,  130,   80,   70,   60,   80     | Ground, Ground |
+| Modified  | ---         | ---                              | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -65,7 +66,5 @@
 | TM      | Substitute   |
 | TM      | Swagger      |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Piloswine](Piloswine)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](Corsola)&nbsp;&#8594;

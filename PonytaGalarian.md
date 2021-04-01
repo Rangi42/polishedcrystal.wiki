@@ -1,12 +1,14 @@
 &#8592;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashPlain](RapidashPlain)&nbsp;&#8594;
 ## PonytaGalarian
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type    | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:--------|:------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Psychic | Run Away, Pastel Veil, Anticipation | 50,   85,   55,   65,   65,   90      | Ground, Ground |
+| Modified  | ---     | ---                                 | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       40 | [Rapidash](Rapidash) |
+| Evolve Level     |       40 | [Rapidash](Rapidash.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -63,7 +65,5 @@
 | Egg Move | Psychic M    |
 | Egg Move | Extremespeed |
 | Egg Move | Play Rough   |
-
-
 
 &#8592;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashPlain](RapidashPlain)&nbsp;&#8594;

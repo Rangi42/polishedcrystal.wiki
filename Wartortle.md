@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Squirtle](Squirtle)&nbsp;&nbsp;&nbsp;&nbsp;[Blastoise](Blastoise)&nbsp;&#8594;
 ## Wartortle
 
-| Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | ---             | Torrent, Rain Dish, Shell Armor | ---                  | 59,   63,   80,   65,   80,   58 | ---            | Monster, Water 1 |
+| Version   | Type   | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:--------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water  | Torrent, Rain Dish, Shell Armor | 59,   63,   80,   65,   80,   58      | Monster, Water 1 |
+| Modified  | ---    | ---                             | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       36 | [Blastoise](Blastoise) |
+| Evolve Level     |       36 | [Blastoise](Blastoise.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -67,7 +68,5 @@
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Squirtle](Squirtle)&nbsp;&nbsp;&nbsp;&nbsp;[Blastoise](Blastoise)&nbsp;&#8594;

@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Haunter](Haunter)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix)&nbsp;&#8594;
 ## Gengar
 
-| Type          | Polished Type   | Abilities                            | Polished Abilities                | Bst                              | Polished Bst   | Egg Groups                   |
-|:--------------|:----------------|:-------------------------------------|:----------------------------------|:---------------------------------|:---------------|:-----------------------------|
-| Ghost, Poison | ---             | Cursed Body, Cursed Body, Shadow Tag | Cursed Body, Levitate, Shadow Tag | 60,   65,   60,  130,   75,  110 | ---            | Indeterminate, Indeterminate |
+| Version   | Type          | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:--------------|:-------------------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Ghost, Poison | Cursed Body, Cursed Body, Shadow Tag | 60,   65,   60,  130,   75,  110      | Indeterminate, Indeterminate |
+| Modified  | ---           | Cursed Body, Levitate, Shadow Tag    | ---                                   | ---                          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -76,7 +77,5 @@
 | TM      | Trick        |
 | TM      | Will O Wisp  |
 | TM      | Zap Cannon   |
-
-
 
 &#8592;&nbsp;[Haunter](Haunter)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix)&nbsp;&#8594;

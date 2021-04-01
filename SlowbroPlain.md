@@ -1,9 +1,10 @@
 &#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&#8594;
 ## SlowbroPlain
 
-| Type           | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
-|:---------------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------|
-| Water, Psychic | ---             | Oblivious, Own Tempo, Regenerator | ---                  | 95,   75,  110,  100,   80,   30 | 95,   75,  120,  100,   80,   30 | Monster, Water 1 |
+| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:---------------|:----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Psychic | Oblivious, Own Tempo, Regenerator | 95,   75,  110,  100,   80,   30      | Monster, Water 1 |
+| Modified  | ---            | ---                               | 95,   75,  120,  100,   80,   30      | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -83,7 +84,5 @@
 | TM      | Whirlpool    |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&#8594;

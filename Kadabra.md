@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Abra](Abra)&nbsp;&nbsp;&nbsp;&nbsp;[Alakazam](Alakazam)&nbsp;&#8594;
 ## Kadabra
 
-| Type    | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups             |
-|:--------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------|
-| Psychic | ---             | Synchronize, Magic Guard, Trace | ---                  | 40,   35,   30,  120,   70,  105 | ---            | Humanshape, Humanshape |
+| Version   | Type    | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
+|:----------|:--------|:--------------------------------|:--------------------------------------|:-----------------------|
+| Faithful  | Psychic | Synchronize, Magic Guard, Trace | 40,   35,   30,  120,   70,  105      | Humanshape, Humanshape |
+| Modified  | ---     | ---                             | ---                                   | ---                    |
 
 | Evolution Type   | Method     | Evolution               |
 |:-----------------|:-----------|:------------------------|
-| Evolve Evs       | Mon Sat Ev | [Alakazam](Alakazam) |
+| Evolve Evs       | Mon Sat Ev | [Alakazam](Alakazam.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -71,7 +72,5 @@
 | TM      | Trick        |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Abra](Abra)&nbsp;&nbsp;&nbsp;&nbsp;[Alakazam](Alakazam)&nbsp;&#8594;

@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Ursaring](Ursaring)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](Magcargo)&nbsp;&#8594;
 ## Slugma
 
-| Type   | Polished Type   | Abilities                           | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups                   |
-|:-------|:----------------|:------------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------------------|
-| Fire   | ---             | Magma Armor, Flame Body, Weak Armor | ---                  | 40,   40,   40,   70,   40,   20 | ---            | Indeterminate, Indeterminate |
+| Version   | Type   | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
+|:----------|:-------|:------------------------------------|:--------------------------------------|:-----------------------------|
+| Faithful  | Fire   | Magma Armor, Flame Body, Weak Armor | 40,   40,   40,   70,   40,   20      | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                                 | ---                                   | ---                          |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       38 | [Magcargo](Magcargo) |
+| Evolve Level     |       38 | [Magcargo](Magcargo.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -58,7 +59,5 @@
 | ---      | ---          |
 | Egg Move | Smokescreen  |
 | Egg Move | Curse        |
-
-
 
 &#8592;&nbsp;[Ursaring](Ursaring)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](Magcargo)&nbsp;&#8594;

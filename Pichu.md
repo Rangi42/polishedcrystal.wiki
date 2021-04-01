@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Lanturn](Lanturn)&nbsp;&nbsp;&nbsp;&nbsp;[Munchlax](Munchlax)&nbsp;&#8594;
 ## Pichu
 
-| Type     | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups   |
-|:---------|:----------------|:------------------------------|:---------------------|:---------------------------------|:---------------|:-------------|
-| Electric | ---             | Static, Static, Lightning Rod | ---                  | 20,   40,   15,   35,   35,   60 | ---            | None, None   |
+| Version   | Type     | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:---------|:------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Electric | Static, Static, Lightning Rod | 20,   40,   15,   35,   35,   60      | None, None   |
+| Modified  | ---      | ---                           | ---                                   | ---          |
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Happiness | Tr Anytime | [Pikachu](Pikachu) |
+| Evolve Happiness | Tr Anytime | [Pikachu](Pikachu.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -60,7 +61,5 @@
 | Egg Move | Double Slap  |
 | Egg Move | Encore       |
 | Egg Move | Reversal     |
-
-
 
 &#8592;&nbsp;[Lanturn](Lanturn)&nbsp;&nbsp;&nbsp;&nbsp;[Munchlax](Munchlax)&nbsp;&#8594;

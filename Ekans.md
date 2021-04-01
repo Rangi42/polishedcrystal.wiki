@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Azumarill](Azumarill)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](Arbok)&nbsp;&#8594;
 ## Ekans
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Poison | ---             | Intimidate, Shed Skin, Unnerve | ---                  | 35,   60,   44,   40,   54,   55 | ---            | Ground, Dragon |
+| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Poison | Intimidate, Shed Skin, Unnerve | 35,   60,   44,   40,   54,   55      | Ground, Dragon |
+| Modified  | ---    | ---                            | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution         |
 |:-----------------|---------:|:------------------|
-| Evolve Level     |       22 | [Arbok](Arbok) |
+| Evolve Level     |       22 | [Arbok](Arbok.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -65,7 +66,5 @@
 | Egg Move | Disable      |
 | Egg Move | Pursuit      |
 | Egg Move | Scary Face   |
-
-
 
 &#8592;&nbsp;[Azumarill](Azumarill)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](Arbok)&nbsp;&#8594;

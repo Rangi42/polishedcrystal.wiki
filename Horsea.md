@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&nbsp;&nbsp;&nbsp;[Seadra](Seadra)&nbsp;&#8594;
 ## Horsea
 
-| Type   | Polished Type   | Abilities                | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:-------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Water  | ---             | Swift Swim, Sniper, Damp | ---                  | 30,   40,   70,   70,   25,   60 | ---            | Water 1, Dragon |
+| Version   | Type   | Abilities                | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:-------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water  | Swift Swim, Sniper, Damp | 30,   40,   70,   70,   25,   60      | Water 1, Dragon |
+| Modified  | ---    | ---                      | ---                                   | ---             |
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       32 | [Seadra](Seadra) |
+| Evolve Level     |       32 | [Seadra](Seadra.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -61,7 +62,5 @@
 | Egg Move | Splash       |
 | Egg Move | Haze         |
 | Egg Move | Water Pulse  |
-
-
 
 &#8592;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&nbsp;&nbsp;&nbsp;[Seadra](Seadra)&nbsp;&#8594;

@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Noctowl](Noctowl)&nbsp;&nbsp;&nbsp;&nbsp;[Ledian](Ledian)&nbsp;&#8594;
 ## Ledyba
 
-| Type        | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups   |
-|:------------|:----------------|:---------------------------|:---------------------|:---------------------------------|:---------------------------------|:-------------|
-| Bug, Flying | ---             | Swarm, Early Bird, Rattled | ---                  | 40,   20,   30,   40,   80,   55 | 40,   40,   30,   20,   80,   55 | Bug, Bug     |
+| Version   | Type        | Abilities                  | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:------------|:---------------------------|:--------------------------------------|:-------------|
+| Faithful  | Bug, Flying | Swarm, Early Bird, Rattled | 40,   20,   30,   40,   80,   55      | Bug, Bug     |
+| Modified  | ---         | ---                        | 40,   40,   30,   20,   80,   55      | ---          |
 
 | Evolution Type   |   Method | Evolution           |
 |:-----------------|---------:|:--------------------|
-| Evolve Level     |       18 | [Ledian](Ledian) |
+| Evolve Level     |       18 | [Ledian](Ledian.md) |
 
 | Level    | Move                      |
 |:---------|:--------------------------|
@@ -71,7 +72,5 @@
 | Egg Move | Light Screen              |
 | Egg Move | Knock Off                 |
 | Egg Move | Drain Punch               |
-
-
 
 &#8592;&nbsp;[Noctowl](Noctowl)&nbsp;&nbsp;&nbsp;&nbsp;[Ledian](Ledian)&nbsp;&#8594;

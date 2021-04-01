@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Umbreon](Umbreon)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](Honchkrow)&nbsp;&#8594;
 ## Murkrow
 
-| Type         | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Dark, Flying | ---             | Insomnia, Super Luck, Prankster | ---                  | 60,   85,   42,   85,   42,   91 | ---            | Flying, Flying |
+| Version   | Type         | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------------|:--------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Dark, Flying | Insomnia, Super Luck, Prankster | 60,   85,   42,   85,   42,   91      | Flying, Flying |
+| Modified  | ---          | ---                             | ---                                   | ---            |
 
 | Evolution Type   | Method     | Evolution                 |
 |:-----------------|:-----------|:--------------------------|
-| Evolve Item      | Dusk Stone | [Honchkrow](Honchkrow) |
+| Evolve Item      | Dusk Stone | [Honchkrow](Honchkrow.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -66,7 +67,5 @@
 | Egg Move | Wing Attack  |
 | Egg Move | Brave Bird   |
 | Egg Move | Roost        |
-
-
 
 &#8592;&nbsp;[Umbreon](Umbreon)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](Honchkrow)&nbsp;&#8594;

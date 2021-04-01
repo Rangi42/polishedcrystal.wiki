@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Victreebel](Victreebel)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacruel](Tentacruel)&nbsp;&#8594;
 ## Tentacool
 
-| Type          | Polished Type   | Abilities                          | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:--------------|:----------------|:-----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water, Poison | ---             | Clear Body, Liquid Ooze, Rain Dish | ---                  | 40,   40,   35,   50,  100,   70 | ---            | Water 3, Water 3 |
+| Version   | Type          | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:--------------|:-----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water, Poison | Clear Body, Liquid Ooze, Rain Dish | 40,   40,   35,   50,  100,   70      | Water 3, Water 3 |
+| Modified  | ---           | ---                                | ---                                   | ---              |
 
 | Evolution Type   |   Method | Evolution                   |
 |:-----------------|---------:|:----------------------------|
-| Evolve Level     |       30 | [Tentacruel](Tentacruel) |
+| Evolve Level     |       30 | [Tentacruel](Tentacruel.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -70,7 +71,5 @@
 | Egg Move | Rapid Spin   |
 | Egg Move | Safeguard    |
 | Egg Move | Knock Off    |
-
-
 
 &#8592;&nbsp;[Victreebel](Victreebel)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacruel](Tentacruel)&nbsp;&#8594;

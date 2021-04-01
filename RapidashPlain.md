@@ -1,9 +1,10 @@
 &#8592;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashGalarian](RapidashGalarian)&nbsp;&#8594;
 ## RapidashPlain
 
-| Type   | Polished Type   | Abilities                        | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:---------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Fire   | Fire, Fairy     | Run Away, Flash Fire, Flame Body | ---                  | 65,  100,   70,   80,   80,  105 | ---            | Ground, Ground |
+| Version   | Type        | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:------------|:---------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fire        | Run Away, Flash Fire, Flame Body | 65,  100,   70,   80,   80,  105      | Ground, Ground |
+| Modified  | Fire, Fairy | ---                              | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +61,5 @@
 | TM      | Toxic        |
 | TM      | Wild Charge  |
 | TM      | Will O Wisp  |
-
-
 
 &#8592;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashGalarian](RapidashGalarian)&nbsp;&#8594;

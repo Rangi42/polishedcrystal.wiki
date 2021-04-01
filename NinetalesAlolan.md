@@ -1,8 +1,10 @@
 &#8592;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&#8594;
 ## NinetalesAlolan
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type       | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-----------|:-------------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ice, Fairy | Snow Cloak, Snow Cloak, Snow Warning | 73,   67,   75,   81,  100,  109      | Ground, Ground |
+| Modified  | ---        | ---                                  | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -50,7 +52,5 @@
 | TM      | Swift        |
 | TM      | Toxic        |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&#8594;

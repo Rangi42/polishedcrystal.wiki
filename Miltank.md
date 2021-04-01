@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Magmortar](Magmortar)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey)&nbsp;&#8594;
 ## Miltank
 
-| Type   | Polished Type   | Abilities                      | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal | ---             | Thick Fat, Scrappy, Sap Sipper | ---                  | 95,   80,  105,   40,   70,  100 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Thick Fat, Scrappy, Sap Sipper | 95,   80,  105,   40,   70,  100      | Ground, Ground |
+| Modified  | ---    | ---                            | ---                                   | ---            |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -76,7 +77,5 @@
 | Egg Move | Dizzy Punch  |
 | Egg Move | Reversal     |
 | Egg Move | Seismic Toss |
-
-
 
 &#8592;&nbsp;[Magmortar](Magmortar)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey)&nbsp;&#8594;

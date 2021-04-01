@@ -1,13 +1,14 @@
 &#8592;&nbsp;[MukAlolan](MukAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Cloyster](Cloyster)&nbsp;&#8594;
 ## Shellder
 
-| Type   | Polished Type   | Abilities                         | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:----------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | ---             | Shell Armor, Skill Link, Overcoat | ---                  | 30,   65,  100,   45,   25,   40 | ---            | Water 3, Water 3 |
+| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:----------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water  | Shell Armor, Skill Link, Overcoat | 30,   65,  100,   45,   25,   40      | Water 3, Water 3 |
+| Modified  | ---    | ---                               | ---                                   | ---              |
 
 | Evolution Type   | Method      | Evolution               |
 |:-----------------|:------------|:------------------------|
-| Evolve Item      | Water Stone | [Cloyster](Cloyster) |
+| Evolve Item      | Water Stone | [Cloyster](Cloyster.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -64,7 +65,5 @@
 | Egg Move | Water Pulse  |
 | Egg Move | Icicle Spear |
 | Egg Move | Rock Blast   |
-
-
 
 &#8592;&nbsp;[MukAlolan](MukAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Cloyster](Cloyster)&nbsp;&#8594;

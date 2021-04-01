@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Horsea](Horsea)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](Togepi)&nbsp;&#8594;
 ## Seadra
 
-| Type   | Polished Type   | Abilities                  | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups      |
-|:-------|:----------------|:---------------------------|:---------------------|:---------------------------------|:---------------|:----------------|
-| Water  | ---             | Poison Point, Sniper, Damp | ---                  | 55,   65,   95,   95,   45,   85 | ---            | Water 1, Dragon |
+| Version   | Type   | Abilities                  | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
+|:----------|:-------|:---------------------------|:--------------------------------------|:----------------|
+| Faithful  | Water  | Poison Point, Sniper, Damp | 55,   65,   95,   95,   45,   85      | Water 1, Dragon |
+| Modified  | ---    | ---                        | ---                                   | ---             |
 
 | Evolution Type   | Method       | Evolution             |
 |:-----------------|:-------------|:----------------------|
-| Evolve Holding   | Dragon Scale | [Kingdra](Kingdra) |
+| Evolve Holding   | Dragon Scale | [Kingdra](Kingdra.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -54,7 +55,5 @@
 | TM      | Water Pulse  |
 | TM      | Waterfall    |
 | TM      | Whirlpool    |
-
-
 
 &#8592;&nbsp;[Horsea](Horsea)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](Togepi)&nbsp;&#8594;

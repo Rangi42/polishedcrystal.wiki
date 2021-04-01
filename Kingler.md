@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Krabby](Krabby)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](Voltorb)&nbsp;&#8594;
 ## Kingler
 
-| Type   | Polished Type   | Abilities                              | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:---------------------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Water  | ---             | Hyper Cutter, Shell Armor, Sheer Force | ---                  | 55,  130,  115,   50,   50,   75 | ---            | Water 3, Water 3 |
+| Version   | Type   | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:---------------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Water  | Hyper Cutter, Shell Armor, Sheer Force | 55,  130,  115,   50,   50,   75      | Water 3, Water 3 |
+| Modified  | ---    | ---                                    | ---                                   | ---              |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -60,7 +61,5 @@
 | TM      | Water Pulse  |
 | TM      | Whirlpool    |
 | TM      | X Scissor    |
-
-
 
 &#8592;&nbsp;[Krabby](Krabby)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](Voltorb)&nbsp;&#8594;

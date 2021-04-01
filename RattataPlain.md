@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Pidgeot](Pidgeot)&nbsp;&nbsp;&nbsp;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&#8594;
 ## RattataPlain
 
-| Type   | Polished Type   | Abilities              | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:-----------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Normal | ---             | Run Away, Guts, Hustle | ---                  | 30,   56,   35,   25,   35,   72 | ---            | Ground, Ground |
+| Version   | Type   | Abilities              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-----------------------|:--------------------------------------|:---------------|
+| Faithful  | Normal | Run Away, Guts, Hustle | 30,   56,   35,   25,   35,   72      | Ground, Ground |
+| Modified  | ---    | ---                    | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution               |
 |:-----------------|---------:|:------------------------|
-| Evolve Level     |       20 | [Raticate](Raticate) |
+| Evolve Level     |       20 | [Raticate](Raticate.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -68,7 +69,5 @@
 | Egg Move | Screech      |
 | Egg Move | Bite         |
 | Egg Move | Counter      |
-
-
 
 &#8592;&nbsp;[Pidgeot](Pidgeot)&nbsp;&nbsp;&nbsp;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&#8594;

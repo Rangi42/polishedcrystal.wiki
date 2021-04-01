@@ -1,8 +1,10 @@
 &#8592;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&#8594;
 ## ArticunoGalarian
 
-| Type   | Polished Type   | Abilities   | Polished Abilities   | Bst   | Polished Bst   | Egg Groups   |
-|--------|-----------------|-------------|----------------------|-------|----------------|--------------|
+| Version   | Type            | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
+|:----------|:----------------|:--------------------------------------|:--------------------------------------|:-------------|
+| Faithful  | Psychic, Flying | Competitive, Competitive, Competitive | 90,   85,   85,  125,  100,   95      | None, None   |
+| Modified  | ---             | ---                                   | ---                                   | ---          |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -57,7 +59,5 @@
 | TM      | Toxic        |
 | TM      | Trick Room   |
 | TM      | U Turn       |
-
-
 
 &#8592;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&#8594;

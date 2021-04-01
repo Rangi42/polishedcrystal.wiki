@@ -1,9 +1,10 @@
 &#8592;&nbsp;[Glaceon](Glaceon)
 ## Sylveon
 
-| Type   | Polished Type   | Abilities                        | Polished Abilities                 | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:---------------------------------|:-----------------------------------|:---------------------------------|:---------------|:---------------|
-| Fairy  | ---             | Cute Charm, Cute Charm, Pixilate | Cute Charm, Serene Grace, Pixilate | 95,   65,   65,  110,  130,   60 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:-----------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Fairy  | Cute Charm, Cute Charm, Pixilate   | 95,   65,   65,  110,  130,   60      | Ground, Ground |
+| Modified  | ---    | Cute Charm, Serene Grace, Pixilate | ---                                   | ---            |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -54,7 +55,5 @@
 | TM      | Swagger      |
 | TM      | Swift        |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Glaceon](Glaceon)

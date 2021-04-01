@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Flareon](Flareon)&nbsp;&nbsp;&nbsp;&nbsp;[Omanyte](Omanyte)&nbsp;&#8594;
 ## Porygon
 
-| Type   | Polished Type   | Abilities                 | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups       |
-|:-------|:----------------|:--------------------------|:---------------------|:---------------------------------|:---------------|:-----------------|
-| Normal | ---             | Trace, Download, Analytic | ---                  | 65,   60,   70,   85,   75,   40 | ---            | Mineral, Mineral |
+| Version   | Type   | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------|:--------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Normal | Trace, Download, Analytic | 65,   60,   70,   85,   75,   40      | Mineral, Mineral |
+| Modified  | ---    | ---                       | ---                                   | ---              |
 
 | Evolution Type   | Method   | Evolution               |
 |:-----------------|:---------|:------------------------|
-| Evolve Holding   | Up Grade | [Porygon2](Porygon2) |
+| Evolve Holding   | Up Grade | [Porygon2](Porygon2.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -61,7 +62,5 @@
 | TM      | Trick        |
 | TM      | Zap Cannon   |
 | TM      | Zen Headbutt |
-
-
 
 &#8592;&nbsp;[Flareon](Flareon)&nbsp;&nbsp;&nbsp;&nbsp;[Omanyte](Omanyte)&nbsp;&#8594;

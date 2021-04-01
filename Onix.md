@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Gengar](Gengar)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](Drowzee)&nbsp;&#8594;
 ## Onix
 
-| Type         | Polished Type   | Abilities                     | Polished Abilities   | Bst                              | Polished Bst                     | Egg Groups       |
-|:-------------|:----------------|:------------------------------|:---------------------|:---------------------------------|:---------------------------------|:-----------------|
-| Rock, Ground | ---             | Rock Head, Sturdy, Weak Armor | ---                  | 35,   45,  160,   30,   45,   70 | 35,   80,  160,   30,   45,   70 | Mineral, Mineral |
+| Version   | Type         | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
+|:----------|:-------------|:------------------------------|:--------------------------------------|:-----------------|
+| Faithful  | Rock, Ground | Rock Head, Sturdy, Weak Armor | 35,   45,  160,   30,   45,   70      | Mineral, Mineral |
+| Modified  | ---          | ---                           | 35,   80,  160,   30,   45,   70      | ---              |
 
 | Evolution Type   | Method     | Evolution             |
 |:-----------------|:-----------|:----------------------|
-| Evolve Holding   | Metal Coat | [Steelix](Steelix) |
+| Evolve Holding   | Metal Coat | [Steelix](Steelix.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -71,7 +72,5 @@
 | Egg Move | Rock Slide   |
 | Egg Move | Earthquake   |
 | Egg Move | Rock Blast   |
-
-
 
 &#8592;&nbsp;[Gengar](Gengar)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](Drowzee)&nbsp;&#8594;

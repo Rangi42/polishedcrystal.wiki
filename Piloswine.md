@@ -1,13 +1,14 @@
 &#8592;&nbsp;[Swinub](Swinub)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](Mamoswine)&nbsp;&#8594;
 ## Piloswine
 
-| Type        | Polished Type   | Abilities                        | Polished Abilities   | Bst                               | Polished Bst   | Egg Groups     |
-|:------------|:----------------|:---------------------------------|:---------------------|:----------------------------------|:---------------|:---------------|
-| Ice, Ground | ---             | Oblivious, Snow Cloak, Thick Fat | ---                  | 100,  100,   80,   60,   60,   50 | ---            | Ground, Ground |
+| Version   | Type        | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:------------|:---------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 100,  100,   80,   60,   60,   50     | Ground, Ground |
+| Modified  | ---         | ---                              | ---                                   | ---            |
 
 | Evolution Type   | Method       | Evolution                 |
 |:-----------------|:-------------|:--------------------------|
-| Evolve Move      | Ancientpower | [Mamoswine](Mamoswine) |
+| Evolve Move      | Ancientpower | [Mamoswine](Mamoswine.md) |
 
 | Level   | Move         |
 |:--------|:-------------|
@@ -67,7 +68,5 @@
 | TM      | Substitute   |
 | TM      | Swagger      |
 | TM      | Toxic        |
-
-
 
 &#8592;&nbsp;[Swinub](Swinub)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](Mamoswine)&nbsp;&#8594;

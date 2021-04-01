@@ -1,13 +1,14 @@
 &#8592;&nbsp;[RaichuAlolan](RaichuAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewAlolan](SandshrewAlolan)&nbsp;&#8594;
 ## SandshrewPlain
 
-| Type   | Polished Type   | Abilities                       | Polished Abilities   | Bst                              | Polished Bst   | Egg Groups     |
-|:-------|:----------------|:--------------------------------|:---------------------|:---------------------------------|:---------------|:---------------|
-| Ground | ---             | Sand Veil, Sand Veil, Sand Rush | ---                  | 50,   75,   85,   20,   30,   40 | ---            | Ground, Ground |
+| Version   | Type   | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
+|:----------|:-------|:--------------------------------|:--------------------------------------|:---------------|
+| Faithful  | Ground | Sand Veil, Sand Veil, Sand Rush | 50,   75,   85,   20,   30,   40      | Ground, Ground |
+| Modified  | ---    | ---                             | ---                                   | ---            |
 
 | Evolution Type   |   Method | Evolution                 |
 |:-----------------|---------:|:--------------------------|
-| Evolve Level     |       22 | [Sandslash](Sandslash) |
+| Evolve Level     |       22 | [Sandslash](Sandslash.md) |
 
 | Level    | Move         |
 |:---------|:-------------|
@@ -78,7 +79,5 @@
 | Egg Move | Safeguard    |
 | Egg Move | Counter      |
 | Egg Move | Night Slash  |
-
-
 
 &#8592;&nbsp;[RaichuAlolan](RaichuAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewAlolan](SandshrewAlolan)&nbsp;&#8594;
