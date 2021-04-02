@@ -15,7 +15,7 @@
 | 13         | Low Kick              |
 | 17         | Stomp                 |
 | 21         | (Faithful) Endure     |
-| 21         | (Polished) Rock Smash |
+| 21         | (Modified) Rock Smash |
 | 25         | Aerial Ace            |
 | 29         | Hi Jump Kick          |
 | 33         | Double Team           |

@@ -23,7 +23,7 @@
 | 27         | Supersonic              |
 | 30         | Pursuit                 |
 | 33         | (Faithful) Ancientpower |
-| 35         | (Polished) Ancientpower |
+| 35         | (Modified) Ancientpower |
 | 38         | Hypnosis                |
 | 43         | Wing Attack             |
 | 46         | Screech                 |

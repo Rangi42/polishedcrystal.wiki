@@ -24,7 +24,7 @@
 | 46         | Seed Bomb             |
 | 52         | Gunk Shot             |
 | 58         | Hydro Pump            |
-| 58         | (Polished) Fire Blast |
+| 58         | (Modified) Fire Blast |
 | 64         | Aura Sphere           |
 | 70         | Hyper Beam            |
 | ---        | ---                   |

@@ -11,7 +11,7 @@
 | 1          | Splash                  |
 | 1          | Tackle                  |
 | 1          | Absorb                  |
-| 1          | (Polished) Ember        |
+| 1          | (Modified) Ember        |
 | 4          | Growth                  |
 | 7          | Defense Curl            |
 | 10         | Mega Drain              |
@@ -22,12 +22,12 @@
 | 25         | Agility                 |
 | 28         | Petal Dance             |
 | 31         | (Faithful) Earth Power  |
-| 31         | (Polished) Flamethrower |
+| 31         | (Modified) Flamethrower |
 | 34         | Solar Beam              |
 | 37         | Double Edge             |
 | 40         | Sunny Day               |
 | 43         | Seed Bomb               |
-| 50         | (Polished) Fire Blast   |
+| 50         | (Modified) Fire Blast   |
 | ---        | ---                     |
 | TM         | Attract                 |
 | TM         | Curse                   |

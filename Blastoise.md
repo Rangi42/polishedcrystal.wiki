@@ -27,7 +27,7 @@
 | 53         | Rain Dance           |
 | 60         | Hydro Pump           |
 | 67         | Shell Smash          |
-| 75         | (Polished) Iron Head |
+| 75         | (Modified) Iron Head |
 | ---        | ---                  |
 | TM         | Attract              |
 | TM         | Avalanche            |
