@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Celebi](Celebi)&nbsp;&nbsp;&nbsp;&nbsp;[Glaceon](Glaceon)&nbsp;&#8594;
 ## Leafeon
 
-| Version   | Type   | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:--------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Grass  | Leaf Guard, Leaf Guard, Chlorophyll   | 65,  110,  130,   60,   65,   95      | Ground, Ground |
-| Modified  | ---    | Leaf Guard, Natural Cure, Chlorophyll | ---                                   | ---            |
+| Version   | Type   | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:--------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Grass  | Leaf Guard, Leaf Guard, Chlorophyll   | 65   | 110   | 130   | 60    | 65    | 95    | Ground, Ground |
+| Modified  | ---    | Leaf Guard, Natural Cure, Chlorophyll | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

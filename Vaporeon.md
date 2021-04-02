@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Eevee](Eevee)&nbsp;&nbsp;&nbsp;&nbsp;[Jolteon](Jolteon)&nbsp;&#8594;
 ## Vaporeon
 
-| Version   | Type   | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:--------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Water  | Water Absorb, Water Absorb, Hydration | 130,   65,   60,  110,   95,   65     | Ground, Ground |
-| Modified  | ---    | Water Absorb, Drizzle, Hydration      | ---                                   | ---            |
+| Version   | Type   | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:--------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Water  | Water Absorb, Water Absorb, Hydration | 130  | 65    | 60    | 110   | 95    | 65    | Ground, Ground |
+| Modified  | ---    | Water Absorb, Drizzle, Hydration      | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

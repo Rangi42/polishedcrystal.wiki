@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Omastar](Omastar)&nbsp;&nbsp;&nbsp;&nbsp;[Kabutops](Kabutops)&nbsp;&#8594;
 ## Kabuto
 
-| Version   | Type        | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:------------|:-------------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Rock, Water | Swift Swim, Battle Armor, Weak Armor | 30,   80,   90,   55,   45,   55      | Water 1, Water 3 |
-| Modified  | ---         | ---                                  | ---                                   | ---              |
+| Version   | Type        | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:------------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Rock, Water | Swift Swim, Battle Armor, Weak Armor | 30   | 80    | 90    | 55    | 45    | 55    | Water 1, Water 3 |
+| Modified  | ---         | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

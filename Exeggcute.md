@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Electrode](Electrode)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&#8594;
 ## Exeggcute
 
-| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:---------------|:----------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Grass, Psychic | Chlorophyll, Chlorophyll, Harvest | 60,   40,   80,   60,   45,   40      | Plant, Plant |
-| Modified  | ---            | ---                               | ---                                   | ---          |
+| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Grass, Psychic | Chlorophyll, Chlorophyll, Harvest | 60   | 40    | 80    | 60    | 45    | 40    | Plant, Plant |
+| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   | Method       | Evolution              |
 |:-----------------|:-------------|:-----------------------|

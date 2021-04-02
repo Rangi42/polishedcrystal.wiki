@@ -1,10 +1,10 @@
 &#8592;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain)&nbsp;&#8594;
 ## GrimerAlolan
 
-| Version   | Type         | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
-|:----------|:-------------|:----------------------------------|:--------------------------------------|:-----------------------------|
-| Faithful  | Poison, Dark | Poison Touch, Gluttony, Corrosion | 80,   80,   50,   40,   50,   25      | Indeterminate, Indeterminate |
-| Modified  | ---          | ---                               | ---                                   | ---                          |
+| Version   | Type         | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
+|:----------|:-------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
+| Faithful  | Poison, Dark | Poison Touch, Gluttony, Corrosion | 80   | 80    | 50    | 40    | 50    | 25    | Indeterminate, Indeterminate |
+| Modified  | ---          | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
 
 | Evolution Type   |   Method | Evolution   |
 |:-----------------|---------:|:------------|

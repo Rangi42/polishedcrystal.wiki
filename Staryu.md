@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Togekiss](Togekiss)&nbsp;&nbsp;&nbsp;&nbsp;[Starmie](Starmie)&nbsp;&#8594;
 ## Staryu
 
-| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------|:-----------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water  | Illuminate, Natural Cure, Analytic | 30,   45,   55,   70,   55,   85      | Water 3, Water 3 |
-| Modified  | ---    | ---                                | ---                                   | ---              |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water  | Illuminate, Natural Cure, Analytic | 30   | 45    | 55    | 70    | 55    | 85    | Water 3, Water 3 |
+| Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   | Method      | Evolution          |
 |:-----------------|:------------|:-------------------|

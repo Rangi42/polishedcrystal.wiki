@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Honchkrow](Honchkrow)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingGalarian](SlowkingGalarian)&nbsp;&#8594;
 ## SlowkingPlain
 
-| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:---------------|:----------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water, Psychic | Oblivious, Own Tempo, Regenerator | 95,   75,   80,  100,  110,   30      | Monster, Water 1 |
-| Modified  | ---            | ---                               | 95,   75,   80,  100,  120,   30      | ---              |
+| Version   | Type           | Abilities                         |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
+|:----------|:---------------|:----------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
+| Faithful  | Water, Psychic | Oblivious, Own Tempo, Regenerator |   95 |    75 |    80 |   100 |   110 |    30 | Monster, Water 1 |
+| Modified  | ---            | ---                               |   95 |    75 |    80 |   100 |   120 |    30 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

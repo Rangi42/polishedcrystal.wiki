@@ -1,10 +1,10 @@
 &#8592;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&nbsp;&nbsp;&nbsp;[Marill](Marill)&nbsp;&#8594;
 ## RaticateAlolan
 
-| Version   | Type         | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------------|:----------------------------|:--------------------------------------|:---------------|
-| Faithful  | Dark, Normal | Gluttony, Hustle, Thick Fat | 75,   71,   70,   40,   80,   77      | Ground, Ground |
-| Modified  | ---          | ---                         | 85,   81,   70,   40,   80,   87      | ---            |
+| Version   | Type         | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
+|:----------|:-------------|:----------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
+| Faithful  | Dark, Normal | Gluttony, Hustle, Thick Fat |   75 |    71 |    70 |    40 |    80 |    77 | Ground, Ground |
+| Modified  | ---          | ---                         |   85 |    81 |    70 |    40 |    80 |    87 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

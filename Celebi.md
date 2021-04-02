@@ -1,10 +1,10 @@
 &#8592;&nbsp;[HoOh](HoOh)&nbsp;&nbsp;&nbsp;&nbsp;[Leafeon](Leafeon)&nbsp;&#8594;
 ## Celebi
 
-| Version   | Type           | Abilities                                | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:---------------|:-----------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Psychic, Grass | Natural Cure, Natural Cure, Natural Cure | 100,  100,  100,  100,  100,  100     | None, None   |
-| Modified  | Grass, Fairy   | Natural Cure, Natural Cure, Magic Guard  | ---                                   | ---          |
+| Version   | Type           | Abilities                                | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:---------------|:-----------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Psychic, Grass | Natural Cure, Natural Cure, Natural Cure | 100  | 100   | 100   | 100   | 100   | 100   | None, None   |
+| Modified  | Grass, Fairy   | Natural Cure, Natural Cure, Magic Guard  | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

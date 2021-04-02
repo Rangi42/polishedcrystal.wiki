@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Sunflora](Sunflora)&nbsp;&nbsp;&nbsp;&nbsp;[Yanmega](Yanmega)&nbsp;&#8594;
 ## Yanma
 
-| Version   | Type        | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:------------|:----------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug, Flying | Speed Boost, Compound Eyes, Frisk | 65,   65,   45,   75,   45,   95      | Bug, Bug     |
-| Modified  | ---         | ---                               | ---                                   | ---          |
+| Version   | Type        | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Bug, Flying | Speed Boost, Compound Eyes, Frisk | 65   | 65    | 45    | 75    | 45    | 95    | Bug, Bug     |
+| Modified  | ---         | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   | Method       | Evolution          |
 |:-----------------|:-------------|:-------------------|

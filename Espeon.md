@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Quagsire](Quagsire)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon)&nbsp;&#8594;
 ## Espeon
 
-| Version   | Type    | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:--------|:---------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Psychic | Synchronize, Synchronize, Magic Bounce | 65,   65,   60,  130,   95,  110      | Ground, Ground |
-| Modified  | ---     | Synchronize, Magic Guard, Magic Bounce | ---                                   | ---            |
+| Version   | Type    | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:--------|:---------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Psychic | Synchronize, Synchronize, Magic Bounce | 65   | 65    | 60    | 130   | 95    | 110   | Ground, Ground |
+| Modified  | ---     | Synchronize, Magic Guard, Magic Bounce | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

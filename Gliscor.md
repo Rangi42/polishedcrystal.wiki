@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Gligar](Gligar)&nbsp;&nbsp;&nbsp;&nbsp;[Steelix](Steelix)&nbsp;&#8594;
 ## Gliscor
 
-| Version   | Type           | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:---------------|:-------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Ground, Flying | Hyper Cutter, Sand Veil, Poison Heal | 75,   95,  125,   45,   75,   95      | Bug, Bug     |
-| Modified  | ---            | ---                                  | ---                                   | ---          |
+| Version   | Type           | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:---------------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Ground, Flying | Hyper Cutter, Sand Veil, Poison Heal | 75   | 95    | 125   | 45    | 75    | 95    | Bug, Bug     |
+| Modified  | ---            | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

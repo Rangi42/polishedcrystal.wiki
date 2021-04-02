@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Pineco](Pineco)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](Dunsparce)&nbsp;&#8594;
 ## Forretress
 
-| Version   | Type       | Abilities                | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-----------|:-------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug, Steel | Sturdy, Sturdy, Overcoat | 75,   90,  140,   60,   60,   40      | Bug, Bug     |
-| Modified  | ---        | ---                      | ---                                   | ---          |
+| Version   | Type       | Abilities                | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-----------|:-------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Bug, Steel | Sturdy, Sturdy, Overcoat | 75   | 90    | 140   | 60    | 60    | 40    | Bug, Bug     |
+| Modified  | ---        | ---                      | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

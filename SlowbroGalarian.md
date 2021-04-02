@@ -1,10 +1,10 @@
 &#8592;&nbsp;[SlowbroPlain](SlowbroPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Magnemite](Magnemite)&nbsp;&#8594;
 ## SlowbroGalarian
 
-| Version   | Type            | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:----------------|:-----------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Poison, Psychic | Quick Draw, Own Tempo, Regenerator | 95,  100,   95,  100,   70,   30      | Monster, Water 1 |
-| Modified  | ---             | ---                                | 95,  100,  100,  100,   75,   30      | ---              |
+| Version   | Type            | Abilities                          |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
+|:----------|:----------------|:-----------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
+| Faithful  | Poison, Psychic | Quick Draw, Own Tempo, Regenerator |   95 |   100 |    95 |   100 |    70 |    30 | Monster, Water 1 |
+| Modified  | ---             | ---                                |   95 |   100 |   100 |   100 |    75 |    30 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Blissey](Blissey)&nbsp;&nbsp;&nbsp;&nbsp;[Entei](Entei)&nbsp;&#8594;
 ## Raikou
 
-| Version   | Type     | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:---------|:-----------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Electric | Pressure, Pressure, Inner Focus    | 90,   85,   75,  115,  100,  115      | None, None   |
-| Modified  | ---      | Pressure, Inner Focus, Volt Absorb | ---                                   | ---          |
+| Version   | Type     | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:---------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Electric | Pressure, Pressure, Inner Focus    | 90   | 85    | 75    | 115   | 100   | 115   | None, None   |
+| Modified  | ---      | Pressure, Inner Focus, Volt Absorb | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Ditto](Ditto)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](Vaporeon)&nbsp;&#8594;
 ## Eevee
 
-| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:-------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Normal | Run Away, Adaptability, Anticipation | 55,   55,   50,   45,   65,   55      | Ground, Ground |
-| Modified  | ---    | ---                                  | ---                                   | ---            |
+| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Normal | Run Away, Adaptability, Anticipation | 55   | 55    | 50    | 45    | 65    | 55    | Ground, Ground |
+| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   | Method       | Evolution            |
 |:-----------------|:-------------|:---------------------|

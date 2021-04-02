@@ -1,10 +1,10 @@
 &#8592;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Dratini](Dratini)&nbsp;&#8594;
 ## MoltresGalarian
 
-| Version   | Type         | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-------------|:--------------------------|:--------------------------------------|:-------------|
-| Faithful  | Dark, Flying | Berserk, Berserk, Berserk | 90,   85,   90,  100,  125,   90      | None, None   |
-| Modified  | ---          | ---                       | ---                                   | ---          |
+| Version   | Type         | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-------------|:--------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Dark, Flying | Berserk, Berserk, Berserk | 90   | 85    | 90    | 100   | 125   | 90    | None, None   |
+| Modified  | ---          | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

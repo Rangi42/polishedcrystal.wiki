@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Leafeon](Leafeon)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon)&nbsp;&#8594;
 ## Glaceon
 
-| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:-----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Ice    | Snow Cloak, Snow Cloak, Ice Body   | 65,   60,  110,  130,   95,   65      | Ground, Ground |
-| Modified  | ---    | Snow Cloak, Snow Warning, Ice Body | ---                                   | ---            |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Ice    | Snow Cloak, Snow Cloak, Ice Body   | 65   | 60    | 110   | 130   | 95    | 65    | Ground, Ground |
+| Modified  | ---    | Snow Cloak, Snow Warning, Ice Body | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

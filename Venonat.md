@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Parasect](Parasect)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth)&nbsp;&#8594;
 ## Venonat
 
-| Version   | Type        | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:------------|:-------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug, Poison | Compound Eyes, Tinted Lens, Run Away | 60,   55,   50,   40,   55,   45      | Bug, Bug     |
-| Modified  | ---         | ---                                  | ---                                   | ---          |
+| Version   | Type        | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:------------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Bug, Poison | Compound Eyes, Tinted Lens, Run Away | 60   | 55    | 50    | 40    | 55    | 45    | Bug, Bug     |
+| Modified  | ---         | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

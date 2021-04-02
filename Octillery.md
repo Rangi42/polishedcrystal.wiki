@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Remoraid](Remoraid)&nbsp;&nbsp;&nbsp;&nbsp;[Mantine](Mantine)&nbsp;&#8594;
 ## Octillery
 
-| Version   | Type        | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:------------|:----------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water       | Suction Cups, Sniper, Moody | 75,  105,   75,  105,   75,   45      | Water 1, Water 2 |
-| Modified  | Water, Fire | ---                         | ---                                   | ---              |
+| Version   | Type        | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:------------|:----------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water       | Suction Cups, Sniper, Moody | 75   | 105   | 75    | 105   | 75    | 45    | Water 1, Water 2 |
+| Modified  | Water, Fire | ---                         | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Level      | Move                  |
 |:-----------|:----------------------|

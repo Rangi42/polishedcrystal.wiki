@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Octillery](Octillery)&nbsp;&nbsp;&nbsp;&nbsp;[Skarmory](Skarmory)&nbsp;&#8594;
 ## Mantine
 
-| Version   | Type          | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:--------------|:-------------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water, Flying | Swift Swim, Water Absorb, Water Veil | 85,   40,   70,   80,  140,   70      | Water 1, Water 1 |
-| Modified  | ---           | ---                                  | ---                                   | ---              |
+| Version   | Type          | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:--------------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water, Flying | Swift Swim, Water Absorb, Water Veil | 85   | 40    | 70    | 80    | 140   | 70    | Water 1, Water 1 |
+| Modified  | ---           | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

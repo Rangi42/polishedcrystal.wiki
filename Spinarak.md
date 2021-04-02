@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Ledian](Ledian)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](Ariados)&nbsp;&#8594;
 ## Spinarak
 
-| Version   | Type        | Abilities               | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:------------|:------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug, Poison | Swarm, Insomnia, Sniper | 40,   60,   40,   40,   40,   30      | Bug, Bug     |
-| Modified  | ---         | ---                     | ---                                   | ---          |
+| Version   | Type        | Abilities               | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:------------|:------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Bug, Poison | Swarm, Insomnia, Sniper | 40   | 60    | 40    | 40    | 40    | 30    | Bug, Bug     |
+| Modified  | ---         | ---                     | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Abra](Abra)&nbsp;&nbsp;&nbsp;&nbsp;[Alakazam](Alakazam)&nbsp;&#8594;
 ## Kadabra
 
-| Version   | Type    | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
-|:----------|:--------|:--------------------------------|:--------------------------------------|:-----------------------|
-| Faithful  | Psychic | Synchronize, Magic Guard, Trace | 40,   35,   30,  120,   70,  105      | Humanshape, Humanshape |
-| Modified  | ---     | ---                             | ---                                   | ---                    |
+| Version   | Type    | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
+|:----------|:--------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
+| Faithful  | Psychic | Synchronize, Magic Guard, Trace | 40   | 35    | 30    | 120   | 70    | 105   | Humanshape, Humanshape |
+| Modified  | ---     | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
 
 | Evolution Type   | Method     | Evolution            |
 |:-----------------|:-----------|:---------------------|

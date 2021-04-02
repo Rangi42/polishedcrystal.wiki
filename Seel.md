@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Dodrio](Dodrio)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](Dewgong)&nbsp;&#8594;
 ## Seel
 
-| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
-|:----------|:-------|:-------------------------------|:--------------------------------------|:----------------|
-| Faithful  | Water  | Thick Fat, Hydration, Ice Body | 65,   45,   55,   45,   70,   45      | Water 1, Ground |
-| Modified  | ---    | ---                            | ---                                   | ---             |
+| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
+|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
+| Faithful  | Water  | Thick Fat, Hydration, Ice Body | 65   | 45    | 55    | 45    | 70    | 45    | Water 1, Ground |
+| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

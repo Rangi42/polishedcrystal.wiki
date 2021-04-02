@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Zubat](Zubat)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](Oddish)&nbsp;&#8594;
 ## Golbat
 
-| Version   | Type           | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------------|:---------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 75,   80,   70,   65,   75,   90      | Flying, Flying |
-| Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---                                   | ---            |
+| Version   | Type           | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------------|:---------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 75   | 80    | 70    | 65    | 75    | 90    | Flying, Flying |
+| Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   | Method     | Evolution        |
 |:-----------------|:-----------|:-----------------|

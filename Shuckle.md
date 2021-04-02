@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Scizor](Scizor)&nbsp;&nbsp;&nbsp;&nbsp;[Heracross](Heracross)&nbsp;&#8594;
 ## Shuckle
 
-| Version   | Type      | Abilities                  | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:----------|:---------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug, Rock | Sturdy, Gluttony, Contrary | 20,   10,  230,   10,  230,   05      | Bug, Bug     |
-| Modified  | ---       | ---                        | ---                                   | ---          |
+| Version   | Type      | Abilities                  | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:----------|:---------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Bug, Rock | Sturdy, Gluttony, Contrary | 20   | 10    | 230   | 10    | 230   | 05    | Bug, Bug     |
+| Modified  | ---       | ---                        | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

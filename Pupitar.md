@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Larvitar](Larvitar)&nbsp;&nbsp;&nbsp;&nbsp;[Tyranitar](Tyranitar)&nbsp;&#8594;
 ## Pupitar
 
-| Version   | Type         | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------------|:-----------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Rock, Ground | Shed Skin, Shed Skin, Shed Skin    | 70,   84,   70,   65,   70,   51      | Monster, Monster |
-| Modified  | ---          | Shed Skin, Shed Skin, Battle Armor | ---                                   | ---              |
+| Version   | Type         | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Rock, Ground | Shed Skin, Shed Skin, Shed Skin    | 70   | 84    | 70    | 65    | 70    | 51    | Monster, Monster |
+| Modified  | ---          | Shed Skin, Shed Skin, Battle Armor | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

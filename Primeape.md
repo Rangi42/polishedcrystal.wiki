@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Mankey](Mankey)&nbsp;&nbsp;&nbsp;&nbsp;[Growlithe](Growlithe)&nbsp;&#8594;
 ## Primeape
 
-| Version   | Type     | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------|:--------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Fighting | Vital Spirit, Anger Point, Defiant    | 65,  105,   60,   60,   70,   95      | Ground, Ground |
-| Modified  | ---      | Gorilla Tactics, Anger Point, Defiant | ---                                   | ---            |
+| Version   | Type     | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------|:--------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Fighting | Vital Spirit, Anger Point, Defiant    | 65   | 105   | 60    | 60    | 70    | 95    | Ground, Ground |
+| Modified  | ---      | Gorilla Tactics, Anger Point, Defiant | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

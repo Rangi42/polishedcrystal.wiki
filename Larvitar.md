@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Suicune](Suicune)&nbsp;&nbsp;&nbsp;&nbsp;[Pupitar](Pupitar)&nbsp;&#8594;
 ## Larvitar
 
-| Version   | Type         | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------------|:------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Rock, Ground | Guts, Guts, Sand Veil         | 50,   64,   50,   45,   50,   41      | Monster, Monster |
-| Modified  | ---          | Guts, Battle Armor, Sand Veil | ---                                   | ---              |
+| Version   | Type         | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------------|:------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Rock, Ground | Guts, Guts, Sand Veil         | 50   | 64    | 50    | 45    | 50    | 41    | Monster, Monster |
+| Modified  | ---          | Guts, Battle Armor, Sand Veil | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

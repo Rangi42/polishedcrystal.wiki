@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Politoed](Politoed)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora)&nbsp;&#8594;
 ## Sunkern
 
-| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-------|:-------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Grass  | Chlorophyll, Solar Power, Early Bird | 30,   30,   30,   30,   30,   30      | Plant, Plant |
-| Modified  | ---    | ---                                  | ---                                   | ---          |
+| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Grass  | Chlorophyll, Solar Power, Early Bird | 30   | 30    | 30    | 30    | 30    | 30    | Plant, Plant |
+| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   | Method    | Evolution            |
 |:-----------------|:----------|:---------------------|

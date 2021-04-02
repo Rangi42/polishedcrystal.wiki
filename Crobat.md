@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Ariados](Ariados)&nbsp;&nbsp;&nbsp;&nbsp;[Chinchou](Chinchou)&nbsp;&#8594;
 ## Crobat
 
-| Version   | Type           | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------------|:---------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 85,   90,   80,   70,   80,  130      | Flying, Flying |
-| Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---                                   | ---            |
+| Version   | Type           | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------------|:---------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 85   | 90    | 80    | 70    | 80    | 130   | Flying, Flying |
+| Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Seadra](Seadra)&nbsp;&nbsp;&nbsp;&nbsp;[Togetic](Togetic)&nbsp;&#8594;
 ## Togepi
 
-| Version   | Type   | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-------|:---------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Fairy  | Hustle, Serene Grace, Super Luck | 35,   20,   65,   40,   65,   20      | None, None   |
-| Modified  | ---    | ---                              | ---                                   | ---          |
+| Version   | Type   | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Fairy  | Hustle, Serene Grace, Super Luck | 35   | 20    | 65    | 40    | 65    | 20    | None, None   |
+| Modified  | ---    | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   | Method     | Evolution          |
 |:-----------------|:-----------|:-------------------|

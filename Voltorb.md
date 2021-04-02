@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Kingler](Kingler)&nbsp;&nbsp;&nbsp;&nbsp;[Electrode](Electrode)&nbsp;&#8594;
 ## Voltorb
 
-| Version   | Type     | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:---------|:------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Electric | Soundproof, Static, Aftermath | 40,   30,   50,   55,   55,  100      | Mineral, Mineral |
-| Modified  | ---      | ---                           | ---                                   | ---              |
+| Version   | Type     | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:---------|:------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Electric | Soundproof, Static, Aftermath | 40   | 30    | 50    | 55    | 55    | 100   | Mineral, Mineral |
+| Modified  | ---      | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

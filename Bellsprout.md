@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Machamp](Machamp)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](Weepinbell)&nbsp;&#8594;
 ## Bellsprout
 
-| Version   | Type          | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:--------------|:-----------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony | 50,   75,   35,   70,   30,   40      | Plant, Plant |
-| Modified  | ---           | ---                                | ---                                   | ---          |
+| Version   | Type          | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:--------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony | 50   | 75    | 35    | 70    | 30    | 40    | Plant, Plant |
+| Modified  | ---           | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   |   Method | Evolution                |
 |:-----------------|---------:|:-------------------------|

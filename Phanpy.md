@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Kingdra](Kingdra)&nbsp;&nbsp;&nbsp;&nbsp;[Donphan](Donphan)&nbsp;&#8594;
 ## Phanpy
 
-| Version   | Type   | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:--------------------------|:--------------------------------------|:---------------|
-| Faithful  | Ground | Pickup, Pickup, Sand Veil | 90,   60,   60,   40,   40,   40      | Ground, Ground |
-| Modified  | ---    | ---                       | ---                                   | ---            |
+| Version   | Type   | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:--------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Ground | Pickup, Pickup, Sand Veil | 90   | 60    | 60    | 40    | 40    | 40    | Ground, Ground |
+| Modified  | ---    | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

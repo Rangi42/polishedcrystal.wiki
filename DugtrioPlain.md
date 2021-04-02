@@ -1,10 +1,10 @@
 &#8592;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&#8594;
 ## DugtrioPlain
 
-| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Ground | Sand Veil, Arena Trap, Sand Force | 35,  100,   50,   50,   70,  120      | Ground, Ground |
-| Modified  | ---    | ---                               | ---                                   | ---            |
+| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Ground | Sand Veil, Arena Trap, Sand Force | 35   | 100   | 50    | 50    | 70    | 120   | Ground, Ground |
+| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

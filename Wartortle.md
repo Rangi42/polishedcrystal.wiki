@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Squirtle](Squirtle)&nbsp;&nbsp;&nbsp;&nbsp;[Blastoise](Blastoise)&nbsp;&#8594;
 ## Wartortle
 
-| Version   | Type   | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------|:--------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water  | Torrent, Rain Dish, Shell Armor | 59,   63,   80,   65,   80,   58      | Monster, Water 1 |
-| Modified  | ---    | ---                             | ---                                   | ---              |
+| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water  | Torrent, Rain Dish, Shell Armor | 59   | 63    | 80    | 65    | 80    | 58    | Monster, Water 1 |
+| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

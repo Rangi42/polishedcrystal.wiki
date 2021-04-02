@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Skarmory](Skarmory)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom)&nbsp;&#8594;
 ## Houndour
 
-| Version   | Type       | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-----------|:--------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Dark, Fire | Early Bird, Flash Fire, Unnerve | 45,   60,   30,   80,   50,   65      | Ground, Ground |
-| Modified  | ---        | ---                             | ---                                   | ---            |
+| Version   | Type       | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-----------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Dark, Fire | Early Bird, Flash Fire, Unnerve | 45   | 60    | 30    | 80    | 50    | 65    | Ground, Ground |
+| Modified  | ---        | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

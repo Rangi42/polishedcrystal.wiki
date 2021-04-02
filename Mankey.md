@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Golduck](Golduck)&nbsp;&nbsp;&nbsp;&nbsp;[Primeape](Primeape)&nbsp;&#8594;
 ## Mankey
 
-| Version   | Type     | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------|:-----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Fighting | Vital Spirit, Anger Point, Defiant | 40,   80,   35,   35,   45,   70      | Ground, Ground |
-| Modified  | ---      | ---                                | ---                                   | ---            |
+| Version   | Type     | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Fighting | Vital Spirit, Anger Point, Defiant | 40   | 80    | 35    | 35    | 45    | 70    | Ground, Ground |
+| Modified  | ---      | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

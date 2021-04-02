@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Doduo](Doduo)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](Seel)&nbsp;&#8594;
 ## Dodrio
 
-| Version   | Type           | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------------|:-----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Normal, Flying | Run Away, Early Bird, Tangled Feet | 60,  110,   70,   60,   60,  110      | Flying, Flying |
-| Modified  | ---            | ---                                | ---                                   | ---            |
+| Version   | Type           | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Normal, Flying | Run Away, Early Bird, Tangled Feet | 60   | 110   | 70    | 60    | 60    | 110   | Flying, Flying |
+| Modified  | ---            | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

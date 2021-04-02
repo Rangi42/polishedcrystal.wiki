@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Charizard](Charizard)&nbsp;&nbsp;&nbsp;&nbsp;[Wartortle](Wartortle)&nbsp;&#8594;
 ## Squirtle
 
-| Version   | Type   | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------|:--------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water  | Torrent, Rain Dish, Shell Armor | 44,   48,   65,   50,   64,   43      | Monster, Water 1 |
-| Modified  | ---    | ---                             | ---                                   | ---              |
+| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water  | Torrent, Rain Dish, Shell Armor | 44   | 48    | 65    | 50    | 64    | 43    | Monster, Water 1 |
+| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

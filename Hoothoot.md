@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Furret](Furret)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl)&nbsp;&#8594;
 ## Hoothoot
 
-| Version   | Type           | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------------|:--------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Normal, Flying | Insomnia, Keen Eye, Tinted Lens | 60,   30,   30,   36,   56,   50      | Flying, Flying |
-| Modified  | ---            | ---                             | ---                                   | ---            |
+| Version   | Type           | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Normal, Flying | Insomnia, Keen Eye, Tinted Lens | 60   | 30    | 30    | 36    | 56    | 50    | Flying, Flying |
+| Modified  | ---            | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

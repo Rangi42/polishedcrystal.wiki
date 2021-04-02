@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Natu](Natu)&nbsp;&nbsp;&nbsp;&nbsp;[Mareep](Mareep)&nbsp;&#8594;
 ## Xatu
 
-| Version   | Type            | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:----------------|:--------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Psychic, Flying | Synchronize, Early Bird, Magic Bounce | 65,   75,   70,   95,   70,   95      | Flying, Flying |
-| Modified  | ---             | ---                                   | 65,   75,   70,  100,   70,  100      | ---            |
+| Version   | Type            | Abilities                             |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
+|:----------|:----------------|:--------------------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
+| Faithful  | Psychic, Flying | Synchronize, Early Bird, Magic Bounce |   65 |    75 |    70 |    95 |    70 |    95 | Flying, Flying |
+| Modified  | ---             | ---                                   |   65 |    75 |    70 |   100 |    70 |   100 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

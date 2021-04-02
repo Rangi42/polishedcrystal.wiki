@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Tyrogue](Tyrogue)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](Elekid)&nbsp;&#8594;
 ## Hitmontop
 
-| Version   | Type     | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
-|:----------|:---------|:----------------------------------|:--------------------------------------|:-----------------------|
-| Faithful  | Fighting | Intimidate, Technician, Steadfast | 50,   95,   95,   35,  110,   70      | Humanshape, Humanshape |
-| Modified  | ---      | ---                               | ---                                   | ---                    |
+| Version   | Type     | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
+|:----------|:---------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
+| Faithful  | Fighting | Intimidate, Technician, Steadfast | 50   | 95    | 95    | 35    | 110   | 70    | Humanshape, Humanshape |
+| Modified  | ---      | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
 
 | Level      | Move         |
 |:-----------|:-------------|

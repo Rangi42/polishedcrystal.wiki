@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Nidoking](Nidoking)&nbsp;&nbsp;&nbsp;&nbsp;[Clefable](Clefable)&nbsp;&#8594;
 ## Clefairy
 
-| Version   | Type   | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-------|:------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Fairy  | Cute Charm, Magic Guard, Cute Charm | 70,   45,   48,   60,   65,   35      | Fairy, Fairy |
-| Modified  | ---    | ---                                 | ---                                   | ---          |
+| Version   | Type   | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-------|:------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Fairy  | Cute Charm, Magic Guard, Cute Charm | 70   | 45    | 48    | 60    | 65    | 35    | Fairy, Fairy |
+| Modified  | ---    | ---                                 | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   | Method     | Evolution            |
 |:-----------------|:-----------|:---------------------|

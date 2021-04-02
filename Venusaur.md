@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Ivysaur](Ivysaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmander](Charmander)&nbsp;&#8594;
 ## Venusaur
 
-| Version   | Type          | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:--------------|:---------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Grass, Poison | Overgrow, Chlorophyll, Thick Fat | 80,   82,   83,  100,  100,   80      | Monster, Plant |
-| Modified  | ---           | ---                              | ---                                   | ---            |
+| Version   | Type          | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:--------------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Grass, Poison | Overgrow, Chlorophyll, Thick Fat | 80   | 82    | 83    | 100   | 100   | 80    | Monster, Plant |
+| Modified  | ---           | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

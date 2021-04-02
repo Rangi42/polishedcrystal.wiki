@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Poliwag](Poliwag)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwrath](Poliwrath)&nbsp;&#8594;
 ## Poliwhirl
 
-| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------|:-------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water  | Water Absorb, Damp, Swift Swim | 65,   65,   65,   50,   50,   90      | Water 1, Water 1 |
-| Modified  | ---    | ---                            | ---                                   | ---              |
+| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water  | Water Absorb, Damp, Swift Swim | 65   | 65    | 65    | 50    | 50    | 90    | Water 1, Water 1 |
+| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   | Method      | Evolution              |
 |:-----------------|:------------|:-----------------------|

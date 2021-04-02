@@ -1,10 +1,10 @@
 &#8592;&nbsp;[RapidashPlain](RapidashPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokePlain](SlowpokePlain)&nbsp;&#8594;
 ## RapidashGalarian
 
-| Version   | Type           | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------------|:------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Psychic, Fairy | Run Away, Pastel Veil, Anticipation | 65,  100,   70,   80,   80,  105      | Ground, Ground |
-| Modified  | ---            | ---                                 | ---                                   | ---            |
+| Version   | Type           | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------------|:------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Psychic, Fairy | Run Away, Pastel Veil, Anticipation | 65   | 100   | 70    | 80    | 80    | 105   | Ground, Ground |
+| Modified  | ---            | ---                                 | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

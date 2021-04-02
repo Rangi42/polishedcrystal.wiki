@@ -1,10 +1,10 @@
 &#8592;&nbsp;[NidoranF](NidoranF)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoqueen](Nidoqueen)&nbsp;&#8594;
 ## Nidorina
 
-| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
-|:----------|:-------|:------------------------------|:--------------------------------------|:----------------|
-| Faithful  | Poison | Poison Point, Rivalry, Hustle | 70,   62,   67,   55,   55,   56      | Monster, Ground |
-| Modified  | ---    | ---                           | ---                                   | ---             |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
+| Faithful  | Poison | Poison Point, Rivalry, Hustle | 70   | 62    | 67    | 55    | 55    | 56    | Monster, Ground |
+| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
 
 | Evolution Type   | Method     | Evolution              |
 |:-----------------|:-----------|:-----------------------|

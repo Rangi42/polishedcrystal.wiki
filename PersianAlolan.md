@@ -1,10 +1,10 @@
 &#8592;&nbsp;[PersianPlain](PersianPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Psyduck](Psyduck)&nbsp;&#8594;
 ## PersianAlolan
 
-| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Dark   | Fur Coat, Technician, Rattled | 65,   60,   60,   75,   65,  115      | Ground, Ground |
-| Modified  | ---    | ---                           | ---                                   | ---            |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Dark   | Fur Coat, Technician, Rattled | 65   | 60    | 60    | 75    | 65    | 115   | Ground, Ground |
+| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

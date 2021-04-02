@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Haunter](Haunter)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix)&nbsp;&#8594;
 ## Gengar
 
-| Version   | Type          | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
-|:----------|:--------------|:-------------------------------------|:--------------------------------------|:-----------------------------|
-| Faithful  | Ghost, Poison | Cursed Body, Cursed Body, Shadow Tag | 60,   65,   60,  130,   75,  110      | Indeterminate, Indeterminate |
-| Modified  | ---           | Cursed Body, Levitate, Shadow Tag    | ---                                   | ---                          |
+| Version   | Type          | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
+|:----------|:--------------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
+| Faithful  | Ghost, Poison | Cursed Body, Cursed Body, Shadow Tag | 60   | 65    | 60    | 130   | 75    | 110   | Indeterminate, Indeterminate |
+| Modified  | ---           | Cursed Body, Levitate, Shadow Tag    | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
 
 | Level      | Move         |
 |:-----------|:-------------|

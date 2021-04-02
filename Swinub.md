@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Magcargo](Magcargo)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine)&nbsp;&#8594;
 ## Swinub
 
-| Version   | Type        | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:------------|:---------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 50,   50,   40,   30,   30,   50      | Ground, Ground |
-| Modified  | ---         | ---                              | ---                                   | ---            |
+| Version   | Type        | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:------------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 50   | 50    | 40    | 30    | 30    | 50    | Ground, Ground |
+| Modified  | ---         | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

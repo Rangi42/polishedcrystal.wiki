@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Kabutops](Kabutops)&nbsp;&nbsp;&nbsp;&nbsp;[Snorlax](Snorlax)&nbsp;&#8594;
 ## Aerodactyl
 
-| Version   | Type         | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------------|:--------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Rock, Flying | Rock Head, Unnerve, Tough Claws | 80,  105,   65,   60,   75,  130      | Flying, Flying |
-| Modified  | ---          | ---                             | ---                                   | ---            |
+| Version   | Type         | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Rock, Flying | Rock Head, Unnerve, Tough Claws | 80   | 105   | 65    | 60    | 75    | 130   | Flying, Flying |
+| Modified  | ---          | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

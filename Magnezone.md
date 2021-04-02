@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Munchlax](Munchlax)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior)&nbsp;&#8594;
 ## Magnezone
 
-| Version   | Type            | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:----------------|:--------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 70,   70,  115,  130,   90,   60      | Mineral, Mineral |
-| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---                                   | ---              |
+| Version   | Type            | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:----------------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 70   | 70    | 115   | 130   | 90    | 60    | Mineral, Mineral |
+| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

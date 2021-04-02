@@ -1,10 +1,10 @@
 &#8592;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&#8594;
 ## GravelerAlolan
 
-| Version   | Type           | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:---------------|:-------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 55,   95,  115,   45,   45,   35      | Mineral, Mineral |
-| Modified  | ---            | ---                            | ---                                   | ---              |
+| Version   | Type           | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:---------------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 55   | 95    | 115   | 45    | 45    | 35    | Mineral, Mineral |
+| Modified  | ---            | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   | Method     | Evolution      |
 |:-----------------|:-----------|:---------------|

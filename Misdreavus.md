@@ -1,10 +1,10 @@
 &#8592;&nbsp;[SlowkingGalarian](SlowkingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Mismagius](Mismagius)&nbsp;&#8594;
 ## Misdreavus
 
-| Version   | Type   | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
-|:----------|:-------|:-----------------------------|:--------------------------------------|:-----------------------------|
-| Faithful  | Ghost  | Levitate, Levitate, Levitate | 60,   60,   60,   85,   85,   85      | Indeterminate, Indeterminate |
-| Modified  | ---    | ---                          | ---                                   | ---                          |
+| Version   | Type   | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
+|:----------|:-------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
+| Faithful  | Ghost  | Levitate, Levitate, Levitate | 60   | 60    | 60    | 85    | 85    | 85    | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
 
 | Evolution Type   | Method     | Evolution              |
 |:-----------------|:-----------|:-----------------------|

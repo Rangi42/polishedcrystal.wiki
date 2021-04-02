@@ -1,10 +1,10 @@
 &#8592;&nbsp;[SandshrewAlolan](SandshrewAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashAlolan](SandslashAlolan)&nbsp;&#8594;
 ## SandslashPlain
 
-| Version   | Type   | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:--------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Ground | Sand Veil, Sand Veil, Sand Rush | 75,  100,  110,   45,   55,   65      | Ground, Ground |
-| Modified  | ---    | ---                             | ---                                   | ---            |
+| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Ground | Sand Veil, Sand Veil, Sand Rush | 75   | 100   | 110   | 45    | 55    | 65    | Ground, Ground |
+| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[MukPlain](MukPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Shellder](Shellder)&nbsp;&#8594;
 ## MukAlolan
 
-| Version   | Type         | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
-|:----------|:-------------|:----------------------------------|:--------------------------------------|:-----------------------------|
-| Faithful  | Poison, Dark | Poison Touch, Gluttony, Corrosion | 105,  105,   75,   65,  100,   50     | Indeterminate, Indeterminate |
-| Modified  | ---          | ---                               | ---                                   | ---                          |
+| Version   | Type         | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
+|:----------|:-------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
+| Faithful  | Poison, Dark | Poison Touch, Gluttony, Corrosion | 105  | 105   | 75    | 65    | 100   | 50    | Indeterminate, Indeterminate |
+| Modified  | ---          | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Sentret](Sentret)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](Hoothoot)&nbsp;&#8594;
 ## Furret
 
-| Version   | Type   | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:--------------------------|:--------------------------------------|:---------------|
-| Faithful  | Normal | Run Away, Keen Eye, Frisk | 85,   76,   64,   45,   55,   90      | Ground, Ground |
-| Modified  | ---    | ---                       | 85,   86,   64,   45,   55,  108      | ---            |
+| Version   | Type   | Abilities                 |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
+|:----------|:-------|:--------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
+| Faithful  | Normal | Run Away, Keen Eye, Frisk |   85 |    76 |    64 |    45 |    55 |    90 | Ground, Ground |
+| Modified  | ---    | ---                       |   85 |    86 |    64 |    45 |    55 |   108 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Paras](Paras)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat)&nbsp;&#8594;
 ## Parasect
 
-| Version   | Type       | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-----------|:-----------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug, Grass | Effect Spore, Dry Skin, Damp | 60,   95,   80,   60,   80,   30      | Bug, Plant   |
-| Modified  | ---        | ---                          | 60,  115,  100,   60,   80,   30      | ---          |
+| Version   | Type       | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
+|:----------|:-----------|:-----------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
+| Faithful  | Bug, Grass | Effect Spore, Dry Skin, Damp |   60 |    95 |    80 |    60 |    80 |    30 | Bug, Plant   |
+| Modified  | ---        | ---                          |   60 |   115 |   100 |    60 |    80 |    30 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

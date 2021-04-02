@@ -1,10 +1,10 @@
 &#8592;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MukAlolan](MukAlolan)&nbsp;&#8594;
 ## MukPlain
 
-| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
-|:----------|:-------|:----------------------------------|:--------------------------------------|:-----------------------------|
-| Faithful  | Poison | Stench, Sticky Hold, Poison Touch | 105,  105,   75,   65,  100,   50     | Indeterminate, Indeterminate |
-| Modified  | ---    | ---                               | ---                                   | ---                          |
+| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
+|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
+| Faithful  | Poison | Stench, Sticky Hold, Poison Touch | 105  | 105   | 75    | 65    | 100   | 50    | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
 
 | Level      | Move         |
 |:-----------|:-------------|

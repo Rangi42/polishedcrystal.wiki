@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Arcanine](Arcanine)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&#8594;
 ## Poliwag
 
-| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------|:-------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water  | Water Absorb, Damp, Swift Swim | 40,   50,   40,   40,   40,   90      | Water 1, Water 1 |
-| Modified  | ---    | ---                            | ---                                   | ---              |
+| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water  | Water Absorb, Damp, Swift Swim | 40   | 50    | 40    | 40    | 40    | 90    | Water 1, Water 1 |
+| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

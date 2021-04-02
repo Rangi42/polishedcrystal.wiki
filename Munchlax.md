@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Pichu](Pichu)&nbsp;&nbsp;&nbsp;&nbsp;[Magnezone](Magnezone)&nbsp;&#8594;
 ## Munchlax
 
-| Version   | Type   | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-------|:----------------------------|:--------------------------------------|:-------------|
-| Faithful  | Normal | Pickup, Thick Fat, Gluttony | 135,   85,   45,   40,   85,    5     | None, None   |
-| Modified  | ---    | ---                         | ---                                   | ---          |
+| Version   | Type   | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-------|:----------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Normal | Pickup, Thick Fat, Gluttony | 135  | 85    | 45    | 40    | 85    | 5     | None, None   |
+| Modified  | ---    | ---                         | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   | Method     | Evolution          |
 |:-----------------|:-----------|:-------------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&#8594;
 ## SlowbroPlain
 
-| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:---------------|:----------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water, Psychic | Oblivious, Own Tempo, Regenerator | 95,   75,  110,  100,   80,   30      | Monster, Water 1 |
-| Modified  | ---            | ---                               | 95,   75,  120,  100,   80,   30      | ---              |
+| Version   | Type           | Abilities                         |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
+|:----------|:---------------|:----------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
+| Faithful  | Water, Psychic | Oblivious, Own Tempo, Regenerator |   95 |    75 |   110 |   100 |    80 |    30 | Monster, Water 1 |
+| Modified  | ---            | ---                               |   95 |    75 |   120 |   100 |    80 |    30 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

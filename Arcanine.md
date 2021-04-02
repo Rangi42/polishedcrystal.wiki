@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Growlithe](Growlithe)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwag](Poliwag)&nbsp;&#8594;
 ## Arcanine
 
-| Version   | Type   | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Fire   | Intimidate, Flash Fire, Justified | 90,  110,   80,  100,   80,   95      | Ground, Ground |
-| Modified  | ---    | ---                               | ---                                   | ---            |
+| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Fire   | Intimidate, Flash Fire, Justified | 90   | 110   | 80    | 100   | 80    | 95    | Ground, Ground |
+| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

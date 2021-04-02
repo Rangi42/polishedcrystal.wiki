@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Pupitar](Pupitar)&nbsp;&nbsp;&nbsp;&nbsp;[Lugia](Lugia)&nbsp;&#8594;
 ## Tyranitar
 
-| Version   | Type       | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-----------|:-----------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Rock, Dark | Sand Stream, Sand Stream, Unnerve  | 100,  134,  110,   95,  100,   61     | Monster, Monster |
-| Modified  | ---        | Sand Stream, Battle Armor, Unnerve | ---                                   | ---              |
+| Version   | Type       | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-----------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Rock, Dark | Sand Stream, Sand Stream, Unnerve  | 100  | 134   | 110   | 95    | 100   | 61    | Monster, Monster |
+| Modified  | ---        | Sand Stream, Battle Armor, Unnerve | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

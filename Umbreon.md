@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Espeon](Espeon)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](Murkrow)&nbsp;&#8594;
 ## Umbreon
 
-| Version   | Type   | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:--------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Dark   | Synchronize, Synchronize, Inner Focus | 95,   65,  110,   60,  130,   65      | Ground, Ground |
-| Modified  | ---    | Synchronize, Magic Guard, Inner Focus | ---                                   | ---            |
+| Version   | Type   | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:--------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Dark   | Synchronize, Synchronize, Inner Focus | 95   | 65    | 110   | 60    | 130   | 65    | Ground, Ground |
+| Modified  | ---    | Synchronize, Magic Guard, Inner Focus | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

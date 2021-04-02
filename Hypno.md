@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Drowzee](Drowzee)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](Krabby)&nbsp;&#8594;
 ## Hypno
 
-| Version   | Type    | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
-|:----------|:--------|:--------------------------------|:--------------------------------------|:-----------------------|
-| Faithful  | Psychic | Insomnia, Forewarn, Inner Focus | 85,   73,   70,   73,  115,   67      | Humanshape, Humanshape |
-| Modified  | ---     | ---                             | ---                                   | ---                    |
+| Version   | Type    | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
+|:----------|:--------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
+| Faithful  | Psychic | Insomnia, Forewarn, Inner Focus | 85   | 73    | 70    | 73    | 115   | 67    | Humanshape, Humanshape |
+| Modified  | ---     | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
 
 | Level      | Move         |
 |:-----------|:-------------|

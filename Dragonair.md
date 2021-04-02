@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Dratini](Dratini)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite)&nbsp;&#8594;
 ## Dragonair
 
-| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
-|:----------|:-------|:-----------------------------------|:--------------------------------------|:----------------|
-| Faithful  | Dragon | Shed Skin, Shed Skin, Marvel Scale | 61,   84,   65,   70,   70,   70      | Water 1, Dragon |
-| Modified  | ---    | ---                                | ---                                   | ---             |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
+| Faithful  | Dragon | Shed Skin, Shed Skin, Marvel Scale | 61   | 84    | 65    | 70    | 70    | 70    | Water 1, Dragon |
+| Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[MarowakAlolan](MarowakAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&#8594;
 ## Hitmonlee
 
-| Version   | Type     | Abilities                  | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
-|:----------|:---------|:---------------------------|:--------------------------------------|:-----------------------|
-| Faithful  | Fighting | Limber, Reckless, Unburden | 50,  120,   53,   35,  110,   87      | Humanshape, Humanshape |
-| Modified  | ---      | ---                        | ---                                   | ---                    |
+| Version   | Type     | Abilities                  | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
+|:----------|:---------|:---------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
+| Faithful  | Fighting | Limber, Reckless, Unburden | 50   | 120   | 53    | 35    | 110   | 87    | Humanshape, Humanshape |
+| Modified  | ---      | ---                        | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
 
 | Level      | Move                  |
 |:-----------|:----------------------|

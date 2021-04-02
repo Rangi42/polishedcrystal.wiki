@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Girafarig](Girafarig)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](Forretress)&nbsp;&#8594;
 ## Pineco
 
-| Version   | Type   | Abilities                | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-------|:-------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug    | Sturdy, Sturdy, Overcoat | 50,   65,   90,   35,   35,   15      | Bug, Bug     |
-| Modified  | ---    | ---                      | ---                                   | ---          |
+| Version   | Type   | Abilities                | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-------|:-------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Bug    | Sturdy, Sturdy, Overcoat | 50   | 65    | 90    | 35    | 35    | 15    | Bug, Bug     |
+| Modified  | ---    | ---                      | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   |   Method | Evolution                |
 |:-----------------|---------:|:-------------------------|

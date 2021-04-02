@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Chikorita](Chikorita)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](Meganium)&nbsp;&#8594;
 ## Bayleef
 
-| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:-----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Grass  | Overgrow, Overgrow, Leaf Guard     | 60,   62,   80,   63,   80,   60      | Monster, Plant |
-| Modified  | ---    | Overgrow, Natural Cure, Leaf Guard | ---                                   | ---            |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Grass  | Overgrow, Overgrow, Leaf Guard     | 60   | 62    | 80    | 63    | 80    | 60    | Monster, Plant |
+| Modified  | ---    | Overgrow, Natural Cure, Leaf Guard | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

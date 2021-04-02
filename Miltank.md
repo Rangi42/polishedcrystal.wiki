@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Magmortar](Magmortar)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey)&nbsp;&#8594;
 ## Miltank
 
-| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:-------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Normal | Thick Fat, Scrappy, Sap Sipper | 95,   80,  105,   40,   70,  100      | Ground, Ground |
-| Modified  | ---    | ---                            | ---                                   | ---            |
+| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Normal | Thick Fat, Scrappy, Sap Sipper | 95   | 80    | 105   | 40    | 70    | 100   | Ground, Ground |
+| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

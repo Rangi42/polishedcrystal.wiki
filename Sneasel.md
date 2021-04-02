@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Heracross](Heracross)&nbsp;&nbsp;&nbsp;&nbsp;[Weavile](Weavile)&nbsp;&#8594;
 ## Sneasel
 
-| Version   | Type      | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:----------|:----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Dark, Ice | Inner Focus, Keen Eye, Pickpocket | 55,   95,   55,   35,   75,  115      | Ground, Ground |
-| Modified  | ---       | ---                               | ---                                   | ---            |
+| Version   | Type      | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:----------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Dark, Ice | Inner Focus, Keen Eye, Pickpocket | 55   | 95    | 55    | 35    | 75    | 115   | Ground, Ground |
+| Modified  | ---       | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   | Method     | Evolution          |
 |:-----------------|:-----------|:-------------------|

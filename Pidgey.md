@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Beedrill](Beedrill)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&#8594;
 ## Pidgey
 
-| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------------|:----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Normal, Flying | Keen Eye, Tangled Feet, Big Pecks | 40,   45,   40,   35,   35,   56      | Flying, Flying |
-| Modified  | ---            | ---                               | ---                                   | ---            |
+| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Normal, Flying | Keen Eye, Tangled Feet, Big Pecks | 40   | 45    | 40    | 35    | 35    | 56    | Flying, Flying |
+| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

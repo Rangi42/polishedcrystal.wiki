@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&nbsp;&nbsp;&nbsp;[Seadra](Seadra)&nbsp;&#8594;
 ## Horsea
 
-| Version   | Type   | Abilities                | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
-|:----------|:-------|:-------------------------|:--------------------------------------|:----------------|
-| Faithful  | Water  | Swift Swim, Sniper, Damp | 30,   40,   70,   70,   25,   60      | Water 1, Dragon |
-| Modified  | ---    | ---                      | ---                                   | ---             |
+| Version   | Type   | Abilities                | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
+|:----------|:-------|:-------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
+| Faithful  | Water  | Swift Swim, Sniper, Damp | 30   | 40    | 70    | 70    | 25    | 60    | Water 1, Dragon |
+| Modified  | ---    | ---                      | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
 
 | Evolution Type   |   Method | Evolution        |
 |:-----------------|---------:|:-----------------|

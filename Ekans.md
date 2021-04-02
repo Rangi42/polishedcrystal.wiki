@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Azumarill](Azumarill)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](Arbok)&nbsp;&#8594;
 ## Ekans
 
-| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:-------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Poison | Intimidate, Shed Skin, Unnerve | 35,   60,   44,   40,   54,   55      | Ground, Dragon |
-| Modified  | ---    | ---                            | ---                                   | ---            |
+| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Poison | Intimidate, Shed Skin, Unnerve | 35   | 60    | 44    | 40    | 54    | 55    | Ground, Dragon |
+| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution      |
 |:-----------------|---------:|:---------------|

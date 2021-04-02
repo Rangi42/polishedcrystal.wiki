@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&nbsp;&nbsp;&nbsp;[Golbat](Golbat)&nbsp;&#8594;
 ## Zubat
 
-| Version   | Type           | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------------|:---------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 40,   45,   35,   30,   40,   55      | Flying, Flying |
-| Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---                                   | ---            |
+| Version   | Type           | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------------|:---------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Poison, Flying | Inner Focus, Inner Focus, Infiltrator  | 40   | 45    | 35    | 30    | 40    | 55    | Flying, Flying |
+| Modified  | ---            | Inner Focus, Anticipation, Infiltrator | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution        |
 |:-----------------|---------:|:-----------------|

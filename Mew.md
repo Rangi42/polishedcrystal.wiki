@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Mewtwo](Mewtwo)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](Chikorita)&nbsp;&#8594;
 ## Mew
 
-| Version   | Type    | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:--------|:--------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Psychic | Synchronize, Synchronize, Synchronize | 100,  100,  100,  100,  100,  100     | None, None   |
-| Modified  | ---     | Synchronize, Synchronize, Magic Guard | ---                                   | ---          |
+| Version   | Type    | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:--------|:--------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Psychic | Synchronize, Synchronize, Synchronize | 100  | 100   | 100   | 100   | 100   | 100   | None, None   |
+| Modified  | ---     | Synchronize, Synchronize, Magic Guard | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

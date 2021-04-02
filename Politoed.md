@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](Sunkern)&nbsp;&#8594;
 ## Politoed
 
-| Version   | Type         | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------------|:----------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water        | Water Absorb, Damp, Drizzle | 90,   75,   75,   90,  100,   70      | Water 1, Water 1 |
-| Modified  | Water, Grass | ---                         | 90,   75,   80,   90,  100,   80      | ---              |
+| Version   | Type         | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
+|:----------|:-------------|:----------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
+| Faithful  | Water        | Water Absorb, Damp, Drizzle |   90 |    75 |    75 |    90 |   100 |    70 | Water 1, Water 1 |
+| Modified  | Water, Grass | ---                         |   90 |    75 |    80 |    90 |   100 |    80 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

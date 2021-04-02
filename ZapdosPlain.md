@@ -1,10 +1,10 @@
 &#8592;&nbsp;[ArticunoGalarian](ArticunoGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosGalarian](ZapdosGalarian)&nbsp;&#8594;
 ## ZapdosPlain
 
-| Version   | Type             | Abilities                  | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-----------------|:---------------------------|:--------------------------------------|:-------------|
-| Faithful  | Electric, Flying | Pressure, Pressure, Static | 90,   90,   85,  125,   90,  100      | None, None   |
-| Modified  | ---              | Pressure, Drizzle, Static  | ---                                   | ---          |
+| Version   | Type             | Abilities                  | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-----------------|:---------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Electric, Flying | Pressure, Pressure, Static | 90   | 90    | 85    | 125   | 90    | 100   | None, None   |
+| Modified  | ---              | Pressure, Drizzle, Static  | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

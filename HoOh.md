@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi)&nbsp;&#8594;
 ## HoOh
 
-| Version   | Type         | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-------------|:----------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Fire, Flying | Pressure, Pressure, Regenerator   | 106,  130,   90,  110,  154,   90     | None, None   |
-| Modified  | ---          | Pressure, Cloud Nine, Regenerator | ---                                   | ---          |
+| Version   | Type         | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Fire, Flying | Pressure, Pressure, Regenerator   | 106  | 130   | 90    | 110   | 154   | 90    | None, None   |
+| Modified  | ---          | Pressure, Cloud Nine, Regenerator | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

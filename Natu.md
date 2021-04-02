@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Tangrowth](Tangrowth)&nbsp;&nbsp;&nbsp;&nbsp;[Xatu](Xatu)&nbsp;&#8594;
 ## Natu
 
-| Version   | Type            | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:----------------|:--------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Psychic, Flying | Synchronize, Early Bird, Magic Bounce | 40,   50,   45,   70,   45,   70      | Flying, Flying |
-| Modified  | ---             | ---                                   | ---                                   | ---            |
+| Version   | Type            | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:----------------|:--------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Psychic, Flying | Synchronize, Early Bird, Magic Bounce | 40   | 50    | 45    | 70    | 45    | 70    | Flying, Flying |
+| Modified  | ---             | ---                                   | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution    |
 |:-----------------|---------:|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Clefairy](Clefairy)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&#8594;
 ## Clefable
 
-| Version   | Type   | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-------|:---------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Fairy  | Cute Charm, Magic Guard, Unaware | 95,   70,   73,   95,   90,   60      | Fairy, Fairy |
-| Modified  | ---    | ---                              | ---                                   | ---          |
+| Version   | Type   | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Fairy  | Cute Charm, Magic Guard, Unaware | 95   | 70    | 73    | 95    | 90    | 60    | Fairy, Fairy |
+| Modified  | ---    | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

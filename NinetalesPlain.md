@@ -1,10 +1,10 @@
 &#8592;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&#8594;
 ## NinetalesPlain
 
-| Version   | Type        | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:------------|:--------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Fire        | Flash Fire, Flash Fire, Drought | 73,   76,   75,   81,  100,  100      | Ground, Ground |
-| Modified  | Fire, Ghost | Flash Fire, Forewarn, Drought   | ---                                   | ---            |
+| Version   | Type        | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:------------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Fire        | Flash Fire, Flash Fire, Drought | 73   | 76    | 75    | 81    | 100   | 100   | Ground, Ground |
+| Modified  | Fire, Ghost | Flash Fire, Forewarn, Drought   | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

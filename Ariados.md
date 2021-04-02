@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Spinarak](Spinarak)&nbsp;&nbsp;&nbsp;&nbsp;[Crobat](Crobat)&nbsp;&#8594;
 ## Ariados
 
-| Version   | Type        | Abilities               | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:------------|:------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug, Poison | Swarm, Insomnia, Sniper | 70,   90,   70,   60,   70,   40      | Bug, Bug     |
-| Modified  | Bug, Dark   | ---                     | 70,   90,   70,   60,   70,   80      | ---          |
+| Version   | Type        | Abilities               |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
+|:----------|:------------|:------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
+| Faithful  | Bug, Poison | Swarm, Insomnia, Sniper |   70 |    90 |    70 |    60 |    70 |    40 | Bug, Bug     |
+| Modified  | Bug, Dark   | ---                     |   70 |    90 |    70 |    60 |    70 |    80 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

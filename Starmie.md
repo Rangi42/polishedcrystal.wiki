@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Staryu](Staryu)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime)&nbsp;&#8594;
 ## Starmie
 
-| Version   | Type           | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:---------------|:-----------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water, Psychic | Illuminate, Natural Cure, Analytic | 60,   75,   85,  100,   85,  115      | Water 3, Water 3 |
-| Modified  | ---            | ---                                | ---                                   | ---              |
+| Version   | Type           | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:---------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water, Psychic | Illuminate, Natural Cure, Analytic | 60   | 75    | 85    | 100   | 85    | 115   | Water 3, Water 3 |
+| Modified  | ---            | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

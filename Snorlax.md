@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&#8594;
 ## Snorlax
 
-| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------|:------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Normal | Immunity, Thick Fat, Gluttony | 160,  110,   65,   65,  110,   30     | Monster, Monster |
-| Modified  | ---    | ---                           | ---                                   | ---              |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Normal | Immunity, Thick Fat, Gluttony | 160  | 110   | 65    | 65    | 110   | 30    | Monster, Monster |
+| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

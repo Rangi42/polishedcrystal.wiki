@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Gliscor](Gliscor)&nbsp;&nbsp;&nbsp;&nbsp;[Snubbull](Snubbull)&nbsp;&#8594;
 ## Steelix
 
-| Version   | Type          | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:--------------|:--------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Steel, Ground | Sheer Force, Sturdy, Sand Force | 75,   85,  200,   55,   65,   30      | Mineral, Mineral |
-| Modified  | ---           | ---                             | 75,   90,  200,   55,   65,   30      | ---              |
+| Version   | Type          | Abilities                       |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
+|:----------|:--------------|:--------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
+| Faithful  | Steel, Ground | Sheer Force, Sturdy, Sand Force |   75 |    85 |   200 |    55 |    65 |    30 | Mineral, Mineral |
+| Modified  | ---           | ---                             |   75 |    90 |   200 |    55 |    65 |    30 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

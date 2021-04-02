@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Typhlosion](Typhlosion)&nbsp;&nbsp;&nbsp;&nbsp;[Croconaw](Croconaw)&nbsp;&#8594;
 ## Totodile
 
-| Version   | Type   | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------|:------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water  | Torrent, Torrent, Sheer Force | 50,   65,   64,   44,   48,   43      | Monster, Water 1 |
-| Modified  | ---    | Torrent, Guts, Sheer Force    | ---                                   | ---              |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water  | Torrent, Torrent, Sheer Force | 50   | 65    | 64    | 44    | 48    | 43    | Monster, Water 1 |
+| Modified  | ---    | Torrent, Guts, Sheer Force    | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Onix](Onix)&nbsp;&nbsp;&nbsp;&nbsp;[Hypno](Hypno)&nbsp;&#8594;
 ## Drowzee
 
-| Version   | Type    | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
-|:----------|:--------|:--------------------------------|:--------------------------------------|:-----------------------|
-| Faithful  | Psychic | Insomnia, Forewarn, Inner Focus | 60,   48,   45,   43,   90,   42      | Humanshape, Humanshape |
-| Modified  | ---     | ---                             | ---                                   | ---                    |
+| Version   | Type    | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
+|:----------|:--------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
+| Faithful  | Psychic | Insomnia, Forewarn, Inner Focus | 60   | 48    | 45    | 43    | 90    | 42    | Humanshape, Humanshape |
+| Modified  | ---     | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
 
 | Evolution Type   |   Method | Evolution      |
 |:-----------------|---------:|:---------------|

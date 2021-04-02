@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Voltorb](Voltorb)&nbsp;&nbsp;&nbsp;&nbsp;[Exeggcute](Exeggcute)&nbsp;&#8594;
 ## Electrode
 
-| Version   | Type     | Abilities                     | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:---------|:------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Electric | Soundproof, Static, Aftermath | 60,   50,   70,   80,   80,  150      | Mineral, Mineral |
-| Modified  | ---      | ---                           | ---                                   | ---              |
+| Version   | Type     | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:---------|:------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Electric | Soundproof, Static, Aftermath | 60   | 50    | 70    | 80    | 80    | 150   | Mineral, Mineral |
+| Modified  | ---      | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

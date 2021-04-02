@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Murkrow](Murkrow)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingPlain](SlowkingPlain)&nbsp;&#8594;
 ## Honchkrow
 
-| Version   | Type         | Abilities                   | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------------|:----------------------------|:--------------------------------------|:---------------|
-| Faithful  | Dark, Flying | Insomnia, Super Luck, Moxie | 100,  125,   52,  105,   52,   71     | Flying, Flying |
-| Modified  | ---          | ---                         | 105,  125,   52,  105,   52,   71     | ---            |
+| Version   | Type         | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
+|:----------|:-------------|:----------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
+| Faithful  | Dark, Flying | Insomnia, Super Luck, Moxie |  100 |   125 |    52 |   105 |    52 |    71 | Flying, Flying |
+| Modified  | ---          | ---                         |  105 |   125 |    52 |   105 |    52 |    71 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Marill](Marill)&nbsp;&nbsp;&nbsp;&nbsp;[Ekans](Ekans)&nbsp;&#8594;
 ## Azumarill
 
-| Version   | Type         | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------------|:----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Water, Fairy | Thick Fat, Huge Power, Sap Sipper | 100,   50,   80,   60,   80,   50     | Water 1, Fairy |
-| Modified  | ---          | ---                               | 100,   50,   80,   90,   80,   50     | ---            |
+| Version   | Type         | Abilities                         |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
+|:----------|:-------------|:----------------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
+| Faithful  | Water, Fairy | Thick Fat, Huge Power, Sap Sipper |  100 |    50 |    80 |    60 |    80 |    50 | Water 1, Fairy |
+| Modified  | ---          | ---                               |  100 |    50 |    80 |    90 |    80 |    50 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

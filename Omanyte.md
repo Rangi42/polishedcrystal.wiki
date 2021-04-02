@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Porygon](Porygon)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](Omastar)&nbsp;&#8594;
 ## Omanyte
 
-| Version   | Type        | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:------------|:------------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Rock, Water | Swift Swim, Shell Armor, Weak Armor | 35,   40,  100,   90,   55,   35      | Water 1, Water 3 |
-| Modified  | ---         | ---                                 | ---                                   | ---              |
+| Version   | Type        | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:------------|:------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Rock, Water | Swift Swim, Shell Armor, Weak Armor | 35   | 40    | 100   | 90    | 55    | 35    | Water 1, Water 3 |
+| Modified  | ---         | ---                                 | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

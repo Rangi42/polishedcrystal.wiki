@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Clefable](Clefable)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&#8594;
 ## VulpixPlain
 
-| Version   | Type   | Abilities                       | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:--------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Fire   | Flash Fire, Flash Fire, Drought | 38,   41,   40,   50,   65,   65      | Ground, Ground |
-| Modified  | ---    | Flash Fire, Forewarn, Drought   | ---                                   | ---            |
+| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Fire   | Flash Fire, Flash Fire, Drought | 38   | 41    | 40    | 50    | 65    | 65    | Ground, Ground |
+| Modified  | ---    | Flash Fire, Forewarn, Drought   | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   | Method     | Evolution              |
 |:-----------------|:-----------|:-----------------------|

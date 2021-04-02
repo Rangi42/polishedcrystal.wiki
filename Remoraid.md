@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Corsola](Corsola)&nbsp;&nbsp;&nbsp;&nbsp;[Octillery](Octillery)&nbsp;&#8594;
 ## Remoraid
 
-| Version   | Type   | Abilities             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:-------|:----------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water  | Hustle, Sniper, Moody | 35,   65,   35,   65,   35,   65      | Water 1, Water 2 |
-| Modified  | ---    | ---                   | ---                                   | ---              |
+| Version   | Type   | Abilities             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:-------|:----------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water  | Hustle, Sniper, Moody | 35   | 65    | 35    | 65    | 35    | 65    | Water 1, Water 2 |
+| Modified  | ---    | ---                   | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

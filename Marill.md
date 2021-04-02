@@ -1,10 +1,10 @@
 &#8592;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Azumarill](Azumarill)&nbsp;&#8594;
 ## Marill
 
-| Version   | Type         | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------------|:----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Water, Fairy | Thick Fat, Huge Power, Sap Sipper | 70,   20,   50,   20,   50,   40      | Water 1, Fairy |
-| Modified  | ---          | ---                               | ---                                   | ---            |
+| Version   | Type         | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Water, Fairy | Thick Fat, Huge Power, Sap Sipper | 70   | 20    | 50    | 20    | 50    | 40    | Water 1, Fairy |
+| Modified  | ---          | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[RapidashGalarian](RapidashGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&#8594;
 ## SlowpokePlain
 
-| Version   | Type           | Abilities                         | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:---------------|:----------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water, Psychic | Oblivious, Own Tempo, Regenerator | 90,   65,   65,   40,   40,   15      | Monster, Water 1 |
-| Modified  | ---            | ---                               | ---                                   | ---              |
+| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
+|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
+| Faithful  | Water, Psychic | Oblivious, Own Tempo, Regenerator | 90   | 65    | 65    | 40    | 40    | 15    | Monster, Water 1 |
+| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
 | Evolution Type   | Method     | Evolution            |
 |:-----------------|:-----------|:---------------------|

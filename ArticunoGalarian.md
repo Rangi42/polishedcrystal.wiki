@@ -1,10 +1,10 @@
 &#8592;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&#8594;
 ## ArticunoGalarian
 
-| Version   | Type            | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:----------------|:--------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Psychic, Flying | Competitive, Competitive, Competitive | 90,   85,   85,  125,  100,   95      | None, None   |
-| Modified  | ---             | ---                                   | ---                                   | ---          |
+| Version   | Type            | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:----------------|:--------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Psychic, Flying | Competitive, Competitive, Competitive | 90   | 85    | 85    | 125   | 100   | 95    | None, None   |
+| Modified  | ---             | ---                                   | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

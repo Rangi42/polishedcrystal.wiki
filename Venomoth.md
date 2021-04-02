@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Venonat](Venonat)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&#8594;
 ## Venomoth
 
-| Version   | Type        | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:------------|:--------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug, Poison | Shield Dust, Tinted Lens, Wonder Skin | 70,   65,   60,   90,   75,   90      | Bug, Bug     |
-| Modified  | ---         | ---                                   | 70,   65,   60,  115,   75,   90      | ---          |
+| Version   | Type        | Abilities                             |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
+|:----------|:------------|:--------------------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
+| Faithful  | Bug, Poison | Shield Dust, Tinted Lens, Wonder Skin |   70 |    65 |    60 |    90 |    75 |    90 | Bug, Bug     |
+| Modified  | ---         | ---                                   |   70 |    65 |    60 |   115 |    75 |    90 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

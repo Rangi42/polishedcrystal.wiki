@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Dragonair](Dragonair)&nbsp;&nbsp;&nbsp;&nbsp;[Mewtwo](Mewtwo)&nbsp;&#8594;
 ## Dragonite
 
-| Version   | Type           | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
-|:----------|:---------------|:--------------------------------------|:--------------------------------------|:----------------|
-| Faithful  | Dragon, Flying | Inner Focus, Inner Focus, Multiscale  | 91,  134,   95,  100,  100,   80      | Water 1, Dragon |
-| Modified  | ---            | Inner Focus, Marvel Scale, Multiscale | ---                                   | ---             |
+| Version   | Type           | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
+|:----------|:---------------|:--------------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
+| Faithful  | Dragon, Flying | Inner Focus, Inner Focus, Multiscale  | 91   | 134   | 95    | 100   | 100   | 80    | Water 1, Dragon |
+| Modified  | ---            | Inner Focus, Marvel Scale, Multiscale | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
 
 | Level      | Move         |
 |:-----------|:-------------|

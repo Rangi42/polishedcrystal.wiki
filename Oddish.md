@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Golbat](Golbat)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](Gloom)&nbsp;&#8594;
 ## Oddish
 
-| Version   | Type          | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:--------------|:-----------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Run Away | 45,   50,   55,   75,   65,   30      | Plant, Plant |
-| Modified  | ---           | ---                                | ---                                   | ---          |
+| Version   | Type          | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:--------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Run Away | 45   | 50    | 55    | 75    | 65    | 30    | Plant, Plant |
+| Modified  | ---           | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Evolution Type   |   Method | Evolution      |
 |:-----------------|---------:|:---------------|

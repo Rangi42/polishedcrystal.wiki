@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Electivire](Electivire)&nbsp;&nbsp;&nbsp;&nbsp;[Magmortar](Magmortar)&nbsp;&#8594;
 ## Magby
 
-| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-------|:-------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Fire   | Flame Body, Flame Body, Vital Spirit | 45,   75,   37,   70,   55,   83      | None, None   |
-| Modified  | ---    | ---                                  | 50,   75,   37,   70,   55,   83      | ---          |
+| Version   | Type   | Abilities                            |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
+|:----------|:-------|:-------------------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
+| Faithful  | Fire   | Flame Body, Flame Body, Vital Spirit |   45 |    75 |    37 |    70 |    55 |    83 | None, None   |
+| Modified  | ---    | ---                                  |   50 |    75 |    37 |    70 |    55 |    83 | ---          |
 
 | Evolution Type   |   Method | Evolution        |
 |:-----------------|---------:|:-----------------|

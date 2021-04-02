@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Gloom](Gloom)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras)&nbsp;&#8594;
 ## Vileplume
 
-| Version   | Type          | Abilities                              | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:--------------|:---------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Effect Spore | 75,   80,   85,  110,   90,   50      | Plant, Plant |
-| Modified  | ---           | ---                                    | 75,   80,   85,  110,  100,   50      | ---          |
+| Version   | Type          | Abilities                              |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
+|:----------|:--------------|:---------------------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Effect Spore |   75 |    80 |    85 |   110 |    90 |    50 | Plant, Plant |
+| Modified  | ---           | ---                                    |   75 |    80 |    85 |   110 |   100 |    50 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&#8594;
 ## WeezingGalarian
 
-| Version   | Type          | Abilities                               | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups                   |
-|:----------|:--------------|:----------------------------------------|:--------------------------------------|:-----------------------------|
-| Faithful  | Poison, Fairy | Levitate, Neutralizing Gas, White Smoke | 65,   90,  120,   85,   70,   60      | Indeterminate, Indeterminate |
-| Modified  | ---           | ---                                     | ---                                   | ---                          |
+| Version   | Type          | Abilities                               | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
+|:----------|:--------------|:----------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
+| Faithful  | Poison, Fairy | Levitate, Neutralizing Gas, White Smoke | 65   | 90    | 120   | 85    | 70    | 60    | Indeterminate, Indeterminate |
+| Modified  | ---           | ---                                     | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
 
 | Level      | Move         |
 |:-----------|:-------------|

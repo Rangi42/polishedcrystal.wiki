@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Sunkern](Sunkern)&nbsp;&nbsp;&nbsp;&nbsp;[Yanma](Yanma)&nbsp;&#8594;
 ## Sunflora
 
-| Version   | Type        | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:------------|:-------------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Grass       | Chlorophyll, Solar Power, Early Bird | 75,   75,   55,  105,   85,   30      | Plant, Plant |
-| Modified  | Grass, Fire | ---                                  | 75,   55,   75,  105,   85,   85      | ---          |
+| Version   | Type        | Abilities                            |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
+|:----------|:------------|:-------------------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
+| Faithful  | Grass       | Chlorophyll, Solar Power, Early Bird |   75 |    75 |    55 |   105 |    85 |    30 | Plant, Plant |
+| Modified  | Grass, Fire | ---                                  |   75 |    55 |    75 |   105 |    85 |    85 | ---          |
 
 | Level      | Move                    |
 |:-----------|:------------------------|

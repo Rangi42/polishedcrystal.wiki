@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Pinsir](Pinsir)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp)&nbsp;&#8594;
 ## Tauros
 
-| Version   | Type   | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:-------|:-------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Normal | Intimidate, Anger Point, Sheer Force | 75,  100,   95,   40,   70,  110      | Ground, Ground |
-| Modified  | ---    | ---                                  | ---                                   | ---            |
+| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Normal | Intimidate, Anger Point, Sheer Force | 75   | 100   | 95    | 40    | 70    | 110   | Ground, Ground |
+| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

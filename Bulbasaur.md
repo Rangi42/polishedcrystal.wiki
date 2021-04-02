@@ -1,10 +1,10 @@
 [Ivysaur](Ivysaur)&nbsp;&#8594;
 ## Bulbasaur
 
-| Version   | Type          | Abilities                           | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:--------------|:------------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Grass, Poison | Overgrow, Chlorophyll, Effect Spore | 45,   49,   49,   65,   65,   45      | Monster, Plant |
-| Modified  | ---           | ---                                 | ---                                   | ---            |
+| Version   | Type          | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:--------------|:------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Grass, Poison | Overgrow, Chlorophyll, Effect Spore | 45   | 49    | 49    | 65    | 65    | 45    | Monster, Plant |
+| Modified  | ---           | ---                                 | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

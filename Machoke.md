@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Machop](Machop)&nbsp;&nbsp;&nbsp;&nbsp;[Machamp](Machamp)&nbsp;&#8594;
 ## Machoke
 
-| Version   | Type     | Abilities                 | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
-|:----------|:---------|:--------------------------|:--------------------------------------|:-----------------------|
-| Faithful  | Fighting | Guts, No Guard, Steadfast | 80,  100,   70,   50,   60,   45      | Humanshape, Humanshape |
-| Modified  | ---      | ---                       | ---                                   | ---                    |
+| Version   | Type     | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
+|:----------|:---------|:--------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
+| Faithful  | Fighting | Guts, No Guard, Steadfast | 80   | 100   | 70    | 50    | 60    | 45    | Humanshape, Humanshape |
+| Modified  | ---      | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
 
 | Evolution Type   | Method     | Evolution          |
 |:-----------------|:-----------|:-------------------|

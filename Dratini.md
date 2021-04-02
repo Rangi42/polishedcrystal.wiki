@@ -1,10 +1,10 @@
 &#8592;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonair](Dragonair)&nbsp;&#8594;
 ## Dratini
 
-| Version   | Type   | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
-|:----------|:-------|:-----------------------------------|:--------------------------------------|:----------------|
-| Faithful  | Dragon | Shed Skin, Shed Skin, Marvel Scale | 41,   64,   45,   50,   50,   50      | Water 1, Dragon |
-| Modified  | ---    | ---                                | ---                                   | ---             |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
+| Faithful  | Dragon | Shed Skin, Shed Skin, Marvel Scale | 41   | 64    | 45    | 50    | 50    | 50    | Water 1, Dragon |
+| Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

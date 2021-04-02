@@ -1,10 +1,10 @@
 &#8592;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashGalarian](RapidashGalarian)&nbsp;&#8594;
 ## RapidashPlain
 
-| Version   | Type        | Abilities                        | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:------------|:---------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Fire        | Run Away, Flash Fire, Flame Body | 65,  100,   70,   80,   80,  105      | Ground, Ground |
-| Modified  | Fire, Fairy | ---                              | ---                                   | ---            |
+| Version   | Type        | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:------------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Fire        | Run Away, Flash Fire, Flame Body | 65   | 100   | 70    | 80    | 80    | 105   | Ground, Ground |
+| Modified  | Fire, Fairy | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

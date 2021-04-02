@@ -1,10 +1,10 @@
 &#8592;&nbsp;[FarfetchD](FarfetchD)&nbsp;&nbsp;&nbsp;&nbsp;[Dodrio](Dodrio)&nbsp;&#8594;
 ## Doduo
 
-| Version   | Type           | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups     |
-|:----------|:---------------|:-----------------------------------|:--------------------------------------|:---------------|
-| Faithful  | Normal, Flying | Run Away, Early Bird, Tangled Feet | 35,   85,   45,   35,   35,   75      | Flying, Flying |
-| Modified  | ---            | ---                                | ---                                   | ---            |
+| Version   | Type           | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
+|:----------|:---------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
+| Faithful  | Normal, Flying | Run Away, Early Bird, Tangled Feet | 35   | 85    | 45    | 35    | 35    | 75    | Flying, Flying |
+| Modified  | ---            | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
 | Evolution Type   |   Method | Evolution        |
 |:-----------------|---------:|:-----------------|

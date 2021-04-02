@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Hitmontop](Hitmontop)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](Electivire)&nbsp;&#8594;
 ## Elekid
 
-| Version   | Type     | Abilities                    | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:---------|:-----------------------------|:--------------------------------------|:-------------|
-| Faithful  | Electric | Static, Static, Vital Spirit | 45,   63,   37,   65,   55,   95      | None, None   |
-| Modified  | ---      | ---                          | 50,   63,   37,   65,   55,  100      | ---          |
+| Version   | Type     | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
+|:----------|:---------|:-----------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
+| Faithful  | Electric | Static, Static, Vital Spirit |   45 |    63 |    37 |    65 |    55 |    95 | None, None   |
+| Modified  | ---      | ---                          |   50 |    63 |    37 |    65 |    55 |   100 | ---          |
 
 | Evolution Type   |   Method | Evolution                |
 |:-----------------|---------:|:-------------------------|

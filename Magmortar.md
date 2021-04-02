@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Magby](Magby)&nbsp;&nbsp;&nbsp;&nbsp;[Miltank](Miltank)&nbsp;&#8594;
 ## Magmortar
 
-| Version   | Type           | Abilities                            | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups             |
-|:----------|:---------------|:-------------------------------------|:--------------------------------------|:-----------------------|
-| Faithful  | Fire           | Flame Body, Flame Body, Vital Spirit | 75,   95,   67,  125,   95,   83      | Humanshape, Humanshape |
-| Modified  | Fire, Fighting | ---                                  | 75,   95,   67,  125,   95,   93      | ---                    |
+| Version   | Type           | Abilities                            |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups             |
+|:----------|:---------------|:-------------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------------|
+| Faithful  | Fire           | Flame Body, Flame Body, Vital Spirit |   75 |    95 |    67 |   125 |    95 |    83 | Humanshape, Humanshape |
+| Modified  | Fire, Fighting | ---                                  |   75 |    95 |    67 |   125 |    95 |    93 | ---                    |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey)&nbsp;&#8594;
 ## Rhydon
 
-| Version   | Type         | Abilities                          | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
-|:----------|:-------------|:-----------------------------------|:--------------------------------------|:----------------|
-| Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless | 105,  130,  120,   45,   45,   40     | Monster, Ground |
-| Modified  | ---          | Rock Head, Solid Rock, Reckless    | 110,  135,  125,   48,   48,   40     | ---             |
+| Version   | Type         | Abilities                          |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups      |
+|:----------|:-------------|:-----------------------------------|-----:|------:|------:|------:|------:|------:|:----------------|
+| Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless |  105 |   130 |   120 |    45 |    45 |    40 | Monster, Ground |
+| Modified  | ---          | Rock Head, Solid Rock, Reckless    |  110 |   135 |   125 |    48 |    48 |    40 | ---             |
 
 | Evolution Type   | Method    | Evolution              |
 |:-----------------|:----------|:-----------------------|

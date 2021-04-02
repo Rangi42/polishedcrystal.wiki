@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Qwilfish](Qwilfish)&nbsp;&nbsp;&nbsp;&nbsp;[Shuckle](Shuckle)&nbsp;&#8594;
 ## Scizor
 
-| Version   | Type       | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups   |
-|:----------|:-----------|:-------------------------------|:--------------------------------------|:-------------|
-| Faithful  | Bug, Steel | Swarm, Technician, Light Metal | 70,  130,  100,   55,   80,   65      | Bug, Bug     |
-| Modified  | ---        | ---                            | ---                                   | ---          |
+| Version   | Type       | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
+|:----------|:-----------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
+| Faithful  | Bug, Steel | Swarm, Technician, Light Metal | 70   | 130   | 100   | 55    | 80    | 65    | Bug, Bug     |
+| Modified  | ---        | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

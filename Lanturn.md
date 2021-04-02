@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Chinchou](Chinchou)&nbsp;&nbsp;&nbsp;&nbsp;[Pichu](Pichu)&nbsp;&#8594;
 ## Lanturn
 
-| Version   | Type            | Abilities                             | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups       |
-|:----------|:----------------|:--------------------------------------|:--------------------------------------|:-----------------|
-| Faithful  | Water, Electric | Volt Absorb, Illuminate, Water Absorb | 125,   58,   58,   76,   76,   67     | Water 2, Water 2 |
-| Modified  | ---             | ---                                   | 125,   58,   58,   86,   86,   67     | ---              |
+| Version   | Type            | Abilities                             |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
+|:----------|:----------------|:--------------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
+| Faithful  | Water, Electric | Volt Absorb, Illuminate, Water Absorb |  125 |    58 |    58 |    76 |    76 |    67 | Water 2, Water 2 |
+| Modified  | ---             | ---                                   |  125 |    58 |    58 |    86 |    86 |    67 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

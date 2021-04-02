@@ -1,10 +1,10 @@
 &#8592;&nbsp;[Venusaur](Venusaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon)&nbsp;&#8594;
 ## Charmander
 
-| Version   | Type   | Abilities                      | BST (HP, Atk, Def, SAt, SDf, Speed)   | Egg Groups      |
-|:----------|:-------|:-------------------------------|:--------------------------------------|:----------------|
-| Faithful  | Fire   | Blaze, Solar Power, Flame Body | 39,   52,   43,   60,   50,   65      | Monster, Dragon |
-| Modified  | ---    | ---                            | ---                                   | ---             |
+| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
+|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
+| Faithful  | Fire   | Blaze, Solar Power, Flame Body | 39   | 52    | 43    | 60    | 50    | 65    | Monster, Dragon |
+| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
 
 | Evolution Type   |   Method | Evolution                |
 |:-----------------|---------:|:-------------------------|
