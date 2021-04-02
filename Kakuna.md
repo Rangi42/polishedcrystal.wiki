@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Weedle](Weedle)&nbsp;&nbsp;&nbsp;&nbsp;[Beedrill](Beedrill)&nbsp;&#8594;
 ## Kakuna
 

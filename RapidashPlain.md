@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashGalarian](RapidashGalarian)&nbsp;&#8594;
 ## RapidashPlain
 

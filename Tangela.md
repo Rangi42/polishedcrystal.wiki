@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Chansey](Chansey)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&#8594;
 ## Tangela
 

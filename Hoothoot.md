@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Furret](Furret)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl)&nbsp;&#8594;
 ## Hoothoot
 

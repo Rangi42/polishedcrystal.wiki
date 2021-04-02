@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Porygon2](Porygon2)&nbsp;&nbsp;&nbsp;&nbsp;[Smeargle](Smeargle)&nbsp;&#8594;
 ## PorygonZ
 

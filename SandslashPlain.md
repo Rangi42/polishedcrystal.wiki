@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[SandshrewAlolan](SandshrewAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[SandslashAlolan](SandslashAlolan)&nbsp;&#8594;
 ## SandslashPlain
 

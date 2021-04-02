@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Arbok](Arbok)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&#8594;
 ## Pikachu
 

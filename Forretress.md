@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Pineco](Pineco)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](Dunsparce)&nbsp;&#8594;
 ## Forretress
 

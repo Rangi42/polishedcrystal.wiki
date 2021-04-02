@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Ivysaur](Ivysaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmander](Charmander)&nbsp;&#8594;
 ## Venusaur
 

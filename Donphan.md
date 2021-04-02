@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Phanpy](Phanpy)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon2](Porygon2)&nbsp;&#8594;
 ## Donphan
 

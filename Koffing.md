@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&#8594;
 ## Koffing
 

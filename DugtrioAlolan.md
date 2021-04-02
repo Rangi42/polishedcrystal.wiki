@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](MeowthPlain)&nbsp;&#8594;
 ## DugtrioAlolan
 

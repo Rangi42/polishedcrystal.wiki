@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&#8594;
 ## RaticatePlain
 

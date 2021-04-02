@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Blastoise](Blastoise)&nbsp;&nbsp;&nbsp;&nbsp;[Metapod](Metapod)&nbsp;&#8594;
 ## Caterpie
 

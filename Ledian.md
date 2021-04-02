@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Ledyba](Ledyba)&nbsp;&nbsp;&nbsp;&nbsp;[Spinarak](Spinarak)&nbsp;&#8594;
 ## Ledian
 

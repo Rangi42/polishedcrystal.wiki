@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Omastar](Omastar)&nbsp;&nbsp;&nbsp;&nbsp;[Kabutops](Kabutops)&nbsp;&#8594;
 ## Kabuto
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](Abra)&nbsp;&#8594;
 ## Poliwrath
 

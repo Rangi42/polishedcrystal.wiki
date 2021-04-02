@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Ariados](Ariados)&nbsp;&nbsp;&nbsp;&nbsp;[Chinchou](Chinchou)&nbsp;&#8594;
 ## Crobat
 

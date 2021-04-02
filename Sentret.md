@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Feraligatr](Feraligatr)&nbsp;&nbsp;&nbsp;&nbsp;[Furret](Furret)&nbsp;&#8594;
 ## Sentret
 

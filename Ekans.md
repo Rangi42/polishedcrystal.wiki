@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Azumarill](Azumarill)&nbsp;&nbsp;&nbsp;&nbsp;[Arbok](Arbok)&nbsp;&#8594;
 ## Ekans
 

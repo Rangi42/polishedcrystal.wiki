@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Dewgong](Dewgong)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&#8594;
 ## GrimerPlain
 

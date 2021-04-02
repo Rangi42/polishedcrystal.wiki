@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Skarmory](Skarmory)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom)&nbsp;&#8594;
 ## Houndour
 

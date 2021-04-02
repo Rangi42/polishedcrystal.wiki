@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[SlowkingPlain](SlowkingPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Misdreavus](Misdreavus)&nbsp;&#8594;
 ## SlowkingGalarian
 

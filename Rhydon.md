@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey)&nbsp;&#8594;
 ## Rhydon
 

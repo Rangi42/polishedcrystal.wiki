@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Lapras](Lapras)&nbsp;&nbsp;&nbsp;&nbsp;[Eevee](Eevee)&nbsp;&#8594;
 ## Ditto
 

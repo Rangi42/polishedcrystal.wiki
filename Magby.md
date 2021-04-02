@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Electivire](Electivire)&nbsp;&nbsp;&nbsp;&nbsp;[Magmortar](Magmortar)&nbsp;&#8594;
 ## Magby
 

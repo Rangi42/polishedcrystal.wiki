@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Snorlax](Snorlax)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoGalarian](ArticunoGalarian)&nbsp;&#8594;
 ## ArticunoPlain
 

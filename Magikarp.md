@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Tauros](Tauros)&nbsp;&nbsp;&nbsp;&nbsp;[Gyarados](Gyarados)&nbsp;&#8594;
 ## Magikarp
 

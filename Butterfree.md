@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Metapod](Metapod)&nbsp;&nbsp;&nbsp;&nbsp;[Weedle](Weedle)&nbsp;&#8594;
 ## Butterfree
 

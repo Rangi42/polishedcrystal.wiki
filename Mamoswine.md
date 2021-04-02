@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Piloswine](Piloswine)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](Corsola)&nbsp;&#8594;
 ## Mamoswine
 

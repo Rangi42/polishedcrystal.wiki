@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Togetic](Togetic)&nbsp;&nbsp;&nbsp;&nbsp;[Staryu](Staryu)&nbsp;&#8594;
 ## Togekiss
 

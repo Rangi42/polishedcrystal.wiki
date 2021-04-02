@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Golduck](Golduck)&nbsp;&#8594;
 ## Psyduck
 

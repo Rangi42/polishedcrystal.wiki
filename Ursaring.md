@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Teddiursa](Teddiursa)&nbsp;&nbsp;&nbsp;&nbsp;[Slugma](Slugma)&nbsp;&#8594;
 ## Ursaring
 

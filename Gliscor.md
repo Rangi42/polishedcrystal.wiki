@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Gligar](Gligar)&nbsp;&nbsp;&nbsp;&nbsp;[Steelix](Steelix)&nbsp;&#8594;
 ## Gliscor
 

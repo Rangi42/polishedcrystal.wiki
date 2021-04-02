@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&nbsp;&nbsp;&nbsp;[Typhlosion](Typhlosion)&nbsp;&#8594;
 ## Quilava
 

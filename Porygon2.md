@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Donphan](Donphan)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ)&nbsp;&#8594;
 ## Porygon2
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Houndour](Houndour)&nbsp;&nbsp;&nbsp;&nbsp;[Kingdra](Kingdra)&nbsp;&#8594;
 ## Houndoom
 

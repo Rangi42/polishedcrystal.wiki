@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Sentret](Sentret)&nbsp;&nbsp;&nbsp;&nbsp;[Hoothoot](Hoothoot)&nbsp;&#8594;
 ## Furret
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Kakuna](Kakuna)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey)&nbsp;&#8594;
 ## Beedrill
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Seadra](Seadra)&nbsp;&nbsp;&nbsp;&nbsp;[Togetic](Togetic)&nbsp;&#8594;
 ## Togepi
 

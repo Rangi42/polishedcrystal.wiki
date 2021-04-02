@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Poliwrath](Poliwrath)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](Kadabra)&nbsp;&#8594;
 ## Abra
 

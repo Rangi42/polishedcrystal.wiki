@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&#8594;
 ## NinetalesAlolan
 

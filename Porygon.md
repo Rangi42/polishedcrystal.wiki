@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Flareon](Flareon)&nbsp;&nbsp;&nbsp;&nbsp;[Omanyte](Omanyte)&nbsp;&#8594;
 ## Porygon
 

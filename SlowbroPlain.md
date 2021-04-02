@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[SlowpokeGalarian](SlowpokeGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&#8594;
 ## SlowbroPlain
 

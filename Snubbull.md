@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Steelix](Steelix)&nbsp;&nbsp;&nbsp;&nbsp;[Granbull](Granbull)&nbsp;&#8594;
 ## Snubbull
 

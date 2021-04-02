@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Ampharos](Ampharos)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&#8594;
 ## Bellossom
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Magmortar](Magmortar)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey)&nbsp;&#8594;
 ## Miltank
 

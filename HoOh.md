@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi)&nbsp;&#8594;
 ## HoOh
 

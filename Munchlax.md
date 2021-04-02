@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Pichu](Pichu)&nbsp;&nbsp;&nbsp;&nbsp;[Magnezone](Magnezone)&nbsp;&#8594;
 ## Munchlax
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Weepinbell](Weepinbell)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacool](Tentacool)&nbsp;&#8594;
 ## Victreebel
 

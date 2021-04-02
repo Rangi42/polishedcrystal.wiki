@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Krabby](Krabby)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](Voltorb)&nbsp;&#8594;
 ## Kingler
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Yanmega](Yanmega)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](Quagsire)&nbsp;&#8594;
 ## Wooper
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Venonat](Venonat)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&#8594;
 ## Venomoth
 

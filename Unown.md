@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Mismagius](Mismagius)&nbsp;&nbsp;&nbsp;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&#8594;
 ## Unown
 

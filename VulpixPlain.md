@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Clefable](Clefable)&nbsp;&nbsp;&nbsp;&nbsp;[VulpixAlolan](VulpixAlolan)&nbsp;&#8594;
 ## VulpixPlain
 

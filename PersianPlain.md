@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[MeowthAlolan](MeowthAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&#8594;
 ## PersianPlain
 

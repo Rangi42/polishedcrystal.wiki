@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 [Ivysaur](Ivysaur)&nbsp;&#8594;
 ## Bulbasaur
 

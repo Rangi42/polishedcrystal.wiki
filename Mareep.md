@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Xatu](Xatu)&nbsp;&nbsp;&nbsp;&nbsp;[Flaaffy](Flaaffy)&nbsp;&#8594;
 ## Mareep
 

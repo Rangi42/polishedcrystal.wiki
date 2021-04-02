@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Horsea](Horsea)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](Togepi)&nbsp;&#8594;
 ## Seadra
 

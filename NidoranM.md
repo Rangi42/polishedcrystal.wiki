@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Nidoqueen](Nidoqueen)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorino](Nidorino)&nbsp;&#8594;
 ## NidoranM
 

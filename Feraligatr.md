@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Croconaw](Croconaw)&nbsp;&nbsp;&nbsp;&nbsp;[Sentret](Sentret)&nbsp;&#8594;
 ## Feraligatr
 

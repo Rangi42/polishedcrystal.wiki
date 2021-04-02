@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Alakazam](Alakazam)&nbsp;&nbsp;&nbsp;&nbsp;[Machoke](Machoke)&nbsp;&#8594;
 ## Machop
 

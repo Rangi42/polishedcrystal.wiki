@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Sneasel](Sneasel)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](Teddiursa)&nbsp;&#8594;
 ## Weavile
 

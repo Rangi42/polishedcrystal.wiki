@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Crobat](Crobat)&nbsp;&nbsp;&nbsp;&nbsp;[Lanturn](Lanturn)&nbsp;&#8594;
 ## Chinchou
 

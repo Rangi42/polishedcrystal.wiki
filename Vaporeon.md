@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Eevee](Eevee)&nbsp;&nbsp;&nbsp;&nbsp;[Jolteon](Jolteon)&nbsp;&#8594;
 ## Vaporeon
 

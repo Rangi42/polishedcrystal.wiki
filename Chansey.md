@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Rhydon](Rhydon)&nbsp;&nbsp;&nbsp;&nbsp;[Tangela](Tangela)&nbsp;&#8594;
 ## Chansey
 

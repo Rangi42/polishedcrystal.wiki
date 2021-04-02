@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Mew](Mew)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef)&nbsp;&#8594;
 ## Chikorita
 

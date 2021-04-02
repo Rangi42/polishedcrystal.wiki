@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Rhyperior](Rhyperior)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu)&nbsp;&#8594;
 ## Tangrowth
 

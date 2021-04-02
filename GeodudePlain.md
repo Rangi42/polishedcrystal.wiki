@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Tentacruel](Tentacruel)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&#8594;
 ## GeodudePlain
 

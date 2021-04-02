@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Squirtle](Squirtle)&nbsp;&nbsp;&nbsp;&nbsp;[Blastoise](Blastoise)&nbsp;&#8594;
 ## Wartortle
 

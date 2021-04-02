@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Magnemite](Magnemite)&nbsp;&nbsp;&nbsp;&nbsp;[FarfetchD](FarfetchD)&nbsp;&#8594;
 ## Magneton
 

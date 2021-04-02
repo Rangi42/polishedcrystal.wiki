@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Hitmontop](Hitmontop)&nbsp;&nbsp;&nbsp;&nbsp;[Electivire](Electivire)&nbsp;&#8594;
 ## Elekid
 

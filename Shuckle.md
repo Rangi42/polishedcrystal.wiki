@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Scizor](Scizor)&nbsp;&nbsp;&nbsp;&nbsp;[Heracross](Heracross)&nbsp;&#8594;
 ## Shuckle
 

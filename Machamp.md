@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Machoke](Machoke)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](Bellsprout)&nbsp;&#8594;
 ## Machamp
 

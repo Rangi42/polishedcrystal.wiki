@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Bellossom](Bellossom)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](Politoed)&nbsp;&#8594;
 ## Sudowoodo
 

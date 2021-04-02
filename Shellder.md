@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[MukAlolan](MukAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Cloyster](Cloyster)&nbsp;&#8594;
 ## Shellder
 

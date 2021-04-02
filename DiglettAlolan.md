@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&#8594;
 ## DiglettAlolan
 

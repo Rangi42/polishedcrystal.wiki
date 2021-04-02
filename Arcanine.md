@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Growlithe](Growlithe)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwag](Poliwag)&nbsp;&#8594;
 ## Arcanine
 

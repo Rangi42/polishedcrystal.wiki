@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Porygon](Porygon)&nbsp;&nbsp;&nbsp;&nbsp;[Omastar](Omastar)&nbsp;&#8594;
 ## Omanyte
 

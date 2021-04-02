@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Mamoswine](Mamoswine)&nbsp;&nbsp;&nbsp;&nbsp;[Remoraid](Remoraid)&nbsp;&#8594;
 ## Corsola
 

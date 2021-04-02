@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[GeodudeAlolan](GeodudeAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&#8594;
 ## GravelerAlolan
 

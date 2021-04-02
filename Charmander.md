@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Venusaur](Venusaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon)&nbsp;&#8594;
 ## Charmander
 

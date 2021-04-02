@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain)&nbsp;&#8594;
 ## GrimerAlolan
 

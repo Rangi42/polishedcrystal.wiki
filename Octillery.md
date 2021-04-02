@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Remoraid](Remoraid)&nbsp;&nbsp;&nbsp;&nbsp;[Mantine](Mantine)&nbsp;&#8594;
 ## Octillery
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&#8594;
 ## PonytaPlain
 

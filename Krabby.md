@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Hypno](Hypno)&nbsp;&nbsp;&nbsp;&nbsp;[Kingler](Kingler)&nbsp;&#8594;
 ## Krabby
 

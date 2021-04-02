@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Charmeleon](Charmeleon)&nbsp;&nbsp;&nbsp;&nbsp;[Squirtle](Squirtle)&nbsp;&#8594;
 ## Charizard
 

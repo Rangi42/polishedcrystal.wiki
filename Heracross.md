@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Shuckle](Shuckle)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel)&nbsp;&#8594;
 ## Heracross
 

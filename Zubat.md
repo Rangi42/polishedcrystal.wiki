@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&nbsp;&nbsp;&nbsp;[Golbat](Golbat)&nbsp;&#8594;
 ## Zubat
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&#8594;
 ## ZapdosGalarian
 

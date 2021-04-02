@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Raikou](Raikou)&nbsp;&nbsp;&nbsp;&nbsp;[Suicune](Suicune)&nbsp;&#8594;
 ## Entei
 

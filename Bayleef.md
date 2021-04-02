@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Chikorita](Chikorita)&nbsp;&nbsp;&nbsp;&nbsp;[Meganium](Meganium)&nbsp;&#8594;
 ## Bayleef
 

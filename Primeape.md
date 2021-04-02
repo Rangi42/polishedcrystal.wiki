@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Mankey](Mankey)&nbsp;&nbsp;&nbsp;&nbsp;[Growlithe](Growlithe)&nbsp;&#8594;
 ## Primeape
 

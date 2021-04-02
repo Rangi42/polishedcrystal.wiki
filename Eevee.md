@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Ditto](Ditto)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](Vaporeon)&nbsp;&#8594;
 ## Eevee
 

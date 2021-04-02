@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Staryu](Staryu)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime)&nbsp;&#8594;
 ## Starmie
 

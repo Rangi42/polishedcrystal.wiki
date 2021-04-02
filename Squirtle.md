@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Charizard](Charizard)&nbsp;&nbsp;&nbsp;&nbsp;[Wartortle](Wartortle)&nbsp;&#8594;
 ## Squirtle
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Scyther](Scyther)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](Electabuzz)&nbsp;&#8594;
 ## Jynx
 

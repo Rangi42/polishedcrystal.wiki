@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Natu](Natu)&nbsp;&nbsp;&nbsp;&nbsp;[Mareep](Mareep)&nbsp;&#8594;
 ## Xatu
 

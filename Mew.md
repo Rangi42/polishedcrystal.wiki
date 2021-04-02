@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Mewtwo](Mewtwo)&nbsp;&nbsp;&nbsp;&nbsp;[Chikorita](Chikorita)&nbsp;&#8594;
 ## Mew
 

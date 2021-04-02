@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Leafeon](Leafeon)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon)&nbsp;&#8594;
 ## Glaceon
 

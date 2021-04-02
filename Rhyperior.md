@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Magnezone](Magnezone)&nbsp;&nbsp;&nbsp;&nbsp;[Tangrowth](Tangrowth)&nbsp;&#8594;
 ## Rhyperior
 

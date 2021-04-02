@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[FarfetchD](FarfetchD)&nbsp;&nbsp;&nbsp;&nbsp;[Dodrio](Dodrio)&nbsp;&#8594;
 ## Doduo
 

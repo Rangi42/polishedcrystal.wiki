@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Drowzee](Drowzee)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](Krabby)&nbsp;&#8594;
 ## Hypno
 

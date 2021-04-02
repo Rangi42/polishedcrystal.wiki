@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Electabuzz](Electabuzz)&nbsp;&nbsp;&nbsp;&nbsp;[Pinsir](Pinsir)&nbsp;&#8594;
 ## Magmar
 

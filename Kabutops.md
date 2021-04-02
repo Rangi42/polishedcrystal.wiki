@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Kabuto](Kabuto)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&#8594;
 ## Kabutops
 

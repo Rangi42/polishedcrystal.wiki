@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Tentacool](Tentacool)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&#8594;
 ## Tentacruel
 

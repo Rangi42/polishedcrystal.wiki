@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Bellsprout](Bellsprout)&nbsp;&nbsp;&nbsp;&nbsp;[Victreebel](Victreebel)&nbsp;&#8594;
 ## Weepinbell
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Caterpie](Caterpie)&nbsp;&nbsp;&nbsp;&nbsp;[Butterfree](Butterfree)&nbsp;&#8594;
 ## Metapod
 

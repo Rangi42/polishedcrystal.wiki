@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Doduo](Doduo)&nbsp;&nbsp;&nbsp;&nbsp;[Seel](Seel)&nbsp;&#8594;
 ## Dodrio
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Gliscor](Gliscor)&nbsp;&nbsp;&nbsp;&nbsp;[Snubbull](Snubbull)&nbsp;&#8594;
 ## Steelix
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Azumarill](Azumarill)&nbsp;&#8594;
 ## Marill
 

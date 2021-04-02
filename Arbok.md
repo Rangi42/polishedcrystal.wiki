@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Ekans](Ekans)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](Pikachu)&nbsp;&#8594;
 ## Arbok
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Zubat](Zubat)&nbsp;&nbsp;&nbsp;&nbsp;[Oddish](Oddish)&nbsp;&#8594;
 ## Golbat
 

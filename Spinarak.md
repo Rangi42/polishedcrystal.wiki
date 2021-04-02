@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Ledian](Ledian)&nbsp;&nbsp;&nbsp;&nbsp;[Ariados](Ariados)&nbsp;&#8594;
 ## Spinarak
 

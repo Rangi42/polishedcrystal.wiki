@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Octillery](Octillery)&nbsp;&nbsp;&nbsp;&nbsp;[Skarmory](Skarmory)&nbsp;&#8594;
 ## Mantine
 

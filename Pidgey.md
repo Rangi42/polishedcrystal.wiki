@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Beedrill](Beedrill)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&#8594;
 ## Pidgey
 

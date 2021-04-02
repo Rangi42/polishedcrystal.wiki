@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Typhlosion](Typhlosion)&nbsp;&nbsp;&nbsp;&nbsp;[Croconaw](Croconaw)&nbsp;&#8594;
 ## Totodile
 

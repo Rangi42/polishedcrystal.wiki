@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Pupitar](Pupitar)&nbsp;&nbsp;&nbsp;&nbsp;[Lugia](Lugia)&nbsp;&#8594;
 ## Tyranitar
 

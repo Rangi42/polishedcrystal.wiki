@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Machamp](Machamp)&nbsp;&nbsp;&nbsp;&nbsp;[Weepinbell](Weepinbell)&nbsp;&#8594;
 ## Bellsprout
 

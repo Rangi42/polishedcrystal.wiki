@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Koffing](Koffing)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&#8594;
 ## WeezingPlain
 

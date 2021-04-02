@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[MrMime](MrMime)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx)&nbsp;&#8594;
 ## Scyther
 

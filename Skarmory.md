@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Mantine](Mantine)&nbsp;&nbsp;&nbsp;&nbsp;[Houndour](Houndour)&nbsp;&#8594;
 ## Skarmory
 

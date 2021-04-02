@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[HoOh](HoOh)&nbsp;&nbsp;&nbsp;&nbsp;[Leafeon](Leafeon)&nbsp;&#8594;
 ## Celebi
 

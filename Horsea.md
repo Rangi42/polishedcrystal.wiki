@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&nbsp;&nbsp;&nbsp;[Seadra](Seadra)&nbsp;&#8594;
 ## Horsea
 

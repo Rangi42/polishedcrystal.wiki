@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Parasect](Parasect)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth)&nbsp;&#8594;
 ## Venonat
 

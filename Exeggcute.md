@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Electrode](Electrode)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&#8594;
 ## Exeggcute
 

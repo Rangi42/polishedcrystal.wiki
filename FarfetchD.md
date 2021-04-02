@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Magneton](Magneton)&nbsp;&nbsp;&nbsp;&nbsp;[Doduo](Doduo)&nbsp;&#8594;
 ## FarfetchD
 

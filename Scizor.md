@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Qwilfish](Qwilfish)&nbsp;&nbsp;&nbsp;&nbsp;[Shuckle](Shuckle)&nbsp;&#8594;
 ## Scizor
 

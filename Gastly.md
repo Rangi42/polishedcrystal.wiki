@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Cloyster](Cloyster)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter)&nbsp;&#8594;
 ## Gastly
 

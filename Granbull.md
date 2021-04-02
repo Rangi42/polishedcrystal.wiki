@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Snubbull](Snubbull)&nbsp;&nbsp;&nbsp;&nbsp;[Qwilfish](Qwilfish)&nbsp;&#8594;
 ## Granbull
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&nbsp;&nbsp;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&#8594;
 ## ArticunoGalarian
 

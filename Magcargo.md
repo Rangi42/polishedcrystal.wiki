@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Slugma](Slugma)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](Swinub)&nbsp;&#8594;
 ## Magcargo
 

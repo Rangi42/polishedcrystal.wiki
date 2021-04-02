@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Umbreon](Umbreon)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](Honchkrow)&nbsp;&#8594;
 ## Murkrow
 

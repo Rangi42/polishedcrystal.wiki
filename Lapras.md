@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Gyarados](Gyarados)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](Ditto)&nbsp;&#8594;
 ## Lapras
 

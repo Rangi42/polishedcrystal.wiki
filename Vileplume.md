@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Gloom](Gloom)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras)&nbsp;&#8594;
 ## Vileplume
 

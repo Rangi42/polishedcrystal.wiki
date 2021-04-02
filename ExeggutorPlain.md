@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](Cubone)&nbsp;&#8594;
 ## ExeggutorPlain
 

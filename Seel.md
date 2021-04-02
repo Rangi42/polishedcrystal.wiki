@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Dodrio](Dodrio)&nbsp;&nbsp;&nbsp;&nbsp;[Dewgong](Dewgong)&nbsp;&#8594;
 ## Seel
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Charmander](Charmander)&nbsp;&nbsp;&nbsp;&nbsp;[Charizard](Charizard)&nbsp;&#8594;
 ## Charmeleon
 

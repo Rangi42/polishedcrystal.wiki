@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Houndoom](Houndoom)&nbsp;&nbsp;&nbsp;&nbsp;[Phanpy](Phanpy)&nbsp;&#8594;
 ## Kingdra
 

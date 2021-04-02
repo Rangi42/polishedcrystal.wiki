@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Magby](Magby)&nbsp;&nbsp;&nbsp;&nbsp;[Miltank](Miltank)&nbsp;&#8594;
 ## Magmortar
 

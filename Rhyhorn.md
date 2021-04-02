@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon)&nbsp;&#8594;
 ## Rhyhorn
 

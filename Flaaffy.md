@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Mareep](Mareep)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos)&nbsp;&#8594;
 ## Flaaffy
 

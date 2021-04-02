@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Politoed](Politoed)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora)&nbsp;&#8594;
 ## Sunkern
 

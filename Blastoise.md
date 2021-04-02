@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Wartortle](Wartortle)&nbsp;&nbsp;&nbsp;&nbsp;[Caterpie](Caterpie)&nbsp;&#8594;
 ## Blastoise
 

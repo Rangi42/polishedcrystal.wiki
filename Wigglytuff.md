@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&nbsp;&nbsp;&nbsp;[Zubat](Zubat)&nbsp;&#8594;
 ## Wigglytuff
 

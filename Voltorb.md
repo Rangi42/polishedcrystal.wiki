@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Kingler](Kingler)&nbsp;&nbsp;&nbsp;&nbsp;[Electrode](Electrode)&nbsp;&#8594;
 ## Voltorb
 

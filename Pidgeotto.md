@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Pidgey](Pidgey)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](Pidgeot)&nbsp;&#8594;
 ## Pidgeotto
 

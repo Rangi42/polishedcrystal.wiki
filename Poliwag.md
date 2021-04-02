@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Arcanine](Arcanine)&nbsp;&nbsp;&nbsp;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&#8594;
 ## Poliwag
 

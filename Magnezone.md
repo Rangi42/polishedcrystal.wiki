@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Munchlax](Munchlax)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior)&nbsp;&#8594;
 ## Magnezone
 

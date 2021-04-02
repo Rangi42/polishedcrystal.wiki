@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Gengar](Gengar)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](Drowzee)&nbsp;&#8594;
 ## Onix
 

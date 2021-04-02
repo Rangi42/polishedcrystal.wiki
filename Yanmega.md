@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Yanma](Yanma)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](Wooper)&nbsp;&#8594;
 ## Yanmega
 

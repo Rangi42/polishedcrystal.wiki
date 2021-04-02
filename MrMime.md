@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Starmie](Starmie)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](Scyther)&nbsp;&#8594;
 ## MrMime
 

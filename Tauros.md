@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Pinsir](Pinsir)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp)&nbsp;&#8594;
 ## Tauros
 

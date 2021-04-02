@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Haunter](Haunter)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix)&nbsp;&#8594;
 ## Gengar
 

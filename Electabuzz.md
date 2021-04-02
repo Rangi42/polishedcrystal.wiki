@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Jynx](Jynx)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](Magmar)&nbsp;&#8594;
 ## Electabuzz
 

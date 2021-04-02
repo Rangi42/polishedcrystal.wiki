@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Girafarig](Girafarig)&nbsp;&nbsp;&nbsp;&nbsp;[Forretress](Forretress)&nbsp;&#8594;
 ## Pineco
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Swinub](Swinub)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](Mamoswine)&nbsp;&#8594;
 ## Piloswine
 

@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Golbat](Golbat)&nbsp;&nbsp;&nbsp;&nbsp;[Gloom](Gloom)&nbsp;&#8594;
 ## Oddish
 

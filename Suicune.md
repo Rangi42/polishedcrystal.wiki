@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Entei](Entei)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar)&nbsp;&#8594;
 ## Suicune
 

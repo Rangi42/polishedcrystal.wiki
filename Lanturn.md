@@ -1,3 +1,5 @@
+&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
 &#8592;&nbsp;[Chinchou](Chinchou)&nbsp;&nbsp;&nbsp;&nbsp;[Pichu](Pichu)&nbsp;&#8594;
 ## Lanturn
 
