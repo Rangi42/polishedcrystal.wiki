@@ -1,4 +1,4 @@
-Polished Crystal contains two post-game battle facilities: the Battle Tower and the Battle Factory. The game has modernized Crystal's Battle Tower and Gen. IV-style Battle Factory.
+Polished Crystal contains two post-game battle facilities: the Battle Tower and the Battle Factory. The game has modernized Crystal's Battle Tower and Gen. IV-style Battle Factory. The two are located at the port cities of each Region.
 
 
 ## Challenges
@@ -33,6 +33,8 @@ Winning an opponent will award the same amount of BPs as the difficulty level.
 
 ## Battle Tower
 
+The Battle Tower west of Olivine has been renovated.
+
 Choose three allowed Pokémon from the team to begin a challenge. Face a room of seven Trainers to fight them in a row. Earn BPs for winning an opponent and an Ability Patch for beating a room. Challenge Tower Tycoon Palmer for every 21-win streak.
 
 While the in-game AI has some grades of strength, the Battle Tower opponents run the strongest. Their Pokémon's EVs start at 0 and increase by 16 for each stat for each victory, maxing out at 252.
@@ -51,6 +53,8 @@ While the in-game AI has some grades of strength, the Battle Tower opponents run
 
 
 ## Battle Factory
+
+The Battle Factory has arrived at the then construction site at Vermilion.
 
 Choose three Pokémon out of six rental Pokémon to begin a challenge, where the item clause is *not* applied. Enter the hall to fight seven Trainers in a row. Each time you defeat an opponent, you may trade one of your rentals with one of the last opponent's. Earn BPs for winning an opponent and a Mint Leaf\* for winning a series. Challenge Factory Head Thorton\*\* for every 21-win streak. Note that all the Pokémon in the Battle Factory have the maxed-out (252) EVs for each stat.
 
