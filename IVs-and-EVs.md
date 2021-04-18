@@ -7,8 +7,8 @@ IVs in Polished Crystal range from 0 to 15 and are stored for each of the six st
 
 - IVs determine the type of [Hidden Power](../blob/master/engine/battle/hidden_power.asm#L27).
 - The game has an `IVs vary color` option that can be picked during [new game preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game).
-    - Note these variations are [different](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny) than shiny Pokémon. Shiny Pokémon have an animation and a star-shaped icon as in FR/LG and later.
-    - With this option turned on, IVs give [subtle color variations](../blob/master/engine/gfx/vary_colors.asm) for *both* Shiny and non-Shiny Pokémon. Perfect IV Pokémon have no changes. The color variations are a complicated calculation so players can't predict IVs from the tints and shades. The option makes Pokémon feel more unique.
+    - Note that these variations are [different](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny) from Shiny Pokémon. Shiny Pokémon have an animation and a star-shaped icon as in FR/LG and later.
+    - With this option turned on, IVs give [subtle color variations](../blob/master/engine/gfx/vary_colors.asm) for *both* Shiny and non-Shiny Pokémon. Perfect-IV Pokémon have no changes. The color variations are a complicated calculation so players can't predict IVs from the tints and shades. The option makes Pokémon feel more unique.
 - IVs are independent from Shininess as in later Generations.
 
 
