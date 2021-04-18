@@ -316,10 +316,8 @@ Alolan and Galarian forms exist in the game. Some are currently in the process o
 
 ## Overworld Effects
 
-
-### Overworld Effect Changes on Modified
-
-- An Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item as does Compound Eyes.
+- The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor.
+- Only on Modified, an Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item as does Compound Eyes.
 
 
 ## Trivia
