@@ -20,7 +20,7 @@ A number of modifications have been made to [Pokémon stats](#Pokémon-stats), [
 
 The base stats have been updated to match later Gens. The Modified version has additional stat increases to make Pokémon such as Farfetch'd more viable.
 
-- Full table of each Pokemon's [[Pokemon Types, Stats, and Abilities]]
+- Full table of each Pokemon's [[types, stats and Abilities|Pokemon Types, Stats, and Abilities]]
 - Full list in the code at the [`base_stats` directory](../tree/master/data/pokemon/base_stats)
 
 
@@ -34,7 +34,7 @@ An individual Pokémon can have a Hidden Ability as in Gen. V+, and the game has
 - Those spawning in a Hidden Grotto and hatching from an Odd Egg are guaranteed to have their Hidden Ability. ([`move_mon.asm`](../blob/master/engine/pokemon/move_mon.asm), [`odd_eggs.asm`](../blob/master/data/events/odd_eggs.asm))
 - Those from [[Wonder Trade]] have a 1/3 chance of Hidden Ability. ([`wonder_trade.asm`](../blob/master/engine/events/wonder_trade.asm))
 - The Ability Capsule (`Ability Cap`) held by parents on breeding now gives a 25% chance of their Hidden-Ability offspring for each parent holding it. ([`daycare.asm`](../blob/master/engine/events/daycare.asm))
-  - The female (or non-Ditto) parent now has a 60% chance of passing its Ability down to its offspring after the Ability-Capsule check, no matter which Abiilty that is.
+  - The female (or non-Ditto) parent now has a 60% chance of passing its Ability down to its offspring after the Ability-Capsule check, no matter which Ability that is.
   - These mods max out the total chance of Hidden-Ability offspring at 81%. (`= 25% * 2 + 50% * (60% + 40% * 5%)`)  
 - The Ability Patch is available as a Battle Tower reward.
 
@@ -46,6 +46,7 @@ An individual Pokémon can have a Hidden Ability as in Gen. V+, and the game has
 Due to the storage limits, about 30% of the moves have been replaced and a few merged together.
 
 - Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
+- Full list of the [[learnsets|Pokemon Learnsets]]
 - A [picture](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png) of the move list table by attributes is also available.
 
 
@@ -53,7 +54,7 @@ Due to the storage limits, about 30% of the moves have been replaced and a few m
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
-Four moves below have merged others explicitly, and three of them have been renamed for more accurate despcriptions. The game's [move animation engine](../blob/master/engine/battle/effect_commands.asm) can now play different animations for the same move depending on the conditions to preserve the original moves' appearance. For example, Chansey's Fresh Snack looks like Soft-Boiled, while Miltank's looks like Milk Drink; Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
+Four moves below have merged others explicitly, and three of them have been renamed for more accurate descriptions. The game's [move animation engine](../blob/master/engine/battle/effect_commands.asm) can now play different animations for the same move depending on the conditions to preserve the original moves' appearance. For example, Chansey's Fresh Snack looks like Soft-Boiled, while Miltank's looks like Milk Drink; Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
 
 |   # | Original     | Renamed to      | Merging              | Animation alts |
 |----:|--------------|-----------------|----------------------|----------------|
@@ -67,7 +68,7 @@ In addition, Healing Light's healing amount is now independent from the time of 
 
 ### Common Learnset Consolidations
 
-The 255-move limits result in many changes on the [learnsets](../blob/master/data/pokemon/evos_attacks.asm), which are based on Gen. VII. There are some implicit mergers on top of the explicit four. Below are common replacements, though they aren't universal due to the balancing:
+The 255-move limits result in many changes on the learnsets, which are based on Gen. VII. There are some implicit mergers on top of the explicit four. Below are common replacements, though they aren't universal due to the balancing:
 
 - Pound &#8594; Tackle
 - Tail Whip &#8594; Leer
@@ -323,4 +324,4 @@ Alolan and Galarian forms exist in the game. Some are currently in the process o
 ## Trivia
 
 - The additional effects of the Amulet Coin on Modified was implemented ahead of the Abilities and remains effective.
-- Among the learnset mods, [Eevee](../blob/master/data/pokemon/base_stats/eevee.asm) has taken a Tutor move that its evolutions can't be taught, viz. Earth Power; it was a "Prism Tutor move" for Eevee.
+- Among the learnset mods, [[Eevee]] has taken a Tutor move that its evolutions can't be taught, viz. Earth Power; it was a "Prism Tutor move" for Eevee.
