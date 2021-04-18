@@ -12,7 +12,7 @@ Miscellaneous how-tos.
 1. Learn Egg Moves
 1. Make the most of inheritances, preferably in this order:
     1. Egg Moves
-    1. Ability
+    1. Ability (see also [[the Hidden Ability mods|Modifications#Hidden Abilities]])
     1. Nature, with an Everstone
     1. and IVs, with a Destiny Knot and a perfect-IV Ditto
 1. Hatch Eggs while speeding it up with Flame Body or Magma Armor
