@@ -12,6 +12,8 @@ A number of modifications have been made to [Pokémon stats](#Pokémon-stats), [
 - [Pokémon Stats](#Pokémon-stats)
 - [Moves](#moves)
 - [Species Availability](#species-availability)
+- [Overworld Effects](#overworld-effects)
+- [Trivia](#trivia)
 
 
 ## Pokémon Stats
@@ -188,6 +190,11 @@ Canon updates from newer Gens. are excluded here.
 | 255 | Struggle       | Type: Normal &#8594; ???                                                         |
 
 
+### In-Battle Effect Changes on Modified
+
+- The Hail weather now boosts Ice-type Pokémon's Defense.
+
+
 ## Species Availability
 
 The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon, like Houndour, Murkrow, and Misdreavus, are available at sensible locations in Johto without having to wait for Kanto. A few Pokémon have been removed due to storage limits, but the planned [9-bit species project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) will make room for all the original Pokémon.
@@ -305,3 +312,16 @@ Alolan and Galarian forms exist in the game. Some are currently in the process o
 - Magneton evolves into Magnezone near the Lodestone in Rock Tunnel.
 
 ↪️ [`evos_attacks.asm`](../blob/master/data/pokemon/evos_attacks.asm)
+
+
+## Overworld Effects
+
+
+### Overworld Effect Changes on Modified
+
+- An Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item as does Compound Eyes.
+
+
+## Trivia
+
+- The additional effects of the Amulet Coin on Modified was implemented ahead of the Abilities and remains effective.
