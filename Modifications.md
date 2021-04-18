@@ -325,3 +325,4 @@ Alolan and Galarian forms exist in the game. Some are currently in the process o
 ## Trivia
 
 - The additional effects of the Amulet Coin on Modified was implemented ahead of the Abilities and remains effective.
+- Among the learnset mods, [Eevee](../blob/master/data/pokemon/base_stats/eevee.asm) has taken a Tutor move that its evolutions can't be taught, viz. Earth Power; it was a "Prism Tutor move" for Eevee.
