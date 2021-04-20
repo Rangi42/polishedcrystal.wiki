@@ -200,6 +200,9 @@ Canon updates from newer Gens. are excluded here.
 
 The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon, like Houndour, Murkrow, and Misdreavus, are available at sensible locations in Johto without having to wait for Kanto. A few Pokémon have been removed due to storage limits, but the planned [9-bit species project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) will make room for all the original Pokémon.
 
+- Full list of wild encounters in the code at [`wild` directory](../tree/master/data/wild)
+  - The game now has Evening between Day and Night, which has a 60% chance of giving Day wild encounters and 40% of Night. ([`wildmons.asm`](../blob/master/engine/overworld/wildmons.asm))
+
 
 ### Pokédex Changes
 
