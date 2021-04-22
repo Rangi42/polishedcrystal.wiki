@@ -8,9 +8,9 @@
 | Faithful  | Dark   | Pickup, Tough Claws, Rattled | 40   | 35    | 35    | 50    | 40    | 90    | Ground, Ground |
 | Modified  | ---    | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
-| Evolution Type   |   Method | Evolution          |
-|:-----------------|---------:|:-------------------|
-| Evolve Level     |       28 | [Persian](Persian) |
+| Evolution Type   |   Method | Evolution                      |
+|:-----------------|---------:|:-------------------------------|
+| Evolve Level     |       28 | [PersianAlolan](PersianAlolan) |
 
 | Level      | Move         |
 |:-----------|:-------------|

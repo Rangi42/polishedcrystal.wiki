@@ -8,9 +8,9 @@
 | Faithful  | Poison | Levitate, Neutralizing Gas, Stench | 40   | 65    | 95    | 60    | 45    | 35    | Indeterminate, Indeterminate |
 | Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
 
-| Evolution Type   |   Method | Evolution          |
-|:-----------------|---------:|:-------------------|
-| Evolve Level     |       35 | [Weezing](Weezing) |
+| Evolution Type   |   Method | Evolution                    |
+|:-----------------|---------:|:-----------------------------|
+| Evolve Level     |       35 | [WeezingPlain](WeezingPlain) |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -40,6 +40,7 @@
 | TM         | Return       |
 | TM         | Roar         |
 | TM         | Safeguard    |
+| TM         | Shadow Ball  |
 | TM         | Solar Beam   |
 | TM         | Substitute   |
 | TM         | Swift        |

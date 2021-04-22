@@ -8,9 +8,9 @@
 | Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 40   | 80    | 100   | 30    | 30    | 20    | Mineral, Mineral |
 | Modified  | ---            | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
-| Evolution Type   |   Method | Evolution            |
-|:-----------------|---------:|:---------------------|
-| Evolve Level     |       25 | [Graveler](Graveler) |
+| Evolution Type   |   Method | Evolution                        |
+|:-----------------|---------:|:---------------------------------|
+| Evolve Level     |       25 | [GravelerAlolan](GravelerAlolan) |
 
 | Level      | Move         |
 |:-----------|:-------------|

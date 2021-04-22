@@ -8,9 +8,9 @@
 | Faithful  | Ice, Steel | Snow Cloak, Snow Cloak, Slush Rush | 50   | 75    | 90    | 10    | 35    | 40    | Ground, Ground |
 | Modified  | ---        | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
-| Evolution Type   | Method    | Evolution              |
-|:-----------------|:----------|:-----------------------|
-| Evolve Item      | Ice Stone | [Sandslash](Sandslash) |
+| Evolution Type   | Method    | Evolution                          |
+|:-----------------|:----------|:-----------------------------------|
+| Evolve Item      | Ice Stone | [SandslashAlolan](SandslashAlolan) |
 
 | Level      | Move                            |
 |:-----------|:--------------------------------|

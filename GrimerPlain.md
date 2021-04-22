@@ -8,9 +8,9 @@
 | Faithful  | Poison | Stench, Sticky Hold, Poison Touch | 80   | 80    | 50    | 40    | 50    | 25    | Indeterminate, Indeterminate |
 | Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
 
-| Evolution Type   |   Method | Evolution   |
-|:-----------------|---------:|:------------|
-| Evolve Level     |       38 | [Muk](Muk)  |
+| Evolution Type   |   Method | Evolution            |
+|:-----------------|---------:|:---------------------|
+| Evolve Level     |       38 | [MukPlain](MukPlain) |
 
 | Level      | Move         |
 |:-----------|:-------------|

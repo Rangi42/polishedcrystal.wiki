@@ -8,9 +8,9 @@
 | Faithful  | Fire   | Flash Fire, Flash Fire, Drought | 38   | 41    | 40    | 50    | 65    | 65    | Ground, Ground |
 | Modified  | ---    | Flash Fire, Forewarn, Drought   | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
-| Evolution Type   | Method     | Evolution              |
-|:-----------------|:-----------|:-----------------------|
-| Evolve Item      | Fire Stone | [Ninetales](Ninetales) |
+| Evolution Type   | Method     | Evolution                        |
+|:-----------------|:-----------|:---------------------------------|
+| Evolve Item      | Fire Stone | [NinetalesPlain](NinetalesPlain) |
 
 | Level      | Move         |
 |:-----------|:-------------|
@@ -53,6 +53,7 @@
 | TM         | Return       |
 | TM         | Roar         |
 | TM         | Safeguard    |
+| TM         | Shadow Ball  |
 | TM         | Substitute   |
 | TM         | Sunny Day    |
 | TM         | Swift        |

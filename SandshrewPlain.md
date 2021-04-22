@@ -8,9 +8,9 @@
 | Faithful  | Ground | Sand Veil, Sand Veil, Sand Rush | 50   | 75    | 85    | 20    | 30    | 40    | Ground, Ground |
 | Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
-| Evolution Type   |   Method | Evolution              |
-|:-----------------|---------:|:-----------------------|
-| Evolve Level     |       22 | [Sandslash](Sandslash) |
+| Evolution Type   |   Method | Evolution                        |
+|:-----------------|---------:|:---------------------------------|
+| Evolve Level     |       22 | [SandslashPlain](SandslashPlain) |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -40,6 +40,7 @@
 | TM         | Light Screen |
 | TM         | Protect      |
 | TM         | Rain Dance   |
+| TM         | Reflect      |
 | TM         | Rest         |
 | TM         | Return       |
 | TM         | Sleep Talk   |

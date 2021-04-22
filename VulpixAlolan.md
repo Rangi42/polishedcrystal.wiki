@@ -8,9 +8,9 @@
 | Faithful  | Ice    | Snow Cloak, Snow Cloak, Snow Warning | 38   | 41    | 40    | 50    | 65    | 65    | Ground, Ground |
 | Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
-| Evolution Type   | Method    | Evolution              |
-|:-----------------|:----------|:-----------------------|
-| Evolve Item      | Ice Stone | [Ninetales](Ninetales) |
+| Evolution Type   | Method    | Evolution                          |
+|:-----------------|:----------|:-----------------------------------|
+| Evolve Item      | Ice Stone | [NinetalesAlolan](NinetalesAlolan) |
 
 | Level      | Move         |
 |:-----------|:-------------|
@@ -53,6 +53,7 @@
 | TM         | Return       |
 | TM         | Roar         |
 | TM         | Safeguard    |
+| TM         | Shadow Ball  |
 | TM         | Substitute   |
 | TM         | Swift        |
 | TM         | Toxic        |

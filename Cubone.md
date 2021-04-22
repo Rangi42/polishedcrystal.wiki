@@ -1,6 +1,6 @@
 &#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;
+&#8592;&nbsp;[ExeggutorAlolan](ExeggutorAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;
 ## Cubone
 
 | Version   | Type   | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
@@ -8,10 +8,10 @@
 | Faithful  | Ground | Rock Head, Lightning Rod, Battle Armor | 50   | 50    | 95    | 40    | 50    | 35    | Monster, Monster |
 | Modified  | ---    | Rock Head, Cursed Body, Battle Armor   | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
-| Evolution Type   | Method       | Evolution          |
-|:-----------------|:-------------|:-------------------|
-| Evolve Level     | 28           | [Marowak](Marowak) |
-| Evolve Item      | Odd Souvenir | [Marowak](Marowak) |
+| Evolution Type   | Method       | Evolution                      |
+|:-----------------|:-------------|:-------------------------------|
+| Evolve Level     | 28           | [MarowakPlain](MarowakPlain)   |
+| Evolve Item      | Odd Souvenir | [MarowakAlolan](MarowakAlolan) |
 
 | Level      | Move         |
 |:-----------|:-------------|
@@ -87,4 +87,4 @@
 | Egg Move   | Swords Dance |
 | Egg Move   | Iron Head    |
 
-&#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;
+&#8592;&nbsp;[ExeggutorAlolan](ExeggutorAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;

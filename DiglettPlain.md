@@ -8,9 +8,9 @@
 | Faithful  | Ground | Sand Veil, Arena Trap, Sand Force | 10   | 55    | 25    | 35    | 45    | 95    | Ground, Ground |
 | Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
-| Evolution Type   |   Method | Evolution          |
-|:-----------------|---------:|:-------------------|
-| Evolve Level     |       26 | [Dugtrio](Dugtrio) |
+| Evolution Type   |   Method | Evolution                    |
+|:-----------------|---------:|:-----------------------------|
+| Evolve Level     |       26 | [DugtrioPlain](DugtrioPlain) |
 
 | Level      | Move         |
 |:-----------|:-------------|

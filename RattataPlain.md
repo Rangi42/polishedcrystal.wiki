@@ -8,9 +8,9 @@
 | Faithful  | Normal | Run Away, Guts, Hustle | 30   | 56    | 35    | 25    | 35    | 72    | Ground, Ground |
 | Modified  | ---    | ---                    | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
 
-| Evolution Type   |   Method | Evolution            |
-|:-----------------|---------:|:---------------------|
-| Evolve Level     |       20 | [Raticate](Raticate) |
+| Evolution Type   |   Method | Evolution                      |
+|:-----------------|---------:|:-------------------------------|
+| Evolve Level     |       20 | [RaticatePlain](RaticatePlain) |
 
 | Level      | Move         |
 |:-----------|:-------------|
