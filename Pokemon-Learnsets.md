@@ -244,7 +244,7 @@
 
 [ExeggutorPlain](ExeggutorPlain)
 
-[ExeggutorPlain](ExeggutorPlain)
+[ExeggutorAlolan](ExeggutorAlolan)
 
 [Cubone](Cubone)
 
