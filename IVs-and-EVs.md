@@ -26,7 +26,7 @@ Polished Crystal has the Power items and, as a QoL update, lets the EV boost app
 
 - **HP:** Surf in the water behind the counter in Cliff Edge Gate to encounter only Wooper and Quagsire.
 - **Attack:** Unown in the Ruins of Alph give both Atk and Sp. Atk EVs.
-- **Defense:** Look for wild encounters in Victory Road since most give Defense EVs (and good EXP). Use multi-hit moves or Mold Breaker to handle the Sturdy Ability.
+- **Defense:** Walk in the grass at Route 45, with a 100% chance of gaining Defense EVs at night and 90% during the day. Most caves have a high chance as well, e.g. Victory Road with 80–90% (along with good EXP). Use multi-hit moves or Mold Breaker to handle the Sturdy Ability.
 - **Special Attack:** Unown in the Ruins of Alph.
 - **Special Defense:** Surf at either New Bark Town, Cherrygrove City or Olivine Port to encounter only Tentacool and Tentacruel.
 - **Speed:** Surf at Blackthorn City to encounter only Magikarp. Alternatively, spam Old Rod or Good Rod at most towns to encounter only Magikarp and Poliwag.
