@@ -20,6 +20,7 @@ Not all information might be entirely up to date. The only fully accurate, fully
   - `polishedcrystal-3.0.0-beta-xxxxxxxx-faithful.gbc` is the "Faithful" version which keeps the canon (vanilla) Pokémon stats and move attributes.
 - Do NOT play the debug build unless you're testing for the devs.
 - `v2.2.0` was finished in Sept. 2016 — it's obsolete and out of support.
+  - The completion date of each version is shown on [the Tags page](../tags); that of older ones shouldn't be confused with their "release date" shown on GitHub, which were all given later in 2017.
 - An upgrade of your save file from `v2.2.0` to `v3.0.0-beta` is NOT available.
 - Cheating is NOT officially supported. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
   - Cheatcodes for the vanilla would never work for Polished because of the different data structure.
