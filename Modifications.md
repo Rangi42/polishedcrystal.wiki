@@ -49,6 +49,8 @@ Due to the storage limits, about 30% of the moves have been replaced and a few m
 - Full list of the [[learnsets|Pokemon Learnsets]]
 - A [picture](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png) of the move list table by attributes is also available.
 
+Some of the new moves have their [name](../blob/master/data/moves/names.asm) shortened a bit due to the character limits; e.g. Dazzling Gleam >> `DazzlinGleam`.
+
 
 ### Explicit Mergers and Renames
 
@@ -133,7 +135,7 @@ Newer moves have replaced older ones. These apply to both the Modified and Faith
 | 159 | Sharpen       | Bulk Up         |
 | 165 | (Struggle)    | Giga Impact     |
 | 167 | Triple Kick   | Drain Punch     |
-| 169 | Spider Web    | Will-o-Wisp     |
+| 169 | Spider Web    | Will-O-Wisp     |
 | 170 | Mind Reader   | Zen Headbutt    |
 | 171 | Nightmare     | Façade          |
 | 172 | Flame Wheel   | Flame Charge    |
@@ -155,6 +157,7 @@ Newer moves have replaced older ones. These apply to both the Modified and Faith
 | 235 | (Synthesis)   | Hurricane       |
 | 236 | (Moonlight)   | Knock Off       |
 | 239 | Twister       | Aqua Jet        |
+| 244 | Psych Up      | Nasty Plot      |
 | 249 | Rock Smash    | Brick Break\*   |
 | 251 | Beat Up       | Dark Pulse      |
 | 252 | ---           | Moonblast       |
@@ -164,7 +167,6 @@ Newer moves have replaced older ones. These apply to both the Modified and Faith
 
 \* Only on Modified
 
-Several moves have their [name](../blob/master/data/moves/names.asm) shortened a bit due to the character limits; e.g. Dazzling Gleam >> `DazzlinGleam`.
 
 ### Move Changes on Modified
 
