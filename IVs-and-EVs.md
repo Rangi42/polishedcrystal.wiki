@@ -24,12 +24,28 @@ Polished Crystal has the Power items and, as a QoL update, lets the EV boost app
 
 ### EV Training Spots
 
+#### Wild Encounters (Pre-E4)
+
 - **HP:** Surf in the water behind the counter in Cliff Edge Gate to encounter only Wooper and Quagsire.
 - **Attack:** Unown in the Ruins of Alph give both Atk and Sp. Atk EVs.
 - **Defense:** Walk in the grass at Route 45, with a 100% chance of gaining Defense EVs at night and 90% during the day. Most caves have a high chance as well, e.g. Victory Road with 80–90% (along with good EXP). Use multi-hit moves or Mold Breaker to handle the Sturdy Ability.
 - **Special Attack:** Unown in the Ruins of Alph.
 - **Special Defense:** Surf at either New Bark Town, Cherrygrove City or Olivine Port to encounter only Tentacool and Tentacruel.
 - **Speed:** Surf at Blackthorn City to encounter only Magikarp. Alternatively, spam Old Rod or Good Rod at most towns to encounter only Magikarp and Poliwag.
+
+
+#### Special Rematches (Post-game)
+
+The special Trainers who give you a copy of the Power items will go to Battle Tower 2F for post-game rematches. They all feature the corresponding stat, though with some exceptions:
+
+- Cheryl: HP +17
+- Riley: Atk +18
+- Buck: Def +14
+- Mira: SpAtk +18
+- Anabel: HP +2, SpDef +14
+- Marley: Atk +2, Spe +13
+
+*Note: Their parties are commented as `TODO` and subject to change.*
 
 
 ## Trivia
