@@ -15,10 +15,10 @@ Not all information might be entirely up to date. The only fully accurate, fully
 
 *Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- *Be sure to play [**the latest build**](../releases)*, namely **`v3.0.0-beta`** (as of Apr. 2021). You can run a full playthrough with [[some WIP elements|Contributing]] for additional side quests and features.
+- *Be sure to play [**the latest build**](../releases)*, namely **`v3.0.0-beta`** (as of May 2021). You can run a full playthrough, though with [[some WIP elements|Contributing]] for additional side quests and features.
   - `polishedcrystal-3.0.0-beta-xxxxxxxx.gbc` is the "Modified" version and includes some Pokémon type and base stat [[changes|Modifications]].
-  - `polishedcrystal-3.0.0-beta-xxxxxxxx-faithful.gbc` is the "Faithful" version which keeps the canon (vanilla) Pokémon stats and move attributes.
-- Do NOT play the debug build unless you're testing for the devs.
+  - `polishedcrystal-faithful-3.0.0-beta-xxxxxxxx.gbc` is the "Faithful" version which keeps the canon (vanilla) Pokémon stats and move attributes.
+- Do NOT play the debug build (`polisheddebug`) unless you're testing for the devs.
 - `v2.2.0` was finished in Sept. 2016 — it's obsolete and out of support.
   - The completion date of each version is shown on [the Tags page](../tags); that of older ones shouldn't be confused with their "release date" shown on GitHub, which were all given later in 2017.
 - An upgrade of your save file from `v2.2.0` to `v3.0.0-beta` is NOT available.
