@@ -1,7 +1,7 @@
 A number of modifications have been made to [Pokémon stats](#Pokémon-stats), [moves](#moves), and [species availability](#species-availability) due to storage space. Some changes are exclusive to the Modified version of Polished Crystal while the others apply to both the Faithful and Modified versions.
 
 - Moves and Pokémon types are updated to match Gen. VI, VII and VIII with a few more changes on top of that in the Modified version.
-- Pokémon species and moves are both limited to one byte (or "8 bits") each: 254 species and 255 moves.
+- Pokémon species and moves are both limited to one byte (or 8 bits) each: 254 species and 255 moves.
   - #0 (`$00`) and #255 (`$ff`) are special cases and normally unavailable, but the game has enabled the latter to serve as the Egg and Struggle, respectively.
   - The "9-bit species" project is [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and a "10-bit move" project has been suggested; these will take time.
 - See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITHFUL) (via GitHub's search).
@@ -13,6 +13,7 @@ A number of modifications have been made to [Pokémon stats](#Pokémon-stats), [
 - [Moves](#moves)
 - [Species Availability](#species-availability)
 - [Overworld Effects](#overworld-effects)
+- [Other Game Mechanics](#other-game-mechanics)
 - [Trivia](#trivia)
 
 
@@ -324,6 +325,12 @@ Alolan and Galarian forms exist in the game. Some are currently in the process o
 
 - The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor. Oval Charm's hatching speed boost stacks with Flame Body/Magma Armor, but the abilities don't stack with each other.
 - Only on Modified, an Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item as does Compound Eyes. They do not stack.
+
+
+## Other Game Mechanics
+
+- [[IVs and EVs]]
+- The Masuda method of Shiny breeding is now triggered by a pair of Pokémon of different OTIDs. ([`daycare.asm`](../blob/master/engine/events/daycare.asm))
 
 
 ## Trivia
