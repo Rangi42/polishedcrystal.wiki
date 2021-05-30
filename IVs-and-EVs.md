@@ -48,6 +48,18 @@ The special Trainers who give you a copy of the Power items will go to Battle To
 *Note: Their parties are commented as `TODO` and subject to change.*
 
 
+### Power Item List
+
+| Item         | Stat  | Guest  | Location         |
+|--------------|-------|--------|------------------|
+| Power Weight | HP    | Cheryl | Murky Swamp      |
+| Power Bracer | Atk   | Riley  | Dim Cave         |
+| Power Belt   | Def   | Buck   | Cinnabar Volcano |
+| Power Lens   | SpAtk | Mira   | Scary Cave       |
+| Power Band   | SpDef | Anabel | Noisy Forest     |
+| Power Anklet | Spe   | Marley | Quiet Cave       |
+
+
 ## Trivia
 
 - IVs in Gen. I and II have a different mechanics with more roles than in later Generations and are more commonly referred to as "determinant values" (DVs). The term "DV(s)" often appears in the code of Polished Crystal as the mechanics is hybrid.
