@@ -51,4 +51,5 @@ The special Trainers who give you a copy of the Power items will go to Battle To
 ## Trivia
 
 - IVs in Gen. I and II have a different mechanics with more roles than in later Generations and are more commonly referred to as "determinant values" (DVs). The term "DV(s)" often appears in the code of Polished Crystal as the mechanics is hybrid.
+  - e.g. DVs determined Shininess, and a Shiny Ditto in breeding gave a 1/64 chance of Shiny offspring (Gen. II Shiny breeding).
 - The Power items + Exp. Share combo used to be an oversight but has become a feature of the game.
