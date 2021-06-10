@@ -321,6 +321,11 @@ Alolan and Galarian forms exist in the game. Some are currently in the process o
 ↪️ [`evos_attacks.asm`](../blob/master/data/pokemon/evos_attacks.asm)
 
 
+### Roamers
+
+Entei and Raikou roam and, as in later Generations, if they fainted uncaught they'll reappear when you beat the Champion. Polished Crystal also allows you to release the caught ones to make them reappear in that way, which serves as a re-roll.
+
+
 ## Overworld Effects
 
 - The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor. Oval Charm's hatching speed boost stacks with Flame Body/Magma Armor, but the abilities don't stack with each other.
