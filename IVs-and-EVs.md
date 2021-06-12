@@ -65,8 +65,17 @@ The special Trainers who give you a copy of the Power items will go to Battle To
 | Power Anklet | Spe   | Marley | Quiet Cave       |
 
 
+## Stats Judge
+
+The Judge program has now been installed at Goldenrod PCC. The machines display a hexagon chart of IVs and EVs of a Pokémon in your party. As a guy tells you, you have to breed an Egg (NOT hatching gift Eggs) to unlock the Judge.
+
+*Caution: Save before using the Judge machine just in case; the machine has a bug that can cause a hang, which the devs are investigating.*
+
+
 ## Trivia
 
 - IVs in Gen. I and II have a different mechanics with more roles than in later Generations and are more commonly referred to as "determinant values" (DVs). The term "DV(s)" often appears in the code of Polished Crystal as the mechanics is hybrid.
   - e.g. DVs determined Shininess, and a Shiny Ditto in breeding gave a 1/64 chance of Shiny offspring (Gen. II Shiny breeding).
 - The Power items + Exp. Share combo used to be an oversight but has become a feature of the game.
+- The Judge's Egg breeding requirement refers to that in Alola (Gen. VII) which needed 21 Egg hatches.
+- The machines in Goldenrod PCC were originally [News Machines](https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Communication_Center#Facilities) for paid online news letters as well as mini-games, quizzes, and rankings.
