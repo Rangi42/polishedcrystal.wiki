@@ -77,7 +77,7 @@ The special Trainers who give you a copy of the Power items will go to Battle To
 
 The Judge program has now been installed at Goldenrod PCC. The machines display a hexagon chart of IVs and EVs of a Pokémon in your party. As a guy tells you, you have to breed an Egg (NOT hatching gift Eggs) to unlock the Judge.
 
-*Caution: Save before using the Judge just in case; the machine has a bug that can cause a hang, which the devs are investigating.*
+***Caution:** Save before using the Judge just in case; the machines have a bug where some numbers appear to cause a hang, which the devs are investigating.*
 
 
 ## Trivia
