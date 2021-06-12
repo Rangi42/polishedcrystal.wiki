@@ -12,6 +12,11 @@ IVs in Polished Crystal range from 0 to 15 and are stored for each of the six st
 - IVs are independent from Shininess as in later Generations.
 
 
+### Hyper Training
+
+Hyper Training is available at Celadon Hotel, a Gen. VII+ function that puts an IV modifier for a stat to be treated as if it had the highest. Give a Bottle Cap to Mr. Hyper staying there to have him Hyper Train a stat of your Pokémon. Polished Mr. Hyper no longer requires Lv. 100 and now trains the IVs of a stat of maxed (252) EVs.
+
+
 ## EVs
 
 EVs in Polished Crystal max out at 252 for each stat. Unlike the modern games, however, there are no limits to the total EVs; every Pokémon can max out all its EVs.
