@@ -1,6 +1,17 @@
 Polished Crystal has hybrid IV and EV mechanics mixed from the vanilla and Gen. III+.
 
 
+## Contents
+
+- [IVs](#ivs)
+  - [Hyper Training](#hyper-training)
+- [EVs](#evs)
+  - [EV Training Spots](#ev-training-spots)
+  - [Power Item List](#power-item-list)
+- [Stats Judge](#stats-judge)
+- [Trivia](#trivia)
+
+
 ## IVs
 
 IVs in Polished Crystal range from 0 to 15 and are stored for each of the six stats.
@@ -19,12 +30,9 @@ Hyper Training is available at Celadon Hotel, a Gen. VII+ function that puts an 
 
 ## EVs
 
-EVs in Polished Crystal max out at 252 for each stat. Unlike the modern games, however, there are no limits to the total EVs; every Pokémon can max out all its EVs.
+EVs in Polished Crystal max out at 252 for each stat, and each species has an `ev_yield` for the amount of points to be given to EVs when defeated. Unlike the modern games, however, there are no limits to the total EVs; every Pokémon can max out all its EVs.
 
-
-### EV Grinding
-
-Polished Crystal has the Power items and, as a QoL update, lets the EV boost apply to the Exp. Share holders as well. A Power item and five Exp. Shares is the fastest way to raise EVs. Each species has an EV yield as expected (`ev_yield`). EV grinding isn't necessary in a regular playthrough but should be used for [[Polished Battle Tower|Battle facilities]] challenges.
+Polished Crystal has the Power items and, as a QoL update, lets the EV boost apply to the Exp. Share holders as well. A Power item and five Exp. Shares is the fastest way to raise EVs. EV grinding isn't necessary in a regular playthrough but should be used for [[Polished Battle Tower|Battle facilities]] challenges.
 
 
 ### EV Training Spots
@@ -69,7 +77,7 @@ The special Trainers who give you a copy of the Power items will go to Battle To
 
 The Judge program has now been installed at Goldenrod PCC. The machines display a hexagon chart of IVs and EVs of a Pokémon in your party. As a guy tells you, you have to breed an Egg (NOT hatching gift Eggs) to unlock the Judge.
 
-*Caution: Save before using the Judge machine just in case; the machine has a bug that can cause a hang, which the devs are investigating.*
+*Caution: Save before using the Judge just in case; the machine has a bug that can cause a hang, which the devs are investigating.*
 
 
 ## Trivia
