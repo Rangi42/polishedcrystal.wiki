@@ -4,6 +4,7 @@ A number of modifications have been made to [Pokémon stats](#Pokémon-stats), [
 - Pokémon species and moves are both limited to one byte (or 8 bits) each: 254 species and 255 moves.
   - #0 (`$00`) and #255 (`$ff`) are special cases and normally unavailable, but the game has enabled the latter to serve as the Egg and Struggle, respectively.
   - The "9-bit species" project is [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and a "10-bit move" project has been suggested; these will take time.
+    - The [`9bit` branch](../tree/9bit) has begun for the former with adding back the replaced species.
 - See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITHFUL) (via GitHub's search).
 
 
