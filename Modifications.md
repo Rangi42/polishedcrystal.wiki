@@ -212,7 +212,8 @@ The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon, li
 
 - Added: Leafeon, Glaceon, Sylveon, Togekiss, Weavile, Honchkrow, Mismagius, Electivire, Magmortar, Magnezone, Tangrowth, Rhyperior, Porygon-Z, Yanmega, Gliscor, Mamoswine, and Munchlax.
 - Removed: Spearow, Fearow, Lickitung, Goldeen, Seaking, Hoppip, Skiploom, Jumpluff, Aipom, Stantler, Cleffa, Igglybuff, Smoochum, and Delibird.
-- These changes have also shifted some species.
+
+These changes have also shifted some species:
 
 ```diff
   ⋮
@@ -316,8 +317,8 @@ Alolan and Galarian forms exist in the game. Some are currently in the process o
 ### Evolutions
 
 - New evolution methods work, like Eevee evolving into Glaceon near Ice Rock, or Yanma evolving into Yanmega when knowing AncientPower.
-- Item trade evolutions (like Seadra holding a Dragon Scale) now evolve by leveling up while holding the item.
-- Machoke, Graveler (both Forms), Haunter, and Kadabra evolve by [having 50 EVs](../blob/master/constants/pokemon_data_constants.asm#L258) in Attack, Defense, Speed, and Special Attack, respectively.
+- Item-trade evolutions (like Seadra holding a Dragon Scale) now evolve by leveling up while holding the item.
+- Machoke, Graveler (both Forms), Haunter, and Kadabra now evolve by [having 50 EVs](../blob/master/constants/pokemon_data_constants.asm#L258) in Attack, Defense, Speed, and Special Attack, respectively.
 - Magneton evolves into Magnezone near the Lodestone in Rock Tunnel.
 - Only on Modified, Flaaffy evolves into Ampharos at Lv. 36 instead of 30.
 
@@ -326,13 +327,13 @@ Alolan and Galarian forms exist in the game. Some are currently in the process o
 
 ### Roamers
 
-Entei and Raikou roam and, as in later Generations, if they fainted uncaught they'll reappear when you beat the Champion. Polished Crystal also allows you to release the caught ones to make them reappear in that way, which serves as a re-roll.
+Entei and Raikou roam and, as in later Generations, if they faint uncaught they'll reappear when you beat the Champion. Polished Crystal also allows you to release the caught ones to make them reappear in that way, which serves as a re-roll.
 
 
 ## Overworld Effects
 
-- The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor. Oval Charm's hatching speed boost stacks with Flame Body/Magma Armor, but the abilities don't stack with each other.
-- Only on Modified, an Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item as does Compound Eyes. They do not stack.
+- The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor. While the Abilities don't stack with each other, they do with the Oval Charm.
+- Only on Modified, an Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item as does Compound Eyes. The two don't stack with each other.
 
 
 ## Other Game Mechanics
@@ -343,5 +344,5 @@ Entei and Raikou roam and, as in later Generations, if they fainted uncaught the
 
 ## Trivia
 
-- The additional effects of the Amulet Coin on Modified was implemented ahead of the Abilities and remains effective.
-- Among the learnset mods, [[Eevee]] has taken a Tutor move that its evolutions can't be taught, viz. Earth Power; it was a "Prism Tutor move" for Eevee.
+- The additional effect of the Amulet Coin on Modified was implemented ahead of the Abilities and remains effective.
+- Among the learnset mods, [[Eevee]] has taken a Tutor move that its evolutions can't be taught, namely Earth Power; it was a "Prism Tutor move" for Eevee.
