@@ -24,6 +24,7 @@ Not all information might be entirely up to date. The only fully accurate, fully
 - An upgrade of your save file from `v2.2.0` to `v3.0.0-beta` is NOT available.
 - Cheating is NOT officially supported. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
   - Cheatcodes for the vanilla would never work for Polished because of the different data structure.
+  - The game may update the data structure time after time and therefore has no cheatcode lists.
 
 
 ## Pages
