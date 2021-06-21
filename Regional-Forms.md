@@ -35,6 +35,8 @@ The Ice Stone is available for those icy species.
 
 Polished has added an evolution item named "Odd Souvenir" for those branched evolutions, which comes in the post-game. The item looks much like the Strange Souvenir from Alola.
 
+*Note: The game currently gives only one copy of Odd Souvenirs.*
+
 
 ### Data-wise
 
