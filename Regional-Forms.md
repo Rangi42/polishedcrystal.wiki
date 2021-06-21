@@ -1,7 +1,7 @@
 Polished has been implementing Regional Forms (RFs), and [that's WIP as of Jun. 2021](../issues/453).
 
 
-## Form data
+## Form Data
 
 [The form table](../blob/master/data/pokemon/variant_forms.asm) (*major spoilers there!*) has two sections: `CosmeticSpeciesAndFormTable` and `VariantSpeciesAndFormTable`.
 
@@ -14,17 +14,17 @@ Note also:
 
 ## Availability
 
-### Wild encounters
+### Wild Encounters
 
 - Alolan [[Rattata|RattataAlolan]] & [[Raticate|RaticateAlolan]]
 - Alolan [[Sandshrew|SandshrewAlolan]] & [[Sandslash|SandslashAlolan]]
 - Alolan [[Vulpix|VulpixAlolan]] & [[Ninetales|NinetalesAlolan]]
-- Alolan [[Graveler|GravelerAlolan]]
+- Alolan [[Graveler|GravelerAlolan]] (therefore [[Geodude|GeodudeAlolan]] via breeding, [[Golem|GolemAlolan]] via evolution)
 - Alolan [[Diglett|DiglettAlolan]] & [[Dugtrio|DugtrioAlolan]]
 
-You can evolve and breed 'em all. The Ice Stone is available for those two icy species.
-
 [The wild encounter tables](../tree/master/data/wild) define which form to appear. An area may give more than one forms of the same species in this way, e.g. both [[Kantonian|GravelerPlain]] and [[Alolan|GravelerAlolan]] Graveler in Rock Tunnel.
+
+The Ice Stone is available for those icy species.
 
 
 ### Evolutions
@@ -48,7 +48,7 @@ Polished has added an evolution item named "Odd Souvenir" for those branched evo
 These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may have them and that you can grind [[Wonder Trades|Wonder Trade]] for getting the non-Legendaries of them. ~~or cheat for them :P~~
 
 
-### No data
+### No Data
 
 - Galarian Meowth
 - Galarian Farfetch'd
