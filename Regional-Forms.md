@@ -1,4 +1,4 @@
-Polished has been implementing Regional Forms (RFs), and [that's WIP as of Mar. 2021](../issues/453).
+Polished has been implementing Regional Forms (RFs), and [that's WIP as of Jun. 2021](../issues/453).
 
 
 ## Form data
@@ -16,36 +16,34 @@ Note also:
 
 ### Wild encounters
 
-- Alolan Rattata & Raticate
-- Alolan Sandshrew & Sandslash
-- Alolan Vulpix & Ninetales
-- Alolan Graveler
-- Alolan Diglett & Dugtrio
+- Alolan [[Rattata|RattataAlolan]] & [[Raticate|RaticateAlolan]]
+- Alolan [[Sandshrew|SandshrewAlolan]] & [[Sandslash|SandslashAlolan]]
+- Alolan [[Vulpix|VulpixAlolan]] & [[Ninetales|NinetalesAlolan]]
+- Alolan [[Graveler|GravelerAlolan]]
+- Alolan [[Diglett|DiglettAlolan]] & [[Dugtrio|DugtrioAlolan]]
 
 You can evolve and breed 'em all. The Ice Stone is available for those two icy species.
 
-[The wild encounter tables](../tree/master/data/wild) define which form to appear. An area may give more than one forms of the same species in this way, e.g. both Kantonian and Alolan Graveler in Rock Tunnel.
-
-(Trivia: The forms in wild encounters [used to be area-specific as defined in the core engine](../commit/e1336d94abce6a2206146f7d8bd994c8e2103cd0#diff-8f38534eee3d418694a7c1e975ea0f91d93a20eb233c981138422c6abc6f9b06) with some areas assigned as such.)
+[The wild encounter tables](../tree/master/data/wild) define which form to appear. An area may give more than one forms of the same species in this way, e.g. both [[Kantonian|GravelerPlain]] and [[Alolan|GravelerAlolan]] Graveler in Rock Tunnel.
 
 
 ### Evolutions
 
-- Alolan Raichu
-- Alolan Exeggutor
-- Alolan Marowak
+- Alolan [[Raichu|RaichuAlolan]]
+- Alolan [[Exeggutor|ExeggutorAlolan]]
+- Alolan [[Marowak|MarowakAlolan]]
 
 Polished has added an evolution item named "Odd Souvenir" for those branched evolutions, which comes in the post-game. The item looks much like the Strange Souvenir from Alola.
 
 
 ### Data-wise
 
-- Alolan Meowth & Persian
-- Galarian Ponyta & Rapidash
-- Galarian Slowpoke, Slowbro & Slowking
-- Alolan Grimer & Muk
-- Galarian Weezing
-- Galarian Articuno, Zapdos & Moltres
+- Alolan [[Meowth|MeowthAlolan]] & [[Persian|PersianAlolan]]
+- Galarian [[Ponyta|PonytaGalarian]] & [[Rapidash|RapidashGalarian]]
+- Galarian [[Slowpoke|SlowpokeGalarian]], [[Slowbro|SlowbroGalarian]] & [[Slowking|SlowkingGalarian]]
+- Alolan [[Grimer|GrimerAlolan]] & [[Muk|MukAlolan]]
+- Galarian [[Weezing|WeezingGalarian]]
+- Galarian [[Articuno|ArticunoGalarian]], [[Zapdos|ZapdosGalarian]] & [[Moltres|MoltresGalarian]]
 
 These species have been implemented but haven't got their encounters/gifts defined yet. This means that your opponents may have them and that you can grind [[Wonder Trades|Wonder Trade]] for getting the non-Legendaries of them. ~~or cheat for them :P~~
 
@@ -58,3 +56,8 @@ These species have been implemented but haven't got their encounters/gifts defin
 - Galarian Corsola
 
 They're absent at the moment as the game has [no rooms for their evolutions](../blob/master/FAQ#i-want-the-missing-pok%C3%A9mon-back). It'll need another major update.
+
+
+## Trivia
+
+- Before the wild encounter mechanics sets forms individually, the core engine used to set area-specific forms ([older code](../commit/e1336d94abce6a2206146f7d8bd994c8e2103cd0#diff-8f38534eee3d418694a7c1e975ea0f91d93a20eb233c981138422c6abc6f9b06)).
