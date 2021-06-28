@@ -2,6 +2,7 @@
 - [[Battle Facilities]]
 - [[Bug-Catching Contest]]
 - [[Contributing]] with a list of to-do lists of the project
+- [[Friendship]]
 - [[Headbutt Trees]]
 - [[IVs and EVs]]
 - [[Modifications]]
