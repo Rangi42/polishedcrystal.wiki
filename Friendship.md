@@ -2,6 +2,8 @@
 
 All Pokémon have a Base Friendship of 70 points as in Gen. II. Those caught in a Friend Ball come with 200 points, and the Friendship evolution requires 220+ points as in Gen. II–VII. ([`pokemon_data_constants.asm`](../blob/master/constants/pokemon_data_constants.asm))
 
+Thanks to TMs being infinite with their friendship increase still available (as in Gen. V), most Pokémon can easily reach 200 points.
+
 
 ## List of Friendship Increase and Decrease
 
