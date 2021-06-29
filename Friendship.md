@@ -27,9 +27,9 @@ Some events vary in the amount according to the current points. Some have greate
 | NPC      | Haircut: the younger, 60%                              |  +5  |    +5   |  +5  | #10  |
 | NPC      | Haircut: the younger, 10%                              |  +10 |   +10   |  +10 | #11  |
 | NPC      | Haircut: the younger, 30%                              |  +20 |   +20   |  +20 | #12  |
-| NPC      | Haircut: the older, 30%                                |  +10 |   +10   |  +10 | #13  |
-| NPC      | Haircut: the older, 20%                                |  +20 |   +20   |  +20 | #14  |
-| NPC      | Haircut: the older, 50%                                |  +40 |   +40   |  +40 | #15  |
+| NPC      | Haircut: the elder, 30%                                |  +10 |   +10   |  +10 | #13  |
+| NPC      | Haircut: the elder, 20%                                |  +20 |   +20   |  +20 | #14  |
+| NPC      | Haircut: the elder, 50%                                |  +40 |   +40   |  +40 | #15  |
 | NPC      | Daisy's Grooming                                       |  +3  |    +3   |  +1  | #19  |
 | NPC      | Photograph                                             |  +5  |    +3   |  +2  | #21  |
 | NPC      | Shrine Blessing                                        |  +5  |    +3   |  +2  | #22  |
