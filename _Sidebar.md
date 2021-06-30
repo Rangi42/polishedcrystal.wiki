@@ -11,4 +11,5 @@
 - [[Regional Forms]]
 - [[Tips and Tricks]]
 - [[Updating Polished Crystal and Save Patching]]
+- [[Utilities]]
 - [[Wonder Trade]]
