@@ -8,9 +8,9 @@
 | Faithful  | Normal | Trace, Download, Analytic | 85   | 80    | 90    | 105   | 95    | 60    | Mineral, Mineral |
 | Modified  | ---    | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
-| Evolution Type   | Method       | Evolution              |
-|:-----------------|:-------------|:-----------------------|
-| Evolve Holding   | Dubious Disc | [Porygon Z](Porygon Z) |
+| Evolution Type   | Method       | Evolution    |
+|:-----------------|:-------------|:-------------|
+| Evolve Holding   | Dubious Disc | [[PorygonZ]] |
 
 | Level      | Move         |
 |:-----------|:-------------|
