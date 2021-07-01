@@ -83,6 +83,7 @@ The 255-move limits result in many changes on the learnsets, which are based on 
 - Flail &#8594; Reversal
 - Heal Pulse, Aqua Ring, etc &#8594; Recover and similar
 - Superpower, Hammer Arm &#8594; Close Combat
+- Jump Kick &#8594; High Jump Kick
 
 
 ### Later Gen. Moves
