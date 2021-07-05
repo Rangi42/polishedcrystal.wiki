@@ -5,6 +5,7 @@
 - [[Friendship]]
 - [[Headbutt Trees]]
 - [[IVs and EVs]]
+- [[Map Expansions]]
 - [[Modifications]]
 - [[Pokemon Types, Stats, and Abilities]]
 - [[Pokemon Learnsets]]
