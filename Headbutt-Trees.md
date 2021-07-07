@@ -15,6 +15,8 @@ For more detailed hunting, look up your target Pokémon in [the Headbutting enco
 
 ## Oversights
 
-- Trees in the east of Goldenrod are compatible with Headbutt with no wild encounters defined. This forces those trees to yield only Silver and Gold Leaves, which makes them a temporary grinding spot.
-  - The eastern part should eventually belong to another map area of an entrance of the currently unavailable Magnet Tunnel.
-  - Grinding Headbutting for Leaves for money is less efficient than Fishing Pearls at random.
+- Several areas have Headbutt Trees without wild encounters, which yield only Silver and Gold Leaves and have become temporary grinding spots.
+  - Those areas include:
+    - The eastern end of Goldenrod, which will eventually become an entrance of the currently unavailable Magnet Tunnel
+    - Violet Outskirts, where additional plots are to come
+  - Grinding for Leaves for money is *less* efficient than Pearls via Fishing.
