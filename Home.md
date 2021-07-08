@@ -31,17 +31,20 @@ Not all information might be entirely up to date. The only fully accurate, fully
 
 *Notice: the [[old community guide page|Community Guide]] is undergoing maintenance and this wiki is currently being updated with more information.*
 
+
 - [[Battle Facilities]]
 - [[Bug-Catching Contest]]
 - [[Contributing]] with a list of to-do lists of the project
+- [[Friendship]]
 - [[Headbutt Trees]]
 - [[IVs and EVs]]
+- [[Map Expansions]]
 - [[Modifications]]
-- [[Pokemon Learnsets]]
 - [[Pokemon Types, Stats, and Abilities]]
+- [[Pokemon Learnsets]]
 - [[Regional Forms]]
 - [[Tips and Tricks]]
 - [[Updating Polished Crystal and Save Patching]]
+- [[Utilities]]
 - [[Wonder Trade]]
-
 - …and more on the [[old community guide|Community Guide]]
