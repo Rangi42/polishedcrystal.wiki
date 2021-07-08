@@ -205,8 +205,11 @@ Canon updates from newer Gens. are excluded here.
 
 The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon, like Houndour, Murkrow, and Misdreavus, are available at sensible locations in Johto without having to wait for Kanto. A few Pokémon have been removed due to storage limits, but the planned [9-bit species project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) will make room for all the original Pokémon.
 
+
+### Wild Encounters
+
 - Full list of wild encounters in the code at [`wild` directory](../tree/master/data/wild)
-  - The game now has Evening between Day and Night, which has a 60% chance of giving Day wild encounters and 40% of Night. ([`wildmons.asm`](../blob/master/engine/overworld/wildmons.asm))
+- [Evening](#other-game-mechanics) has a 60% chance of giving Day wild encounters and 40% of Night. ([`wildmons.asm`](../blob/master/engine/overworld/wildmons.asm))
 
 
 ### Pokédex Changes
@@ -340,6 +343,7 @@ Entei and Raikou roam and, as in later Generations, if they faint uncaught they'
 ## Other Game Mechanics
 
 - [[IVs and EVs]]
+- Time of day now has Evening for the third section, between Day and Night: 5 am - 9 am - 5 pm - 9 pm - 5 am ([`misc_constants.asm`](../blob/master/constants/misc_constants.asm))
 - The Masuda method of Shiny breeding is now triggered by a pair of Pokémon of different OTIDs. ([`daycare.asm`](../blob/master/engine/events/daycare.asm))
 
 
