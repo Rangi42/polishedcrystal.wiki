@@ -1,9 +1,13 @@
 {{stub}}
 
+
+## Useful NPCs and Places
+
 - **Move Maniac**: Cianwood, for a Heart Scale
 - **Move Deleter**: Blackthorn
 - **[[Stats Judge|IVs and EVs#Stats Judge]]**: Goldenrod PCC
 - **[[Day Care|Breeding]]**: R34
+- **Bill's Grandpa**: now at Goldenrod, for missions for Evolution Stone
 - **Name Rater**: Goldenrod
 - **[[Friendship]] Rater**: Goldenrod
 - **Photographer**: Cianwood
@@ -14,6 +18,9 @@
 - **Lottery**: weekly at Goldenrod Radio Tower 1F
 - **Berry girl**: daily at Goldenrod Dept. 5F
 - **Hidden Power type rater**: Lake of Rage, the TM giver
+- **Gourmet Maniac**: R32 Coast
+- **Ore Maniac**: Shamouti
+- **Rare Bone & Fossil Maniac**: Diglett's Cave
 
 
 ## Resetting
