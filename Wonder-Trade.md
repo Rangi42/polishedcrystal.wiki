@@ -1,4 +1,4 @@
-Polished Crystal has an offline [Wonder Trade](../blob/master/engine/events/wonder_trade.asm), a Gen. VI–VII online feature.
+Polished Crystal has an offline Wonder Trade, a Gen. VI–VII online feature. ([`wonder_trade.asm`](../blob/master/engine/events/wonder_trade.asm))
 
 
 ## Procedure
@@ -9,12 +9,21 @@ Polished Crystal has an offline [Wonder Trade](../blob/master/engine/events/wond
     - The returned Pokémon is in a valid [level range](../blob/master/data/pokemon/valid_levels.asm) and [form](../blob/master/data/pokemon/valid_variants.asm)
 
 
-## Egg-to-Egg trade
+## Features
+
+- **Shininess**: 4× chance of getting a Shiny Pokémon (1/1024)
+- **Abilities**: equally possible with the Ability #1, #2, and the Hidden Ability (1/3 chance of each)
+- **Held items**: a chance of a held item, affected by the level; also a slight chance of a rare item (much like Pickup)
+- **Gender**: (for species with both genders) 1/2 chance of male and female, regardless of the gender ratio
+- **OT**: randomly selected from internal lists
+
+
+## Egg-to-Egg Trade
 
 Unlike the main series games, the machine can accept an Egg and return a random Egg.
 
 
-## Unobtainable species
+## Unobtainable Species
 
 Wonder Trade cannot send you:
 - The Legendaries
