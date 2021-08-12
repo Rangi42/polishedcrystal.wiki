@@ -2,7 +2,7 @@ Raikou and Entei roam over Johto after you free the three Beasts, which is manda
 
 The roaming mechanics is much like vanilla's: see [the vanilla hunting guide](https://www.reddit.com/r/Pokemonguide/comments/7c2kcf/how_to_find_raikou_suicune_and_entei_a/) for details. Note that Polished Crystal has added a Gate between Violet and R36 as in HG/SS, which affects the roamers' movements.
 
-Uncaught, fainted roamers will now respawn at a higher level when you beat the Champion. Although Suicune is initially stationary, it'll also become a roamer in this way.
+Uncaught, fainted roamers will now respawn at a higher level when you beat the Champion. Although Suicune is initially stationary, it'll also become a roamer in this way. In addition, releasing a caught roamer now makes it respawnable via the Hall of Fame, which serves as a re-roll.
 
 
 ## List of Roamers
