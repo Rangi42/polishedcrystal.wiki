@@ -10,6 +10,7 @@
 - [[Pokemon Types, Stats, and Abilities]]
 - [[Pokemon Learnsets]]
 - [[Regional Forms]]
+- [[Roaming Pokemon]]
 - [[Tips and Tricks]]
 - [[Updating Polished Crystal and Save Patching]]
 - [[Utilities]]
