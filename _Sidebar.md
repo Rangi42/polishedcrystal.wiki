@@ -7,6 +7,7 @@
 - [[IVs and EVs]]
 - [[Map Expansions]]
 - [[Modifications]]
+- [[Nuzlocke]]
 - [[Pokemon Types, Stats, and Abilities]]
 - [[Pokemon Learnsets]]
 - [[Regional Forms]]
