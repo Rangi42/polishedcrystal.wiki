@@ -1,0 +1,37 @@
+Happy breeding!
+
+
+## Notable Mechanics
+
+*See also: [`breeding.asm`](../blob/master/engine/pokemon/breeding.asm), [`daycare.asm`](../blob/master/engine/events/daycare.asm); [[Modifications]]*
+
+- Egg Moves ([`egg_moves.asm`](../blob/master/data/pokemon/egg_moves.asm))
+- Mr. PKMN will now exchange your Red Scale with a perfect-IV Shiny Ditto.
+- Forms are now inheritable. if the parents are the same species with different forms, either of the two will pass its form to their offspring (50% chance each); otherwise the female (or non-Ditto) parent will. Everstone has no effects on forms.
+- The caught Poké Ball is also inheritable in the same way.
+- The Everstone for passing Nature, the Power items for the corresponding IVs, and the Destiny Knot for five IVs instead of three are all available.
+- The Ability Capsule is now effective when held by parents. it gives a 25% chance of producing Hidden Ability offspring for each parent holding it.
+- After the Ability Capsule check, the female (or non-Ditto) parent now has a 60% chance of passing its Ability, no matter which Ability it has.
+- [The Masuda method](https://bulbapedia.bulbagarden.net/wiki/Masuda_method) is available for Shiny breeding. It's now triggered by a couple of different OTIDs (instead of different languages).
+    - Since Shininess is now [[independent from IVs|IVs and EVs]], parents' Shininess has no impact on their offspring.
+- Nidoran-F has an equal chance of having Nidoran-F or Nidoran-M as their offspring.
+- Nidorina and Nidoqueen can now breed as part of the Monster/Field Group.
+
+
+## Efficient Breeding
+
+1. Find out Egg Moves you'll want
+1. Make the most of inheritances, preferably in this order:
+    1. Egg Moves
+    1. Ability
+    1. Nature with an Everstone
+    1. and IVs with a Destiny Knot and a perfect-IV Ditto (Mr. PKMN's Ditto will turn on the modded Masuda method for Shiny breeding)
+1. Hatch Eggs while speeding it up with Flame Body or Magma Armor
+
+Spend wisely Ability Capsules/Patches for Ability swaps and Bottle Caps for IV upgrades. Mints for Nature swaps are *not effective yet*.
+
+
+## Trivia
+
+- It's since the debut of breeding that Nidoran-F can give birth to both Nidorans and that Nidorina and Nidoqueen belong to the No Eggs Discovered Group in the main series games.
+- Gen. I backstories already had Nidorina's loss of its breeding capacity. That appeared in the lore chapter of the Japanese semi-official book *Pocket Monster Zukan* (1996, Aspect Corp.), one of the oldest Pokémon guidebooks supervised by Ishihara, co-written by the then Game Freak publication department chief Tomisawa with GF's direct-feed data, and published five weeks after Red/Green-JP release.
