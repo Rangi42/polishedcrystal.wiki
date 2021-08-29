@@ -1,6 +1,7 @@
 
 - [[Battle Facilities]]
 - [[Bug-Catching Contest]]
+- [[Breeding]]
 - [[Contributing]] with a list of to-do lists of the project
 - [[Friendship]]
 - [[Headbutt Trees]]
