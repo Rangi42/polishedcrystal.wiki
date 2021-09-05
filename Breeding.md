@@ -5,7 +5,9 @@ Happy breeding!
 
 *See also: [`breeding.asm`](../blob/master/engine/pokemon/breeding.asm), [`daycare.asm`](../blob/master/engine/events/daycare.asm); [[Modifications]]*
 
+- Egg Groups: see [[Pokémon list|Pokemon Types, Stats, and Abilities]]
 - Egg Moves ([`egg_moves.asm`](../blob/master/data/pokemon/egg_moves.asm))
+    - The male parent passes them first, then the female.
 - Mr. PKMN will now exchange your Red Scale with a perfect-IV Shiny Ditto.
 - Forms are now inheritable. if the parents are the same species with different forms, either of the two will pass its form to their offspring (50% chance each); otherwise the female (or non-Ditto) parent will. Everstone has no effects on forms.
 - The caught Poké Ball is also inheritable in the same way.
