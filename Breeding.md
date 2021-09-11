@@ -12,7 +12,7 @@ Happy breeding!
 - Forms are now inheritable. if the parents are the same species with different forms, either of the two will pass its form to their offspring (50% chance each); otherwise the female (or non-Ditto) parent will. Everstone has no effects on forms.
 - The caught Poké Ball is also inheritable in the same way.
 - The Everstone for passing Nature, the Power items for the corresponding IVs, and the Destiny Knot for five IVs instead of three are all available.
-- The Ability Capsule is now effective when held by parents. it gives a 25% chance of producing Hidden Ability offspring for each parent holding it.
+- The Ability Capsule is now effective when held by parents. It gives a 25% chance of producing Hidden Ability offspring for each parent holding it.
 - After the Ability Capsule check, the female (or non-Ditto) parent now has a 60% chance of passing its Ability, no matter which Ability it has.
 - [The Masuda method](https://bulbapedia.bulbagarden.net/wiki/Masuda_method) is available for Shiny breeding. It's now triggered by a couple of different OTIDs (instead of different languages).
     - Since Shininess is now [[independent from IVs|IVs and EVs]], parents' Shininess has no impact on their offspring.
