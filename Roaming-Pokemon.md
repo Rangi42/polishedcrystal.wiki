@@ -7,11 +7,11 @@ Uncaught, knocked-out roamers will now respawn at a higher level when you beat t
 
 ## List of Roamers
 
-- Raikou, Lv. 40: Roar, Quick Attack, Spark, Reflect
+- [[Raikou]], Lv. 40: Roar, Quick Attack, Spark, Reflect
     - Respawn -  Lv. 50: Spark, Reflect, Crunch, Wild Charge
-- Entei, Lv. 40: Roar, Fire Spin, Stomp, Flamethrower
+- [[Entei]], Lv. 40: Roar, Fire Spin, Stomp, Flamethrower
     - Respawn -  Lv. 50: Stomp, Flamethrower, Swagger, Flame Charge
-- Suicune, *only on respawn* - Lv. 50: Aurora Beam, Light Screen, Mirror Coat, Air Slash
+- [[Suicune]], *only on respawn* - Lv. 50: Aurora Beam, Light Screen, Mirror Coat, Air Slash
 
 
 ## Preparations and Catching Strats
@@ -21,6 +21,8 @@ Uncaught, knocked-out roamers will now respawn at a higher level when you beat t
 - Repels
 - Lv. 25+ Pokémon to work with Repels
     - Synchronize is now effective on roamers
+    - [[Wigglytuff]], *only on Modified*: Hidden Ability Soundproof + Mean Look at [[Jigglypuff]] Lv. 27
+- Pokémon to Fly
 - Quick Balls
 
 In addition, Polished Crystal offers *two Master Balls* (plus the Lucky Number prizes).
@@ -57,4 +59,4 @@ Post-game Eusine will give you the roamers' Pokédex entries at Celadon.
 
 ## Trivia
 
-- The Violet-R36 Gate was introduced in HG/SS along with a new roaming mechanics where Gates aren't impactful.
+- The Violet-R36 Gate was introduced in HG/SS along with a new roaming mechanics where Gates weren't impactful.
