@@ -35,12 +35,12 @@ An individual Pokémon can have a Hidden Ability as in Gen. V+, and the game has
   - The stat screen now displays the number of Ability with its name: `1`, `2`, `H`.
 - Those spawning in a Hidden Grotto and hatching from an Odd Egg are guaranteed to have their Hidden Ability. ([`move_mon.asm`](../blob/master/engine/pokemon/move_mon.asm), [`odd_eggs.asm`](../blob/master/data/events/odd_eggs.asm))
 - Those from [[Wonder Trade]] have a 1/3 chance of Hidden Ability. ([`wonder_trade.asm`](../blob/master/engine/events/wonder_trade.asm))
-- The Ability Capsule (`Ability Cap`) held by parents on breeding now gives a 25% chance of their Hidden-Ability offspring for each parent holding it. ([`daycare.asm`](../blob/master/engine/events/daycare.asm))
+- The Ability Capsule (`Ability Cap`) held by parents on [[breeding]] now gives a 25% chance of their Hidden-Ability offspring for each parent holding it. ([`daycare.asm`](../blob/master/engine/events/daycare.asm))
   - The female (or non-Ditto) parent now has a 60% chance of passing its Ability down to its offspring after the Ability-Capsule check, no matter which Ability that is.
   - These mods max out the total chance of Hidden-Ability offspring at 81%. (`= 25% * 2 + 50% * (60% + 40% * 5%)`)  
 - The Ability Patch is available as a [[Battle Tower|Battle Facilities#Battle Tower]] reward.
 
-*Note: The mods onto general encounters and breeding are subject to change due to the Ability Patch.*
+*Note: The mods onto general encounters and breeding are subject to change due to the Ability Patch's debut.*
 
 
 ## Moves
