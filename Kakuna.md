@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Weedle](Weedle)&nbsp;&nbsp;&nbsp;&nbsp;[Beedrill](Beedrill)&nbsp;&#8594;
 ## Kakuna
 
-| Version   | Type        | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:------------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Bug, Poison | Shed Skin, Shed Skin, Shed Skin | 45   | 25    | 50    | 25    | 25    | 35    | Bug, Bug     |
-| Modified  | ---         | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type        | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:------------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Bug, Poison | Shed Skin, Shed Skin, Shed Skin | 45   | 25    | 50    | 25    | 25    | 35      | Bug, Bug     |
+| Modified  | ---         | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

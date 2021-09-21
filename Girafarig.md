@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco)&nbsp;&#8594;
 ## Girafarig
 
-| Version   | Type            | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
-|:----------|:----------------|:------------------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
-| Faithful  | Normal, Psychic | Inner Focus, Early Bird, Sap Sipper |   70 |    80 |    65 |    90 |    65 |    85 | Ground, Ground |
-| Modified  | ---             | ---                                 |   70 |    80 |    65 |   110 |    65 |   105 | ---            |
+| Version   | Type            | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups     |
+|:----------|:----------------|:------------------------------------|-----:|------:|------:|------:|------:|--------:|:---------------|
+| Faithful  | Normal, Psychic | Inner Focus, Early Bird, Sap Sipper |   70 |    80 |    65 |    90 |    65 |      85 | Ground, Ground |
+| Modified  | ---             | ---                                 |   70 |    80 |    65 |   110 |    65 |     105 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

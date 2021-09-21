@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Magikarp](Magikarp)&nbsp;&nbsp;&nbsp;&nbsp;[Lapras](Lapras)&nbsp;&#8594;
 ## Gyarados
 
-| Version   | Type          | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:--------------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Water, Flying | Intimidate, Moxie, Mold Breaker | 95   | 125   | 79    | 60    | 100   | 81    | Water 2, Dragon |
-| Modified  | ---           | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type          | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:--------------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Water, Flying | Intimidate, Moxie, Mold Breaker | 95   | 125   | 79    | 60    | 100   | 81      | Water 2, Dragon |
+| Modified  | ---           | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Level      | Move         |
 |:-----------|:-------------|

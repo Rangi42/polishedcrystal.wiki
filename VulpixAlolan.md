@@ -3,10 +3,10 @@
 &#8592;&nbsp;[VulpixPlain](VulpixPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&#8594;
 ## VulpixAlolan
 
-| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Ice    | Snow Cloak, Snow Cloak, Snow Warning | 38   | 41    | 40    | 50    | 65    | 65    | Ground, Ground |
-| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Ice    | Snow Cloak, Snow Cloak, Snow Warning | 38   | 41    | 40    | 50    | 65    | 65      | Ground, Ground |
+| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   | Method    | Evolution                          |
 |:-----------------|:----------|:-----------------------------------|

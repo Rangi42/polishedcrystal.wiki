@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Kakuna](Kakuna)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey)&nbsp;&#8594;
 ## Beedrill
 
-| Version   | Type        | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
-|:----------|:------------|:----------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
-| Faithful  | Bug, Poison | Swarm, Sniper, Adaptability |   65 |    90 |    40 |    45 |    80 |    75 | Bug, Bug     |
-| Modified  | ---         | ---                         |   65 |   100 |    40 |    45 |    90 |   115 | ---          |
+| Version   | Type        | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
+|:----------|:------------|:----------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
+| Faithful  | Bug, Poison | Swarm, Sniper, Adaptability |   65 |    90 |    40 |    45 |    80 |      75 | Bug, Bug     |
+| Modified  | ---         | ---                         |   65 |   100 |    40 |    45 |    90 |     115 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

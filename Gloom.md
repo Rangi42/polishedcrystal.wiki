@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Oddish](Oddish)&nbsp;&nbsp;&nbsp;&nbsp;[Vileplume](Vileplume)&nbsp;&#8594;
 ## Gloom
 
-| Version   | Type          | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:--------------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Stench | 60   | 65    | 70    | 85    | 75    | 40    | Plant, Plant |
-| Modified  | ---           | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type          | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:--------------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Stench | 60   | 65    | 70    | 85    | 75    | 40      | Plant, Plant |
+| Modified  | ---           | ---                              | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   | Method     | Evolution              |
 |:-----------------|:-----------|:-----------------------|

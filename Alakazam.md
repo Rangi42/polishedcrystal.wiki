@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Kadabra](Kadabra)&nbsp;&nbsp;&nbsp;&nbsp;[Machop](Machop)&nbsp;&#8594;
 ## Alakazam
 
-| Version   | Type    | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
-|:----------|:--------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
-| Faithful  | Psychic | Synchronize, Magic Guard, Trace | 55   | 50    | 45    | 135   | 95    | 120   | Humanshape, Humanshape |
-| Modified  | ---     | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
+| Version   | Type    | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups             |
+|:----------|:--------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------|
+| Faithful  | Psychic | Synchronize, Magic Guard, Trace | 55   | 50    | 45    | 135   | 95    | 120     | Humanshape, Humanshape |
+| Modified  | ---     | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---                    |
 
 | Level      | Move         |
 |:-----------|:-------------|

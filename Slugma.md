@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Ursaring](Ursaring)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](Magcargo)&nbsp;&#8594;
 ## Slugma
 
-| Version   | Type   | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
-|:----------|:-------|:------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
-| Faithful  | Fire   | Magma Armor, Flame Body, Weak Armor | 40   | 40    | 40    | 70    | 40    | 20    | Indeterminate, Indeterminate |
-| Modified  | ---    | ---                                 | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
+| Version   | Type   | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
+|:----------|:-------|:------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
+| Faithful  | Fire   | Magma Armor, Flame Body, Weak Armor | 40   | 40    | 40    | 70    | 40    | 20      | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                                 | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

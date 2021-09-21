@@ -3,10 +3,10 @@
 &#8592;&nbsp;[MeowthAlolan](MeowthAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&#8594;
 ## PersianPlain
 
-| Version   | Type   | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:----------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Normal | Limber, Technician, Unnerve | 65   | 70    | 60    | 65    | 65    | 115   | Ground, Ground |
-| Modified  | ---    | ---                         | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:----------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Normal | Limber, Technician, Unnerve | 65   | 70    | 60    | 65    | 65    | 115     | Ground, Ground |
+| Modified  | ---    | ---                         | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

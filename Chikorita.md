@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Mew](Mew)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef)&nbsp;&#8594;
 ## Chikorita
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Grass  | Overgrow, Overgrow, Leaf Guard     | 45   | 49    | 65    | 49    | 65    | 45    | Monster, Plant |
-| Modified  | ---    | Overgrow, Natural Cure, Leaf Guard | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Grass  | Overgrow, Overgrow, Leaf Guard     | 45   | 49    | 65    | 49    | 65    | 45      | Monster, Plant |
+| Modified  | ---    | Overgrow, Natural Cure, Leaf Guard | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

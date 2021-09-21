@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Jolteon](Jolteon)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](Porygon)&nbsp;&#8594;
 ## Flareon
 
-| Version   | Type   | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Fire   | Flash Fire, Flash Fire, Guts | 65   | 130   | 60    | 95    | 110   | 65    | Ground, Ground |
-| Modified  | ---    | Flash Fire, Drought, Guts    | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Fire   | Flash Fire, Flash Fire, Guts | 65   | 130   | 60    | 95    | 110   | 65      | Ground, Ground |
+| Modified  | ---    | Flash Fire, Drought, Guts    | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

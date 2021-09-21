@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Mamoswine](Mamoswine)&nbsp;&nbsp;&nbsp;&nbsp;[Remoraid](Remoraid)&nbsp;&#8594;
 ## Corsola
 
-| Version   | Type        | Abilities                         |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
-|:----------|:------------|:----------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
-| Faithful  | Water, Rock | Hustle, Natural Cure, Regenerator |   65 |    55 |    95 |    65 |    95 |    35 | Water 1, Water 3 |
-| Modified  | ---         | ---                               |   65 |    55 |   115 |   105 |   115 |    35 | ---              |
+| Version   | Type        | Abilities                         |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups       |
+|:----------|:------------|:----------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------|
+| Faithful  | Water, Rock | Hustle, Natural Cure, Regenerator |   65 |    55 |    95 |    65 |    95 |      35 | Water 1, Water 3 |
+| Modified  | ---         | ---                               |   65 |    55 |   115 |   105 |   115 |      35 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

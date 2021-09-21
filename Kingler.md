@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Krabby](Krabby)&nbsp;&nbsp;&nbsp;&nbsp;[Voltorb](Voltorb)&nbsp;&#8594;
 ## Kingler
 
-| Version   | Type   | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------|:---------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Water  | Hyper Cutter, Shell Armor, Sheer Force | 55   | 130   | 115   | 50    | 50    | 75    | Water 3, Water 3 |
-| Modified  | ---    | ---                                    | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type   | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------|:---------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Water  | Hyper Cutter, Shell Armor, Sheer Force | 55   | 130   | 115   | 50    | 50    | 75      | Water 3, Water 3 |
+| Modified  | ---    | ---                                    | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

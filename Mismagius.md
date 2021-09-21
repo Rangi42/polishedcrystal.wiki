@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Misdreavus](Misdreavus)&nbsp;&nbsp;&nbsp;&nbsp;[Unown](Unown)&nbsp;&#8594;
 ## Mismagius
 
-| Version   | Type         | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups                   |
-|:----------|:-------------|:-----------------------------|-----:|------:|------:|------:|------:|------:|:-----------------------------|
-| Faithful  | Ghost        | Levitate, Levitate, Levitate |   60 |    60 |    60 |   105 |   105 |   105 | Indeterminate, Indeterminate |
-| Modified  | Ghost, Fairy | ---                          |   60 |    60 |    60 |   110 |   110 |   110 | ---                          |
+| Version   | Type         | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups                   |
+|:----------|:-------------|:-----------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------------------|
+| Faithful  | Ghost        | Levitate, Levitate, Levitate |   60 |    60 |    60 |   105 |   105 |     105 | Indeterminate, Indeterminate |
+| Modified  | Ghost, Fairy | ---                          |   60 |    60 |    60 |   110 |   110 |     110 | ---                          |
 
 | Level      | Move         |
 |:-----------|:-------------|

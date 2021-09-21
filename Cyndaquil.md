@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Meganium](Meganium)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava)&nbsp;&#8594;
 ## Cyndaquil
 
-| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Fire   | Blaze, Blaze, Flash Fire      | 39   | 52    | 43    | 60    | 50    | 65    | Ground, Ground |
-| Modified  | ---    | Blaze, Flame Body, Flash Fire | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Fire   | Blaze, Blaze, Flash Fire      | 39   | 52    | 43    | 60    | 50    | 65      | Ground, Ground |
+| Modified  | ---    | Blaze, Flame Body, Flash Fire | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

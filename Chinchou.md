@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Crobat](Crobat)&nbsp;&nbsp;&nbsp;&nbsp;[Lanturn](Lanturn)&nbsp;&#8594;
 ## Chinchou
 
-| Version   | Type            | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:----------------|:--------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Water, Electric | Volt Absorb, Illuminate, Water Absorb | 75   | 38    | 38    | 56    | 56    | 67    | Water 2, Water 2 |
-| Modified  | ---             | ---                                   | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type            | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:----------------|:--------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Water, Electric | Volt Absorb, Illuminate, Water Absorb | 75   | 38    | 38    | 56    | 56    | 67      | Water 2, Water 2 |
+| Modified  | ---             | ---                                   | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

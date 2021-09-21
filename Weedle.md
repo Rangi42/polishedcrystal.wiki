@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Butterfree](Butterfree)&nbsp;&nbsp;&nbsp;&nbsp;[Kakuna](Kakuna)&nbsp;&#8594;
 ## Weedle
 
-| Version   | Type        | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Bug, Poison | Shield Dust, Shield Dust, Run Away | 40   | 35    | 30    | 20    | 20    | 50    | Bug, Bug     |
-| Modified  | ---         | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type        | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Bug, Poison | Shield Dust, Shield Dust, Run Away | 40   | 35    | 30    | 20    | 20    | 50      | Bug, Bug     |
+| Modified  | ---         | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   |   Method | Evolution        |
 |:-----------------|---------:|:-----------------|

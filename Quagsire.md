@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Wooper](Wooper)&nbsp;&nbsp;&nbsp;&nbsp;[Espeon](Espeon)&nbsp;&#8594;
 ## Quagsire
 
-| Version   | Type          | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups      |
-|:----------|:--------------|:----------------------------|-----:|------:|------:|------:|------:|------:|:----------------|
-| Faithful  | Water, Ground | Damp, Water Absorb, Unaware |   95 |    85 |    85 |    65 |    65 |    35 | Water 1, Ground |
-| Modified  | ---           | ---                         |   95 |    95 |    95 |    65 |    65 |    35 | ---             |
+| Version   | Type          | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups      |
+|:----------|:--------------|:----------------------------|-----:|------:|------:|------:|------:|--------:|:----------------|
+| Faithful  | Water, Ground | Damp, Water Absorb, Unaware |   95 |    85 |    85 |    65 |    65 |      35 | Water 1, Ground |
+| Modified  | ---           | ---                         |   95 |    95 |    95 |    65 |    65 |      35 | ---             |
 
 | Level      | Move         |
 |:-----------|:-------------|

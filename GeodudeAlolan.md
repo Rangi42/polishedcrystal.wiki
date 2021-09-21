@@ -3,10 +3,10 @@
 &#8592;&nbsp;[GolemPlain](GolemPlain)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&#8594;
 ## GeodudeAlolan
 
-| Version   | Type           | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:---------------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 40   | 80    | 100   | 30    | 30    | 20    | Mineral, Mineral |
-| Modified  | ---            | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type           | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:---------------|:-------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 40   | 80    | 100   | 30    | 30    | 20      | Mineral, Mineral |
+| Modified  | ---            | ---                            | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   |   Method | Evolution                        |
 |:-----------------|---------:|:---------------------------------|

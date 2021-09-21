@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Poliwrath](Poliwrath)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](Kadabra)&nbsp;&#8594;
 ## Abra
 
-| Version   | Type    | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
-|:----------|:--------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
-| Faithful  | Psychic | Synchronize, Magic Guard, Trace | 25   | 20    | 15    | 105   | 55    | 90    | Humanshape, Humanshape |
-| Modified  | ---     | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
+| Version   | Type    | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups             |
+|:----------|:--------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------|
+| Faithful  | Psychic | Synchronize, Magic Guard, Trace | 25   | 20    | 15    | 105   | 55    | 90      | Humanshape, Humanshape |
+| Modified  | ---     | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---                    |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[SlowbroGalarian](SlowbroGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Magneton](Magneton)&nbsp;&#8594;
 ## Magnemite
 
-| Version   | Type            | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:----------------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 25   | 35    | 70    | 95    | 55    | 45    | Mineral, Mineral |
-| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type            | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:----------------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 25   | 35    | 70    | 95    | 55    | 45      | Mineral, Mineral |
+| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

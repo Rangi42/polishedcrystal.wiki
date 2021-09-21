@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Primeape](Primeape)&nbsp;&nbsp;&nbsp;&nbsp;[Arcanine](Arcanine)&nbsp;&#8594;
 ## Growlithe
 
-| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Fire   | Intimidate, Flash Fire, Justified | 55   | 70    | 45    | 70    | 50    | 60    | Ground, Ground |
-| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Fire   | Intimidate, Flash Fire, Justified | 55   | 70    | 45    | 70    | 50    | 60      | Ground, Ground |
+| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   | Method     | Evolution            |
 |:-----------------|:-----------|:---------------------|

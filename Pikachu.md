@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Arbok](Arbok)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&#8594;
 ## Pikachu
 
-| Version   | Type     | Abilities                     |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups    |
-|:----------|:---------|:------------------------------|-----:|------:|------:|------:|------:|------:|:--------------|
-| Faithful  | Electric | Static, Static, Lightning Rod |   35 |    55 |    40 |    50 |    50 |    90 | Ground, Fairy |
-| Modified  | ---      | ---                           |   35 |    65 |    40 |    60 |    50 |    95 | ---           |
+| Version   | Type     | Abilities                     |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups    |
+|:----------|:---------|:------------------------------|-----:|------:|------:|------:|------:|--------:|:--------------|
+| Faithful  | Electric | Static, Static, Lightning Rod |   35 |    55 |    40 |    50 |    50 |      90 | Ground, Fairy |
+| Modified  | ---      | ---                           |   35 |    65 |    40 |    60 |    50 |      95 | ---           |
 
 | Evolution Type   | Method       | Evolution                    |
 |:-----------------|:-------------|:-----------------------------|

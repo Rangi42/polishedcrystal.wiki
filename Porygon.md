@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Flareon](Flareon)&nbsp;&nbsp;&nbsp;&nbsp;[Omanyte](Omanyte)&nbsp;&#8594;
 ## Porygon
 
-| Version   | Type   | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------|:--------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Normal | Trace, Download, Analytic | 65   | 60    | 70    | 85    | 75    | 40    | Mineral, Mineral |
-| Modified  | ---    | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type   | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------|:--------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Normal | Trace, Download, Analytic | 65   | 60    | 70    | 85    | 75    | 40      | Mineral, Mineral |
+| Modified  | ---    | ---                       | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   | Method   | Evolution            |
 |:-----------------|:---------|:---------------------|

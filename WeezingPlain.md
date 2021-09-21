@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Koffing](Koffing)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&#8594;
 ## WeezingPlain
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
-| Faithful  | Poison | Levitate, Neutralizing Gas, Stench | 65   | 90    | 120   | 85    | 70    | 60    | Indeterminate, Indeterminate |
-| Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
+| Faithful  | Poison | Levitate, Neutralizing Gas, Stench | 65   | 90    | 120   | 85    | 70    | 60      | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Ampharos](Ampharos)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&#8594;
 ## Bellossom
 
-| Version   | Type         | Abilities                             |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
-|:----------|:-------------|:--------------------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
-| Faithful  | Grass        | Chlorophyll, Chlorophyll, Chlorophyll |   75 |    80 |    95 |    90 |   100 |    50 | Plant, Plant |
-| Modified  | Grass, Fairy | Chlorophyll, Chlorophyll, Own Tempo   |   75 |    80 |    95 |   100 |   110 |    50 | ---          |
+| Version   | Type         | Abilities                             |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
+|:----------|:-------------|:--------------------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
+| Faithful  | Grass        | Chlorophyll, Chlorophyll, Chlorophyll |   75 |    80 |    95 |    90 |   100 |      50 | Plant, Plant |
+| Modified  | Grass, Fairy | Chlorophyll, Chlorophyll, Own Tempo   |   75 |    80 |    95 |   100 |   110 |      50 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

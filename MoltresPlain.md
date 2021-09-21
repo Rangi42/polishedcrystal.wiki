@@ -3,10 +3,10 @@
 &#8592;&nbsp;[ZapdosGalarian](ZapdosGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresGalarian](MoltresGalarian)&nbsp;&#8594;
 ## MoltresPlain
 
-| Version   | Type         | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:-------------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Fire, Flying | Pressure, Pressure, Flame Body | 90   | 100   | 90    | 125   | 85    | 90    | None, None   |
-| Modified  | ---          | Pressure, Drought, Flame Body  | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type         | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:-------------|:-------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Fire, Flying | Pressure, Pressure, Flame Body | 90   | 100   | 90    | 125   | 85    | 90      | None, None   |
+| Modified  | ---          | Pressure, Drought, Flame Body  | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

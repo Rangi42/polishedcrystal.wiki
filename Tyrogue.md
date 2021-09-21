@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Smeargle](Smeargle)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmontop](Hitmontop)&nbsp;&#8594;
 ## Tyrogue
 
-| Version   | Type     | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:---------|:------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Fighting | Guts, Steadfast, Vital Spirit | 35   | 35    | 35    | 35    | 35    | 35    | None, None   |
-| Modified  | ---      | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type     | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:---------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Fighting | Guts, Steadfast, Vital Spirit | 35   | 35    | 35    | 35    | 35    | 35      | None, None   |
+| Modified  | ---      | ---                           | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   |   Method | Evolution                |
 |:-----------------|---------:|:-------------------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Weavile](Weavile)&nbsp;&nbsp;&nbsp;&nbsp;[Ursaring](Ursaring)&nbsp;&#8594;
 ## Teddiursa
 
-| Version   | Type   | Abilities                  | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:---------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Normal | Pickup, Quick Feet, Pickup | 60   | 80    | 50    | 50    | 50    | 40    | Ground, Ground |
-| Modified  | ---    | ---                        | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                  | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:---------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Normal | Pickup, Quick Feet, Pickup | 60   | 80    | 50    | 50    | 50    | 40      | Ground, Ground |
+| Modified  | ---    | ---                        | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

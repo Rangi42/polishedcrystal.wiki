@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Steelix](Steelix)&nbsp;&nbsp;&nbsp;&nbsp;[Granbull](Granbull)&nbsp;&#8594;
 ## Snubbull
 
-| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups    |
-|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:--------------|
-| Faithful  | Fairy  | Intimidate, Run Away, Rattled | 60   | 80    | 50    | 40    | 40    | 30    | Ground, Fairy |
-| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---           |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups    |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:--------------|
+| Faithful  | Fairy  | Intimidate, Run Away, Rattled | 60   | 80    | 50    | 40    | 40    | 30      | Ground, Fairy |
+| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---     | ---           |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

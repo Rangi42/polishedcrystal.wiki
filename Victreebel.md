@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Weepinbell](Weepinbell)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacool](Tentacool)&nbsp;&#8594;
 ## Victreebel
 
-| Version   | Type          | Abilities                          |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
-|:----------|:--------------|:-----------------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
-| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony |   80 |   105 |    65 |   100 |    70 |    70 | Plant, Plant |
-| Modified  | ---           | ---                                |   80 |   115 |    65 |   110 |    70 |    70 | ---          |
+| Version   | Type          | Abilities                          |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
+|:----------|:--------------|:-----------------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony |   80 |   105 |    65 |   100 |    70 |      70 | Plant, Plant |
+| Modified  | ---           | ---                                |   80 |   115 |    65 |   110 |    70 |      70 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

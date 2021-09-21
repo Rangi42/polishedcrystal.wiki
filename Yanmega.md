@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Yanma](Yanma)&nbsp;&nbsp;&nbsp;&nbsp;[Wooper](Wooper)&nbsp;&#8594;
 ## Yanmega
 
-| Version   | Type        | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Bug, Flying | Speed Boost, Tinted Lens, Frisk    | 86   | 76    | 86    | 116   | 56    | 95    | Bug, Bug     |
-| Modified  | Bug, Dragon | Speed Boost, Tinted Lens, Levitate | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type        | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Bug, Flying | Speed Boost, Tinted Lens, Frisk    | 86   | 76    | 86    | 116   | 56    | 95      | Bug, Bug     |
+| Modified  | Bug, Dragon | Speed Boost, Tinted Lens, Levitate | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move                    |
 |:-----------|:------------------------|

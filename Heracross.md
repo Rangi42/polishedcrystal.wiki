@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Shuckle](Shuckle)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel)&nbsp;&#8594;
 ## Heracross
 
-| Version   | Type          | Abilities               | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:--------------|:------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Bug, Fighting | Moxie, Guts, Skill Link | 80   | 125   | 75    | 40    | 95    | 85    | Bug, Bug     |
-| Modified  | ---           | ---                     | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type          | Abilities               | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:--------------|:------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Bug, Fighting | Moxie, Guts, Skill Link | 80   | 125   | 75    | 40    | 95    | 85      | Bug, Bug     |
+| Modified  | ---           | ---                     | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

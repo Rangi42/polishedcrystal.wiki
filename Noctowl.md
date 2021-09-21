@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Hoothoot](Hoothoot)&nbsp;&nbsp;&nbsp;&nbsp;[Ledyba](Ledyba)&nbsp;&#8594;
 ## Noctowl
 
-| Version   | Type           | Abilities                       |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
-|:----------|:---------------|:--------------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
-| Faithful  | Normal, Flying | Insomnia, Keen Eye, Tinted Lens |  100 |    50 |    50 |    86 |    96 |    70 | Flying, Flying |
-| Modified  | Ghost, Flying  | ---                             |  100 |    50 |    50 |    96 |    96 |    70 | ---            |
+| Version   | Type           | Abilities                       |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups     |
+|:----------|:---------------|:--------------------------------|-----:|------:|------:|------:|------:|--------:|:---------------|
+| Faithful  | Normal, Flying | Insomnia, Keen Eye, Tinted Lens |  100 |    50 |    50 |    86 |    96 |      70 | Flying, Flying |
+| Modified  | Ghost, Flying  | ---                             |  100 |    50 |    50 |    96 |    96 |      70 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

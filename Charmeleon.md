@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Charmander](Charmander)&nbsp;&nbsp;&nbsp;&nbsp;[Charizard](Charizard)&nbsp;&#8594;
 ## Charmeleon
 
-| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Fire   | Blaze, Solar Power, Flame Body | 58   | 64    | 58    | 80    | 65    | 80    | Monster, Dragon |
-| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Fire   | Blaze, Solar Power, Flame Body | 58   | 64    | 58    | 80    | 65    | 80      | Monster, Dragon |
+| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Evolution Type   |   Method | Evolution              |
 |:-----------------|---------:|:-----------------------|

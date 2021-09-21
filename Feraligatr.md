@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Croconaw](Croconaw)&nbsp;&nbsp;&nbsp;&nbsp;[Sentret](Sentret)&nbsp;&#8594;
 ## Feraligatr
 
-| Version   | Type        | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:------------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Water       | Torrent, Torrent, Sheer Force    | 85   | 105   | 100   | 79    | 83    | 78    | Monster, Water 1 |
-| Modified  | Water, Dark | Torrent, Intimidate, Sheer Force | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type        | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:------------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Water       | Torrent, Torrent, Sheer Force    | 85   | 105   | 100   | 79    | 83    | 78      | Monster, Water 1 |
+| Modified  | Water, Dark | Torrent, Intimidate, Sheer Force | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

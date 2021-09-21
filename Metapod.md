@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Caterpie](Caterpie)&nbsp;&nbsp;&nbsp;&nbsp;[Butterfree](Butterfree)&nbsp;&#8594;
 ## Metapod
 
-| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Bug    | Shed Skin, Shed Skin, Shed Skin | 50   | 20    | 55    | 25    | 25    | 30    | Bug, Bug     |
-| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Bug    | Shed Skin, Shed Skin, Shed Skin | 50   | 20    | 55    | 25    | 25    | 30      | Bug, Bug     |
+| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   |   Method | Evolution                |
 |:-----------------|---------:|:-------------------------|

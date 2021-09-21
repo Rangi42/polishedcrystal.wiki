@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Slugma](Slugma)&nbsp;&nbsp;&nbsp;&nbsp;[Swinub](Swinub)&nbsp;&#8594;
 ## Magcargo
 
-| Version   | Type       | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups                   |
-|:----------|:-----------|:------------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------------------|
-| Faithful  | Fire, Rock | Magma Armor, Flame Body, Weak Armor |   60 |    50 |   120 |    90 |    80 |    30 | Indeterminate, Indeterminate |
-| Modified  | ---        | ---                                 |   60 |    50 |   135 |   115 |   115 |    30 | ---                          |
+| Version   | Type       | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups                   |
+|:----------|:-----------|:------------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------------------|
+| Faithful  | Fire, Rock | Magma Armor, Flame Body, Weak Armor |   60 |    50 |   120 |    90 |    80 |      30 | Indeterminate, Indeterminate |
+| Modified  | ---        | ---                                 |   60 |    50 |   135 |   115 |   115 |      30 | ---                          |
 
 | Level      | Move         |
 |:-----------|:-------------|

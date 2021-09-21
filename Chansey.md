@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Rhydon](Rhydon)&nbsp;&nbsp;&nbsp;&nbsp;[Tangela](Tangela)&nbsp;&#8594;
 ## Chansey
 
-| Version   | Type   | Abilities                                | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:-------|:-----------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Normal | Natural Cure, Serene Grace, Natural Cure | 250  | 05    | 05    | 35    | 105   | 50    | Fairy, Fairy |
-| Modified  | ---    | ---                                      | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type   | Abilities                                | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:-------|:-----------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Normal | Natural Cure, Serene Grace, Natural Cure | 250  | 05    | 05    | 35    | 105   | 50      | Fairy, Fairy |
+| Modified  | ---    | ---                                      | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   | Method     | Evolution          |
 |:-----------------|:-----------|:-------------------|

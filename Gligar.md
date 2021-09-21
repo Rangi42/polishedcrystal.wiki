@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Dunsparce](Dunsparce)&nbsp;&nbsp;&nbsp;&nbsp;[Gliscor](Gliscor)&nbsp;&#8594;
 ## Gligar
 
-| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Ground, Flying | Hyper Cutter, Sand Veil, Immunity | 65   | 75    | 105   | 35    | 65    | 85    | Bug, Bug     |
-| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Ground, Flying | Hyper Cutter, Sand Veil, Immunity | 65   | 75    | 105   | 35    | 65    | 85      | Bug, Bug     |
+| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   | Method     | Evolution          |
 |:-----------------|:-----------|:-------------------|

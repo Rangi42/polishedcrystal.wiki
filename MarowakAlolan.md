@@ -3,10 +3,10 @@
 &#8592;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&#8594;
 ## MarowakAlolan
 
-| Version   | Type        | Abilities                             |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
-|:----------|:------------|:--------------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
-| Faithful  | Fire, Ghost | Cursed Body, Lightning Rod, Rock Head |   60 |    80 |   110 |    50 |    80 |    45 | Monster, Monster |
-| Modified  | ---         | ---                                   |   60 |    80 |   110 |    50 |    80 |    70 | ---              |
+| Version   | Type        | Abilities                             |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups       |
+|:----------|:------------|:--------------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------|
+| Faithful  | Fire, Ghost | Cursed Body, Lightning Rod, Rock Head |   60 |    80 |   110 |    50 |    80 |      45 | Monster, Monster |
+| Modified  | ---         | ---                                   |   60 |    80 |   110 |    50 |    80 |      70 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

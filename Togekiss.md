@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Togetic](Togetic)&nbsp;&nbsp;&nbsp;&nbsp;[Staryu](Staryu)&nbsp;&#8594;
 ## Togekiss
 
-| Version   | Type          | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups    |
-|:----------|:--------------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:--------------|
-| Faithful  | Fairy, Flying | Hustle, Serene Grace, Super Luck | 85   | 50    | 95    | 120   | 115   | 80    | Flying, Fairy |
-| Modified  | ---           | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---           |
+| Version   | Type          | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups    |
+|:----------|:--------------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:--------------|
+| Faithful  | Fairy, Flying | Hustle, Serene Grace, Super Luck | 85   | 50    | 95    | 120   | 115   | 80      | Flying, Fairy |
+| Modified  | ---           | ---                              | ---  | ---   | ---   | ---   | ---   | ---     | ---           |
 
 | Level      | Move         |
 |:-----------|:-------------|

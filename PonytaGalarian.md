@@ -3,10 +3,10 @@
 &#8592;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RapidashPlain](RapidashPlain)&nbsp;&#8594;
 ## PonytaGalarian
 
-| Version   | Type    | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:--------|:------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Psychic | Run Away, Pastel Veil, Anticipation | 50   | 85    | 55    | 65    | 65    | 90    | Ground, Ground |
-| Modified  | ---     | ---                                 | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type    | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:--------|:------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Psychic | Run Away, Pastel Veil, Anticipation | 50   | 85    | 55    | 65    | 65    | 90      | Ground, Ground |
+| Modified  | ---     | ---                                 | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution                            |
 |:-----------------|---------:|:-------------------------------------|

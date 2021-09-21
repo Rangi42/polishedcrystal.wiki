@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Raikou](Raikou)&nbsp;&nbsp;&nbsp;&nbsp;[Suicune](Suicune)&nbsp;&#8594;
 ## Entei
 
-| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Fire   | Pressure, Pressure, Inner Focus   | 115  | 115   | 85    | 90    | 75    | 100   | None, None   |
-| Modified  | ---    | Pressure, Inner Focus, Flash Fire | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Fire   | Pressure, Pressure, Inner Focus   | 115  | 115   | 85    | 90    | 75    | 100     | None, None   |
+| Modified  | ---    | Pressure, Inner Focus, Flash Fire | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

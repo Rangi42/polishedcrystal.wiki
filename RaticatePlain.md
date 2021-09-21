@@ -3,10 +3,10 @@
 &#8592;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[RaticateAlolan](RaticateAlolan)&nbsp;&#8594;
 ## RaticatePlain
 
-| Version   | Type   | Abilities              |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
-|:----------|:-------|:-----------------------|-----:|------:|------:|------:|------:|------:|:---------------|
-| Faithful  | Normal | Run Away, Guts, Hustle |   55 |    81 |    60 |    50 |    70 |    97 | Ground, Ground |
-| Modified  | ---    | ---                    |   65 |    91 |    60 |    50 |    70 |   107 | ---            |
+| Version   | Type   | Abilities              |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups     |
+|:----------|:-------|:-----------------------|-----:|------:|------:|------:|------:|--------:|:---------------|
+| Faithful  | Normal | Run Away, Guts, Hustle |   55 |    81 |    60 |    50 |    70 |      97 | Ground, Ground |
+| Modified  | ---    | ---                    |   65 |    91 |    60 |    50 |    70 |     107 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

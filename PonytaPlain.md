@@ -3,10 +3,10 @@
 &#8592;&nbsp;[GolemAlolan](GolemAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaGalarian](PonytaGalarian)&nbsp;&#8594;
 ## PonytaPlain
 
-| Version   | Type   | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Fire   | Run Away, Flash Fire, Flame Body | 50   | 85    | 55    | 65    | 65    | 90    | Ground, Ground |
-| Modified  | ---    | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Fire   | Run Away, Flash Fire, Flame Body | 50   | 85    | 55    | 65    | 65    | 90      | Ground, Ground |
+| Modified  | ---    | ---                              | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution                      |
 |:-----------------|---------:|:-------------------------------|

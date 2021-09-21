@@ -3,10 +3,10 @@
 &#8592;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon)&nbsp;&#8594;
 ## Rhyhorn
 
-| Version   | Type         | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:-------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless | 80   | 85    | 95    | 30    | 30    | 25    | Monster, Ground |
-| Modified  | ---          | Rock Head, Solid Rock, Reckless    | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type         | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:-------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless | 80   | 85    | 95    | 30    | 30    | 25      | Monster, Ground |
+| Modified  | ---          | Rock Head, Solid Rock, Reckless    | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Evolution Type   |   Method | Evolution        |
 |:-----------------|---------:|:-----------------|

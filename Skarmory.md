@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Mantine](Mantine)&nbsp;&nbsp;&nbsp;&nbsp;[Houndour](Houndour)&nbsp;&#8594;
 ## Skarmory
 
-| Version   | Type          | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:--------------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Steel, Flying | Keen Eye, Sturdy, Weak Armor | 65   | 80    | 140   | 40    | 70    | 70    | Flying, Flying |
-| Modified  | ---           | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type          | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:--------------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Steel, Flying | Keen Eye, Sturdy, Weak Armor | 65   | 80    | 140   | 40    | 70    | 70      | Flying, Flying |
+| Modified  | ---           | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

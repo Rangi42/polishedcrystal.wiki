@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Dragonite](Dragonite)&nbsp;&nbsp;&nbsp;&nbsp;[Mew](Mew)&nbsp;&#8594;
 ## Mewtwo
 
-| Version   | Type    | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:--------|:----------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Psychic | Pressure, Insomnia, Unnerve | 106  | 110   | 90    | 154   | 90    | 130   | None, None   |
-| Modified  | ---     | ---                         | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type    | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:--------|:----------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Psychic | Pressure, Insomnia, Unnerve | 106  | 110   | 90    | 154   | 90    | 130     | None, None   |
+| Modified  | ---     | ---                         | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Alakazam](Alakazam)&nbsp;&nbsp;&nbsp;&nbsp;[Machoke](Machoke)&nbsp;&#8594;
 ## Machop
 
-| Version   | Type     | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
-|:----------|:---------|:--------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
-| Faithful  | Fighting | Guts, No Guard, Steadfast | 70   | 80    | 50    | 35    | 35    | 35    | Humanshape, Humanshape |
-| Modified  | ---      | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
+| Version   | Type     | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups             |
+|:----------|:---------|:--------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------|
+| Faithful  | Fighting | Guts, No Guard, Steadfast | 70   | 80    | 50    | 35    | 35    | 35      | Humanshape, Humanshape |
+| Modified  | ---      | ---                       | ---  | ---   | ---   | ---   | ---   | ---     | ---                    |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

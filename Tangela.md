@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Chansey](Chansey)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&#8594;
 ## Tangela
 
-| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Grass  | Chlorophyll, Leaf Guard, Regenerator | 65   | 55    | 115   | 100   | 40    | 60    | Plant, Plant |
-| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Grass  | Chlorophyll, Leaf Guard, Regenerator | 65   | 55    | 115   | 100   | 40    | 60      | Plant, Plant |
+| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   | Method       | Evolution              |
 |:-----------------|:-------------|:-----------------------|

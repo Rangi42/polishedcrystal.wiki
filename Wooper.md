@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Yanmega](Yanmega)&nbsp;&nbsp;&nbsp;&nbsp;[Quagsire](Quagsire)&nbsp;&#8594;
 ## Wooper
 
-| Version   | Type          | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:--------------|:----------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Water, Ground | Damp, Water Absorb, Unaware | 55   | 45    | 45    | 25    | 25    | 15    | Water 1, Ground |
-| Modified  | ---           | ---                         | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type          | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:--------------|:----------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Water, Ground | Damp, Water Absorb, Unaware | 55   | 45    | 45    | 25    | 25    | 15      | Water 1, Ground |
+| Modified  | ---           | ---                         | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Granbull](Granbull)&nbsp;&nbsp;&nbsp;&nbsp;[Scizor](Scizor)&nbsp;&#8594;
 ## Qwilfish
 
-| Version   | Type          | Abilities                            |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
-|:----------|:--------------|:-------------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
-| Faithful  | Water, Poison | Poison Point, Swift Swim, Intimidate |   65 |    95 |    85 |    55 |    55 |    85 | Water 2, Water 2 |
-| Modified  | ---           | ---                                  |   65 |   100 |   100 |    75 |    55 |    85 | ---              |
+| Version   | Type          | Abilities                            |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups       |
+|:----------|:--------------|:-------------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------|
+| Faithful  | Water, Poison | Poison Point, Swift Swim, Intimidate |   65 |    95 |    85 |    55 |    55 |      85 | Water 2, Water 2 |
+| Modified  | ---           | ---                                  |   65 |   100 |   100 |    75 |    55 |      85 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

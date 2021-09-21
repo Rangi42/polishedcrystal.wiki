@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Totodile](Totodile)&nbsp;&nbsp;&nbsp;&nbsp;[Feraligatr](Feraligatr)&nbsp;&#8594;
 ## Croconaw
 
-| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Water  | Torrent, Torrent, Sheer Force | 65   | 80    | 80    | 59    | 63    | 58    | Monster, Water 1 |
-| Modified  | ---    | Torrent, Guts, Sheer Force    | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Water  | Torrent, Torrent, Sheer Force | 65   | 80    | 80    | 59    | 63    | 58      | Monster, Water 1 |
+| Modified  | ---    | Torrent, Guts, Sheer Force    | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   |   Method | Evolution                |
 |:-----------------|---------:|:-------------------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Rhyperior](Rhyperior)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu)&nbsp;&#8594;
 ## Tangrowth
 
-| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Grass  | Chlorophyll, Leaf Guard, Regenerator | 100  | 100   | 125   | 110   | 50    | 50    | Plant, Plant |
-| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Grass  | Chlorophyll, Leaf Guard, Regenerator | 100  | 100   | 125   | 110   | 50    | 50      | Plant, Plant |
+| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

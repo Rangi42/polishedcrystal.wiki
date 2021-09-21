@@ -3,10 +3,10 @@
 &#8592;&nbsp;[PersianAlolan](PersianAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Golduck](Golduck)&nbsp;&#8594;
 ## Psyduck
 
-| Version   | Type   | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:-------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Water  | Damp, Cloud Nine, Swift Swim | 50   | 52    | 48    | 65    | 50    | 55    | Water 1, Ground |
-| Modified  | ---    | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type   | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:-------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Water  | Damp, Cloud Nine, Swift Swim | 50   | 52    | 48    | 65    | 50    | 55      | Water 1, Ground |
+| Modified  | ---    | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

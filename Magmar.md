@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Electabuzz](Electabuzz)&nbsp;&nbsp;&nbsp;&nbsp;[Pinsir](Pinsir)&nbsp;&#8594;
 ## Magmar
 
-| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
-|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
-| Faithful  | Fire   | Flame Body, Flame Body, Vital Spirit | 65   | 95    | 57    | 100   | 85    | 93    | Humanshape, Humanshape |
-| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
+| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups             |
+|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------|
+| Faithful  | Fire   | Flame Body, Flame Body, Vital Spirit | 65   | 95    | 57    | 100   | 85    | 93      | Humanshape, Humanshape |
+| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---                    |
 
 | Evolution Type   | Method     | Evolution              |
 |:-----------------|:-----------|:-----------------------|

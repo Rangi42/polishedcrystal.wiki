@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&#8594;
 ## Koffing
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
-| Faithful  | Poison | Levitate, Neutralizing Gas, Stench | 40   | 65    | 95    | 60    | 45    | 35    | Indeterminate, Indeterminate |
-| Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
+| Faithful  | Poison | Levitate, Neutralizing Gas, Stench | 40   | 65    | 95    | 60    | 45    | 35      | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
 
 | Evolution Type   |   Method | Evolution                    |
 |:-----------------|---------:|:-----------------------------|

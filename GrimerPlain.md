@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Dewgong](Dewgong)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerAlolan](GrimerAlolan)&nbsp;&#8594;
 ## GrimerPlain
 
-| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
-|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
-| Faithful  | Poison | Stench, Sticky Hold, Poison Touch | 80   | 80    | 50    | 40    | 50    | 25    | Indeterminate, Indeterminate |
-| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
+| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
+|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
+| Faithful  | Poison | Stench, Sticky Hold, Poison Touch | 80   | 80    | 50    | 40    | 50    | 25      | Indeterminate, Indeterminate |
+| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

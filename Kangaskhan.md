@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Tangela](Tangela)&nbsp;&nbsp;&nbsp;&nbsp;[Horsea](Horsea)&nbsp;&#8594;
 ## Kangaskhan
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Normal | Early Bird, Scrappy, Inner Focus   | 105  | 95    | 80    | 40    | 80    | 90    | Monster, Monster |
-| Modified  | ---    | Early Bird, Scrappy, Parental Bond | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Normal | Early Bird, Scrappy, Inner Focus   | 105  | 95    | 80    | 40    | 80    | 90      | Monster, Monster |
+| Modified  | ---    | Early Bird, Scrappy, Parental Bond | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Houndoom](Houndoom)&nbsp;&nbsp;&nbsp;&nbsp;[Phanpy](Phanpy)&nbsp;&#8594;
 ## Kingdra
 
-| Version   | Type          | Abilities                | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:--------------|:-------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Water, Dragon | Swift Swim, Sniper, Damp | 75   | 95    | 95    | 95    | 95    | 85    | Water 1, Dragon |
-| Modified  | ---           | ---                      | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type          | Abilities                | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:--------------|:-------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Water, Dragon | Swift Swim, Sniper, Damp | 75   | 95    | 95    | 95    | 95    | 85      | Water 1, Dragon |
+| Modified  | ---           | ---                      | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Level      | Move         |
 |:-----------|:-------------|

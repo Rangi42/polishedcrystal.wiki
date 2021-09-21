@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Pikachu](Pikachu)&nbsp;&nbsp;&nbsp;&nbsp;[RaichuAlolan](RaichuAlolan)&nbsp;&#8594;
 ## RaichuPlain
 
-| Version   | Type     | Abilities                     |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups    |
-|:----------|:---------|:------------------------------|-----:|------:|------:|------:|------:|------:|:--------------|
-| Faithful  | Electric | Static, Static, Lightning Rod |   60 |    90 |    55 |    90 |    80 |   110 | Ground, Fairy |
-| Modified  | ---      | ---                           |   60 |   100 |    55 |   100 |    80 |   121 | ---           |
+| Version   | Type     | Abilities                     |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups    |
+|:----------|:---------|:------------------------------|-----:|------:|------:|------:|------:|--------:|:--------------|
+| Faithful  | Electric | Static, Static, Lightning Rod |   60 |    90 |    55 |    90 |    80 |     110 | Ground, Fairy |
+| Modified  | ---      | ---                           |   60 |   100 |    55 |   100 |    80 |     121 | ---           |
 
 | Level      | Move         |
 |:-----------|:-------------|

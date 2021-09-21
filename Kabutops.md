@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Kabuto](Kabuto)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&#8594;
 ## Kabutops
 
-| Version   | Type        | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:------------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Rock, Water | Swift Swim, Battle Armor, Weak Armor | 60   | 115   | 105   | 65    | 70    | 80    | Water 1, Water 3 |
-| Modified  | ---         | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type        | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:------------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Rock, Water | Swift Swim, Battle Armor, Weak Armor | 60   | 115   | 105   | 65    | 70    | 80      | Water 1, Water 3 |
+| Modified  | ---         | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

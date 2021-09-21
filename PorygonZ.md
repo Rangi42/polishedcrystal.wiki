@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Porygon2](Porygon2)&nbsp;&nbsp;&nbsp;&nbsp;[Smeargle](Smeargle)&nbsp;&#8594;
 ## PorygonZ
 
-| Version   | Type   | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Normal | Adaptability, Download, Analytic | 85   | 80    | 70    | 135   | 75    | 90    | Mineral, Mineral |
-| Modified  | ---    | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type   | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Normal | Adaptability, Download, Analytic | 85   | 80    | 70    | 135   | 75    | 90      | Mineral, Mineral |
+| Modified  | ---    | ---                              | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

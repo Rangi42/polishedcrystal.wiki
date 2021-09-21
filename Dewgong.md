@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Seel](Seel)&nbsp;&nbsp;&nbsp;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&#8594;
 ## Dewgong
 
-| Version   | Type       | Abilities                      |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups      |
-|:----------|:-----------|:-------------------------------|-----:|------:|------:|------:|------:|------:|:----------------|
-| Faithful  | Water, Ice | Thick Fat, Hydration, Ice Body |   90 |    70 |    80 |    70 |    95 |    70 | Water 1, Ground |
-| Modified  | ---        | ---                            |   90 |    70 |    80 |    80 |    95 |    70 | ---             |
+| Version   | Type       | Abilities                      |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups      |
+|:----------|:-----------|:-------------------------------|-----:|------:|------:|------:|------:|--------:|:----------------|
+| Faithful  | Water, Ice | Thick Fat, Hydration, Ice Body |   90 |    70 |    80 |    70 |    95 |      70 | Water 1, Ground |
+| Modified  | ---        | ---                            |   90 |    70 |    80 |    80 |    95 |      70 | ---             |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Victreebel](Victreebel)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacruel](Tentacruel)&nbsp;&#8594;
 ## Tentacool
 
-| Version   | Type          | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:--------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Water, Poison | Clear Body, Liquid Ooze, Rain Dish | 40   | 40    | 35    | 50    | 100   | 70    | Water 3, Water 3 |
-| Modified  | ---           | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type          | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:--------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Water, Poison | Clear Body, Liquid Ooze, Rain Dish | 40   | 40    | 35    | 50    | 100   | 70      | Water 3, Water 3 |
+| Modified  | ---           | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   |   Method | Evolution                |
 |:-----------------|---------:|:-------------------------|

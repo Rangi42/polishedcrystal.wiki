@@ -3,10 +3,10 @@
 &#8592;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&#8594;
 ## NinetalesAlolan
 
-| Version   | Type       | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-----------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Ice, Fairy | Snow Cloak, Snow Cloak, Snow Warning | 73   | 67    | 75    | 81    | 100   | 109   | Ground, Ground |
-| Modified  | ---        | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type       | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-----------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Ice, Fairy | Snow Cloak, Snow Cloak, Snow Warning | 73   | 67    | 75    | 81    | 100   | 109     | Ground, Ground |
+| Modified  | ---        | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

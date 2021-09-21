@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Swinub](Swinub)&nbsp;&nbsp;&nbsp;&nbsp;[Mamoswine](Mamoswine)&nbsp;&#8594;
 ## Piloswine
 
-| Version   | Type        | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:------------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 100  | 100   | 80    | 60    | 60    | 50    | Ground, Ground |
-| Modified  | ---         | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type        | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:------------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 100  | 100   | 80    | 60    | 60    | 50      | Ground, Ground |
+| Modified  | ---         | ---                              | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   | Method       | Evolution              |
 |:-----------------|:-------------|:-----------------------|

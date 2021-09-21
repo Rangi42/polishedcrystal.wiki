@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Ekans](Ekans)&nbsp;&nbsp;&nbsp;&nbsp;[Pikachu](Pikachu)&nbsp;&#8594;
 ## Arbok
 
-| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Poison | Intimidate, Shed Skin, Unnerve | 60   | 95    | 69    | 65    | 79    | 80    | Ground, Dragon |
-| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Poison | Intimidate, Shed Skin, Unnerve | 60   | 95    | 69    | 65    | 79    | 80      | Ground, Dragon |
+| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

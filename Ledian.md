@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Ledyba](Ledyba)&nbsp;&nbsp;&nbsp;&nbsp;[Spinarak](Spinarak)&nbsp;&#8594;
 ## Ledian
 
-| Version   | Type          | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
-|:----------|:--------------|:-----------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
-| Faithful  | Bug, Flying   | Swarm, Early Bird, Iron Fist |   55 |    35 |    50 |    55 |   110 |    85 | Bug, Bug     |
-| Modified  | Bug, Fighting | ---                          |   55 |    95 |    50 |    35 |   110 |    85 | ---          |
+| Version   | Type          | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
+|:----------|:--------------|:-----------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
+| Faithful  | Bug, Flying   | Swarm, Early Bird, Iron Fist |   55 |    35 |    50 |    55 |   110 |      85 | Bug, Bug     |
+| Modified  | Bug, Fighting | ---                          |   55 |    95 |    50 |    35 |   110 |      85 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

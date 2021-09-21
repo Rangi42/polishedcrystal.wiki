@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Glaceon](Glaceon)
 ## Sylveon
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Fairy  | Cute Charm, Cute Charm, Pixilate   | 95   | 65    | 65    | 110   | 130   | 60    | Ground, Ground |
-| Modified  | ---    | Cute Charm, Serene Grace, Pixilate | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Fairy  | Cute Charm, Cute Charm, Pixilate   | 95   | 65    | 65    | 110   | 130   | 60      | Ground, Ground |
+| Modified  | ---    | Cute Charm, Serene Grace, Pixilate | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

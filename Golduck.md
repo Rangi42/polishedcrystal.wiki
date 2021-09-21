@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Psyduck](Psyduck)&nbsp;&nbsp;&nbsp;&nbsp;[Mankey](Mankey)&nbsp;&#8594;
 ## Golduck
 
-| Version   | Type           | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:---------------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Water          | Damp, Cloud Nine, Swift Swim | 80   | 82    | 78    | 95    | 80    | 85    | Water 1, Ground |
-| Modified  | Water, Psychic | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type           | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:---------------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Water          | Damp, Cloud Nine, Swift Swim | 80   | 82    | 78    | 95    | 80    | 85      | Water 1, Ground |
+| Modified  | Water, Psychic | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Level      | Move         |
 |:-----------|:-------------|

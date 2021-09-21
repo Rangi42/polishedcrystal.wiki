@@ -3,10 +3,10 @@
 &#8592;&nbsp;[GravelerAlolan](GravelerAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[PonytaPlain](PonytaPlain)&nbsp;&#8594;
 ## GolemAlolan
 
-| Version   | Type           | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:---------------|:-------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 80   | 120   | 130   | 55    | 65    | 45    | Mineral, Mineral |
-| Modified  | ---            | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type           | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:---------------|:-------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 80   | 120   | 130   | 55    | 65    | 45      | Mineral, Mineral |
+| Modified  | ---            | ---                            | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

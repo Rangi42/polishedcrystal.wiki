@@ -3,10 +3,10 @@
 &#8592;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Cubone](Cubone)&nbsp;&#8594;
 ## ExeggutorAlolan
 
-| Version   | Type          | Abilities             | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:--------------|:----------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Grass, Dragon | Frisk, Frisk, Harvest | 95   | 105   | 85    | 125   | 75    | 45    | Plant, Plant |
-| Modified  | ---           | ---                   | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type          | Abilities             | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:--------------|:----------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Grass, Dragon | Frisk, Frisk, Harvest | 95   | 105   | 85    | 125   | 75    | 45      | Plant, Plant |
+| Modified  | ---           | ---                   | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

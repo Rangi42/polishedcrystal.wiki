@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Lanturn](Lanturn)&nbsp;&nbsp;&nbsp;&nbsp;[Munchlax](Munchlax)&nbsp;&#8594;
 ## Pichu
 
-| Version   | Type     | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:---------|:------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Electric | Static, Static, Lightning Rod | 20   | 40    | 15    | 35    | 35    | 60    | None, None   |
-| Modified  | ---      | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type     | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:---------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Electric | Static, Static, Lightning Rod | 20   | 40    | 15    | 35    | 35    | 60      | None, None   |
+| Modified  | ---      | ---                           | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   | Method     | Evolution          |
 |:-----------------|:-----------|:-------------------|

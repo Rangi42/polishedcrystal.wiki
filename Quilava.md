@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Cyndaquil](Cyndaquil)&nbsp;&nbsp;&nbsp;&nbsp;[Typhlosion](Typhlosion)&nbsp;&#8594;
 ## Quilava
 
-| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Fire   | Blaze, Blaze, Flash Fire      | 58   | 64    | 58    | 80    | 65    | 80    | Ground, Ground |
-| Modified  | ---    | Blaze, Flame Body, Flash Fire | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Fire   | Blaze, Blaze, Flash Fire      | 58   | 64    | 58    | 80    | 65    | 80      | Ground, Ground |
+| Modified  | ---    | Blaze, Flame Body, Flash Fire | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution                |
 |:-----------------|---------:|:-------------------------|

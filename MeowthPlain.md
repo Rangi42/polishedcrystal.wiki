@@ -3,10 +3,10 @@
 &#8592;&nbsp;[DugtrioAlolan](DugtrioAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthAlolan](MeowthAlolan)&nbsp;&#8594;
 ## MeowthPlain
 
-| Version   | Type   | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:----------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Normal | Pickup, Technician, Unnerve | 40   | 45    | 35    | 40    | 40    | 90    | Ground, Ground |
-| Modified  | ---    | ---                         | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:----------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Normal | Pickup, Technician, Unnerve | 40   | 45    | 35    | 40    | 40    | 90      | Ground, Ground |
+| Modified  | ---    | ---                         | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution                    |
 |:-----------------|---------:|:-----------------------------|

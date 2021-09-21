@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Snubbull](Snubbull)&nbsp;&nbsp;&nbsp;&nbsp;[Qwilfish](Qwilfish)&nbsp;&#8594;
 ## Granbull
 
-| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups    |
-|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:--------------|
-| Faithful  | Fairy  | Intimidate, Quick Feet, Rattled | 90   | 120   | 75    | 60    | 60    | 45    | Ground, Fairy |
-| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---           |
+| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups    |
+|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:--------------|
+| Faithful  | Fairy  | Intimidate, Quick Feet, Rattled | 90   | 120   | 75    | 60    | 60    | 45      | Ground, Fairy |
+| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---           |
 
 | Level      | Move         |
 |:-----------|:-------------|

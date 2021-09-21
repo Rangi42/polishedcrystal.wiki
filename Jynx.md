@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Scyther](Scyther)&nbsp;&nbsp;&nbsp;&nbsp;[Electabuzz](Electabuzz)&nbsp;&#8594;
 ## Jynx
 
-| Version   | Type         | Abilities                     |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups             |
-|:----------|:-------------|:------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------------|
-| Faithful  | Ice, Psychic | Oblivious, Forewarn, Dry Skin |   65 |    50 |    35 |   115 |    95 |    95 | Humanshape, Humanshape |
-| Modified  | ---          | Oblivious, Filter, Dry Skin   |   70 |    60 |    40 |   120 |   100 |    95 | ---                    |
+| Version   | Type         | Abilities                     |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups             |
+|:----------|:-------------|:------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------------|
+| Faithful  | Ice, Psychic | Oblivious, Forewarn, Dry Skin |   65 |    50 |    35 |   115 |    95 |      95 | Humanshape, Humanshape |
+| Modified  | ---          | Oblivious, Filter, Dry Skin   |   70 |    60 |    40 |   120 |   100 |      95 | ---                    |
 
 | Level      | Move         |
 |:-----------|:-------------|

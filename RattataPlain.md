@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Pidgeot](Pidgeot)&nbsp;&nbsp;&nbsp;&nbsp;[RattataAlolan](RattataAlolan)&nbsp;&#8594;
 ## RattataPlain
 
-| Version   | Type   | Abilities              | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:-----------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Normal | Run Away, Guts, Hustle | 30   | 56    | 35    | 25    | 35    | 72    | Ground, Ground |
-| Modified  | ---    | ---                    | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities              | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:-----------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Normal | Run Away, Guts, Hustle | 30   | 56    | 35    | 25    | 35    | 72      | Ground, Ground |
+| Modified  | ---    | ---                    | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution                      |
 |:-----------------|---------:|:-------------------------------|

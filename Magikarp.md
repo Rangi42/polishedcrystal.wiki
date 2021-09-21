@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Tauros](Tauros)&nbsp;&nbsp;&nbsp;&nbsp;[Gyarados](Gyarados)&nbsp;&#8594;
 ## Magikarp
 
-| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Water  | Swift Swim, Swift Swim, Rattled | 20   | 10    | 55    | 15    | 20    | 80    | Water 2, Dragon |
-| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Water  | Swift Swim, Swift Swim, Rattled | 20   | 10    | 55    | 15    | 20    | 80      | Water 2, Dragon |
+| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

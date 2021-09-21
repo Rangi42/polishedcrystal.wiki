@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Venomoth](Venomoth)&nbsp;&nbsp;&nbsp;&nbsp;[DiglettAlolan](DiglettAlolan)&nbsp;&#8594;
 ## DiglettPlain
 
-| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Ground | Sand Veil, Arena Trap, Sand Force | 10   | 55    | 25    | 35    | 45    | 95    | Ground, Ground |
-| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Ground | Sand Veil, Arena Trap, Sand Force | 10   | 55    | 25    | 35    | 45    | 95      | Ground, Ground |
+| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution                    |
 |:-----------------|---------:|:-----------------------------|

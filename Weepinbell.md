@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Bellsprout](Bellsprout)&nbsp;&nbsp;&nbsp;&nbsp;[Victreebel](Victreebel)&nbsp;&#8594;
 ## Weepinbell
 
-| Version   | Type          | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:--------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony | 65   | 90    | 50    | 85    | 45    | 55    | Plant, Plant |
-| Modified  | ---           | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type          | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:--------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony | 65   | 90    | 50    | 85    | 45    | 55      | Plant, Plant |
+| Modified  | ---           | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   | Method     | Evolution                |
 |:-----------------|:-----------|:-------------------------|

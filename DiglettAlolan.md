@@ -3,10 +3,10 @@
 &#8592;&nbsp;[DiglettPlain](DiglettPlain)&nbsp;&nbsp;&nbsp;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&#8594;
 ## DiglettAlolan
 
-| Version   | Type          | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:--------------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Ground, Steel | Sand Veil, Tangling Hair, Sand Force | 10   | 55    | 30    | 35    | 45    | 90    | Ground, Ground |
-| Modified  | ---           | ---                                  | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type          | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:--------------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Ground, Steel | Sand Veil, Tangling Hair, Sand Force | 10   | 55    | 30    | 35    | 45    | 90      | Ground, Ground |
+| Modified  | ---           | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution                      |
 |:-----------------|---------:|:-------------------------------|

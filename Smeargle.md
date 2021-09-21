@@ -3,10 +3,10 @@
 &#8592;&nbsp;[PorygonZ](PorygonZ)&nbsp;&nbsp;&nbsp;&nbsp;[Tyrogue](Tyrogue)&nbsp;&#8594;
 ## Smeargle
 
-| Version   | Type   | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
-|:----------|:-------|:-----------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
-| Faithful  | Normal | Own Tempo, Technician, Moody |   55 |    20 |    35 |    20 |    45 |    75 | Ground, Ground |
-| Modified  | ---    | ---                          |   55 |    20 |    35 |    20 |    45 |   100 | ---            |
+| Version   | Type   | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups     |
+|:----------|:-------|:-----------------------------|-----:|------:|------:|------:|------:|--------:|:---------------|
+| Faithful  | Normal | Own Tempo, Technician, Moody |   55 |    20 |    35 |    20 |    45 |      75 | Ground, Ground |
+| Modified  | ---    | ---                          |   55 |    20 |    35 |    20 |    45 |     100 | ---            |
 
 |   Level | Move   |
 |--------:|:-------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[NidoranM](NidoranM)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](Nidoking)&nbsp;&#8594;
 ## Nidorino
 
-| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Poison | Poison Point, Rivalry, Hustle | 61   | 72    | 57    | 55    | 55    | 65    | Monster, Ground |
-| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Poison | Poison Point, Rivalry, Hustle | 61   | 72    | 57    | 55    | 55    | 65      | Monster, Ground |
+| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Evolution Type   | Method     | Evolution            |
 |:-----------------|:-----------|:---------------------|

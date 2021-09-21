@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Nidorina](Nidorina)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranM](NidoranM)&nbsp;&#8594;
 ## Nidoqueen
 
-| Version   | Type           | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:---------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Poison, Ground | Poison Point, Rivalry, Sheer Force | 90   | 92    | 87    | 75    | 85    | 76    | Monster, Ground |
-| Modified  | ---            | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type           | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:---------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Poison, Ground | Poison Point, Rivalry, Sheer Force | 90   | 92    | 87    | 75    | 85    | 76      | Monster, Ground |
+| Modified  | ---            | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Level      | Move         |
 |:-----------|:-------------|

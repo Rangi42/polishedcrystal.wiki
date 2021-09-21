@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Hypno](Hypno)&nbsp;&nbsp;&nbsp;&nbsp;[Kingler](Kingler)&nbsp;&#8594;
 ## Krabby
 
-| Version   | Type   | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------|:---------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Water  | Hyper Cutter, Shell Armor, Sheer Force | 30   | 105   | 90    | 25    | 25    | 50    | Water 3, Water 3 |
-| Modified  | ---    | ---                                    | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type   | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------|:---------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Water  | Hyper Cutter, Shell Armor, Sheer Force | 30   | 105   | 90    | 25    | 25    | 50      | Water 3, Water 3 |
+| Modified  | ---    | ---                                    | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

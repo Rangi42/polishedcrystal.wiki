@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Magnezone](Magnezone)&nbsp;&nbsp;&nbsp;&nbsp;[Tangrowth](Tangrowth)&nbsp;&#8594;
 ## Rhyperior
 
-| Version   | Type         | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups      |
-|:----------|:-------------|:------------------------------------|-----:|------:|------:|------:|------:|------:|:----------------|
-| Faithful  | Ground, Rock | Lightning Rod, Solid Rock, Reckless |  115 |   140 |   130 |    55 |    55 |    40 | Monster, Ground |
-| Modified  | Steel, Rock  | ---                                 |  120 |   145 |   135 |    58 |    58 |    40 | ---             |
+| Version   | Type         | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups      |
+|:----------|:-------------|:------------------------------------|-----:|------:|------:|------:|------:|--------:|:----------------|
+| Faithful  | Ground, Rock | Lightning Rod, Solid Rock, Reckless |  115 |   140 |   130 |    55 |    55 |      40 | Monster, Ground |
+| Modified  | Steel, Rock  | ---                                 |  120 |   145 |   135 |    58 |    58 |      40 | ---             |
 
 | Level      | Move         |
 |:-----------|:-------------|

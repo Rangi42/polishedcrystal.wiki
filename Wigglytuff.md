@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&nbsp;&nbsp;&nbsp;[Zubat](Zubat)&nbsp;&#8594;
 ## Wigglytuff
 
-| Version   | Type          | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
-|:----------|:--------------|:------------------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
-| Faithful  | Normal, Fairy | Cute Charm, Competitive, Frisk      |  140 |    70 |    45 |    85 |    50 |    45 | Fairy, Fairy |
-| Modified  | ---           | Cute Charm, Competitive, Soundproof |  148 |    70 |    55 |    85 |    65 |    45 | ---          |
+| Version   | Type          | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
+|:----------|:--------------|:------------------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
+| Faithful  | Normal, Fairy | Cute Charm, Competitive, Frisk      |  140 |    70 |    45 |    85 |    50 |      45 | Fairy, Fairy |
+| Modified  | ---           | Cute Charm, Competitive, Soundproof |  148 |    70 |    55 |    85 |    65 |      45 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

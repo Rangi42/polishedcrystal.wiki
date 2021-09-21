@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Umbreon](Umbreon)&nbsp;&nbsp;&nbsp;&nbsp;[Honchkrow](Honchkrow)&nbsp;&#8594;
 ## Murkrow
 
-| Version   | Type         | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Dark, Flying | Insomnia, Super Luck, Prankster | 60   | 85    | 42    | 85    | 42    | 91    | Flying, Flying |
-| Modified  | ---          | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type         | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Dark, Flying | Insomnia, Super Luck, Prankster | 60   | 85    | 42    | 85    | 42    | 91      | Flying, Flying |
+| Modified  | ---          | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   | Method     | Evolution              |
 |:-----------------|:-----------|:-----------------------|

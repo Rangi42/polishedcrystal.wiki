@@ -3,10 +3,10 @@
 &#8592;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&#8594;
 ## ZapdosGalarian
 
-| Version   | Type             | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:-----------------|:--------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Fighting, Flying | Defiant, Defiant, Defiant | 90   | 125   | 90    | 85    | 90    | 100   | None, None   |
-| Modified  | ---              | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type             | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:-----------------|:--------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Fighting, Flying | Defiant, Defiant, Defiant | 90   | 125   | 90    | 85    | 90    | 100     | None, None   |
+| Modified  | ---              | ---                       | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

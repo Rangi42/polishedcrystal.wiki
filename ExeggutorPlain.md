@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Exeggcute](Exeggcute)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorAlolan](ExeggutorAlolan)&nbsp;&#8594;
 ## ExeggutorPlain
 
-| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Grass, Psychic | Chlorophyll, Chlorophyll, Harvest | 95   | 95    | 85    | 125   | 75    | 55    | Plant, Plant |
-| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Grass, Psychic | Chlorophyll, Chlorophyll, Harvest | 95   | 95    | 85    | 125   | 75    | 55      | Plant, Plant |
+| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

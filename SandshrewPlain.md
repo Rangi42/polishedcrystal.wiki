@@ -3,10 +3,10 @@
 &#8592;&nbsp;[RaichuAlolan](RaichuAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewAlolan](SandshrewAlolan)&nbsp;&#8594;
 ## SandshrewPlain
 
-| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Ground | Sand Veil, Sand Veil, Sand Rush | 50   | 75    | 85    | 20    | 30    | 40    | Ground, Ground |
-| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Ground | Sand Veil, Sand Veil, Sand Rush | 50   | 75    | 85    | 20    | 30    | 40      | Ground, Ground |
+| Modified  | ---    | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution                        |
 |:-----------------|---------:|:---------------------------------|

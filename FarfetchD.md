@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Magneton](Magneton)&nbsp;&nbsp;&nbsp;&nbsp;[Doduo](Doduo)&nbsp;&#8594;
 ## FarfetchD
 
-| Version   | Type             | Abilities                      |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
-|:----------|:-----------------|:-------------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
-| Faithful  | Normal, Flying   | Keen Eye, Inner Focus, Defiant |   52 |    90 |    55 |    58 |    62 |    60 | Flying, Ground |
-| Modified  | Flying, Fighting | ---                            |   55 |   110 |    55 |    60 |    65 |   105 | ---            |
+| Version   | Type             | Abilities                      |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups     |
+|:----------|:-----------------|:-------------------------------|-----:|------:|------:|------:|------:|--------:|:---------------|
+| Faithful  | Normal, Flying   | Keen Eye, Inner Focus, Defiant |   52 |    90 |    55 |    58 |    62 |      60 | Flying, Ground |
+| Modified  | Flying, Fighting | ---                            |   55 |   110 |    55 |    60 |    65 |     105 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Bellossom](Bellossom)&nbsp;&nbsp;&nbsp;&nbsp;[Politoed](Politoed)&nbsp;&#8594;
 ## Sudowoodo
 
-| Version   | Type   | Abilities                  |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
-|:----------|:-------|:---------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
-| Faithful  | Rock   | Sturdy, Rock Head, Rattled |   70 |   100 |   115 |    30 |    65 |    30 | Mineral, Mineral |
-| Modified  | ---    | ---                        |   75 |   115 |   130 |    30 |    80 |    30 | ---              |
+| Version   | Type   | Abilities                  |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups       |
+|:----------|:-------|:---------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------|
+| Faithful  | Rock   | Sturdy, Rock Head, Rattled |   70 |   100 |   115 |    30 |    65 |      30 | Mineral, Mineral |
+| Modified  | ---    | ---                        |   75 |   115 |   130 |    30 |    80 |      30 | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

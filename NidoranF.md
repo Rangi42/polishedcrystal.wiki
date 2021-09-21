@@ -3,10 +3,10 @@
 &#8592;&nbsp;[SandslashAlolan](SandslashAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Nidorina](Nidorina)&nbsp;&#8594;
 ## NidoranF
 
-| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Poison | Poison Point, Rivalry, Hustle | 55   | 47    | 52    | 40    | 40    | 41    | Monster, Ground |
-| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Poison | Poison Point, Rivalry, Hustle | 55   | 47    | 52    | 40    | 40    | 41      | Monster, Ground |
+| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

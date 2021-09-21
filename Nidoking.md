@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Nidorino](Nidorino)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy)&nbsp;&#8594;
 ## Nidoking
 
-| Version   | Type           | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:---------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Poison, Ground | Poison Point, Rivalry, Sheer Force | 81   | 102   | 77    | 85    | 75    | 85    | Monster, Ground |
-| Modified  | ---            | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type           | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:---------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Poison, Ground | Poison Point, Rivalry, Sheer Force | 81   | 102   | 77    | 85    | 75    | 85      | Monster, Ground |
+| Modified  | ---            | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[SandslashPlain](SandslashPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranF](NidoranF)&nbsp;&#8594;
 ## SandslashAlolan
 
-| Version   | Type       | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-----------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Ice, Steel | Snow Cloak, Snow Cloak, Slush Rush | 75   | 100   | 120   | 25    | 65    | 65    | Ground, Ground |
-| Modified  | ---        | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type       | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-----------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Ice, Steel | Snow Cloak, Snow Cloak, Slush Rush | 75   | 100   | 120   | 25    | 65    | 65      | Ground, Ground |
+| Modified  | ---        | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Magnemite](Magnemite)&nbsp;&nbsp;&nbsp;&nbsp;[FarfetchD](FarfetchD)&nbsp;&#8594;
 ## Magneton
 
-| Version   | Type            | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:----------------|:--------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 50   | 60    | 95    | 120   | 70    | 70    | Mineral, Mineral |
-| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type            | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:----------------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 50   | 60    | 95    | 120   | 70    | 70      | Mineral, Mineral |
+| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   | Method        | Evolution              |
 |:-----------------|:--------------|:-----------------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[MrMime](MrMime)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx)&nbsp;&#8594;
 ## Scyther
 
-| Version   | Type        | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:------------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Bug, Flying | Swarm, Technician, Steadfast | 70   | 110   | 80    | 55    | 80    | 105   | Bug, Bug     |
-| Modified  | ---         | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type        | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:------------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Bug, Flying | Swarm, Technician, Steadfast | 70   | 110   | 80    | 55    | 80    | 105     | Bug, Bug     |
+| Modified  | ---         | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   | Method     | Evolution        |
 |:-----------------|:-----------|:-----------------|

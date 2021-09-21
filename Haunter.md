@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Gastly](Gastly)&nbsp;&nbsp;&nbsp;&nbsp;[Gengar](Gengar)&nbsp;&#8594;
 ## Haunter
 
-| Version   | Type          | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
-|:----------|:--------------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
-| Faithful  | Ghost, Poison | Levitate, Levitate, Levitate | 45   | 50    | 45    | 115   | 55    | 95    | Indeterminate, Indeterminate |
-| Modified  | ---           | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
+| Version   | Type          | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
+|:----------|:--------------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
+| Faithful  | Ghost, Poison | Levitate, Levitate, Levitate | 45   | 50    | 45    | 115   | 55    | 95      | Indeterminate, Indeterminate |
+| Modified  | ---           | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
 
 | Evolution Type   | Method        | Evolution        |
 |:-----------------|:--------------|:-----------------|

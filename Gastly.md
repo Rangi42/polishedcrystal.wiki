@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Cloyster](Cloyster)&nbsp;&nbsp;&nbsp;&nbsp;[Haunter](Haunter)&nbsp;&#8594;
 ## Gastly
 
-| Version   | Type          | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
-|:----------|:--------------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
-| Faithful  | Ghost, Poison | Levitate, Levitate, Levitate | 30   | 35    | 30    | 100   | 35    | 80    | Indeterminate, Indeterminate |
-| Modified  | ---           | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
+| Version   | Type          | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
+|:----------|:--------------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
+| Faithful  | Ghost, Poison | Levitate, Levitate, Levitate | 30   | 35    | 30    | 100   | 35    | 80      | Indeterminate, Indeterminate |
+| Modified  | ---           | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

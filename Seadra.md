@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Horsea](Horsea)&nbsp;&nbsp;&nbsp;&nbsp;[Togepi](Togepi)&nbsp;&#8594;
 ## Seadra
 
-| Version   | Type   | Abilities                  | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:-------|:---------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Water  | Poison Point, Sniper, Damp | 55   | 65    | 95    | 95    | 45    | 85    | Water 1, Dragon |
-| Modified  | ---    | ---                        | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type   | Abilities                  | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:-------|:---------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Water  | Poison Point, Sniper, Damp | 55   | 65    | 95    | 95    | 45    | 85      | Water 1, Dragon |
+| Modified  | ---    | ---                        | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Evolution Type   | Method       | Evolution          |
 |:-----------------|:-------------|:-------------------|

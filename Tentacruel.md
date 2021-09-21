@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Tentacool](Tentacool)&nbsp;&nbsp;&nbsp;&nbsp;[GeodudePlain](GeodudePlain)&nbsp;&#8594;
 ## Tentacruel
 
-| Version   | Type          | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:--------------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Water, Poison | Clear Body, Liquid Ooze, Rain Dish | 80   | 70    | 65    | 80    | 120   | 100   | Water 3, Water 3 |
-| Modified  | ---           | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type          | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:--------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Water, Poison | Clear Body, Liquid Ooze, Rain Dish | 80   | 70    | 65    | 80    | 120   | 100     | Water 3, Water 3 |
+| Modified  | ---           | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Level      | Move         |
 |:-----------|:-------------|

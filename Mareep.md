@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Xatu](Xatu)&nbsp;&nbsp;&nbsp;&nbsp;[Flaaffy](Flaaffy)&nbsp;&#8594;
 ## Mareep
 
-| Version   | Type     | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups      |
-|:----------|:---------|:----------------------------|:-----|:------|:------|:------|:------|:------|:----------------|
-| Faithful  | Electric | Static, Static, Static      | 55   | 40    | 40    | 65    | 45    | 35    | Monster, Ground |
-| Modified  | ---      | Static, Static, Motor Drive | ---  | ---   | ---   | ---   | ---   | ---   | ---             |
+| Version   | Type     | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
+|:----------|:---------|:----------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
+| Faithful  | Electric | Static, Static, Static      | 55   | 40    | 40    | 65    | 45    | 35      | Monster, Ground |
+| Modified  | ---      | Static, Static, Motor Drive | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

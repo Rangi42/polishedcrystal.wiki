@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Vaporeon](Vaporeon)&nbsp;&nbsp;&nbsp;&nbsp;[Flareon](Flareon)&nbsp;&#8594;
 ## Jolteon
 
-| Version   | Type     | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:---------|:-------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Electric | Volt Absorb, Volt Absorb, Quick Feet | 65   | 65    | 60    | 110   | 95    | 130   | Ground, Ground |
-| Modified  | ---      | Volt Absorb, Static, Quick Feet      | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type     | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:---------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Electric | Volt Absorb, Volt Absorb, Quick Feet | 65   | 65    | 60    | 110   | 95    | 130     | Ground, Ground |
+| Modified  | ---      | Volt Absorb, Static, Quick Feet      | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[NinetalesAlolan](NinetalesAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Wigglytuff](Wigglytuff)&nbsp;&#8594;
 ## Jigglypuff
 
-| Version   | Type          | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:--------------|:------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Normal, Fairy | Cute Charm, Competitive, Frisk      | 115  | 45    | 20    | 45    | 25    | 20    | Fairy, Fairy |
-| Modified  | ---           | Cute Charm, Competitive, Soundproof | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type          | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:--------------|:------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Normal, Fairy | Cute Charm, Competitive, Frisk      | 115  | 45    | 20    | 45    | 25    | 20      | Fairy, Fairy |
+| Modified  | ---           | Cute Charm, Competitive, Soundproof | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   | Method     | Evolution                |
 |:-----------------|:-----------|:-------------------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Pidgeotto](Pidgeotto)&nbsp;&nbsp;&nbsp;&nbsp;[RattataPlain](RattataPlain)&nbsp;&#8594;
 ## Pidgeot
 
-| Version   | Type           | Abilities                        |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
-|:----------|:---------------|:---------------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
-| Faithful  | Normal, Flying | Keen Eye, Tangled Feet, No Guard |   83 |    80 |    75 |    70 |    70 |   101 | Flying, Flying |
-| Modified  | ---            | ---                              |   93 |    81 |    75 |    90 |    70 |   101 | ---            |
+| Version   | Type           | Abilities                        |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups     |
+|:----------|:---------------|:---------------------------------|-----:|------:|------:|------:|------:|--------:|:---------------|
+| Faithful  | Normal, Flying | Keen Eye, Tangled Feet, No Guard |   83 |    80 |    75 |    70 |    70 |     101 | Flying, Flying |
+| Modified  | ---            | ---                              |   93 |    81 |    75 |    90 |    70 |     101 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

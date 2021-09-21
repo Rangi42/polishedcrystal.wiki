@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Forretress](Forretress)&nbsp;&nbsp;&nbsp;&nbsp;[Gligar](Gligar)&nbsp;&#8594;
 ## Dunsparce
 
-| Version   | Type           | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups     |
-|:----------|:---------------|:------------------------------------|-----:|------:|------:|------:|------:|------:|:---------------|
-| Faithful  | Normal         | Serene Grace, Run Away, Rattled     |  100 |    70 |    70 |    65 |    65 |    45 | Ground, Ground |
-| Modified  | Normal, Ground | Serene Grace, Run Away, Sand Stream |  105 |    80 |    70 |    65 |    65 |    45 | ---            |
+| Version   | Type           | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups     |
+|:----------|:---------------|:------------------------------------|-----:|------:|------:|------:|------:|--------:|:---------------|
+| Faithful  | Normal         | Serene Grace, Run Away, Rattled     |  100 |    70 |    70 |    65 |    65 |      45 | Ground, Ground |
+| Modified  | Normal, Ground | Serene Grace, Run Away, Sand Stream |  105 |    80 |    70 |    65 |    65 |      45 | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Unown](Unown)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](Girafarig)&nbsp;&#8594;
 ## Wobbuffet
 
-| Version   | Type    | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups                   |
-|:----------|:--------|:-----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------------|
-| Faithful  | Psychic | Shadow Tag, Shadow Tag, Shadow Tag | 190  | 33    | 58    | 33    | 58    | 33    | Indeterminate, Indeterminate |
-| Modified  | ---     | ---                                | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
+| Version   | Type    | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
+|:----------|:--------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
+| Faithful  | Psychic | Shadow Tag, Shadow Tag, Shadow Tag | 190  | 33    | 58    | 33    | 58    | 33      | Indeterminate, Indeterminate |
+| Modified  | ---     | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
 
 | Level      | Move         |
 |:-----------|:-------------|

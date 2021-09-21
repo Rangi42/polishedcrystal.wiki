@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Sneasel](Sneasel)&nbsp;&nbsp;&nbsp;&nbsp;[Teddiursa](Teddiursa)&nbsp;&#8594;
 ## Weavile
 
-| Version   | Type      | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:----------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Dark, Ice | Pressure, Pressure, Pickpocket   | 70   | 120   | 65    | 45    | 85    | 125   | Ground, Ground |
-| Modified  | ---       | Pressure, Technician, Pickpocket | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type      | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:----------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Dark, Ice | Pressure, Pressure, Pickpocket   | 70   | 120   | 65    | 45    | 85    | 125     | Ground, Ground |
+| Modified  | ---       | Pressure, Technician, Pickpocket | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

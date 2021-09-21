@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Machoke](Machoke)&nbsp;&nbsp;&nbsp;&nbsp;[Bellsprout](Bellsprout)&nbsp;&#8594;
 ## Machamp
 
-| Version   | Type     | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
-|:----------|:---------|:--------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
-| Faithful  | Fighting | Guts, No Guard, Steadfast | 90   | 130   | 80    | 65    | 85    | 55    | Humanshape, Humanshape |
-| Modified  | ---      | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
+| Version   | Type     | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups             |
+|:----------|:---------|:--------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------|
+| Faithful  | Fighting | Guts, No Guard, Steadfast | 90   | 130   | 80    | 65    | 85    | 55      | Humanshape, Humanshape |
+| Modified  | ---      | ---                       | ---  | ---   | ---   | ---   | ---   | ---     | ---                    |
 
 | Level      | Move         |
 |:-----------|:-------------|

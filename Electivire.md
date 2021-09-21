@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Elekid](Elekid)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;
 ## Electivire
 
-| Version   | Type               | Abilities                              |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups             |
-|:----------|:-------------------|:---------------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------------|
-| Faithful  | Electric           | Motor Drive, Motor Drive, Vital Spirit |   75 |   123 |    67 |    95 |    85 |    95 | Humanshape, Humanshape |
-| Modified  | Electric, Fighting | ---                                    |   75 |   123 |    67 |    95 |    85 |   105 | ---                    |
+| Version   | Type               | Abilities                              |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups             |
+|:----------|:-------------------|:---------------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------------|
+| Faithful  | Electric           | Motor Drive, Motor Drive, Vital Spirit |   75 |   123 |    67 |    95 |    85 |      95 | Humanshape, Humanshape |
+| Modified  | Electric, Fighting | ---                                    |   75 |   123 |    67 |    95 |    85 |     105 | ---                    |
 
 | Level      | Move         |
 |:-----------|:-------------|

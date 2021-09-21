@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Miltank](Miltank)&nbsp;&nbsp;&nbsp;&nbsp;[Raikou](Raikou)&nbsp;&#8594;
 ## Blissey
 
-| Version   | Type   | Abilities                                | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:-------|:-----------------------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Normal | Natural Cure, Serene Grace, Natural Cure | 255  | 10    | 10    | 75    | 135   | 55    | Fairy, Fairy |
-| Modified  | ---    | ---                                      | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type   | Abilities                                | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:-------|:-----------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Normal | Natural Cure, Serene Grace, Natural Cure | 255  | 10    | 10    | 75    | 135   | 55      | Fairy, Fairy |
+| Modified  | ---    | ---                                      | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

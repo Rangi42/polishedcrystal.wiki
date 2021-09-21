@@ -3,10 +3,10 @@
 &#8592;&nbsp;[ExeggutorAlolan](ExeggutorAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;
 ## Cubone
 
-| Version   | Type   | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------|:---------------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Ground | Rock Head, Lightning Rod, Battle Armor | 50   | 50    | 95    | 40    | 50    | 35    | Monster, Monster |
-| Modified  | ---    | Rock Head, Cursed Body, Battle Armor   | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type   | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------|:---------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Ground | Rock Head, Lightning Rod, Battle Armor | 50   | 50    | 95    | 40    | 50    | 35      | Monster, Monster |
+| Modified  | ---    | Rock Head, Cursed Body, Battle Armor   | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   | Method       | Evolution                      |
 |:-----------------|:-------------|:-------------------------------|

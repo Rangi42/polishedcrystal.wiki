@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Vileplume](Vileplume)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect)&nbsp;&#8594;
 ## Paras
 
-| Version   | Type       | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups   |
-|:----------|:-----------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:-------------|
-| Faithful  | Bug, Grass | Effect Spore, Dry Skin, Damp | 35   | 70    | 55    | 45    | 55    | 25    | Bug, Plant   |
-| Modified  | ---        | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---          |
+| Version   | Type       | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
+|:----------|:-----------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
+| Faithful  | Bug, Grass | Effect Spore, Dry Skin, Damp | 35   | 70    | 55    | 45    | 55    | 25      | Bug, Plant   |
+| Modified  | ---        | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
 
 | Evolution Type   |   Method | Evolution            |
 |:-----------------|---------:|:---------------------|

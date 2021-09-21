@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Feraligatr](Feraligatr)&nbsp;&nbsp;&nbsp;&nbsp;[Furret](Furret)&nbsp;&#8594;
 ## Sentret
 
-| Version   | Type   | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-------|:--------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Normal | Run Away, Keen Eye, Frisk | 35   | 46    | 34    | 35    | 45    | 20    | Ground, Ground |
-| Modified  | ---    | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type   | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-------|:--------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Normal | Run Away, Keen Eye, Frisk | 35   | 46    | 34    | 35    | 45    | 20      | Ground, Ground |
+| Modified  | ---    | ---                       | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution        |
 |:-----------------|---------:|:-----------------|

@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Mareep](Mareep)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos)&nbsp;&#8594;
 ## Flaaffy
 
-| Version   | Type     | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups      |
-|:----------|:---------|:----------------------------|-----:|------:|------:|------:|------:|------:|:----------------|
-| Faithful  | Electric | Static, Static, Static      |   70 |    55 |    55 |    80 |    60 |    45 | Monster, Ground |
-| Modified  | ---      | Static, Static, Motor Drive |   70 |    60 |    60 |    85 |    65 |    50 | ---             |
+| Version   | Type     | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups      |
+|:----------|:---------|:----------------------------|-----:|------:|------:|------:|------:|--------:|:----------------|
+| Faithful  | Electric | Static, Static, Static      |   70 |    55 |    55 |    80 |    60 |      45 | Monster, Ground |
+| Modified  | ---      | Static, Static, Motor Drive |   70 |    60 |    60 |    85 |    65 |      50 | ---             |
 
 | Evolution Type   | Method        | Evolution            |
 |:-----------------|:--------------|:---------------------|

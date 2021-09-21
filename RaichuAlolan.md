@@ -3,10 +3,10 @@
 &#8592;&nbsp;[RaichuPlain](RaichuPlain)&nbsp;&nbsp;&nbsp;&nbsp;[SandshrewPlain](SandshrewPlain)&nbsp;&#8594;
 ## RaichuAlolan
 
-| Version   | Type              | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups    |
-|:----------|:------------------|:----------------------------|-----:|------:|------:|------:|------:|------:|:--------------|
-| Faithful  | Electric, Psychic | Static, Static, Motor Drive |   60 |    85 |    50 |    95 |    80 |   110 | Ground, Fairy |
-| Modified  | ---               | ---                         |   60 |    95 |    50 |   105 |    85 |   121 | ---           |
+| Version   | Type              | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups    |
+|:----------|:------------------|:----------------------------|-----:|------:|------:|------:|------:|--------:|:--------------|
+| Faithful  | Electric, Psychic | Static, Static, Motor Drive |   60 |    85 |    50 |    95 |    80 |     110 | Ground, Fairy |
+| Modified  | ---               | ---                         |   60 |    95 |    50 |   105 |    85 |     121 | ---           |
 
 | Level      | Move         |
 |:-----------|:-------------|

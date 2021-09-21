@@ -3,10 +3,10 @@
 &#8592;&nbsp;[MukAlolan](MukAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[Cloyster](Cloyster)&nbsp;&#8594;
 ## Shellder
 
-| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Water  | Shell Armor, Skill Link, Overcoat | 30   | 65    | 100   | 45    | 25    | 40    | Water 3, Water 3 |
-| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type   | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Water  | Shell Armor, Skill Link, Overcoat | 30   | 65    | 100   | 45    | 25    | 40      | Water 3, Water 3 |
+| Modified  | ---    | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   | Method      | Evolution            |
 |:-----------------|:------------|:---------------------|

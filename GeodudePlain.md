@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Tentacruel](Tentacruel)&nbsp;&nbsp;&nbsp;&nbsp;[GravelerPlain](GravelerPlain)&nbsp;&#8594;
 ## GeodudePlain
 
-| Version   | Type         | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------------|:-----------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Rock, Ground | Rock Head, Sturdy, Sand Veil | 40   | 80    | 100   | 30    | 30    | 20    | Mineral, Mineral |
-| Modified  | ---          | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type         | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Rock, Ground | Rock Head, Sturdy, Sand Veil | 40   | 80    | 100   | 30    | 30    | 20      | Mineral, Mineral |
+| Modified  | ---          | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   |   Method | Evolution                      |
 |:-----------------|---------:|:-------------------------------|

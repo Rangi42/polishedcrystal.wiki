@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Metapod](Metapod)&nbsp;&nbsp;&nbsp;&nbsp;[Weedle](Weedle)&nbsp;&#8594;
 ## Butterfree
 
-| Version   | Type         | Abilities                                 |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups   |
-|:----------|:-------------|:------------------------------------------|-----:|------:|------:|------:|------:|------:|:-------------|
-| Faithful  | Bug, Flying  | Compound Eyes, Compound Eyes, Tinted Lens |   60 |    45 |    50 |    90 |    80 |    70 | Bug, Bug     |
-| Modified  | Bug, Psychic | Compound Eyes, Levitate, Tinted Lens      |   60 |    45 |    50 |   110 |   110 |    80 | ---          |
+| Version   | Type         | Abilities                                 |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
+|:----------|:-------------|:------------------------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
+| Faithful  | Bug, Flying  | Compound Eyes, Compound Eyes, Tinted Lens |   60 |    45 |    50 |    90 |    80 |      70 | Bug, Bug     |
+| Modified  | Bug, Psychic | Compound Eyes, Levitate, Tinted Lens      |   60 |    45 |    50 |   110 |   110 |      80 | ---          |
 
 | Level      | Move         |
 |:-----------|:-------------|

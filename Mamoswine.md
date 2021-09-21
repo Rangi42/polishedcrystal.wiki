@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Piloswine](Piloswine)&nbsp;&nbsp;&nbsp;&nbsp;[Corsola](Corsola)&nbsp;&#8594;
 ## Mamoswine
 
-| Version   | Type        | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:------------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 110  | 130   | 80    | 70    | 60    | 80    | Ground, Ground |
-| Modified  | ---         | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type        | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:------------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 110  | 130   | 80    | 70    | 60    | 80      | Ground, Ground |
+| Modified  | ---         | ---                              | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

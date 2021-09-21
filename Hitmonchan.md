@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&nbsp;&nbsp;&nbsp;[Koffing](Koffing)&nbsp;&#8594;
 ## Hitmonchan
 
-| Version   | Type     | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups             |
-|:----------|:---------|:---------------------------------|:-----|:------|:------|:------|:------|:------|:-----------------------|
-| Faithful  | Fighting | Keen Eye, Iron Fist, Inner Focus | 50   | 105   | 79    | 35    | 110   | 76    | Humanshape, Humanshape |
-| Modified  | ---      | ---                              | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
+| Version   | Type     | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups             |
+|:----------|:---------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------|
+| Faithful  | Fighting | Keen Eye, Iron Fist, Inner Focus | 50   | 105   | 79    | 35    | 110   | 76      | Humanshape, Humanshape |
+| Modified  | ---      | ---                              | ---  | ---   | ---   | ---   | ---   | ---     | ---                    |
 
 | Level      | Move         |
 |:-----------|:-------------|

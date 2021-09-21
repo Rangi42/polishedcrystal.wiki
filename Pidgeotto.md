@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Pidgey](Pidgey)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgeot](Pidgeot)&nbsp;&#8594;
 ## Pidgeotto
 
-| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Normal, Flying | Keen Eye, Tangled Feet, Big Pecks | 63   | 60    | 55    | 50    | 50    | 71    | Flying, Flying |
-| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Normal, Flying | Keen Eye, Tangled Feet, Big Pecks | 63   | 60    | 55    | 50    | 50    | 71      | Flying, Flying |
+| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Evolution Type   |   Method | Evolution          |
 |:-----------------|---------:|:-------------------|

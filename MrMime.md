@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Starmie](Starmie)&nbsp;&nbsp;&nbsp;&nbsp;[Scyther](Scyther)&nbsp;&#8594;
 ## MrMime
 
-| Version   | Type           | Abilities                      |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups             |
-|:----------|:---------------|:-------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------------|
-| Faithful  | Psychic, Fairy | Soundproof, Filter, Technician |   40 |    45 |    65 |   100 |   120 |    90 | Humanshape, Humanshape |
-| Modified  | ---            | ---                            |   50 |    45 |    65 |   100 |   125 |   100 | ---                    |
+| Version   | Type           | Abilities                      |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups             |
+|:----------|:---------------|:-------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------------|
+| Faithful  | Psychic, Fairy | Soundproof, Filter, Technician |   40 |    45 |    65 |   100 |   120 |      90 | Humanshape, Humanshape |
+| Modified  | ---            | ---                            |   50 |    45 |    65 |   100 |   125 |     100 | ---                    |
 
 | Level      | Move         |
 |:-----------|:-------------|

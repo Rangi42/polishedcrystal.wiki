@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Houndour](Houndour)&nbsp;&nbsp;&nbsp;&nbsp;[Kingdra](Kingdra)&nbsp;&#8594;
 ## Houndoom
 
-| Version   | Type       | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups     |
-|:----------|:-----------|:------------------------------------|:-----|:------|:------|:------|:------|:------|:---------------|
-| Faithful  | Dark, Fire | Early Bird, Flash Fire, Solar Power | 75   | 90    | 50    | 110   | 80    | 95    | Ground, Ground |
-| Modified  | ---        | ---                                 | ---  | ---   | ---   | ---   | ---   | ---   | ---            |
+| Version   | Type       | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
+|:----------|:-----------|:------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
+| Faithful  | Dark, Fire | Early Bird, Flash Fire, Solar Power | 75   | 90    | 50    | 110   | 80    | 95      | Ground, Ground |
+| Modified  | ---        | ---                                 | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
 
 | Level      | Move         |
 |:-----------|:-------------|

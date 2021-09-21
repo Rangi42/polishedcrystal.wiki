@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Gengar](Gengar)&nbsp;&nbsp;&nbsp;&nbsp;[Drowzee](Drowzee)&nbsp;&#8594;
 ## Onix
 
-| Version   | Type         | Abilities                     |   HP |   Atk |   Def |   SAt |   SDf |   Spd | Egg Groups       |
-|:----------|:-------------|:------------------------------|-----:|------:|------:|------:|------:|------:|:-----------------|
-| Faithful  | Rock, Ground | Rock Head, Sturdy, Weak Armor |   35 |    45 |   160 |    30 |    45 |    70 | Mineral, Mineral |
-| Modified  | ---          | ---                           |   35 |    80 |   160 |    30 |    45 |    70 | ---              |
+| Version   | Type         | Abilities                     |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups       |
+|:----------|:-------------|:------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------|
+| Faithful  | Rock, Ground | Rock Head, Sturdy, Weak Armor |   35 |    45 |   160 |    30 |    45 |      70 | Mineral, Mineral |
+| Modified  | ---          | ---                           |   35 |    80 |   160 |    30 |    45 |      70 | ---              |
 
 | Evolution Type   | Method     | Evolution          |
 |:-----------------|:-----------|:-------------------|

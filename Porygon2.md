@@ -3,10 +3,10 @@
 &#8592;&nbsp;[Donphan](Donphan)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ)&nbsp;&#8594;
 ## Porygon2
 
-| Version   | Type   | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Spd   | Egg Groups       |
-|:----------|:-------|:--------------------------|:-----|:------|:------|:------|:------|:------|:-----------------|
-| Faithful  | Normal | Trace, Download, Analytic | 85   | 80    | 90    | 105   | 95    | 60    | Mineral, Mineral |
-| Modified  | ---    | ---                       | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
+| Version   | Type   | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
+|:----------|:-------|:--------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
+| Faithful  | Normal | Trace, Download, Analytic | 85   | 80    | 90    | 105   | 95    | 60      | Mineral, Mineral |
+| Modified  | ---    | ---                       | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
 
 | Evolution Type   | Method       | Evolution    |
 |:-----------------|:-------------|:-------------|
