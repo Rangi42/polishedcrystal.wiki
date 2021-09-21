@@ -8,9 +8,9 @@
 | Faithful  | Rock, Electric | Magnet Pull, Sturdy, Galvanize | 55   | 95    | 115   | 45    | 45    | 35    | Mineral, Mineral |
 | Modified  | ---            | ---                            | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
-| Evolution Type   | Method     | Evolution                  |
-|:-----------------|:-----------|:---------------------------|
-| Evolve Evs       | Mon Def Ev | [GolemAlolan](GolemAlolan) |
+| Evolution Type   | Method      | Evolution                  |
+|:-----------------|:------------|:---------------------------|
+| Evolve Evs       | 50+ Def EVs | [GolemAlolan](GolemAlolan) |
 
 | Level      | Move         |
 |:-----------|:-------------|

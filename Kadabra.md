@@ -8,9 +8,9 @@
 | Faithful  | Psychic | Synchronize, Magic Guard, Trace | 40   | 35    | 30    | 120   | 70    | 105   | Humanshape, Humanshape |
 | Modified  | ---     | ---                             | ---  | ---   | ---   | ---   | ---   | ---   | ---                    |
 
-| Evolution Type   | Method     | Evolution            |
-|:-----------------|:-----------|:---------------------|
-| Evolve Evs       | Mon Sat Ev | [Alakazam](Alakazam) |
+| Evolution Type   | Method      | Evolution            |
+|:-----------------|:------------|:---------------------|
+| Evolve Evs       | 50+ SAt EVs | [Alakazam](Alakazam) |
 
 | Level      | Move         |
 |:-----------|:-------------|

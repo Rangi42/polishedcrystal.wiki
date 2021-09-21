@@ -8,10 +8,10 @@
 | Faithful  | Electric | Static, Static, Static      |   70 |    55 |    55 |    80 |    60 |    45 | Monster, Ground |
 | Modified  | ---      | Static, Static, Motor Drive |   70 |    60 |    60 |    85 |    65 |    50 | ---             |
 
-| Evolution Type   | Method         | Evolution            |
-|:-----------------|:---------------|:---------------------|
-| Evolve Level     | (Faithful)  30 | [Ampharos](Ampharos) |
-| Evolve Level     | (Modified)  36 | [Ampharos](Ampharos) |
+| Evolution Type   | Method        | Evolution            |
+|:-----------------|:--------------|:---------------------|
+| Evolve Level     | (Faithful) 30 | [Ampharos](Ampharos) |
+| Evolve Level     | (Modified) 36 | [Ampharos](Ampharos) |
 
 | Level      | Move         |
 |:-----------|:-------------|

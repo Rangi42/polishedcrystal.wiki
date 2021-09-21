@@ -8,9 +8,9 @@
 | Faithful  | Rock, Ground | Rock Head, Sturdy, Sand Veil | 55   | 95    | 115   | 45    | 45    | 35    | Mineral, Mineral |
 | Modified  | ---          | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---              |
 
-| Evolution Type   | Method     | Evolution                |
-|:-----------------|:-----------|:-------------------------|
-| Evolve Evs       | Mon Def Ev | [GolemPlain](GolemPlain) |
+| Evolution Type   | Method      | Evolution                |
+|:-----------------|:------------|:-------------------------|
+| Evolve Evs       | 50+ Def EVs | [GolemPlain](GolemPlain) |
 
 | Level      | Move         |
 |:-----------|:-------------|

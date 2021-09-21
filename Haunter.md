@@ -8,9 +8,9 @@
 | Faithful  | Ghost, Poison | Levitate, Levitate, Levitate | 45   | 50    | 45    | 115   | 55    | 95    | Indeterminate, Indeterminate |
 | Modified  | ---           | ---                          | ---  | ---   | ---   | ---   | ---   | ---   | ---                          |
 
-| Evolution Type   | Method     | Evolution        |
-|:-----------------|:-----------|:-----------------|
-| Evolve Evs       | Mon Spd Ev | [Gengar](Gengar) |
+| Evolution Type   | Method        | Evolution        |
+|:-----------------|:--------------|:-----------------|
+| Evolve Evs       | 50+ Speed EVs | [Gengar](Gengar) |
 
 | Level      | Move         |
 |:-----------|:-------------|
