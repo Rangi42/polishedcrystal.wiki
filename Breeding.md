@@ -36,4 +36,4 @@ Spend wisely Ability Capsules/Patches for Ability swaps and Bottle Caps for IV u
 ## Trivia
 
 - It's since the debut of breeding that Nidoran-F can give birth to both Nidorans and that Nidorina and Nidoqueen belong to the No Eggs Discovered Group in the main series games.
-- Gen. I backstories already had Nidorina's loss of its breeding capacity. That appeared in the lore chapter of the Japanese semi-official book *Pocket Monster Zukan* (1996, Aspect Corp.), one of the oldest Pokémon guidebooks supervised by Ishihara, co-written by the then Game Freak publication department chief Tomisawa with GF's direct-feed data, and published five weeks after Red/Green-JP release.
+- Gen. I backstories already had Nidorina's loss of its breeding capacity. That appeared in the lore chapter of the Japanese semi-official book [*Pocket Monster Zukan*](https://bulbapedia.bulbagarden.net/wiki/Pocket_Monsters_Encyclopedia) (1996, Aspect Corp.), one of the oldest Pokémon guidebooks supervised by Ishihara, co-written by the then Game Freak publication department chief Tomisawa with GF's direct-feed data, and published five weeks after the Japanese Red/Green release.
