@@ -19,6 +19,8 @@ Happy breeding!
 - Nidoran-F has an equal chance of having Nidoran-F or Nidoran-M as their offspring.
 - Nidorina and Nidoqueen can now breed as part of the Monster/Field Group.
 
+Note: There's an oversight where the form inheritance can lead to a hatch of the event-exclusive Pichu. It'll be resolved in the future 9-bit Pokémon-ID update.
+
 
 ## Efficient Breeding
 
