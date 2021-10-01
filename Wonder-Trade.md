@@ -22,6 +22,8 @@ Polished Crystal has an offline Wonder Trade, a Gen. VI–VII online feature. ([
 
 Unlike the main series games, the machine can accept an Egg and return a random Egg.
 
+***Caution:** There's an oversight where an Egg obtained in this way can enter a battle before hatching as if it had done. The devs are working with this.*
+
 
 ## Unobtainable Species
 
