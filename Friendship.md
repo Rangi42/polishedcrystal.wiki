@@ -7,7 +7,7 @@ Thanks to TMs being infinite with their friendship increase still available (as 
 
 ## List of Friendship Increase and Decrease
 
-Some events vary in the amount according to the current points. Some have greater gains than in vanilla.
+Some events vary in the amount according to the current points. Some have greater gains than in vanilla. ([`happiness_changes.asm`](../blob/master/data/events/happiness_changes.asm), [`happiness_probabilities.asm`](../blob/master/data/events/happiness_probabilities.asm))
 
 
 | Category | Event                                                  | 0–99 | 100–199 | 200– | (ID) |
