@@ -13,10 +13,6 @@ For more detailed hunting, look up your target Pokémon in [the Headbutting enco
 - Heracross appears in Azalea, *barring* the digit of *7* — from the westmost Headbutt tree to the eastmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
 
 
-## Oversights
+## Trivia
 
-- Several areas have Headbutt Trees without wild encounters, which yield only Silver and Gold Leaves and have become temporary grinding spots.
-  - Those areas include:
-    - The eastern end of Goldenrod, which will eventually become an entrance of the currently unavailable Magnet Tunnel
-    - Violet Outskirts, where additional plots are to come
-  - Grinding for Leaves for money is *less* efficient than Pearls via Fishing.
+- There used to be an oversight where several areas had no-encounter Headbutt Trees, which happened to be Silver/Gold Leaf grinding spots. It was resolved in [Oct. 2021](../commit/2b235c7aa8ad5762560b83b06bcfbf329c0e7565). 
