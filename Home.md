@@ -49,5 +49,6 @@ Not all information might be entirely up to date. The only fully accurate, fully
 - [[Tips and Tricks]]
 - [[Updating Polished Crystal and Save Patching]]
 - [[Utilities]]
+- [[Wild Encounters]]
 - [[Wonder Trade]]
 - …and more on the [[old community guide|Community Guide]]
