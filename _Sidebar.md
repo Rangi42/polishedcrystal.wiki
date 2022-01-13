@@ -16,4 +16,5 @@
 - [[Tips and Tricks]]
 - [[Updating Polished Crystal and Save Patching]]
 - [[Utilities]]
+- [[Wild Encounters]]
 - [[Wonder Trade]]
