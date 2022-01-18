@@ -42,6 +42,7 @@ Not all information might be entirely up to date. The only fully accurate, fully
 - [[Map Expansions]]
 - [[Modifications]]
 - [[Nuzlocke]]
+- [[Pickup]]
 - [[Pokemon Types, Stats, and Abilities]]
 - [[Pokemon Learnsets]]
 - [[Regional Forms]]
