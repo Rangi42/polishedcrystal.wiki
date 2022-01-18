@@ -9,6 +9,7 @@
 - [[Map Expansions]]
 - [[Modifications]]
 - [[Nuzlocke]]
+- [[Pickup]]
 - [[Pokemon Types, Stats, and Abilities]]
 - [[Pokemon Learnsets]]
 - [[Regional Forms]]
