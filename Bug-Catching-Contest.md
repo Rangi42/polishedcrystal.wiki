@@ -3,14 +3,14 @@
 
 ## Mechanics
 
-- [First-place prizes](../blob/master/engine/events/specials.asm#L140-L145) are now relevant to times of day.
+- First-place prizes are now relevant to times of day. ([`specials.asm`](../blob/master/engine/events/specials.asm))
   - Morning - Dawn Stone
   - Day - Sun Stone
   - Evening - Dusk Stone
   - Night - Moon Stone
-- [Encounters](../blob/master/data/wild/bug_contest_mons.asm) now include Venomoth and Yanma.
-- [The scoring system](../blob/master/engine/events/bug_contest/contest.asm#L355) has been slightly updated (described below) with the IV bonus more intuitive than [bitwise calculations in vanilla](https://bulbapedia.bulbagarden.net/wiki/Bug-Catching_Contest#Scoring).
-- [The opponents](../blob/master/data/events/bug_contest_winners.asm) are the same as vanilla. Watch out for Cooltrainer Nick of {349, 357, 368} points.
+- Encounters now include Venomoth and Yanma. ([`bug_contest_mons.asm`](../blob/master/data/wild/bug_contest_mons.asm))
+- The scoring system has been slightly updated ([`contest.asm`](../blob/master/engine/events/bug_contest/contest.asm#L355), described below) with the IV bonus more intuitive than [bitwise calculations in vanilla](https://bulbapedia.bulbagarden.net/wiki/Bug-Catching_Contest#Scoring).
+- The opponents are the same as vanilla. Watch out for Cooltrainer Nick earning {349, 357, 368} points! ([`bug_contest_winners.asm`](../blob/master/data/events/bug_contest_winners.asm))
 
 
 ## Scoring
