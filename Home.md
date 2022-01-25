@@ -37,6 +37,7 @@ Not all information might be entirely up to date. The only fully accurate, fully
 - [[Breeding]]
 - [[Contributing]] with a list of to-do lists of the project
 - [[Friendship]]
+- [[Gift Pokemon]]
 - [[Headbutt Trees]]
 - [[IVs and EVs]]
 - [[Map Expansions]]
