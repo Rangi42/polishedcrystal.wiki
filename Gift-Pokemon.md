@@ -4,7 +4,7 @@ _Spoiler alert!_
 
 ---
 
-# Gifts
+## Gifts
 
 See [`odd_eggs.asm`](../blob/master/data/events/odd_eggs.asm) for the Odd Egg.
 
@@ -29,7 +29,7 @@ See [`odd_eggs.asm`](../blob/master/data/events/odd_eggs.asm) for the Odd Egg.
 | Special Togepi Egg    | Sinjoh Ruins          | Post-game; Shiny and flawless with the Hidden Ability, Moonblast and Aeroblast |
 
 
-# In-game Trades
+## In-game Trades
 
 Guaranteed to have the Hidden Ability and 14 IVs. ([`npc_trades.asm`](../blob/master/data/events/npc_trades.asm))
 
