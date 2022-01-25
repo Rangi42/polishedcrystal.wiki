@@ -4,6 +4,7 @@
 - [[Breeding]]
 - [[Contributing]] with a list of to-do lists of the project
 - [[Friendship]]
+- [[Gift Pokemon]]
 - [[Headbutt Trees]]
 - [[IVs and EVs]]
 - [[Map Expansions]]
