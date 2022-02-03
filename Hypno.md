@@ -73,42 +73,6 @@
 | Move Tutor | Thunderpunch |
 | Move Tutor | Trick        |
 | Move Tutor | Zen Headbutt |
-| ---        | ---          |
-| Egg Move   | Feint Attack |
-| Egg Move   | Extrasensory |
-| Egg Move   | Charm        |
-| Egg Move   | Energy Ball  |
-| Egg Move   | Roar         |
-| Egg Move   | Feint Attack |
-| Egg Move   | Extrasensory |
-| Egg Move   | Charm        |
-| Egg Move   | Ice Beam     |
-| Egg Move   | Roar         |
-| Egg Move   | Nasty Plot   |
-| Egg Move   | Pursuit      |
-| Egg Move   | Quick Attack |
-| Egg Move   | Zen Headbutt |
-| Egg Move   | Brave Bird   |
-| Egg Move   | Amnesia      |
-| Egg Move   | Leer         |
-| Egg Move   | Night Slash  |
-| Egg Move   | Psybeam      |
-| Egg Move   | Ice Beam     |
-| Egg Move   | Light Screen |
-| Egg Move   | Psychic M    |
-| Egg Move   | Healinglight |
-| Egg Move   | Thrash       |
-| Egg Move   | Quick Attack |
-| Egg Move   | Extremespeed |
-| Egg Move   | Play Rough   |
-| Egg Move   | Healinglight |
-| Egg Move   | Thrash       |
-| Egg Move   | Quick Attack |
-| Egg Move   | Psybeam      |
-| Egg Move   | Psychic M    |
-| Egg Move   | Extremespeed |
-| Egg Move   | Play Rough   |
-| Egg Move   | Nasty Plot   |
-| Egg Move   | Trick        |
+
 
 &#8592;&nbsp;[Drowzee](Drowzee)&nbsp;&nbsp;&nbsp;&nbsp;[Krabby](Krabby)&nbsp;&#8594;
