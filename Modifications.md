@@ -43,6 +43,15 @@ An individual Pokémon can have a Hidden Ability as in Gen. V+, and the game has
 *Note: The mods onto general encounters and breeding are subject to change due to the Ability Patch's debut.*
 
 
+### Custom Shiny Coloration
+
+*Not to be confused with the `IVs vary color` option for the [[IVs|IVs and EVs#IVs]]*
+
+The game has given some Shiny Pokémon new color, such as blue Shiny Pikachu. 
+
+The Red Gyarados in the Lake of Rage is now a [[special form|Regional Forms]] instead of Shiny Pokémon. Shiny Gyarados is now gold as is its pre-evolution, while "Shiny Red Gyarados" remains red.
+
+
 ## Moves
 
 Due to the storage limits, about 30% of the moves have been replaced and a few merged together.
