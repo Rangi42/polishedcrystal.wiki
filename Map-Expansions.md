@@ -38,10 +38,11 @@ Johto Safari Zone, north of R48, is now replaced by Yellow Forest (below)
 
 - Noisy Forest
 - Beautiful Beach
+- Suburban Area > Celadon Outskirts (unfinished)
 - Dim Cave
-- Town Outskirts > Celadon Outskirts (?)
+- Town Outskirts > Violet Outskirts (unfinished)
 - Warm Beach
-- Volcano Path > Cinnabar Volcano (?)
+- Volcano Path > Cinnabar Volcano
 - Scary Cave
 - Stormy Beach
 - Quiet Cave
@@ -58,7 +59,6 @@ Johto Safari Zone, north of R48, is now replaced by Yellow Forest (below)
 <!--TODO: any other reference to other titles?-->
 
 - Cherrygrove Bay
-- Violet Outskirts (unfinished)
 - Route 32 Coast
 - Route 34 Coast
 - Murky Swamp
