@@ -352,6 +352,7 @@ Entei and Raikou roam and, as in later Generations, if they faint uncaught they'
 ## Other Game Mechanics
 
 - [[IVs and EVs]]
+- [[Utilities]], e.g. Bill's grandpa now living in Goldenrod instead of Route 25 for earlier access to Evolution stones
 - Time of day now has Evening for the third section, between Day and Night: 5 am - 9 am - 5 pm - 9 pm - 5 am ([`misc_constants.asm`](../blob/master/constants/misc_constants.asm))
 - The Shiny icon is now a star as it was from FR/LG to LGP/E. It'll be yellow as in FR/LG when its color is available.
 - The Masuda method of Shiny breeding is now triggered by a pair of Pokémon of different OTIDs. ([`daycare.asm`](../blob/master/engine/events/daycare.asm))
