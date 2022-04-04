@@ -37,6 +37,7 @@ Johto Safari Zone, north of R48, is now replaced by Yellow Forest (below)
 ### Pokéwalker Routes
 
 - Noisy Forest
+- Rugged Road (*coming soon ™️)
 - Beautiful Beach
 - Suburban Area > Celadon Outskirts (unfinished)
 - Dim Cave
@@ -64,7 +65,7 @@ Johto Safari Zone, north of R48, is now replaced by Yellow Forest (below)
 - Murky Swamp
 - Goldenrod Harbor
 - Route 35 Coast
-- Magnet Tunnel (unavailable)
+- Magnet Tunnel (*coming soon ™️)
 - Ecruteak Shrine ([by/from Luna](../blob/master/CREDITS.md#content))
 - Route 16 West
 - Lucky Island
@@ -80,3 +81,8 @@ Johto Safari Zone, north of R48, is now replaced by Yellow Forest (below)
 
 - Shamouti Island & co. ([by/from Luna](../blob/master/CREDITS.md#content))
 - Valencia Island & co. ([by/from Pia Carrot](../blob/master/CREDITS.md#content))
+
+
+### Johto Saga
+
+- Snowtop Mountain (*coming soon ™️)
