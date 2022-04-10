@@ -12,6 +12,7 @@ A number of modifications have been made to [Pokémon stats](#Pokémon-stats), [
 
 - [Pokémon Stats](#Pokémon-stats)
 - [Moves](#moves)
+- [Battle Mechanics](#battle-mechanics)
 - [Species Availability](#species-availability)
 - [Overworld Effects](#overworld-effects)
 - [Other Game Mechanics](#other-game-mechanics)
@@ -205,9 +206,9 @@ Canon updates from newer Gens. are excluded here.
 | 255 | Struggle       | Type: Normal &#8594; ???                                                         |
 
 
-### In-Battle Effect Changes on Modified
+## Battle Mechanics
 
-- The Hail weather now boosts Ice-type Pokémon's Defense.
+- Only on Modified, the Hail weather now boosts Ice-type Pokémon's Defense.
 
 
 ## Species Availability
