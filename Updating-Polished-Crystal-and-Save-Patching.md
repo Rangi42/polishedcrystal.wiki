@@ -12,11 +12,16 @@ Polished Crystal `v3.0.0-beta` gets frequent updates (hence beta!) that usually 
 
 ## Save Patcher
 
-Some updates of `v3.0.0-beta` are major enough that they restructure the data. Polished Crystal provides a *save patcher*, the `.bsp` file listed among the latest [release](../releases), to upgrade a save file. The patcher can upgrade `v3.0.0-beta` save files since approximately Nov. 2019. (Early/Mid 2019 and earlier is not officially supported but might work at your own risk.) BSP patchers require a patcher tool, e.g. Pokémon [Prism's](http://pokemonprism.com/patcher.html).
+Some updates of `v3.0.0-beta` are major enough that they restructure the data. Polished Crystal provides a *save patcher*, the `.bsp` file listed among the latest [release](../releases), to upgrade a save file. The patcher can upgrade `v3.0.0-beta` save files since approximately Nov. 2019. (Early/Mid 2019 and earlier is not officially supported but might work at your own risk.)
 
-*Note: the current `.bsp` for Polished works only with `.sav`, unlike other patchers.*
+BSP patchers require a patcher tool: visit the [tool webpage](https://aaaaaa123456789.github.io/bsp/) provided by the BSP developer. The tool is also available in the BSP directory ([`tools/bsp`](../tree/master/tools/bsp)) with `.js` and `.htm`. The same one is hosted on [Prism](http://pokemonprism.com/patcher.html).
 
-[The repo also has a BSP directory](../tree/master/tools/bsp), which is self-explanatory and contains a stand-alone toolkit of `.htm` and `.js`. The directory contains a link to a patcher-tool [webpage](https://aaaaaa123456789.github.io/bsp/) provided by the devs of BSP.
+*Note: The current `.bsp` for this game works only with `.sav`, unlike other patchers.*
+
+
+### List of Major Updates Requiring Save Patcher
+
+- "New Box," 2021-03-20 ([`6303b29`](../commit/6303b29258b72c19faa72e23d3380220d1d12daa))
 
 
 ## Upgrading Steps
@@ -37,4 +42,4 @@ Some updates of `v3.0.0-beta` are major enough that they restructure the data. P
 
 ## Trivia
 
-- `.bsp` for Polished debuted along with [the "New Box" major update](../commit/6303b29258b72c19faa72e23d3380220d1d12daa), on 2021-03-20.
+- The "New Box" update marked the debut of `.bsp` for Polished.
