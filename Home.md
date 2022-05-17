@@ -49,6 +49,7 @@ Not all information might be entirely up to date. The only fully accurate, fully
 - [[Regional Forms]]
 - [[Roaming Pokemon]]
 - [[Tips and Tricks]]
+- [[Trainer Card Level]]
 - [[Updating Polished Crystal and Save Patching]]
 - [[Utilities]]
 - [[Wild Encounters]]
