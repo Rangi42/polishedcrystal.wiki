@@ -16,6 +16,7 @@
 - [[Regional Forms]]
 - [[Roaming Pokemon]]
 - [[Tips and Tricks]]
+- [[Trainer Card Level]]
 - [[Updating Polished Crystal and Save Patching]]
 - [[Utilities]]
 - [[Wild Encounters]]
