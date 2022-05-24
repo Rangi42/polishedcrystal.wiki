@@ -3,7 +3,7 @@
 
 ## Headbutt Encounters
 
-Headbutt encounters work in the same way as vanilla: *the rightmost digit of your Trainer ID* determines which trees in an area give rare encounters. Refer to a [Headbutt tree calculator](https://www.reddit.com/r/pokemon/comments/72tbz7/a_tool_for_finding_the_right_headbutt_tree_when/) for vanilla to find which trees to Headbutt; it should suffice for e.g. Heracross hunting in Polished Crystal.
+Headbutt encounters in Polished Crystal work in the same way as vanilla: *the rightmost digit of your Trainer ID* determines which trees in an area give rare encounters. Refer to a [Headbutt tree calculator for vanilla](https://www.reddit.com/r/pokemon/comments/72tbz7/a_tool_for_finding_the_right_headbutt_tree_when/) to find which trees to Headbutt; it's at least applicable to the areas without map expansions and thus suffices for e.g. Heracross hunting.
 
 For more detailed hunting, look up your target Pokémon in [the Headbutting encounter tables](../blob/master/data/wild/treemons.asm) to learn which type of area and tree to focus on, and then see [the Headbutt tree map index](../blob/master/data/wild/treemon_maps.asm) to decide which area to go to.
 
