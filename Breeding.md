@@ -8,8 +8,8 @@ Happy breeding!
 - Egg Groups: see [[Pokémon list|Pokemon Types, Stats, and Abilities]]
 - Egg Moves ([`egg_moves.asm`](../blob/master/data/pokemon/egg_moves.asm))
     - The male parent passes them first, then the female.
-- Mr. PKMN will now exchange your Red Scale with a perfect-IV Shiny Ditto.
-- Forms are now inheritable. if the parents are the same species with different forms, either of the two will pass its form to their offspring (50% chance each); otherwise the female (or non-Ditto) parent will. Everstone has no effects on forms.
+- Mr. PKMN will now exchange your Red Scale with a perfect-IV (6IV) Shiny Ditto.
+- Forms are now inheritable. If the parents are the same species with different forms, either of the two will pass its form to their offspring (50% chance each); otherwise the female (or non-Ditto) parent will. Everstone has no effects on forms.
 - The caught Poké Ball is also inheritable in the same way.
 - The Everstone for passing Nature, the Power items for the corresponding IVs, and the Destiny Knot for five IVs instead of three are all available.
 - The Ability Capsule is now effective when held by parents. It gives a 25% chance of producing Hidden Ability offspring for each parent holding it.
@@ -19,18 +19,25 @@ Happy breeding!
 - Nidoran-F has an equal chance of having Nidoran-F or Nidoran-M as their offspring.
 - Nidorina and Nidoqueen can now breed as part of the Monster/Field Group.
 
-Note: There's an oversight where the form inheritance can lead to a hatch of the event-exclusive Pichu. It'll be resolved in the future 9-bit Pokémon-ID update.
+Note: There's an oversight where the form inheritance can lead to a hatch of the event-exclusive offspring. It'll be resolved in the future 9-bit Pokémon-ID update.
 
 
 ## Efficient Breeding
 
-1. Find out Egg Moves you'll want
-1. Make the most of inheritances, preferably in this order:
-    1. Egg Moves
+0. Groundwork:
+    1. Get a Pokémon with Synchronize for each of the good Natures
+        - Abra comes in handy at Goldenrod Game Corner
+        - You'll at least want Jolly, Timid, Adamant, Modest, Bold, Impish, Calm, and Careful
+    1. Get a Pokémon with Flame Body or Magma Armor
+    1. Get a parent of the desired Nature with the help of the corresponding Synchronizer
+        - If you can't for some reason (e.g. your Starter), consider catching a Ditto of the desired Nature instead
+    1. Find out Egg Moves you want and get a male parent who learns the desired moves
+1. Begin breeding while making the most of inheritances, preferably in the following order with the parent(s) to be replaced as needed:
+    1. Nature with an Everstone + Egg Moves
     1. Ability
-    1. Nature with an Everstone
-    1. and IVs with a Destiny Knot and a perfect-IV Ditto (Mr. PKMN's Ditto will turn on the modded Masuda method for Shiny breeding)
+    1. and IVs with a Destiny Knot and a 6IV Ditto (Mr. PKMN's Ditto will also turn on the modded Masuda method for Shiny breeding!)
 1. Hatch Eggs while speeding it up with Flame Body or Magma Armor
+1. Keep breeding with a 4IV parent and the 6IV Ditto
 
 Spend wisely Ability Capsules/Patches for Ability swaps and Bottle Caps for IV upgrades. Mints for Nature swaps are *not effective yet*.
 
