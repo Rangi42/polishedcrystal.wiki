@@ -16,10 +16,12 @@ Happy breeding!
 - After the Ability Capsule check, the female (or non-Ditto) parent now has a 60% chance of passing its Ability, no matter which Ability it has.
 - [The Masuda method](https://bulbapedia.bulbagarden.net/wiki/Masuda_method) is available for Shiny breeding. It's now triggered by a couple of different OTIDs (instead of different languages).
     - Since Shininess is now [[independent from IVs|IVs and EVs]], parents' Shininess has no impact on their offspring.
-- Nidoran-F has an equal chance of having Nidoran-F or Nidoran-M as their offspring.
+- Nidoran-F has an equal chance of having Nidoran-F or Nidoran-M as her offspring.
 - Nidorina and Nidoqueen can now breed as part of the Monster/Field Group.
 
-Note: There's an oversight where the form inheritance can lead to a hatch of the event-exclusive offspring. It'll be resolved in the future 9-bit Pokémon-ID update.
+*Notes:*
+- There's an oversight where the form inheritance can lead to a hatch of the event-exclusive offspring. It'll be resolved in the future 9-bit Pokémon-ID update.
+- Online features for Polished have been suggested, which may lead to further modification on the in-game Masuda Method.
 
 
 ## Efficient Breeding
