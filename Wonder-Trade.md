@@ -3,10 +3,9 @@ Polished Crystal has an offline Wonder Trade, a Gen. VI–VII online feature. ([
 
 ## Procedure
 
-1. You trade a Pokémon through a machine at the PokéCom Center in Goldenrod
+1. You trade a Pokémon through the machine behind the clerk in the center of Goldenrod PCC
 1. The game loads its level
-1. The game instantly returns a random Pokémon of the same level.
-    - The returned Pokémon is in a valid [level range](../blob/master/data/pokemon/valid_levels.asm) and [form](../blob/master/data/pokemon/valid_variants.asm)
+1. The game instantly returns a random Pokémon of the same level under the conditions of the valid level range and form ([`valid_level.asm`](../blob/master/data/pokemon/valid_levels.asm), [`valid_variants.asm`](../blob/master/data/pokemon/valid_variants.asm))
 
 
 ## Features
@@ -22,7 +21,7 @@ Polished Crystal has an offline Wonder Trade, a Gen. VI–VII online feature. ([
 
 Unlike the main series games, the machine can accept an Egg and return a random Egg.
 
-***Caution:** There's an oversight where an Egg obtained in this way can enter a battle before hatching as if it had done. The devs are working with this.*
+***Caution:** There's an oversight where an Egg obtained in this way can enter a battle before hatching as if it had done. It'll be resolved in the future 9-bit Pokémon-ID update.*
 
 
 ## Unobtainable Species
