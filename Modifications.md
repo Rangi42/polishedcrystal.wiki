@@ -206,7 +206,7 @@ Canon updates from newer Gens. are excluded here.
 | 190 | Octazooka      | BP: 65 &#8594; 75 <br> Acc.: 85% &#8594; 95% <br> Effect chance: 50% &#8594; 30% |
 | 220 | Pain Split     | Type: Normal &#8594; Ghost                                                       |
 | 229 | Rapid Spin     | PP: 40 &#8594; 20                                                                |
-| 237 | Hidden Power   | Type: Normal &#8594; ??? <br> BP: 60 &#8594; 70                                  |
+| 237 | Hidden Power   | Type: Normal &#8594; ??? <br> Can become Fairy type <br> BP: 60 &#8594; 70       |
 | 250 | Whirlpool      | BP: 35 &#8594; 40 <br> Acc.: 85% &#8594; 90%                                     |
 | 255 | Struggle       | Type: Normal &#8594; ???                                                         |
 
