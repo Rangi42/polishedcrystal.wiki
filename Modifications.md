@@ -53,6 +53,11 @@ The game has given some Shiny Pokémon new color, such as blue Shiny Pikachu.
 The Red Gyarados in the Lake of Rage is now a [[special form|Regional Forms]] instead of Shiny Pokémon. Shiny Gyarados is now gold as is its pre-evolution, while "Shiny Red Gyarados" remains red.
 
 
+### Caught Ball
+
+The Poké Balls now have `Use` option in the item menu to change the ball of a Pokémon in your party. The old ball will be discarded. Enjoy your fashion any time!
+
+
 ## Moves
 
 Due to the storage limits, about 30% of the moves have been replaced and a few merged together.
