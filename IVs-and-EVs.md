@@ -75,7 +75,7 @@ The special Trainers who give you a copy of the Power items will go to Battle To
 
 ## Stats Judge
 
-The Judge program has now been installed at Goldenrod PCC. The machines display a hexagon chart of IVs and EVs of a Pokémon in your party. As a guy tells you, you have to breed an Egg (NOT hatching gift Eggs) to unlock the Judge.
+The Judge program has now been installed at Goldenrod PCC. The machines at the right side of the floor display a hexagon chart of IVs and EVs of a Pokémon in your party. As the engineer tells you about his hope for *Breeders*, you need to breed an Egg (NOT hatching gift Eggs) to unlock the Judge.
 
 ***Caution:** There used to be a major bug in the machines where some numbers would cause a hang. That was [fixed](../commit/a5e047efb88d864d5c43dffbbc62602bab111c00) at the end of Aug. 2021. Make sure to [[update|Updating Polished Crystal and Save Patching]] it!
 Save before using the Judge just in case.*
