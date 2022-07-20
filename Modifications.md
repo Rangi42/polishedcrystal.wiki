@@ -48,7 +48,7 @@ An individual Pokémon can have a Hidden Ability as in Gen. V+, and the game has
 
 *Not to be confused with the `IVs vary color` option for the [[IVs|IVs and EVs#IVs]]*
 
-The game has given some Shiny Pokémon new color, such as blue Shiny Pikachu. 
+The game has given some Shiny Pokémon new color: blue Pikachu, sky-blue Dragonite, and more.
 
 The Red Gyarados in the Lake of Rage is now a [[special form|Regional Forms]] instead of Shiny Pokémon. Shiny Gyarados is now gold as is its pre-evolution, while "Shiny Red Gyarados" remains red.
 
