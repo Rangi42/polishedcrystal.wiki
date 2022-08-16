@@ -3,7 +3,7 @@
 
 ## Useful NPCs and Places
 
-- **Move Maniac**: Cianwood, for a Heart Scale
+- **Move Maniac**: Cianwood, for a Gold Leaf
 - **Move Deleter**: Blackthorn
 - **[[Stats Judge|IVs and EVs#Stats Judge]]**: Goldenrod PCC
 - **[[Day Care|Breeding]]**: R34
