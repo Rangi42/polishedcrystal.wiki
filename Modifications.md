@@ -73,7 +73,7 @@ Some of the new moves have their [name](../blob/master/data/moves/names.asm) sho
 
 *Main article: [FAQ § I don't recognize this move, what is it?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#i-dont-recognize-this-move-what-is-it)*
 
-Four moves below have merged others explicitly, and three of them have been renamed for more accurate descriptions. The game's [move animation engine](../blob/master/engine/battle/effect_commands.asm) can now play different animations for the same move depending on the conditions to preserve the original moves' appearance. For example, Chansey's Fresh Snack looks like Soft-Boiled, while Miltank's looks like Milk Drink; Defense Curl has the animation of Withdraw for Squirtle, and of Harden for Geodude.
+Four moves below have merged others explicitly, and three of them have been renamed for more accurate descriptions. The game's move animation engine ([`effect_commands.asm`](../blob/master/engine/battle/effect_commands.asm)) can now play different animations for the same move depending on the conditions to preserve the original moves' appearance. For example, Chansey's Fresh Snack looks like Soft-Boiled, while Miltank's looks like Milk Drink; Defense Curl has the animation of Withdraw for Squirtle and that of Harden for Onix.
 
 |   # | Original     | Renamed to      | Merging              | Animation alts |
 |----:|--------------|-----------------|----------------------|----------------|
