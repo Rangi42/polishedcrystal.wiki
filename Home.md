@@ -15,16 +15,16 @@ Not all information might be entirely up to date. The only fully accurate, fully
 
 *Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- *Be sure to play [**the latest build**](../releases)*, namely **`v3.0.0-beta`** (as of Oct. 2022). You can run a full playthrough, though with [[some WIP elements|Contributing]] for additional side quests and features.
-  - `polishedcrystal-3.0.0-beta-xxxxxxxx.gbc` is the "Modified" version and includes some Pokémon type and base stat [[changes|Modifications]].
-  - `polishedcrystal-faithful-3.0.0-beta-xxxxxxxx.gbc` is the "Faithful" version which keeps the canon (vanilla) Pokémon stats and move attributes.
+- *Be sure to play [**the latest build**](../releases)*, namely **`v3.0.0-beta`** (as of end-2022). You can run a full playthrough, though with [[some WIP elements|Contributing]] for additional side quests and features.
+  - `polishedcrystal-3.0.0-beta-xxxxxxxx.gbc` is the main `modified` version and includes some Pokémon type and base stat [[changes|Modifications]].
+  - `polishedcrystal-faithful-3.0.0-beta-xxxxxxxx.gbc` is the alternative `faithful` version which keeps the canon (vanilla) Pokémon stats and move attributes.
 - Do NOT play the debug build (`polisheddebug`) unless you're testing for the devs.
 - `v2.2.0` was finished in Sept. 2016 — it's obsolete and out of support.
   - The completion date of each version is shown on [the Tags page](../tags); that of older ones shouldn't be confused with their "release date" shown on GitHub, which were all given later in 2017.
 - An upgrade of your save file from `v2.2.0` to `v3.0.0-beta` is NOT available.
 - Cheating is NOT officially supported. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
-  - Cheatcodes for the vanilla would never work for Polished because of the different data structure.
-  - The game may update the data structure time after time and therefore has no cheatcode lists.
+  - Cheatcodes for the vanilla would NEVER work for Polished because of the different data structure. In other words, *if you use vanilla codes on Polished, you almost certainly mess up your game/save*, RIP 🪦 
+  - The game may update the data structure time after time and therefore has NO cheatcode lists.
 
 
 ## Pages
