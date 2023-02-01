@@ -25,5 +25,8 @@
 
 ## Resetting
 
-- **Clock**: *Down + B* at the title screen
-- **[Initial gameplay preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game)**: *Left + B* at the title screen
+Key combos at the title screen:
+
+- **Clock**: *Down + B* (instead of the complex one in vanilla)
+- **[Initial gameplay preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game)**: *Left + B*
+- **Save deletion**: *Select + Up + B* (the same as vanilla)
