@@ -16,6 +16,7 @@
 - [[Pokemon Learnsets]]
 - [[Regional Forms]]
 - [[Roaming Pokemon]]
+- [[Storage]]
 - [[Tips and Tricks]]
 - [[Trainer Card Level]]
 - [[Updating Polished Crystal and Save Patching]]
