@@ -15,7 +15,7 @@ Not all information might be entirely up to date. The only fully accurate, fully
 
 *Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- *Be sure to play [**the latest build**](../releases)*, namely **`v3.0.0-beta`** (as of end-2022). You can run a full playthrough, though with [[some WIP elements|Contributing]] for additional side quests and features.
+- *Be sure to play [**the latest build**](../releases)*, namely **`v3.0.0-beta`** (as of Feb. 2023). You can run a full playthrough, though with [[some WIP elements|Contributing]] for additional side quests and features.
   - `polishedcrystal-3.0.0-beta-xxxxxxxx.gbc` is the main `modified` version and includes some Pokémon type and base stat [[changes|Modifications]].
   - `polishedcrystal-faithful-3.0.0-beta-xxxxxxxx.gbc` is the alternative `faithful` version which keeps the canon (vanilla) Pokémon stats and move attributes.
 - Do NOT play the debug build (`polisheddebug`) unless you're testing for the devs.
@@ -29,8 +29,7 @@ Not all information might be entirely up to date. The only fully accurate, fully
 
 ## Pages
 
-*Notice: the [[old community guide page|Community Guide]] is undergoing maintenance and this wiki is currently being updated with more information.*
-
+Pro tip: The sidebar is available; it could be at the bottom on mobile browsers.
 
 - [[Battle Facilities]]
 - [[Bug-Catching Contest]]
@@ -38,6 +37,7 @@ Not all information might be entirely up to date. The only fully accurate, fully
 - [[Contributing]] with a list of to-do lists of the project
 - [[Friendship]]
 - [[Gift Pokemon]]
+- [[GitHub Search]]
 - [[Headbutt Trees]]
 - [[IVs and EVs]]
 - [[Map Expansions]]
@@ -49,10 +49,10 @@ Not all information might be entirely up to date. The only fully accurate, fully
 - [[Pokemon Learnsets]]
 - [[Regional Forms]]
 - [[Roaming Pokemon]]
+- [[Storage]]
 - [[Tips and Tricks]]
 - [[Trainer Card Level]]
 - [[Updating Polished Crystal and Save Patching]]
 - [[Utilities]]
 - [[Wild Encounters]]
 - [[Wonder Trade]]
-- …and more on the [[old community guide|Community Guide]]
