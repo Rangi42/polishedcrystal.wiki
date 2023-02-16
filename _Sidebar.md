@@ -5,6 +5,7 @@
 - [[Contributing]] with a list of to-do lists of the project
 - [[Friendship]]
 - [[Gift Pokemon]]
+- [[GitHub Search]]
 - [[Headbutt Trees]]
 - [[IVs and EVs]]
 - [[Map Expansions]]
