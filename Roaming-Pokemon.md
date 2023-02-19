@@ -2,7 +2,7 @@ Raikou and Entei roam over Johto after you free the three Beasts, which is manda
 
 The roaming mechanics is much like vanilla's: see [the vanilla hunting guide](https://www.reddit.com/r/Pokemonguide/comments/7c2kcf/how_to_find_raikou_suicune_and_entei_a/) for details. Note that Polished Crystal has added a Gate between Violet and Route 36 as in HG/SS, which has made the hunting a bit harder.
 
-Uncaught, knocked-out roamers will now respawn at a higher level when you beat the Champion. Although Suicune is initially stationary at Tin Tower, it'll respawn as a roamer in the same way if it faints. In addition, releasing a caught roamer now makes it respawnable and practically serves as a re-roll.
+Uncaught, knocked-out roamers will now respawn at a higher level when you beat the Champion. Although Suicune is initially stationary at Tin Tower, it'll respawn as a roamer in the same way if it faints. In addition, releasing a caught roamer now makes it respawnable, which is practically a re-roll.
 
 
 ## List of Roamers
@@ -18,15 +18,16 @@ Uncaught, knocked-out roamers will now respawn at a higher level when you beat t
 
 {{stub}}
 
-- Master Ball(s) at the top of the Bag: *two* copies available in Polished Crystal besides the Lucky Number prizes
+- Master Ball(s) at the top of the Bag: *two* copies available throughout the game, besides the Lucky Number prizes
 - Repels
 - Lv. 25–40 Synchronize [[Xatu]] with Teleport and Fly
 
-Xatu serves as a Pokémon to Teleport or Fly, to work with Repels, and to Synchronize (now effective on roamers) at the same time.
-
-For attempts without Master Ball, use Quick Balls instead.
-
-(Only on Modified) To deal damage to non-respawn roamers, have the Xatu fainted in the lead and bring Soundproof [[Wigglytuff]] with Mean Look.
+Notes:
+- Xatu serves best to Teleport or Fly, to work with Repels, and to Synchronize (now effective on roamers) at the same time.
+- For attempts without the Master Ball, throw a Quick Ball instead.
+- There's a known issue where Soundproof doesn't properly block Roar, unfortunately.
+  - Workaround: defeat the roamers and enter the Hall of Fame to make them respawn without Roar.
+  - Once it's fixed, Soundproof [[Wigglytuff]] with Mean Look (available only on Modified) will be the best wall against the Roaring roamers, while also dealing damage to them and putting them to sleep. Have the Xatu fainted in the lead, followed by the Wigglytuff.
 
 
 ## Finding Strats
@@ -65,4 +66,4 @@ Post-game Eusine will give you the roamers' Pokédex entries at Celadon.
 
 ## Trivia
 
-- The Violet-R36 Gate was introduced in HG/SS along with a new roaming mechanics where Gates weren't impactful.
+- The Violet-R36 Gate was introduced in HG/SS alongside a new roaming mechanics where Gates weren't impactful.
