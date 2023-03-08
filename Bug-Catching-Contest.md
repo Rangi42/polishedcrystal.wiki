@@ -24,6 +24,8 @@ Score = BasePoints + Bonuses, where:
 
 The highest score in Modified would be Venomoth's 411 (= 368 + 6*6 + floor(50/8) + 1).
 
+*Note: The Shiny bonus is currently absent but will be added in future.*
+
 
 ### List by Base Points (Modified)
 
@@ -41,3 +43,8 @@ The highest score in Modified would be Venomoth's 411 (= 368 + 6*6 + floor(50/8)
 |  14 | [[Kakuna]]     |           120 |                 10% |  9–18 |    44–49    |       258–304       |
 |  10 | [[Caterpie]]   |           255 |                 15% |  7–18 |    44–49    |       253–300       |
 |  13 | [[Weedle]]     |           255 |                 15% |  7–18 |    42–47    |       247–294       |
+
+
+## Trivia
+
+- Vanilla's complicated DV bonus points was intended to let the then DV-related Shininess fully earn the DV bonus.
