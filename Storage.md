@@ -1,8 +1,16 @@
 ## New Pokémon Box
 
-Polished Crystal has revamped the Pokémon Storage System. It now has 16 Boxes and a UI similar to that in Gen. III and onwards with no requirements to Save during Box operations.
+Polished Crystal has revamped the Pokémon Storage System:
 
-Bill or an operator will call you if necessary, e.g. when you catch a Pokémon that fills the current Box up. In some rare occasions he may ask you to Save for "garbage collection" of the system, particularly when all your Boxes are full and then have some Pokémon released.
+- It now has 16 Boxes, with a total capacity of 320.
+- It now has a UI similar to that in Gen. III and onwards, e.g.:
+  - Fully visual Box with mini sprites
+  - Three modes: default, Pokémon relocation mode, Item mode
+  - Customizable wallpapers
+  - Box bulk releases
+- It no longer requires Saving during Box operations.
+- If you catch a Pokémon when the current Box is full, it'll automatically switch to the next Box.
+- Bill will give you a reminder call when you either fill up all your Boxes or "overtax" the Box database; in the latter case, he'll further ask you to Save for "garbage collection" of the system.
 
 
 ## Item Box
