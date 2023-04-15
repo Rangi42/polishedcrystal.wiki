@@ -13,6 +13,7 @@ Challengers face a series of seven matches. The more wins, the harder fights. Ba
 - **Pokémon restrictions**: Special and Mythical Pokémon are banned (viz. Mewtwo, Mew, Lugia, Ho-oh, and Celebi), as well as Eggs.
 - **Species clause**: A player may not have two Pokémon of the same Pokédex number in their team.
 - **Item clause**, *only in the Battle Tower*: No two Pokémon may hold the same item.
+- Competitive win/loss rules apply on a tie; last faint wins.
 
 
 ### Rosters and Difficulty Levels
