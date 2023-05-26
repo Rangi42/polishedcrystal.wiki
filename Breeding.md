@@ -20,7 +20,7 @@ Happy breeding!
 - Nidorina and Nidoqueen can now breed as part of the Monster/Field Group.
 
 *Notes:*
-- There's an oversight where the form inheritance can lead to a hatch of the event-exclusive offspring. It'll be resolved in the future 9-bit Pokémon-ID update.
+- There's an oversight where the form inheritance can lead to a hatch of the event-exclusive offspring. It'll be resolved in the upcoming 9-bit Pokémon-ID update.
 - Online features for Polished have been suggested, which may lead to further modification on the in-game Masuda Method.
 
 
@@ -41,10 +41,10 @@ Happy breeding!
 1. Hatch Eggs while speeding it up with Flame Body or Magma Armor
 1. Keep breeding with a 4IV parent and the 6IV Ditto
 
-Spend wisely Ability Capsules/Patches for Ability swaps and Bottle Caps for IV upgrades. Mints for Nature swaps are *not effective yet*.
+Spend wisely Ability Capsules/Patches for Ability swaps and Bottle Caps for IV upgrades. Unfortunately, Mints for Nature swaps are *not effective yet*; they'll be in full use in the upcoming 9-bit update.
 
 
 ## Trivia
 
-- It's since the debut of breeding that Nidoran-F can give birth to both Nidorans and that Nidorina and Nidoqueen belong to the No Eggs Discovered Group in the main series games.
-- Gen. I backstories already had Nidorina's loss of its breeding capacity. That appeared in the lore chapter of the Japanese semi-official book [*Pocket Monster Zukan*](https://bulbapedia.bulbagarden.net/wiki/Pocket_Monsters_Encyclopedia) (1996, Aspect Corp.), one of the oldest Pokémon guidebooks supervised by Ishihara, co-written by the then Game Freak publication department chief Tomisawa with GF's direct-feed data, and published five weeks after the Japanese Red/Green release.
+- In the main series games, it's since the debut of breeding that Nidoran-F can give birth to both Nidorans and that Nidorina and Nidoqueen belong to the No Eggs Discovered Group.
+  - Nidorina's loss of its breeding capacity was already designed prior to the in-game breeding mechanics, as described in the lore chapter of the Japanese semi-official book [*Pocket Monster Zukan*](https://bulbapedia.bulbagarden.net/wiki/Pocket_Monsters_Encyclopedia) (1996, Aspect Corp.); the book is one of the oldest Pokémon guidebooks, and was supervised by Ishihara, co-written by the then Game Freak publication department chief Tomisawa with GF's direct-feed data, and published five weeks after the Japanese Red/Green release.
