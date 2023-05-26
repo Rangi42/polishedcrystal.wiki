@@ -17,6 +17,7 @@
 - [[Pokemon Learnsets]]
 - [[Regional Forms]]
 - [[Roaming Pokemon]]
+- [[Shiny Rates]]
 - [[Storage]]
 - [[Tips and Tricks]]
 - [[Trainer Card Level]]
