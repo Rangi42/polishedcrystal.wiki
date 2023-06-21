@@ -4,13 +4,15 @@
 ## Mechanics
 
 - First-place prizes are now relevant to times of day. ([`specials.asm`](../blob/master/engine/events/specials.asm))
-  - Morning - Dawn Stone
+  - Morning - Dawn Stone\*
   - Day - Sun Stone
   - Evening - Dusk Stone
   - Night - Moon Stone
 - Encounters now include Venomoth and Yanma. ([`bug_contest_mons.asm`](../blob/master/data/wild/bug_contest_mons.asm))
 - The scoring system has been slightly updated ([`contest.asm`](../blob/master/engine/events/bug_contest/contest.asm#L355), described below) with the IV bonus more intuitive than [bitwise calculations in vanilla](https://bulbapedia.bulbagarden.net/wiki/Bug-Catching_Contest#Scoring).
 - The opponents are the same as vanilla. Watch out for Cooltrainer Nick earning {349, 357, 368} points! ([`bug_contest_winners.asm`](../blob/master/data/events/bug_contest_winners.asm))
+
+\* _Here's an oversight: there are no Pokémon who require the Dawn Stone in Polished, unfortunately. The prize will change to resolve this in the upcoming 9-bit Pokémon-ID update._
 
 
 ## Scoring
