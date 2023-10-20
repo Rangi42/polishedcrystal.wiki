@@ -1,6 +1,6 @@
 Raikou and Entei roam over Johto after you free the three Beasts, which is mandatory for challenging Morty, as in vanilla.
 
-The roaming mechanics is much like vanilla's: see [the vanilla hunting guide](https://www.reddit.com/r/Pokemonguide/comments/7c2kcf/how_to_find_raikou_suicune_and_entei_a/) for details. Note that Polished Crystal has added a Gate between Violet and Route 36 as in HG/SS, which has made the hunting a bit harder.
+The roaming mechanics is much like vanilla's: see [the vanilla hunting guide](https://www.reddit.com/r/Pokemonguide/comments/7c2kcf/how_to_find_raikou_suicune_and_entei_a/) for details. Note that Polished Crystal has added a Gate between Violet and Route 36 as in HG/SS, so you'll have to tweak the vanilla hunting strategy.
 
 Uncaught, knocked-out roamers will now respawn at a higher level when you beat the Champion. Although Suicune is initially stationary at Tin Tower, it'll respawn as a roamer in the same way if it faints. In addition, releasing a caught roamer now makes it respawnable, which is practically a re-roll.
 
