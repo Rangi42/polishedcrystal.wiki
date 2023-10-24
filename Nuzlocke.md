@@ -9,14 +9,15 @@ Polished Crystal has an in-game Nuzlocke mode, available in the [initial gamepla
 
 - Once-per-area capture limit on encounters
     - Gift Pokémon including the Starters don't count, but static encounters do
-- Prevention from reviving fainted Pokémon
+- Prevention from reviving fainted Pokémon, EXCEPT in the Box
+  - This is because the Box's data structure doesn't hold the current HP
 - Forced nicknaming procedures
 - Dupe clause
 - Shiny clause
 
-The mode DOESN'T set hard level caps or item clause. In addition, due to the game mechanics, it CAN'T stop boxed fainted Pokémon from reviving.
-
-The mode can be turned on/off at any time during the playthrough by resetting the preferences. This might be useful for unlockable side quests such as those beyond the Unown Dex completion.
+Notes:
+- The mode DOESN'T set hard level caps or the item clause.
+- The mode can be turned on/off at any time during the playthrough by resetting the preferences. This might be useful for unlockable side quests such as those beyond the Unown Dex completion.
 
 
 ## Cheatsheet for Planning
