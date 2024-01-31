@@ -1,0 +1,1294 @@
+=== Falkner ===
+
+Pidgey
+Ability: Keen Eye
+Level: 11
+EVs: 32 HP
+- Tackle
+- Gust
+- Mud-Slap
+
+Hoothoot
+Ability: Insomnia
+Level: 11
+EVs: 32 HP
+- Tackle
+- Hypnosis
+- Peck
+- Confusion
+
+Pidgeotto @ Pecha Berry
+Ability: Keen Eye
+Level: 13
+EVs: 32 HP
+- Gust
+- Mud-Slap
+- Quick Attack
+- Roost
+
+
+=== Bugsy ===
+
+Butterfree (M)
+Ability: Compound Eyes
+Level: 14
+EVs: 32 SpA / 32 Spe
+- Tackle
+- Poison Powder
+- Sleep Powder
+- Confusion
+
+Beedrill (M)
+Ability: Swarm
+Level: 14
+- Poison Sting
+- String Shot
+- Defense Curl
+- Fury Attack
+
+Yanma (F)
+Ability: Speed Boost
+Level: 14
+EVs: 64 Atk
+- Foresight
+- Quick Attack
+- Double Team
+- Sonic Boom
+
+Scyther (F)
+Ability: Swarm
+Level: 17
+EVs: 64 Atk
+- Quick Attack
+- Leer
+- Pursuit
+- U-turn
+
+
+=== Whitney ===
+
+Clefairy (F)
+Ability: Cute Charm
+Level: 19
+EVs: 96 HP
+- Metronome
+- Disarming Voice
+- Double Slap
+- Attract
+
+Teddiursa (F)
+Ability: Pickup
+Level: 20
+EVs: 32 HP / 32 Atk / 32 Spe
+- Scratch
+- Attract
+- Lick
+- Feint Attack
+
+Munchlax (F)
+Ability: Pickup
+Level: 19
+EVs: 64 Def / 32 SpD
+- Attract
+- Metronome
+- Defense Curl
+- Rollout
+
+Miltank @ Lum Berry
+Ability: Thick Fat
+Level: 21
+EVs: 48 Atk / 48 Spe
+- Defense Curl
+- Stomp
+- Milk Drink
+- Rollout
+
+
+=== Morty ===
+
+Haunter (M)
+Ability: Levitate
+Level: 24
+EVs: 64 Atk / 64 Spe
+- Hypnosis
+- Ice Punch
+- Night Shade
+- Shadow Claw
+
+Noctowl (M)
+Ability: Insomnia
+Level: 24
+EVs: 64 HP / 64 Spe
+- Hypnosis
+- Foresight
+- Confusion
+- Hex
+
+Misdreavus (M)
+Ability: Levitate
+Level: 25
+EVs: 64 SpA / 64 Spe
+- Disarming Voice
+- Dark Pulse
+- Nasty Plot
+- Shadow Ball
+
+Gengar (M) @ Wide Lens
+Ability: Levitate
+Level: 26
+EVs: 64 SpA / 64 Spe
+- Hypnosis
+- Thunderbolt
+- Shadow Ball
+- Dream Eater
+
+
+=== Chuck ===
+
+Primeape (M)
+Ability: Vital Spirit
+Level: 30
+EVs: 160 Atk
+- Karate Chop
+- Seismic Toss
+- Screech
+- Dynamic Punch
+
+Farfetch’d-Galar (M)
+Ability: Steadfast
+Level: 29
+EVs: 160 Atk
+- Reversal
+- Body Slam
+- Feint Attack
+- Swords Dance
+
+Hitmontop
+Ability: Intimidate
+Level: 28
+EVs: 160 Atk
+- Bulk Up
+- Sucker Punch
+- Double Kick
+- Rapid Spin
+
+Poliwrath (M) @ Zoom Lens
+Ability: Water Absorb
+Level: 31
+- Ice Punch
+- Hypnosis
+- Waterfall
+- Dynamic Punch
+
+
+=== Jasmine ===
+
+Skarmory
+Ability: Keen Eye
+Level: 34
+EVs: 192 HP
+- Mud-Slap
+- Drill Peck
+- Spikes
+- Steel Wing
+
+Magneton
+Ability: Magnet Pull
+Level: 33
+EVs: 192 HP
+- Supersonic
+- Thunder Wave
+- Thunderbolt
+- Tri Attack
+
+Forretress
+Ability: Sturdy
+Level: 34
+EVs: 192 HP
+IVs: 0 Spe
+- Spikes
+- Gyro Ball
+- Defense Curl
+- Rollout
+
+Scizor
+Ability: Swarm
+Level: 33
+EVs: 192 HP
+- Pursuit
+- Aerial Ace
+- Metal Claw
+- Slash
+
+Steelix @ Leftovers
+Ability: Rock Head
+Level: 37
+EVs: 192 HP
+- Body Slam
+- Screech
+- Rock Slide
+- Iron Tail
+
+
+=== Pryce ===
+
+Dewgong @ Chesto Berry
+Ability: Thick Fat
+Level: 39
+EVs: 224 HP
+- Waterfall
+- Rest
+- Rain Dance
+- Aurora Beam
+
+Sneasel
+Ability: Inner Focus
+Level: 38
+EVs: 224 Atk
+- Swords Dance
+- Icicle Crash
+- Screech
+- Slash
+
+Cloyster
+Ability: Shell Armor
+Level: 38
+EVs: 224 HP
+- Defense Curl
+- Supersonic
+- Water Pulse
+- Ice Shard
+
+Lapras
+Ability: Water Absorb
+Level: 40
+EVs: 224 HP
+- Sing
+- Confuse Ray
+- Ancient Power
+- Ice Beam
+
+Mamoswine @ Sitrus Berry
+Ability: Oblivious
+Level: 42
+EVs: 224 Atk
+- Magnitude
+- Ancient Power
+- Avalanche
+- Fury Attack
+
+
+=== Clair ===
+
+Gyarados (F)
+Ability: Intimidate
+Level: 43
+EVs: 4 Atk / 252 Spe
+- Crunch
+- Thrash
+- Dragon Pulse
+- Aqua Tail
+
+Yanmega (F)
+Ability: Speed Boost
+Level: 45
+EVs: 4 HP / 252 SpA
+- Double Team
+- Supersonic
+- Ancient Power
+- Dragon Pulse
+
+Ampharos (F)
+Ability: Static
+Level: 44
+EVs: 128 HP / 128 SpA
+- Thunder Wave
+- Confuse Ray
+- Thunderbolt
+- Dragon Pulse
+
+Dragonair (F)
+Ability: Shed Skin
+Level: 44
+EVs: 128 HP / 128 SpA
+- Thunder Wave
+- Thunderbolt
+- Ice Beam
+- Dragon Pulse
+
+Kingdra (F) @ Shell Bell
+Ability: Sniper
+Level: 47
+EVs: 252 SpA / 4 Spe
+- Smokescreen
+- Hyper Beam
+- Dragon Pulse
+- Surf
+
+
+=== Will ===
+
+Wyrdeer @ Twisted Spoon
+Ability: Intimidate
+Level: 48
+EVs: 252 HP / 36 Spe
+- Psychic
+- Shadow Ball
+- Calm Mind
+- Hypnosis
+
+Jynx @ Bright Powder
+Ability: Oblivious
+Level: 49
+EVs: 144 SpA / 144 Spe
+- Nasty Plot
+- Draining Kiss
+- Ice Beam
+- Psychic
+
+Exeggutor @ Miracle Seed
+Ability: Chlorophyll
+Level: 50
+EVs: 144 HP / 144 SpA
+- Reflect
+- Leech Seed
+- Seed Bomb
+- Psychic
+
+Alakazam @ Lum Berry
+Ability: Synchronize
+Level: 50
+EVs: 144 HP / 144 SpA
+- Calm Mind
+- Recover
+- Light Screen
+- Psychic
+
+Slowbro @ Sitrus Berry
+Ability: Oblivious
+Level: 49
+EVs: 144 HP / 144 SpD
+- Surf
+- Calm Mind
+- Body Slam
+- Psychic
+
+Xatu @ Leftovers
+Ability: Synchronize
+Level: 51
+EVs: 4 HP / 252 SpA
+- Quick Attack
+- Confuse Ray
+- Psychic
+- Future Sight
+
+
+=== Koga ===
+
+Venomoth @ Silver Powder
+Ability: Shield Dust
+Level: 50
+EVs: 252 SpA / 68 Spe
+- Supersonic
+- Bug Buzz
+- Psychic
+- Toxic
+
+Clodsire @ Sitrus Berry
+Ability: Poison Point
+Level: 50
+EVs: 160 Def / 160 SpD
+- Poison Jab
+- Toxic Spikes
+- Earthquake
+- Megahorn
+
+Forretress @ Silk Scarf
+Ability: Sturdy
+Level: 52
+EVs: 252 HP / 58 SpD
+- Protect
+- Explosion
+- Spikes
+- Iron Head
+
+Muk @ Bright Powder
+Ability: Stench
+Level: 51
+EVs: 252 Atk / 68 Spe
+- Minimize
+- Screech
+- Gunk Shot
+- Toxic
+
+Weezing @ Poison Barb
+Ability: Levitate
+Level: 51
+EVs: 252 HP / 68 Spe
+- Will-O-Wisp
+- Toxic
+- Sludge Bomb
+- Explosion
+
+Crobat @ Leftovers
+Ability: Inner Focus
+Level: 53
+EVs: 252 HP / 68 Atk
+- Double-Edge
+- Poison Jab
+- Super Fang
+- Toxic
+
+
+=== Bruno ===
+
+Hitmontop @ Quick Claw
+Ability: Intimidate
+Level: 51
+EVs: 176 Atk / 176 Spe
+- Pursuit
+- Close Combat
+- Dig
+- Protect
+
+Sneasler @ Silver Powder
+Ability: Pressure
+Level: 53
+EVs: 176 Atk / 176 Spe
+- Swords Dance
+- X-Scissor
+- Close Combat
+- Gunk Shot
+
+Hitmonlee @ Focus Band
+Ability: Limber
+Level: 51
+EVs: 176 Atk / 176 Spe
+- Sucker Punch
+- Double Kick
+- High Jump Kick
+- Foresight
+
+Hitmonchan @ Never-Melt Ice
+Ability: Keen Eye
+Level: 51
+EVs: 176 Atk / 176 Spe
+- Thunder Punch
+- Ice Punch
+- Poison Jab
+- Mach Punch
+
+Onix @ Hard Stone
+Ability: Rock Head
+Level: 53
+EVs: 100 HP / 252 Atk
+- Body Slam
+- Earthquake
+- Crunch
+- Rock Slide
+
+Machamp @ Leftovers
+Ability: Guts
+Level: 55
+EVs: 100 HP / 252 Atk
+- Rock Slide
+- Foresight
+- Cross Chop
+- Bulk Up
+
+
+=== [gen9] Polished Crystal/Karen ===
+
+Umbreon (F) @ Leftovers
+Ability: Synchronize
+Level: 53
+Tera Type: Dark
+EVs: 252 HP / 132 Def
+- Mud-Slap
+- Confuse Ray
+- Feint Attack
+- Mean Look
+
+Persian-Alola (F) @ Pink Bow
+Ability: Fur Coat
+Level: 53
+Tera Type: Dark
+EVs: 252 HP / 132 Atk
+- Night Slash
+- Feint Attack
+- Screech
+- Play Rough
+
+Weavile (F) @ King's Rock
+Ability: Pressure
+Level: 54
+Tera Type: Dark
+EVs: 252 Atk / 132 Spe
+- Swords Dance
+- Screech
+- Night Slash
+- Ice Punch
+
+Gengar (F) @ Spell Tag
+Ability: Cursed Body
+Level: 55
+Tera Type: Ghost
+EVs: 248 SpA / 132 Spe
+- Shadow Ball
+- Will-O-Wisp
+- Curse
+- Destiny Bond
+
+Honchkrow (F) @ Black Glasses
+Ability: Insomnia
+Level: 55
+Tera Type: Dark
+- Drill Peck
+- Sucker Punch
+- Pursuit
+- Brave Bird
+
+Houndoom (F) @ Charcoal
+Ability: Early Bird
+Level: 57
+Tera Type: Dark
+- Roar
+- Pursuit
+- Flamethrower
+- Dark Pulse
+
+
+=== Lance ===
+
+Gyarados (M) @ Life Orb
+Ability: Intimidate
+Level: 57
+EVs: 164 Atk / 252 Spe
+Jolly Nature
+- Dragon Dance
+- Fly
+- Waterfall
+- Earthquake
+
+Dragonite @ Wide Lens
+Ability: Inner Focus
+Level: 58
+EVs: 164 SpA / 252 Spe
+Modest Nature
+- Fire Blast
+- Blizzard
+- Thunder
+- Hyper Beam
+
+Kingdra (M) @ Scope Lens
+Ability: Sniper
+Level: 58
+EVs: 164 SpA / 252 Spe
+Modest Nature
+- Focus Energy
+- Dragon Pulse
+- Surf
+- Hyper Beam
+
+Aerodactyl (M) @ King's Rock
+Ability: Tough Claws
+Level: 57
+EVs: 164 Atk / 252 Spe
+Adamant Nature
+- Aerial Ace
+- Ancient Power
+- Rock Slide
+- Giga Impact
+
+Charizard (M) @ Wise Glasses
+Ability: Solar Power
+Level: 57
+Adamant Nature
+- Flamethrower
+- Hyper Beam
+- Focus Blast
+- Dragon Pulse
+
+Dragonite (M) @ Leftovers
+Ability: Multiscale
+Level: 60
+Shiny: Yes
+EVs: 252 HP / 164 Atk
+Adamant Nature
+- Substitute
+- Dragon Dance
+- Fly
+- Extreme Speed
+
+
+=== Falkner Rematch ===
+
+Noctowl @ Twisted Spoon
+Ability: Insomnia
+Level: 73
+- Air Slash
+- Psychic
+- Hypnosis
+- Dream Eater
+
+Gliscor @ Scope Lens
+Ability: Hyper Cutter
+Level: 70
+- Swords Dance
+- Earthquake
+- X-Scissor
+- Night Slash
+
+Dodrio @ Silk Scarf
+Ability: Run Away
+Level: 72
+- Drill Peck
+- Bulldoze
+- Pursuit
+- Brave Bird
+
+Togekiss @ Leftovers
+Ability: Hustle
+Level: 70
+- Ancient Power
+- Hurricane
+- Nasty Plot
+- Soft-Boiled
+
+Honchkrow @ Black Glasses
+Ability: Insomnia
+Level: 72
+- Brave Bird
+- Night Slash
+- Sucker Punch
+- Confuse Ray
+
+Pidgeot @ Sharp Beak
+Ability: Keen Eye
+Level: 75
+- Hurricane
+- Hyper Beam
+- Steel Wing
+- Roost
+
+
+=== Bugsy Rematch ===
+
+Heracross (M) @ Black Belt
+Ability: Swarm
+Level: 73
+- Megahorn
+- Cross Chop
+- Rock Smash
+- Stone Edge
+
+Ledian (F) @ King's Rock
+Ability: Swarm
+Level: 71
+- Reflect
+- Light Screen
+- Bug Buzz
+- Ice Punch
+
+Yanmega (F) @ Quick Claw
+Ability: Speed Boost
+Level: 70
+- Bug Buzz
+- Air Slash
+- Ancient Power
+- Dragon Pulse
+
+Parasect (M) @ Leftovers
+Ability: Effect Spore
+Level: 72
+- Spore
+- Moonlight
+- Seed Bomb
+- X-Scissor
+
+Pinsir (M) @ Scope Lens
+Ability: Hyper Cutter
+Level: 75
+- Megahorn
+- Swords Dance
+- Close Combat
+- Earthquake
+
+Scyther (F) @ Eviolite
+Ability: Swarm
+Level: 75
+- Swords Dance
+- Night Slash
+- X-Scissor
+- Aerial Ace
+
+
+=== Morty Rematch ===
+
+Gengar (M)
+Ability: Levitate
+Level: 72
+- Will-O-Wisp
+- Shadow Ball
+- Focus Blast
+- Substitute
+
+Ninetales (M) @ Charcoal
+Ability: Flash Fire
+Level: 70
+- Nasty Plot
+- Shadow Ball
+- Flamethrower
+- Will-O-Wisp
+
+Marowak-Alola (M) @ Thick Club
+Ability: Cursed Body
+Level: 71
+- Bonemerang
+- Stone Edge
+- Ice Punch
+- Shadow Claw
+
+Mismagius (M) @ Pink Bow
+Ability: Levitate
+Level: 73
+- Dazzling Gleam
+- Shadow Ball
+- Nasty Plot
+- Thunderbolt
+
+Noctowl (M) @ Sharp Beak
+Ability: Insomnia
+Happiness: 74
+- Moonblast
+- Air Slash
+- Shadow Ball
+- Reflect
+
+Gengar (M) @ Spell Tag
+Ability: Levitate
+Level: 75
+- Nasty Plot
+- Shadow Ball
+- Thunderbolt
+- Destiny Bond
+
+
+=== Whitney Rematch ===
+
+Stantler (F) @ Light Clay
+Ability: Intimidate
+Level: 71
+- Reflect
+- Light Screen
+- Double-Edge
+- Zen Headbutt
+
+Clefable (F) @ Pink Bow
+Ability: Cute Charm
+Level: 72
+- Calm Mind
+- Moonblast
+- Soft-Boiled
+- Thunder Wave
+
+Ursaring (F) @ Black Belt
+Ability: Guts
+Level: 70
+- Swords Dance
+- Cross Chop
+- Crunch
+- Play Rough
+
+Wigglytuff (F) @ Leftovers
+Ability: Cute Charm
+Level: 72
+- Focus Blast
+- Hyper Voice
+- Dazzling Gleam
+- Ice Beam
+
+Tauros @ Silk Scarf
+Ability: Intimidate
+Level: 74
+- Bulk Up
+- Earthquake
+- Strength
+- Iron Tail
+
+Miltank @ Bright Powder
+Ability: Scrappy
+Level: 75
+- Defense Curl
+- Rollout
+- Milk Drink
+- Body Slam
+
+
+=== Chuck Rematch ===
+
+Annihilape (M) @ Dragon Fang
+Ability: Vital Spirit
+Level: 70
+- Earthquake
+- Stone Edge
+- Outrage
+- Cross Chop
+
+Sirfetch’d (M) @ Leek
+Ability: Steadfast
+Level: 73
+- Close Combat
+- Brave Bird
+- Night Slash
+- Poison Jab
+
+Hitmonchan @ Never-Melt Ice
+Ability: Iron Fist
+Level: 72
+- Thunder Punch
+- Ice Punch
+- Fire Punch
+- Mach Punch
+
+Hitmonlee @ Quick Claw
+Ability: Reckless
+Level: 72
+- Sucker Punch
+- Bulk Up
+- Reversal
+- High Jump Kick
+
+Hitmontop @ King's Rock
+Ability: Intimidate
+Level: 72
+- Rapid Spin
+- Toxic
+- Close Combat
+- Sucker Punch
+
+Poliwrath (M) @ Leftovers
+Ability: Water Absorb
+Level: 75
+- Waterfall
+- Bulk Up
+- Ice Punch
+- Cross Chop
+
+
+=== Jasmine Rematch ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+Level: 74
+- Spikes
+- Screech
+- Drill Peck
+- Steel Wing
+
+Magnezone @ Miracle Seed
+Ability: Magnet Pull
+Level: 72
+IVs: 30 Atk
+- Thunderbolt
+- Hidden Power [Grass]
+- Flash Cannon
+- Explosion
+
+Forretress @ Soft Sand
+Ability: Sturdy
+Level: 73
+IVs: 0 Spe
+- Earthquake
+- Gyro Ball
+- Explosion
+- Spikes
+
+Rhyperior @ Silver Powder
+Ability: Lightning Rod
+Level: 72
+- Earthquake
+- Stone Edge
+- Megahorn
+- Iron Head
+
+Scizor @ Metal Coat
+Ability: Swarm
+Level: 73
+- Swords Dance
+- Bullet Punch
+- Pursuit
+- Iron Head
+
+Steelix @ Leftovers
+Ability: Rock Head
+Level: 75
+- Earthquake
+- Rock Slide
+- Crunch
+- Iron Head
+
+
+=== Pryce Rematch ===
+
+Dewgong @ Focus Band
+Ability: Thick Fat
+Level: 73
+- Protect
+- Toxic
+- Surf
+- Ice Beam
+
+Cloyster @ King's Rock
+Ability: Shell Armor
+Level: 73
+- Spikes
+- Surf
+- Explosion
+- Icicle Crash
+
+Weavile @ King's Rock
+Ability: Pressure
+Level: 72
+- Swords Dance
+- Icicle Crash
+- Slash
+- Crunch
+
+Glaceon @ Never-Melt Ice
+Ability: Snow Cloak
+Level: 71
+- Ice Beam
+- Hidden Power [Ground]
+- Barrier
+- Baton Pass
+
+Lapras @ Leftovers
+Ability: Water Absorb
+Level: 73
+- Sing
+- Toxic
+- Ice Beam
+- Thunderbolt
+
+Mamoswine @ Hard Stone
+Ability: Oblivious
+Level: 75
+- Earthquake
+- Avalanche
+- Stone Edge
+- Ancient Power
+
+
+=== Clair Rematch ===
+
+Gyarados (F) @ Bright Powder
+Ability: Intimidate
+Level: 72
+- Dragon Dance
+- Waterfall
+- Fly
+- Earthquake
+
+Exeggutor-Alola (F) @ Lum Berry
+Ability: Harvest
+Level: 74
+- Rest
+- Sleep Powder
+- Giga Drain
+- Dragon Pulse
+
+Dragonite (F) @ Leftovers
+Ability: Inner Focus
+Level: 73
+- Outrage
+- Extreme Speed
+- Fire Punch
+- Earthquake
+
+Ampharos (F) @ Dragon Fang
+Ability: Static
+Level: 73
+- Thunder Wave
+- Confuse Ray
+- Thunderbolt
+- Dragon Pulse
+
+Dragonair (F) @ Eviolite
+Ability: Shed Skin
+Level: 74
+- Dragon Dance
+- Extreme Speed
+- Outrage
+- Aqua Tail
+
+Kingdra (F) @ Chesto Berry
+Ability: Sniper
+Level: 75
+- Dragon Dance
+- Waterfall
+- Outrage
+- Rest
+
+
+=== Will Rematch ===
+
+Wyrdeer @ Twisted Spoon
+Ability: Intimidate
+Level: 67
+- Shadow Ball
+- Megahorn
+- Earthquake
+- Psychic
+
+Jynx @ Bright Powder
+Ability: Oblivious
+Level: 68
+- Nasty Plot
+- Draining Kiss
+- Ice Beam
+- Psychic
+
+Exeggutor @ Miracle Seed
+Ability: Chlorophyll
+Level: 68
+- Reflect
+- Giga Drain
+- Sleep Powder
+- Psychic
+
+Alakazam @ Lum Berry
+Ability: Synchronize
+Level: 69
+IVs: 1 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Hidden Power [Fighting]
+- Recover
+- Shadow Ball
+- Psychic
+
+Slowbro @ Wise Glasses
+Ability: Oblivious
+Level: 69
+- Surf
+- Psychic
+- Thunder Wave
+- Rest
+
+Xatu @ Leftovers
+Ability: Synchronize
+Level: 70
+- Quick Attack
+- Future Sight
+- Confuse Ray
+- Psychic
+
+
+=== Koga Rematch ===
+
+Tentacruel (M) @ Wise Glasses
+Ability: Clear Body
+Level: 69
+- Power Whip
+- Ice Beam
+- Surf
+- Sludge Bomb
+
+Forretress (M) @ Silk Scarf
+Ability: Sturdy
+Level: 71
+- Protect
+- Toxic
+- Explosion
+- Spikes
+
+Arbok (M) @ Soft Sand
+Ability: Intimidate
+Level: 69
+- Sludge Bomb
+- Glare
+- Earthquake
+- Screech
+
+Muk (M) @ Bright Powder
+Ability: Stench
+Level: 70
+- Minimize
+- Fire Blast
+- Gunk Shot
+- Toxic
+
+Weezing (M) @ Magnet
+Ability: Levitate
+Level: 71
+- Will-O-Wisp
+- Thunder
+- Sludge Bomb
+- Explosion
+
+Crobat (M) @ Leftovers
+Ability: Inner Focus
+Level: 72
+- Screech
+- Toxic
+- Crunch
+- Aerial Ace
+
+
+=== Bruno Rematch ===
+
+Hitmontop @ Quick Claw
+Ability: Intimidate
+Level: 70
+- Bulk Up
+- Sucker Punch
+- Counter
+- High Jump Kick
+
+Sneasler @ Silver Powder
+Ability: Pressure
+Level: 71
+- Swords Dance
+- X-Scissor
+- Close Combat
+- Gunk Shot
+
+Hitmonlee @ Focus Band
+Ability: Limber
+Level: 70
+- Bulk Up
+- Sucker Punch
+- High Jump Kick
+- Reversal
+
+Hitmonchan @ Never-Melt Ice
+Ability: Keen Eye
+Level: 70
+- Thunder Punch
+- Ice Punch
+- Poison Jab
+- Mach Punch
+
+Steelix @ Leftovers
+Ability: Rock Head
+Level: 72
+- Curse
+- Earthquake
+- Stone Edge
+- Iron Head
+
+Machamp @ Muscle Band
+Ability: Guts
+Level: 74
+- Bulk Up
+- Stone Edge
+- Body Slam
+- Cross Chop
+
+
+=== Karen Rematch ===
+
+Umbreon @ Leftovers
+Ability: Synchronize
+Level: 71
+- Charm
+- Moonlight
+- Pursuit
+- Toxic
+
+Weavile @ King's Rock
+Ability: Pressure
+Level: 72
+- Swords Dance
+- Screech
+- Slash
+- Ice Punch
+
+Gengar @ Magnet
+Ability: Cursed Body
+Level: 74
+- Hypnosis
+- Thunder
+- Shadow Ball
+- Destiny Bond
+
+Honchkrow @ Black Glasses
+Ability: Insomnia
+Level: 73
+- Drill Peck
+- Sucker Punch
+- Night Slash
+- Brave Bird
+
+Tyranitar @ Soft Sand
+Ability: Sand Stream
+Level: 74
+- Earthquake
+- Crunch
+- Stone Edge
+- Pursuit
+
+Houndoom @ Wise Glasses
+Ability: Early Bird
+Level: 76
+- Roar
+- Nasty Plot
+- Fire Blast
+- Dark Pulse
+
+
+=== Lance Rematch ===
+
+Gyarados (M) @ Life Orb
+Ability: Intimidate
+Level: 75
+Jolly Nature
+- Dragon Dance
+- Fly
+- Waterfall
+- Earthquake
+
+Exeggutor-Alola (M) @ Lum Berry
+Ability: Harvest
+Level: 77
+Modest Nature
+- Giga Drain
+- Dragon Pulse
+- Flamethrower
+- Sludge Bomb
+
+Kingdra (M) @ Choice Specs
+Ability: Swift Swim
+Level: 77
+Modest Nature
+- Hydro Pump
+- Scald
+- Ice Beam
+- Dragon Pulse
+
+Aerodactyl (M) @ Choice Band
+Ability: Tough Claws
+Level: 76
+Adamant Nature
+- Stone Edge
+- Brave Bird
+- Iron Head
+- Crunch
+
+Charizard (M) @ Leftovers
+Ability: Tough Claws
+Level: 75
+Adamant Nature
+- Dragon Dance
+- Outrage
+- Flare Blitz
+- Roost
+
+Dragonite (M) @ Weakness Policy
+Ability: Multiscale
+Level: 80
+Shiny: Yes
+Adamant Nature
+- Dragon Dance
+- Extreme Speed
+- Outrage
+- Iron Head
