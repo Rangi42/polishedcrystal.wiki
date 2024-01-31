@@ -25,3 +25,4 @@
 - [[Utilities]]
 - [[Wild Encounters]]
 - [[Wonder Trade]]
+- [[Trainers]]
