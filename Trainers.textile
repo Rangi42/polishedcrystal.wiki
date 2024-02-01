@@ -1,1294 +1,896 @@
-=== Falkner ===
-
-Pidgey
-Ability: Keen Eye
-Level: 11
-EVs: 32 HP
-- Tackle
-- Gust
-- Mud-Slap
-
-Hoothoot
-Ability: Insomnia
-Level: 11
-EVs: 32 HP
-- Tackle
-- Hypnosis
-- Peck
-- Confusion
-
-Pidgeotto @ Pecha Berry
-Ability: Keen Eye
-Level: 13
-EVs: 32 HP
-- Gust
-- Mud-Slap
-- Quick Attack
-- Roost
-
-
-=== Bugsy ===
-
-Butterfree (M)
-Ability: Compound Eyes
-Level: 14
-EVs: 32 SpA / 32 Spe
-- Tackle
-- Poison Powder
-- Sleep Powder
-- Confusion
-
-Beedrill (M)
-Ability: Swarm
-Level: 14
-- Poison Sting
-- String Shot
-- Defense Curl
-- Fury Attack
-
-Yanma (F)
-Ability: Speed Boost
-Level: 14
-EVs: 64 Atk
-- Foresight
-- Quick Attack
-- Double Team
-- Sonic Boom
-
-Scyther (F)
-Ability: Swarm
-Level: 17
-EVs: 64 Atk
-- Quick Attack
-- Leer
-- Pursuit
-- U-turn
-
-
-=== Whitney ===
-
-Clefairy (F)
-Ability: Cute Charm
-Level: 19
-EVs: 96 HP
-- Metronome
-- Disarming Voice
-- Double Slap
-- Attract
-
-Teddiursa (F)
-Ability: Pickup
-Level: 20
-EVs: 32 HP / 32 Atk / 32 Spe
-- Scratch
-- Attract
-- Lick
-- Feint Attack
-
-Munchlax (F)
-Ability: Pickup
-Level: 19
-EVs: 64 Def / 32 SpD
-- Attract
-- Metronome
-- Defense Curl
-- Rollout
-
-Miltank @ Lum Berry
-Ability: Thick Fat
-Level: 21
-EVs: 48 Atk / 48 Spe
-- Defense Curl
-- Stomp
-- Milk Drink
-- Rollout
-
-
-=== Morty ===
-
-Haunter (M)
-Ability: Levitate
-Level: 24
-EVs: 64 Atk / 64 Spe
-- Hypnosis
-- Ice Punch
-- Night Shade
-- Shadow Claw
-
-Noctowl (M)
-Ability: Insomnia
-Level: 24
-EVs: 64 HP / 64 Spe
-- Hypnosis
-- Foresight
-- Confusion
-- Hex
-
-Misdreavus (M)
-Ability: Levitate
-Level: 25
-EVs: 64 SpA / 64 Spe
-- Disarming Voice
-- Dark Pulse
-- Nasty Plot
-- Shadow Ball
-
-Gengar (M) @ Wide Lens
-Ability: Levitate
-Level: 26
-EVs: 64 SpA / 64 Spe
-- Hypnosis
-- Thunderbolt
-- Shadow Ball
-- Dream Eater
-
-
-=== Chuck ===
-
-Primeape (M)
-Ability: Vital Spirit
-Level: 30
-EVs: 160 Atk
-- Karate Chop
-- Seismic Toss
-- Screech
-- Dynamic Punch
-
-Farfetch’d-Galar (M)
-Ability: Steadfast
-Level: 29
-EVs: 160 Atk
-- Reversal
-- Body Slam
-- Feint Attack
-- Swords Dance
-
-Hitmontop
-Ability: Intimidate
-Level: 28
-EVs: 160 Atk
-- Bulk Up
-- Sucker Punch
-- Double Kick
-- Rapid Spin
-
-Poliwrath (M) @ Zoom Lens
-Ability: Water Absorb
-Level: 31
-- Ice Punch
-- Hypnosis
-- Waterfall
-- Dynamic Punch
-
-
-=== Jasmine ===
-
-Skarmory
-Ability: Keen Eye
-Level: 34
-EVs: 192 HP
-- Mud-Slap
-- Drill Peck
-- Spikes
-- Steel Wing
-
-Magneton
-Ability: Magnet Pull
-Level: 33
-EVs: 192 HP
-- Supersonic
-- Thunder Wave
-- Thunderbolt
-- Tri Attack
-
-Forretress
-Ability: Sturdy
-Level: 34
-EVs: 192 HP
-IVs: 0 Spe
-- Spikes
-- Gyro Ball
-- Defense Curl
-- Rollout
-
-Scizor
-Ability: Swarm
-Level: 33
-EVs: 192 HP
-- Pursuit
-- Aerial Ace
-- Metal Claw
-- Slash
-
-Steelix @ Leftovers
-Ability: Rock Head
-Level: 37
-EVs: 192 HP
-- Body Slam
-- Screech
-- Rock Slide
-- Iron Tail
-
-
-=== Pryce ===
-
-Dewgong @ Chesto Berry
-Ability: Thick Fat
-Level: 39
-EVs: 224 HP
-- Waterfall
-- Rest
-- Rain Dance
-- Aurora Beam
-
-Sneasel
-Ability: Inner Focus
-Level: 38
-EVs: 224 Atk
-- Swords Dance
-- Icicle Crash
-- Screech
-- Slash
-
-Cloyster
-Ability: Shell Armor
-Level: 38
-EVs: 224 HP
-- Defense Curl
-- Supersonic
-- Water Pulse
-- Ice Shard
-
-Lapras
-Ability: Water Absorb
-Level: 40
-EVs: 224 HP
-- Sing
-- Confuse Ray
-- Ancient Power
-- Ice Beam
-
-Mamoswine @ Sitrus Berry
-Ability: Oblivious
-Level: 42
-EVs: 224 Atk
-- Magnitude
-- Ancient Power
-- Avalanche
-- Fury Attack
-
-
-=== Clair ===
-
-Gyarados (F)
-Ability: Intimidate
-Level: 43
-EVs: 4 Atk / 252 Spe
-- Crunch
-- Thrash
-- Dragon Pulse
-- Aqua Tail
-
-Yanmega (F)
-Ability: Speed Boost
-Level: 45
-EVs: 4 HP / 252 SpA
-- Double Team
-- Supersonic
-- Ancient Power
-- Dragon Pulse
-
-Ampharos (F)
-Ability: Static
-Level: 44
-EVs: 128 HP / 128 SpA
-- Thunder Wave
-- Confuse Ray
-- Thunderbolt
-- Dragon Pulse
-
-Dragonair (F)
-Ability: Shed Skin
-Level: 44
-EVs: 128 HP / 128 SpA
-- Thunder Wave
-- Thunderbolt
-- Ice Beam
-- Dragon Pulse
-
-Kingdra (F) @ Shell Bell
-Ability: Sniper
-Level: 47
-EVs: 252 SpA / 4 Spe
-- Smokescreen
-- Hyper Beam
-- Dragon Pulse
-- Surf
-
-
-=== Will ===
-
-Wyrdeer @ Twisted Spoon
-Ability: Intimidate
-Level: 48
-EVs: 252 HP / 36 Spe
-- Psychic
-- Shadow Ball
-- Calm Mind
-- Hypnosis
-
-Jynx @ Bright Powder
-Ability: Oblivious
-Level: 49
-EVs: 144 SpA / 144 Spe
-- Nasty Plot
-- Draining Kiss
-- Ice Beam
-- Psychic
-
-Exeggutor @ Miracle Seed
-Ability: Chlorophyll
-Level: 50
-EVs: 144 HP / 144 SpA
-- Reflect
-- Leech Seed
-- Seed Bomb
-- Psychic
-
-Alakazam @ Lum Berry
-Ability: Synchronize
-Level: 50
-EVs: 144 HP / 144 SpA
-- Calm Mind
-- Recover
-- Light Screen
-- Psychic
-
-Slowbro @ Sitrus Berry
-Ability: Oblivious
-Level: 49
-EVs: 144 HP / 144 SpD
-- Surf
-- Calm Mind
-- Body Slam
-- Psychic
-
-Xatu @ Leftovers
-Ability: Synchronize
-Level: 51
-EVs: 4 HP / 252 SpA
-- Quick Attack
-- Confuse Ray
-- Psychic
-- Future Sight
-
-
-=== Koga ===
-
-Venomoth @ Silver Powder
-Ability: Shield Dust
-Level: 50
-EVs: 252 SpA / 68 Spe
-- Supersonic
-- Bug Buzz
-- Psychic
-- Toxic
-
-Clodsire @ Sitrus Berry
-Ability: Poison Point
-Level: 50
-EVs: 160 Def / 160 SpD
-- Poison Jab
-- Toxic Spikes
-- Earthquake
-- Megahorn
-
-Forretress @ Silk Scarf
-Ability: Sturdy
-Level: 52
-EVs: 252 HP / 58 SpD
-- Protect
-- Explosion
-- Spikes
-- Iron Head
-
-Muk @ Bright Powder
-Ability: Stench
-Level: 51
-EVs: 252 Atk / 68 Spe
-- Minimize
-- Screech
-- Gunk Shot
-- Toxic
-
-Weezing @ Poison Barb
-Ability: Levitate
-Level: 51
-EVs: 252 HP / 68 Spe
-- Will-O-Wisp
-- Toxic
-- Sludge Bomb
-- Explosion
-
-Crobat @ Leftovers
-Ability: Inner Focus
-Level: 53
-EVs: 252 HP / 68 Atk
-- Double-Edge
-- Poison Jab
-- Super Fang
-- Toxic
-
-
-=== Bruno ===
-
-Hitmontop @ Quick Claw
-Ability: Intimidate
-Level: 51
-EVs: 176 Atk / 176 Spe
-- Pursuit
-- Close Combat
-- Dig
-- Protect
-
-Sneasler @ Silver Powder
-Ability: Pressure
-Level: 53
-EVs: 176 Atk / 176 Spe
-- Swords Dance
-- X-Scissor
-- Close Combat
-- Gunk Shot
-
-Hitmonlee @ Focus Band
-Ability: Limber
-Level: 51
-EVs: 176 Atk / 176 Spe
-- Sucker Punch
-- Double Kick
-- High Jump Kick
-- Foresight
-
-Hitmonchan @ Never-Melt Ice
-Ability: Keen Eye
-Level: 51
-EVs: 176 Atk / 176 Spe
-- Thunder Punch
-- Ice Punch
-- Poison Jab
-- Mach Punch
-
-Onix @ Hard Stone
-Ability: Rock Head
-Level: 53
-EVs: 100 HP / 252 Atk
-- Body Slam
-- Earthquake
-- Crunch
-- Rock Slide
-
-Machamp @ Leftovers
-Ability: Guts
-Level: 55
-EVs: 100 HP / 252 Atk
-- Rock Slide
-- Foresight
-- Cross Chop
-- Bulk Up
-
-
-=== [gen9] Polished Crystal/Karen ===
-
-Umbreon (F) @ Leftovers
-Ability: Synchronize
-Level: 53
-Tera Type: Dark
-EVs: 252 HP / 132 Def
-- Mud-Slap
-- Confuse Ray
-- Feint Attack
-- Mean Look
-
-Persian-Alola (F) @ Pink Bow
-Ability: Fur Coat
-Level: 53
-Tera Type: Dark
-EVs: 252 HP / 132 Atk
-- Night Slash
-- Feint Attack
-- Screech
-- Play Rough
-
-Weavile (F) @ King's Rock
-Ability: Pressure
-Level: 54
-Tera Type: Dark
-EVs: 252 Atk / 132 Spe
-- Swords Dance
-- Screech
-- Night Slash
-- Ice Punch
-
-Gengar (F) @ Spell Tag
-Ability: Cursed Body
-Level: 55
-Tera Type: Ghost
-EVs: 248 SpA / 132 Spe
-- Shadow Ball
-- Will-O-Wisp
-- Curse
-- Destiny Bond
-
-Honchkrow (F) @ Black Glasses
-Ability: Insomnia
-Level: 55
-Tera Type: Dark
-- Drill Peck
-- Sucker Punch
-- Pursuit
-- Brave Bird
-
-Houndoom (F) @ Charcoal
-Ability: Early Bird
-Level: 57
-Tera Type: Dark
-- Roar
-- Pursuit
-- Flamethrower
-- Dark Pulse
-
-
-=== Lance ===
-
-Gyarados (M) @ Life Orb
-Ability: Intimidate
-Level: 57
-EVs: 164 Atk / 252 Spe
-Jolly Nature
-- Dragon Dance
-- Fly
-- Waterfall
-- Earthquake
-
-Dragonite @ Wide Lens
-Ability: Inner Focus
-Level: 58
-EVs: 164 SpA / 252 Spe
-Modest Nature
-- Fire Blast
-- Blizzard
-- Thunder
-- Hyper Beam
-
-Kingdra (M) @ Scope Lens
-Ability: Sniper
-Level: 58
-EVs: 164 SpA / 252 Spe
-Modest Nature
-- Focus Energy
-- Dragon Pulse
-- Surf
-- Hyper Beam
-
-Aerodactyl (M) @ King's Rock
-Ability: Tough Claws
-Level: 57
-EVs: 164 Atk / 252 Spe
-Adamant Nature
-- Aerial Ace
-- Ancient Power
-- Rock Slide
-- Giga Impact
-
-Charizard (M) @ Wise Glasses
-Ability: Solar Power
-Level: 57
-Adamant Nature
-- Flamethrower
-- Hyper Beam
-- Focus Blast
-- Dragon Pulse
-
-Dragonite (M) @ Leftovers
-Ability: Multiscale
-Level: 60
-Shiny: Yes
-EVs: 252 HP / 164 Atk
-Adamant Nature
-- Substitute
-- Dragon Dance
-- Fly
-- Extreme Speed
-
-
-=== Falkner Rematch ===
-
-Noctowl @ Twisted Spoon
-Ability: Insomnia
-Level: 73
-- Air Slash
-- Psychic
-- Hypnosis
-- Dream Eater
-
-Gliscor @ Scope Lens
-Ability: Hyper Cutter
-Level: 70
-- Swords Dance
-- Earthquake
-- X-Scissor
-- Night Slash
-
-Dodrio @ Silk Scarf
-Ability: Run Away
-Level: 72
-- Drill Peck
-- Bulldoze
-- Pursuit
-- Brave Bird
-
-Togekiss @ Leftovers
-Ability: Hustle
-Level: 70
-- Ancient Power
-- Hurricane
-- Nasty Plot
-- Soft-Boiled
-
-Honchkrow @ Black Glasses
-Ability: Insomnia
-Level: 72
-- Brave Bird
-- Night Slash
-- Sucker Punch
-- Confuse Ray
-
-Pidgeot @ Sharp Beak
-Ability: Keen Eye
-Level: 75
-- Hurricane
-- Hyper Beam
-- Steel Wing
-- Roost
-
-
-=== Bugsy Rematch ===
-
-Heracross (M) @ Black Belt
-Ability: Swarm
-Level: 73
-- Megahorn
-- Cross Chop
-- Rock Smash
-- Stone Edge
-
-Ledian (F) @ King's Rock
-Ability: Swarm
-Level: 71
-- Reflect
-- Light Screen
-- Bug Buzz
-- Ice Punch
-
-Yanmega (F) @ Quick Claw
-Ability: Speed Boost
-Level: 70
-- Bug Buzz
-- Air Slash
-- Ancient Power
-- Dragon Pulse
-
-Parasect (M) @ Leftovers
-Ability: Effect Spore
-Level: 72
-- Spore
-- Moonlight
-- Seed Bomb
-- X-Scissor
-
-Pinsir (M) @ Scope Lens
-Ability: Hyper Cutter
-Level: 75
-- Megahorn
-- Swords Dance
-- Close Combat
-- Earthquake
-
-Scyther (F) @ Eviolite
-Ability: Swarm
-Level: 75
-- Swords Dance
-- Night Slash
-- X-Scissor
-- Aerial Ace
-
-
-=== Morty Rematch ===
-
-Gengar (M)
-Ability: Levitate
-Level: 72
-- Will-O-Wisp
-- Shadow Ball
-- Focus Blast
-- Substitute
-
-Ninetales (M) @ Charcoal
-Ability: Flash Fire
-Level: 70
-- Nasty Plot
-- Shadow Ball
-- Flamethrower
-- Will-O-Wisp
-
-Marowak-Alola (M) @ Thick Club
-Ability: Cursed Body
-Level: 71
-- Bonemerang
-- Stone Edge
-- Ice Punch
-- Shadow Claw
-
-Mismagius (M) @ Pink Bow
-Ability: Levitate
-Level: 73
-- Dazzling Gleam
-- Shadow Ball
-- Nasty Plot
-- Thunderbolt
-
-Noctowl (M) @ Sharp Beak
-Ability: Insomnia
-Happiness: 74
-- Moonblast
-- Air Slash
-- Shadow Ball
-- Reflect
-
-Gengar (M) @ Spell Tag
-Ability: Levitate
-Level: 75
-- Nasty Plot
-- Shadow Ball
-- Thunderbolt
-- Destiny Bond
-
-
-=== Whitney Rematch ===
-
-Stantler (F) @ Light Clay
-Ability: Intimidate
-Level: 71
-- Reflect
-- Light Screen
-- Double-Edge
-- Zen Headbutt
-
-Clefable (F) @ Pink Bow
-Ability: Cute Charm
-Level: 72
-- Calm Mind
-- Moonblast
-- Soft-Boiled
-- Thunder Wave
-
-Ursaring (F) @ Black Belt
-Ability: Guts
-Level: 70
-- Swords Dance
-- Cross Chop
-- Crunch
-- Play Rough
-
-Wigglytuff (F) @ Leftovers
-Ability: Cute Charm
-Level: 72
-- Focus Blast
-- Hyper Voice
-- Dazzling Gleam
-- Ice Beam
-
-Tauros @ Silk Scarf
-Ability: Intimidate
-Level: 74
-- Bulk Up
-- Earthquake
-- Strength
-- Iron Tail
-
-Miltank @ Bright Powder
-Ability: Scrappy
-Level: 75
-- Defense Curl
-- Rollout
-- Milk Drink
-- Body Slam
-
-
-=== Chuck Rematch ===
-
-Annihilape (M) @ Dragon Fang
-Ability: Vital Spirit
-Level: 70
-- Earthquake
-- Stone Edge
-- Outrage
-- Cross Chop
-
-Sirfetch’d (M) @ Leek
-Ability: Steadfast
-Level: 73
-- Close Combat
-- Brave Bird
-- Night Slash
-- Poison Jab
-
-Hitmonchan @ Never-Melt Ice
-Ability: Iron Fist
-Level: 72
-- Thunder Punch
-- Ice Punch
-- Fire Punch
-- Mach Punch
-
-Hitmonlee @ Quick Claw
-Ability: Reckless
-Level: 72
-- Sucker Punch
-- Bulk Up
-- Reversal
-- High Jump Kick
-
-Hitmontop @ King's Rock
-Ability: Intimidate
-Level: 72
-- Rapid Spin
-- Toxic
-- Close Combat
-- Sucker Punch
-
-Poliwrath (M) @ Leftovers
-Ability: Water Absorb
-Level: 75
-- Waterfall
-- Bulk Up
-- Ice Punch
-- Cross Chop
-
-
-=== Jasmine Rematch ===
-
-Skarmory @ Leftovers
-Ability: Keen Eye
-Level: 74
-- Spikes
-- Screech
-- Drill Peck
-- Steel Wing
-
-Magnezone @ Miracle Seed
-Ability: Magnet Pull
-Level: 72
-IVs: 30 Atk
-- Thunderbolt
-- Hidden Power [Grass]
-- Flash Cannon
-- Explosion
-
-Forretress @ Soft Sand
-Ability: Sturdy
-Level: 73
-IVs: 0 Spe
-- Earthquake
-- Gyro Ball
-- Explosion
-- Spikes
-
-Rhyperior @ Silver Powder
-Ability: Lightning Rod
-Level: 72
-- Earthquake
-- Stone Edge
-- Megahorn
-- Iron Head
-
-Scizor @ Metal Coat
-Ability: Swarm
-Level: 73
-- Swords Dance
-- Bullet Punch
-- Pursuit
-- Iron Head
-
-Steelix @ Leftovers
-Ability: Rock Head
-Level: 75
-- Earthquake
-- Rock Slide
-- Crunch
-- Iron Head
-
-
-=== Pryce Rematch ===
-
-Dewgong @ Focus Band
-Ability: Thick Fat
-Level: 73
-- Protect
-- Toxic
-- Surf
-- Ice Beam
-
-Cloyster @ King's Rock
-Ability: Shell Armor
-Level: 73
-- Spikes
-- Surf
-- Explosion
-- Icicle Crash
-
-Weavile @ King's Rock
-Ability: Pressure
-Level: 72
-- Swords Dance
-- Icicle Crash
-- Slash
-- Crunch
-
-Glaceon @ Never-Melt Ice
-Ability: Snow Cloak
-Level: 71
-- Ice Beam
-- Hidden Power [Ground]
-- Barrier
-- Baton Pass
-
-Lapras @ Leftovers
-Ability: Water Absorb
-Level: 73
-- Sing
-- Toxic
-- Ice Beam
-- Thunderbolt
-
-Mamoswine @ Hard Stone
-Ability: Oblivious
-Level: 75
-- Earthquake
-- Avalanche
-- Stone Edge
-- Ancient Power
-
-
-=== Clair Rematch ===
-
-Gyarados (F) @ Bright Powder
-Ability: Intimidate
-Level: 72
-- Dragon Dance
-- Waterfall
-- Fly
-- Earthquake
-
-Exeggutor-Alola (F) @ Lum Berry
-Ability: Harvest
-Level: 74
-- Rest
-- Sleep Powder
-- Giga Drain
-- Dragon Pulse
-
-Dragonite (F) @ Leftovers
-Ability: Inner Focus
-Level: 73
-- Outrage
-- Extreme Speed
-- Fire Punch
-- Earthquake
-
-Ampharos (F) @ Dragon Fang
-Ability: Static
-Level: 73
-- Thunder Wave
-- Confuse Ray
-- Thunderbolt
-- Dragon Pulse
-
-Dragonair (F) @ Eviolite
-Ability: Shed Skin
-Level: 74
-- Dragon Dance
-- Extreme Speed
-- Outrage
-- Aqua Tail
-
-Kingdra (F) @ Chesto Berry
-Ability: Sniper
-Level: 75
-- Dragon Dance
-- Waterfall
-- Outrage
-- Rest
-
-
-=== Will Rematch ===
-
-Wyrdeer @ Twisted Spoon
-Ability: Intimidate
-Level: 67
-- Shadow Ball
-- Megahorn
-- Earthquake
-- Psychic
-
-Jynx @ Bright Powder
-Ability: Oblivious
-Level: 68
-- Nasty Plot
-- Draining Kiss
-- Ice Beam
-- Psychic
-
-Exeggutor @ Miracle Seed
-Ability: Chlorophyll
-Level: 68
-- Reflect
-- Giga Drain
-- Sleep Powder
-- Psychic
-
-Alakazam @ Lum Berry
-Ability: Synchronize
-Level: 69
-IVs: 1 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Hidden Power [Fighting]
-- Recover
-- Shadow Ball
-- Psychic
-
-Slowbro @ Wise Glasses
-Ability: Oblivious
-Level: 69
-- Surf
-- Psychic
-- Thunder Wave
-- Rest
-
-Xatu @ Leftovers
-Ability: Synchronize
-Level: 70
-- Quick Attack
-- Future Sight
-- Confuse Ray
-- Psychic
-
-
-=== Koga Rematch ===
-
-Tentacruel (M) @ Wise Glasses
-Ability: Clear Body
-Level: 69
-- Power Whip
-- Ice Beam
-- Surf
-- Sludge Bomb
-
-Forretress (M) @ Silk Scarf
-Ability: Sturdy
-Level: 71
-- Protect
-- Toxic
-- Explosion
-- Spikes
-
-Arbok (M) @ Soft Sand
-Ability: Intimidate
-Level: 69
-- Sludge Bomb
-- Glare
-- Earthquake
-- Screech
-
-Muk (M) @ Bright Powder
-Ability: Stench
-Level: 70
-- Minimize
-- Fire Blast
-- Gunk Shot
-- Toxic
-
-Weezing (M) @ Magnet
-Ability: Levitate
-Level: 71
-- Will-O-Wisp
-- Thunder
-- Sludge Bomb
-- Explosion
-
-Crobat (M) @ Leftovers
-Ability: Inner Focus
-Level: 72
-- Screech
-- Toxic
-- Crunch
-- Aerial Ace
-
-
-=== Bruno Rematch ===
-
-Hitmontop @ Quick Claw
-Ability: Intimidate
-Level: 70
-- Bulk Up
-- Sucker Punch
-- Counter
-- High Jump Kick
-
-Sneasler @ Silver Powder
-Ability: Pressure
-Level: 71
-- Swords Dance
-- X-Scissor
-- Close Combat
-- Gunk Shot
-
-Hitmonlee @ Focus Band
-Ability: Limber
-Level: 70
-- Bulk Up
-- Sucker Punch
-- High Jump Kick
-- Reversal
-
-Hitmonchan @ Never-Melt Ice
-Ability: Keen Eye
-Level: 70
-- Thunder Punch
-- Ice Punch
-- Poison Jab
-- Mach Punch
-
-Steelix @ Leftovers
-Ability: Rock Head
-Level: 72
-- Curse
-- Earthquake
-- Stone Edge
-- Iron Head
-
-Machamp @ Muscle Band
-Ability: Guts
-Level: 74
-- Bulk Up
-- Stone Edge
-- Body Slam
-- Cross Chop
-
-
-=== Karen Rematch ===
-
-Umbreon @ Leftovers
-Ability: Synchronize
-Level: 71
-- Charm
-- Moonlight
-- Pursuit
-- Toxic
-
-Weavile @ King's Rock
-Ability: Pressure
-Level: 72
-- Swords Dance
-- Screech
-- Slash
-- Ice Punch
-
-Gengar @ Magnet
-Ability: Cursed Body
-Level: 74
-- Hypnosis
-- Thunder
-- Shadow Ball
-- Destiny Bond
-
-Honchkrow @ Black Glasses
-Ability: Insomnia
-Level: 73
-- Drill Peck
-- Sucker Punch
-- Night Slash
-- Brave Bird
-
-Tyranitar @ Soft Sand
-Ability: Sand Stream
-Level: 74
-- Earthquake
-- Crunch
-- Stone Edge
-- Pursuit
-
-Houndoom @ Wise Glasses
-Ability: Early Bird
-Level: 76
-- Roar
-- Nasty Plot
-- Fire Blast
-- Dark Pulse
-
-
-=== Lance Rematch ===
-
-Gyarados (M) @ Life Orb
-Ability: Intimidate
-Level: 75
-Jolly Nature
-- Dragon Dance
-- Fly
-- Waterfall
-- Earthquake
-
-Exeggutor-Alola (M) @ Lum Berry
-Ability: Harvest
-Level: 77
-Modest Nature
-- Giga Drain
-- Dragon Pulse
-- Flamethrower
-- Sludge Bomb
-
-Kingdra (M) @ Choice Specs
-Ability: Swift Swim
-Level: 77
-Modest Nature
-- Hydro Pump
-- Scald
-- Ice Beam
-- Dragon Pulse
-
-Aerodactyl (M) @ Choice Band
-Ability: Tough Claws
-Level: 76
-Adamant Nature
-- Stone Edge
-- Brave Bird
-- Iron Head
-- Crunch
-
-Charizard (M) @ Leftovers
-Ability: Tough Claws
-Level: 75
-Adamant Nature
-- Dragon Dance
-- Outrage
-- Flare Blitz
-- Roost
-
-Dragonite (M) @ Weakness Policy
-Ability: Multiscale
-Level: 80
-Shiny: Yes
-Adamant Nature
-- Dragon Dance
-- Extreme Speed
-- Outrage
-- Iron Head
+<p>Unless listed all teams have max EV&#39;s and DV&#39;s. If a value is not max it will be listed. If an Ability is not listed it is randomized.</p>
+
+<h1>Gym Leaders &amp; Elite Four</h1>
+
+<table style="width:1920px">
+	<tbody>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b0/Spr_GS_Falkner.png" /></p>
+
+			<p>Falkner<br />
+			Zephyr Badge<br />
+			Flying type Pok&eacute;mon</p>
+
+			<p>DV&#39;s: All 11</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e4/Spr_2c_016.png" /></p>
+
+			<p>Pidgey (M)<br />
+			Level: 11<br />
+			EVs: 32 HP<br />
+			- Tackle<br />
+			- Gust<br />
+			- Mud-Slap</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/9/92/Spr_2c_163.png" /></p>
+
+			<p>Hoothoot (M)<br />
+			Level: 11<br />
+			EVs: 32 HP<br />
+			- Tackle<br />
+			- Hypnosis<br />
+			- Peck<br />
+			- Confusion</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/89/Spr_2c_017.png" /></p>
+
+			<p>Pidgey (M)<br />
+			Level: 11<br />
+			EVs: 32 HP<br />
+			- Tackle<br />
+			- Gust<br />
+			- Mud-Slap</p>
+			</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/bf/Spr_GS_Bugsy.png" /></p>
+
+			<p>Bugsy<br />
+			Hive Badge<br />
+			Bug type Pok&eacute;mon</p>
+
+			<p>DV&#39;s: All 11</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c4/Spr_2c_012.png" /></p>
+
+			<p>Butterfree (M)<br />
+			Ability: Compound Eyes<br />
+			Level: 14<br />
+			EVs: 32 SpA / 32 Spe<br />
+			- Tackle<br />
+			- Poison Powder<br />
+			- Sleep Powder<br />
+			- Confusion</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/48/Spr_2c_015.png" /></p>
+
+			<p>Beedrill (M)<br />
+			Ability: Swarm<br />
+			Level: 14<br />
+			- Poison Sting<br />
+			- String Shot<br />
+			- Defense Curl<br />
+			- Fury Attack</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/61/Spr_2c_193.png" /></p>
+
+			<p>Yanma (F)<br />
+			Ability: Speed Boost<br />
+			Level: 14<br />
+			EVs: 64 Atk<br />
+			- Foresight<br />
+			- Quick Attack<br />
+			- Double Team<br />
+			- Sonic Boom</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/50/Spr_2c_123.png" /></p>
+
+			<p>Scyther (F)<br />
+			Ability: Swarm<br />
+			Level: 17<br />
+			EVs: 64 Atk<br />
+			- Quick Attack<br />
+			- Leer<br />
+			- Pursuit<br />
+			- U-turn</p>
+			</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/7/7b/Spr_GS_Whitney.png" /></p>
+
+			<p>Whitney<br />
+			Plain Badge<br />
+			Normal type Pok&eacute;mon</p>
+
+			<p>DV&#39;s: All 12</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/82/Spr_2c_035.png" /></p>
+
+			<p>Clefairy (F)<br />
+			Ability: Cute Charm<br />
+			Level: 19<br />
+			EVs: 96 HP<br />
+			- Metronome<br />
+			- Disarming Voice<br />
+			- Double Slap<br />
+			- Attract</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d8/Spr_2c_216.png" /></p>
+
+			<p>Teddiursa (F)<br />
+			Ability: Pickup<br />
+			Level: 20<br />
+			EVs: 32 HP / 32 Atk / 32 Spe<br />
+			- Scratch<br />
+			- Attract<br />
+			- Lick<br />
+			- Feint Attack</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/db/Spr_2c_143.png" /></p>
+
+			<p>Munchlax (F)<br />
+			Ability: Pickup<br />
+			Level: 19<br />
+			EVs: 64 Def / 32 SpD<br />
+			- Attract<br />
+			- Metronome<br />
+			- Defense Curl<br />
+			- Rollout</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b9/Spr_2c_241.png" /></p>
+
+			<p>Miltank @ Lum Berry<br />
+			Ability: Scrappy<br />
+			Level: 21<br />
+			EVs: 48 Atk / 48 Spe<br />
+			- Defense Curl<br />
+			- Stomp<br />
+			- Fresh Snack<br />
+			- Rollout</p>
+			</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/65/Spr_GS_Morty.png" /></p>
+
+			<p>Morty<br />
+			Fog Badge<br />
+			Ghost type Pok&eacute;mon</p>
+
+			<p>DV&#39;s: All 12</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/1/10/Spr_2c_093.png" /></p>
+
+			<p>Haunter (M)<br />
+			Ability: Levitate<br />
+			Level: 24<br />
+			EVs: 64 Atk / 64 Spe<br />
+			- Hypnosis<br />
+			- Ice Punch<br />
+			- Night Shade<br />
+			- Shadow Claw</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/be/Spr_2c_164.png" /></p>
+
+			<p>Noctowl (M)<br />
+			Ability: Insomnia<br />
+			Level: 24<br />
+			EVs: 64 HP / 64 Spe<br />
+			- Hypnosis<br />
+			- Foresight<br />
+			- Confusion<br />
+			- Hex</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/4c/Spr_2c_200.png" /></p>
+
+			<p>Misdreavus (M)<br />
+			Ability: Levitate<br />
+			Level: 25<br />
+			EVs: 64 SpA / 64 Spe<br />
+			- Disarming Voice<br />
+			- Dark Pulse<br />
+			- Nasty Plot<br />
+			- Shadow Ball</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e0/Spr_2c_094.png" /></p>
+
+			<p>Gengar (M) @ Wide Lens<br />
+			Ability: Levitate<br />
+			Level: 26<br />
+			EVs: 64 SpA / 64 Spe<br />
+			- Hypnosis<br />
+			- Thunderbolt<br />
+			- Shadow Ball<br />
+			- Dream Eater</p>
+			</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/cf/Spr_GS_Chuck.png" /></p>
+
+			<p>Chuck<br />
+			Storm Badge<br />
+			Fighting type Pok&eacute;mon</p>
+
+			<p>DV&#39;s: All 13</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e9/Spr_2c_057.png" /></p>
+
+			<p>Primeape (M)<br />
+			Ability: Defiant<br />
+			Level: 30<br />
+			EVs: 160 Atk<br />
+			- Karate Chop<br />
+			- Seismic Toss<br />
+			- Screech<br />
+			- Dynamic Punch</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d9/Spr_2c_083.png" /></p>
+
+			<p>Farfetch&rsquo;d-Galar (M)<br />
+			Ability: Steadfast<br />
+			Level: 29<br />
+			EVs: 160 Atk<br />
+			- Reversal<br />
+			- Body Slam<br />
+			- Feint Attack<br />
+			- Swords Dance</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/29/Spr_2c_237.png" /></p>
+
+			<p>Hitmontop<br />
+			Ability: Intimidate<br />
+			Level: 28<br />
+			EVs: 160 Atk<br />
+			- Bulk Up<br />
+			- Sucker Punch<br />
+			- Double Kick<br />
+			- Rapid Spin</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/a/a8/Spr_2c_062.png" /></p>
+
+			<p>Poliwrath (M) @ Zoom Lens<br />
+			Ability: Water Absorb<br />
+			Level: 31<br />
+			- Ice Punch<br />
+			- Hypnosis<br />
+			- Waterfall<br />
+			- Dynamic Punch</p>
+			</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b8/Spr_GS_Jasmine.png" /></p>
+
+			<p>Jasmine<br />
+			Mineral Badge<br />
+			Steel type Pok&eacute;mon</p>
+
+			<p>DV&#39;s: All 13</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/4f/Spr_2c_227.png" /></p>
+
+			<p>Skarmory (F)<br />
+			Level: 34<br />
+			EVs: 192 HP<br />
+			- Mud-Slap<br />
+			- Drill Peck<br />
+			- Spikes<br />
+			- Steel Wing</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/26/Spr_2c_082.png" /></p>
+
+			<p>Magneton<br />
+			Level: 33<br />
+			EVs: 192 HP<br />
+			- Supersonic<br />
+			- Thunder Wave<br />
+			- Thunderbolt<br />
+			- Tri Attack</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/57/Spr_2c_205.png" /></p>
+
+			<p>Forretress (F)<br />
+			Level: 34<br />
+			EVs: 192 HP<br />
+			IVs: 0 Spe<br />
+			- Spikes<br />
+			- Gyro Ball<br />
+			- Defense Curl<br />
+			- Rollout</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/0/01/Spr_2c_212.png" /></p>
+
+			<p>Scizor (F)<br />
+			Level: 33<br />
+			EVs: 192 HP<br />
+			- Pursuit<br />
+			- Aerial Ace<br />
+			- Metal Claw<br />
+			- Slash</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/ff/Spr_2c_208.png" /></p>
+
+			<p>Steelix (F) @ Leftovers<br />
+			Level: 37<br />
+			EVs: 192 HP<br />
+			- Body Slam<br />
+			- Screech<br />
+			- Rock Slide<br />
+			- Iron Tail</p>
+			</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/66/Spr_GS_Pryce.png" /></p>
+
+			<p>Pryce<br />
+			Glacier Badge<br />
+			Ice type Pok&eacute;mon</p>
+
+			<p>DV&#39;s: All 14</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/4a/Spr_2c_087.png" /></p>
+
+			<p>Dewgong (M) @ Chesto Berry<br />
+			Level: 39<br />
+			EVs: 224 HP<br />
+			- Waterfall<br />
+			- Rest<br />
+			- Rain Dance<br />
+			- Aurora Beam</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c7/Spr_2c_215.png" /></p>
+
+			<p>Sneasel (M)<br />
+			Level: 38<br />
+			EVs: 224 Atk<br />
+			- Swords Dance<br />
+			- Icicle Crash<br />
+			- Screech<br />
+			- Slash</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c0/Spr_2c_091.png" /></p>
+
+			<p>Cloyster (M)<br />
+			Level: 38<br />
+			EVs: 224 HP<br />
+			- Defense Curl<br />
+			- Supersonic<br />
+			- Water Pulse<br />
+			- Ice Shard</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/ff/Spr_2c_131.png" /></p>
+
+			<p>Lapras (M)<br />
+			Level: 40<br />
+			EVs: 224 HP<br />
+			- Sing<br />
+			- Confuse Ray<br />
+			- Ancient Power<br />
+			- Ice Beam</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/3/3f/Spr_2c_221.png" /></p>
+
+			<p>Mamoswine (M) @ Sitrus Berry<br />
+			Level: 42<br />
+			EVs: 224 Atk<br />
+			- Magnitude<br />
+			- Ancient Power<br />
+			- Avalanche<br />
+			- Fury Attack</p>
+			</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/f5/Spr_GS_Clair.png" /></p>
+
+			<p>Clair<br />
+			Rising Badge<br />
+			Dragon type Pok&eacute;mon</p>
+
+			<p>DV&#39;s: All 14</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/58/Spr_2c_130.png" /></p>
+
+			<p>Gyarados (F)<br />
+			Ability: Intimidate<br />
+			Level: 43<br />
+			EVs: 4 Atk / 252 Spe<br />
+			- Crunch<br />
+			- Thrash<br />
+			- Dragon Pulse<br />
+			- Aqua Tail</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/61/Spr_2c_193.png" /></p>
+
+			<p>Yanmega (F)<br />
+			Ability: Speed Boost<br />
+			Level: 45<br />
+			EVs: 4 HP / 252 SpA<br />
+			- Double Team<br />
+			- Supersonic<br />
+			- Ancient Power<br />
+			- Dragon Pulse</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/48/Spr_2c_181.png" /></p>
+
+			<p>Ampharos (F)<br />
+			Ability: Static<br />
+			Level: 44<br />
+			EVs: 128 HP / 128 SpA<br />
+			- Thunder Wave<br />
+			- Confuse Ray<br />
+			- Thunderbolt<br />
+			- Dragon Pulse</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/3/38/Spr_2c_148.png" /></p>
+
+			<p>Dragonair (F)<br />
+			Ability: Shed Skin<br />
+			Level: 44<br />
+			EVs: 128 HP / 128 SpA<br />
+			- Thunder Wave<br />
+			- Thunderbolt<br />
+			- Ice Beam<br />
+			- Dragon Pulse</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b7/Spr_2c_230.png" /></p>
+
+			<p>Kingdra (F) @ Shell Bell<br />
+			Ability: Sniper<br />
+			Level: 47<br />
+			EVs: 252 SpA / 4 Spe<br />
+			- Smokescreen<br />
+			- Hyper Beam<br />
+			- Dragon Pulse<br />
+			- Surf</p>
+			</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/23/Spr_GS_Will.png" /></p>
+
+			<p>Will<br />
+			Psychic type Pok&eacute;mon</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/41/Spr_2c_234.png" /></p>
+
+			<p>Wyrdeer (M) @ Twisted Spoon<br />
+			Level: 48<br />
+			EVs: 252 HP / 36 Spe<br />
+			- Psychic<br />
+			- Shadow Ball<br />
+			- Calm Mind<br />
+			- Hypnosis</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/ef/Spr_2c_124.png" /></p>
+
+			<p>Jynx @ Bright Powder<br />
+			Level: 49<br />
+			EVs: 144 SpA / 144 Spe<br />
+			- Nasty Plot<br />
+			- Draining Kiss<br />
+			- Ice Beam<br />
+			- Psychic</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d3/Spr_2c_103.png" /></p>
+
+			<p>Exeggutor (M) @ Miracle Seed<br />
+			Level: 50<br />
+			EVs: 144 HP / 144 SpA<br />
+			- Reflect<br />
+			- Leech Seed<br />
+			- Seed Bomb<br />
+			- Psychic</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/50/Spr_2c_065.png" /></p>
+
+			<p>Alakazam (M) @ Lum Berry<br />
+			Level: 50<br />
+			EVs: 144 HP / 144 SpA<br />
+			- Calm Mind<br />
+			- Recover<br />
+			- Light Screen<br />
+			- Psychic</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/23/Spr_2c_080.png" /></p>
+
+			<p>Slowbro (M) @ Sitrus Berry<br />
+			Level: 49<br />
+			EVs: 144 HP / 144 SpD<br />
+			- Surf<br />
+			- Calm Mind<br />
+			- Body Slam<br />
+			- Psychic</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/8f/Spr_2c_178.png" /></p>
+
+			<p>Xatu (M) @ Leftovers<br />
+			Level: 51<br />
+			EVs: 4 HP / 252 SpA<br />
+			- Quick Attack<br />
+			- Confuse Ray<br />
+			- Psychic<br />
+			- Future Sight</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/3/36/Spr_GS_Koga.png" /></p>
+
+			<p>Koga<br />
+			Poison type Pok&eacute;mon</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/25/Spr_2c_049.png" /></p>
+
+			<p>Venomoth (M) @ Silver Powder<br />
+			Level: 50<br />
+			EVs: 252 SpA / 68 Spe<br />
+			- Supersonic<br />
+			- Bug Buzz<br />
+			- Psychic<br />
+			- Toxic</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/0/08/Spr_2c_195.png" /></p>
+
+			<p>Clodsire (M) @ Sitrus Berry<br />
+			Level: 50<br />
+			EVs: 160 Def / 160 SpD<br />
+			- Poison Jab<br />
+			- Toxic Spikes<br />
+			- Earthquake<br />
+			- Megahorn</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/57/Spr_2c_205.png" /></p>
+
+			<p>Forretress (M) @ Silk Scarf<br />
+			Level: 52<br />
+			EVs: 252 HP / 58 SpD<br />
+			- Protect<br />
+			- Explosion<br />
+			- Spikes<br />
+			- Iron Head</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/f2/Spr_2c_089.png" /></p>
+
+			<p>Muk (M) @ Bright Powder<br />
+			Level: 51<br />
+			EVs: 252 Atk / 68 Spe<br />
+			- Minimize<br />
+			- Screech<br />
+			- Gunk Shot<br />
+			- Toxic</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/fd/Spr_2c_110.png" /></p>
+
+			<p>Weezing (M) @ Poison Barb<br />
+			Level: 51<br />
+			EVs: 252 HP / 68 Spe<br />
+			- Will-O-Wisp<br />
+			- Toxic<br />
+			- Sludge Bomb<br />
+			- Explosion</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/5b/Spr_2c_169.png" /></p>
+
+			<p>Crobat (M) @ Leftovers<br />
+			Level: 53<br />
+			EVs: 252 HP / 68 Atk<br />
+			- Double-Edge<br />
+			- Poison Jab<br />
+			- Super Fang<br />
+			- Toxic</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/ba/Spr_GS_Bruno.png" /></p>
+
+			<p>Bruno<br />
+			Fighting type Pok&eacute;mon</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/29/Spr_2c_237.png" /></p>
+
+			<p>Hitmontop @ Quick Claw<br />
+			Level: 51<br />
+			EVs: 176 Atk / 176 Spe<br />
+			- Pursuit<br />
+			- Close Combat<br />
+			- Dig<br />
+			- Protect</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c7/Spr_2c_215.png" /></p>
+
+			<p>Sneasler @ Silver Powder<br />
+			Level: 53<br />
+			EVs: 176 Atk / 176 Spe<br />
+			- Swords Dance<br />
+			- X-Scissor<br />
+			- Close Combat<br />
+			- Gunk Shot</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/69/Spr_2c_106.png" /></p>
+
+			<p>Hitmonlee @ Focus Band<br />
+			Level: 51<br />
+			EVs: 176 Atk / 176 Spe<br />
+			- Sucker Punch<br />
+			- Double Kick<br />
+			- High Jump Kick<br />
+			- Foresight</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/a/ad/Spr_2c_107.png" /></p>
+
+			<p>Hitmonchan @ Never-Melt Ice<br />
+			Level: 51<br />
+			EVs: 176 Atk / 176 Spe<br />
+			- Thunder Punch<br />
+			- Ice Punch<br />
+			- Poison Jab<br />
+			- Mach Punch</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/85/Spr_2c_095.png" /></p>
+
+			<p>Onix @ Hard Stone<br />
+			Level: 53<br />
+			EVs: 100 HP / 252 Atk<br />
+			- Body Slam<br />
+			- Earthquake<br />
+			- Crunch<br />
+			- Rock Slide</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/a/ad/Spr_2c_068.png" /></p>
+
+			<p>Machamp @ Leftovers<br />
+			Level: 55<br />
+			EVs: 100 HP / 252 Atk<br />
+			- Rock Slide<br />
+			- Foresight<br />
+			- Cross Chop<br />
+			- Bulk Up</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/cd/Spr_GS_Karen.png" /></p>
+
+			<p>Karen<br />
+			Dark type Pok&eacute;mon</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d9/Spr_2c_197.png" /></p>
+
+			<p>Umbreon (F) @ Leftovers<br />
+			Ability: Synchronize<br />
+			Level: 53<br />
+			Tera Type: Dark<br />
+			EVs: 252 HP / 132 Def<br />
+			- Mud-Slap<br />
+			- Confuse Ray<br />
+			- Feint Attack<br />
+			- Mean Look</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/26/Spr_2c_053_s.png" /></p>
+
+			<p>Persian-Alola (F) @ Pink Bow<br />
+			Ability: Fur Coat<br />
+			Level: 53<br />
+			Tera Type: Dark<br />
+			EVs: 252 HP / 132 Atk<br />
+			- Night Slash<br />
+			- Feint Attack<br />
+			- Screech<br />
+			- Play Rough</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c7/Spr_2c_215.png" /></p>
+
+			<p>Weavile (F) @ King&#39;s Rock<br />
+			Ability: Pressure<br />
+			Level: 54<br />
+			Tera Type: Dark<br />
+			EVs: 252 Atk / 132 Spe<br />
+			- Swords Dance<br />
+			- Screech<br />
+			- Night Slash<br />
+			- Ice Punch</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e0/Spr_2c_094.png" /></p>
+
+			<p>Gengar (F) @ Spell Tag<br />
+			Ability: Cursed Body<br />
+			Level: 55<br />
+			Tera Type: Ghost<br />
+			EVs: 248 SpA / 132 Spe<br />
+			- Shadow Ball<br />
+			- Will-O-Wisp<br />
+			- Curse<br />
+			- Destiny Bond</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/6c/Spr_2c_198.png" /></p>
+
+			<p>Honchkrow (F) @ Black Glasses<br />
+			Ability: Insomnia<br />
+			Level: 55<br />
+			Tera Type: Dark<br />
+			- Drill Peck<br />
+			- Sucker Punch<br />
+			- Pursuit<br />
+			- Brave Bird</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c3/Spr_2c_229.png" /></p>
+
+			<p>Houndoom (F) @ Charcoal<br />
+			Ability: Early Bird<br />
+			Level: 57<br />
+			Tera Type: Dark<br />
+			- Roar<br />
+			- Pursuit<br />
+			- Flamethrower<br />
+			- Dark Pulse</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/54/Spr_GS_Lance.png" /></p>
+
+			<p>Lance<br />
+			Dragon type Pok&eacute;mon</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/58/Spr_2c_130.png" /></p>
+
+			<p>Gyarados (M) @ Life Orb<br />
+			Ability: Intimidate<br />
+			Level: 57<br />
+			EVs: 164 Atk / 252 Spe<br />
+			Jolly Nature<br />
+			- Dragon Dance<br />
+			- Fly<br />
+			- Waterfall<br />
+			- Earthquake</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/ba/Spr_2c_149.png" /></p>
+
+			<p>Dragonite (M)&nbsp;@ Wide Lens<br />
+			Ability: Inner Focus<br />
+			Level: 58<br />
+			EVs: 164 SpA / 252 Spe<br />
+			Modest Nature<br />
+			- Fire Blast<br />
+			- Blizzard<br />
+			- Thunder<br />
+			- Hyper Beam</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b7/Spr_2c_230.png" /></p>
+
+			<p>Kingdra (M) @ Scope Lens<br />
+			Ability: Sniper<br />
+			Level: 58<br />
+			EVs: 164 SpA / 252 Spe<br />
+			Modest Nature<br />
+			- Focus Energy<br />
+			- Dragon Pulse<br />
+			- Surf<br />
+			- Hyper Beam</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b5/Spr_2c_142.png" /></p>
+
+			<p>Aerodactyl (M) @ King&#39;s Rock<br />
+			Ability: Tough Claws<br />
+			Level: 57<br />
+			EVs: 164 Atk / 252 Spe<br />
+			Adamant Nature<br />
+			- Aerial Ace<br />
+			- Ancient Power<br />
+			- Rock Slide<br />
+			- Giga Impact</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/1/1f/Spr_2c_006.png" /></p>
+
+			<p>Charizard (M) @ Wise Glasses<br />
+			Ability: Solar Power<br />
+			Level: 57<br />
+			Adamant Nature<br />
+			- Flamethrower<br />
+			- Hyper Beam<br />
+			- Focus Blast<br />
+			- Dragon Pulse</p>
+			</td>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/67/Spr_2c_149_s.png" /></p>
+
+			<p>Dragonite (M) @ Leftovers<br />
+			Ability: Multiscale<br />
+			Level: 60<br />
+			Shiny: Yes<br />
+			EVs: 252 HP / 164 Atk<br />
+			Adamant Nature<br />
+			- Substitute<br />
+			- Dragon Dance<br />
+			- Fly<br />
+			- Extreme Speed</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
