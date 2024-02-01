@@ -2,11 +2,11 @@
 
 <p>Unless listed all teams have max EV&#39;s and DV&#39;s. If a value is not max it will be listed. If an Ability is not listed it is randomized.</p>
 
-<table style="width:1920px">
+<table>
 	<tbody>
 		<tr>
-			<td style="vertical-align:top; width:192px">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b0/Spr_GS_Falkner.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b0/Spr_GS_Falkner.png" /></p>
 
 			<p>Falkner<br />
 			Zephyr Badge<br />
@@ -14,8 +14,8 @@
 
 			<p>DV&#39;s: All 11</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e4/Spr_2c_016.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e4/Spr_2c_016.png" /></p>
 
 			<p>Pidgey (M)<br />
 			Level: 11<br />
@@ -24,8 +24,8 @@
 			- Gust<br />
 			- Mud-Slap</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/9/92/Spr_2c_163.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/9/92/Spr_2c_163.png" /></p>
 
 			<p>Hoothoot (M)<br />
 			Level: 11<br />
@@ -35,8 +35,8 @@
 			- Peck<br />
 			- Confusion</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/89/Spr_2c_017.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/89/Spr_2c_017.png" /></p>
 
 			<p>Pidgey (M)<br />
 			Level: 11<br />
@@ -45,13 +45,13 @@
 			- Gust<br />
 			- Mud-Slap</p>
 			</td>
-			<td style="vertical-align:top">&nbsp;</td>
-			<td style="vertical-align:top">&nbsp;</td>
-			<td style="vertical-align:top">&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/bf/Spr_GS_Bugsy.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/bf/Spr_GS_Bugsy.png" /></p>
 
 			<p>Bugsy<br />
 			Hive Badge<br />
@@ -59,8 +59,8 @@
 
 			<p>DV&#39;s: All 11</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c4/Spr_2c_012.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c4/Spr_2c_012.png" /></p>
 
 			<p>Butterfree (M)<br />
 			Ability: Compound Eyes<br />
@@ -71,8 +71,8 @@
 			- Sleep Powder<br />
 			- Confusion</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/48/Spr_2c_015.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/48/Spr_2c_015.png" /></p>
 
 			<p>Beedrill (M)<br />
 			Ability: Swarm<br />
@@ -82,8 +82,8 @@
 			- Defense Curl<br />
 			- Fury Attack</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/61/Spr_2c_193.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/61/Spr_2c_193.png" /></p>
 
 			<p>Yanma (F)<br />
 			Ability: Speed Boost<br />
@@ -94,8 +94,8 @@
 			- Double Team<br />
 			- Sonic Boom</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/50/Spr_2c_123.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/50/Spr_2c_123.png" /></p>
 
 			<p>Scyther (F)<br />
 			Ability: Swarm<br />
@@ -106,12 +106,12 @@
 			- Pursuit<br />
 			- U-turn</p>
 			</td>
-			<td style="vertical-align:top">&nbsp;</td>
-			<td style="vertical-align:top">&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/7/7b/Spr_GS_Whitney.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/7/7b/Spr_GS_Whitney.png" /></p>
 
 			<p>Whitney<br />
 			Plain Badge<br />
@@ -119,8 +119,8 @@
 
 			<p>DV&#39;s: All 12</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/82/Spr_2c_035.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/82/Spr_2c_035.png" /></p>
 
 			<p>Clefairy (F)<br />
 			Ability: Cute Charm<br />
@@ -131,8 +131,8 @@
 			- Double Slap<br />
 			- Attract</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d8/Spr_2c_216.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d8/Spr_2c_216.png" /></p>
 
 			<p>Teddiursa (F)<br />
 			Ability: Pickup<br />
@@ -143,8 +143,8 @@
 			- Lick<br />
 			- Feint Attack</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/db/Spr_2c_143.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/db/Spr_2c_143.png" /></p>
 
 			<p>Munchlax (F)<br />
 			Ability: Pickup<br />
@@ -155,8 +155,8 @@
 			- Defense Curl<br />
 			- Rollout</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b9/Spr_2c_241.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b9/Spr_2c_241.png" /></p>
 
 			<p>Miltank @ Lum Berry<br />
 			Ability: Scrappy<br />
@@ -167,12 +167,12 @@
 			- Fresh Snack<br />
 			- Rollout</p>
 			</td>
-			<td style="vertical-align:top">&nbsp;</td>
-			<td style="vertical-align:top">&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/65/Spr_GS_Morty.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/65/Spr_GS_Morty.png" /></p>
 
 			<p>Morty<br />
 			Fog Badge<br />
@@ -180,8 +180,8 @@
 
 			<p>DV&#39;s: All 12</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/1/10/Spr_2c_093.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/1/10/Spr_2c_093.png" /></p>
 
 			<p>Haunter (M)<br />
 			Ability: Levitate<br />
@@ -192,8 +192,8 @@
 			- Night Shade<br />
 			- Shadow Claw</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/be/Spr_2c_164.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/be/Spr_2c_164.png" /></p>
 
 			<p>Noctowl (M)<br />
 			Ability: Insomnia<br />
@@ -204,8 +204,8 @@
 			- Confusion<br />
 			- Hex</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/4c/Spr_2c_200.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/4c/Spr_2c_200.png" /></p>
 
 			<p>Misdreavus (M)<br />
 			Ability: Levitate<br />
@@ -216,8 +216,8 @@
 			- Nasty Plot<br />
 			- Shadow Ball</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e0/Spr_2c_094.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e0/Spr_2c_094.png" /></p>
 
 			<p>Gengar (M) @ Wide Lens<br />
 			Ability: Levitate<br />
@@ -228,12 +228,12 @@
 			- Shadow Ball<br />
 			- Dream Eater</p>
 			</td>
-			<td style="vertical-align:top">&nbsp;</td>
-			<td style="vertical-align:top">&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/cf/Spr_GS_Chuck.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/cf/Spr_GS_Chuck.png" /></p>
 
 			<p>Chuck<br />
 			Storm Badge<br />
@@ -241,8 +241,8 @@
 
 			<p>DV&#39;s: All 13</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e9/Spr_2c_057.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e9/Spr_2c_057.png" /></p>
 
 			<p>Primeape (M)<br />
 			Ability: Defiant<br />
@@ -253,8 +253,8 @@
 			- Screech<br />
 			- Dynamic Punch</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d9/Spr_2c_083.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d9/Spr_2c_083.png" /></p>
 
 			<p>Farfetch&rsquo;d-Galar (M)<br />
 			Ability: Steadfast<br />
@@ -265,8 +265,8 @@
 			- Feint Attack<br />
 			- Swords Dance</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/29/Spr_2c_237.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/29/Spr_2c_237.png" /></p>
 
 			<p>Hitmontop<br />
 			Ability: Intimidate<br />
@@ -277,8 +277,8 @@
 			- Double Kick<br />
 			- Rapid Spin</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/a/a8/Spr_2c_062.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/a/a8/Spr_2c_062.png" /></p>
 
 			<p>Poliwrath (M) @ Zoom Lens<br />
 			Ability: Water Absorb<br />
@@ -288,12 +288,12 @@
 			- Waterfall<br />
 			- Dynamic Punch</p>
 			</td>
-			<td style="vertical-align:top">&nbsp;</td>
-			<td style="vertical-align:top">&nbsp;</td>
+			<td>&nbsp;</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b8/Spr_GS_Jasmine.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b8/Spr_GS_Jasmine.png" /></p>
 
 			<p>Jasmine<br />
 			Mineral Badge<br />
@@ -301,8 +301,8 @@
 
 			<p>DV&#39;s: All 13</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/4f/Spr_2c_227.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/4f/Spr_2c_227.png" /></p>
 
 			<p>Skarmory (F)<br />
 			Level: 34<br />
@@ -312,8 +312,8 @@
 			- Spikes<br />
 			- Steel Wing</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/26/Spr_2c_082.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/26/Spr_2c_082.png" /></p>
 
 			<p>Magneton<br />
 			Level: 33<br />
@@ -323,8 +323,8 @@
 			- Thunderbolt<br />
 			- Tri Attack</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/57/Spr_2c_205.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/57/Spr_2c_205.png" /></p>
 
 			<p>Forretress (F)<br />
 			Level: 34<br />
@@ -335,8 +335,8 @@
 			- Defense Curl<br />
 			- Rollout</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/0/01/Spr_2c_212.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/0/01/Spr_2c_212.png" /></p>
 
 			<p>Scizor (F)<br />
 			Level: 33<br />
@@ -346,8 +346,8 @@
 			- Metal Claw<br />
 			- Slash</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/ff/Spr_2c_208.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/ff/Spr_2c_208.png" /></p>
 
 			<p>Steelix (F) @ Leftovers<br />
 			Level: 37<br />
@@ -357,11 +357,11 @@
 			- Rock Slide<br />
 			- Iron Tail</p>
 			</td>
-			<td style="vertical-align:top">&nbsp;</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/66/Spr_GS_Pryce.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/66/Spr_GS_Pryce.png" /></p>
 
 			<p>Pryce<br />
 			Glacier Badge<br />
@@ -369,8 +369,8 @@
 
 			<p>DV&#39;s: All 14</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/4a/Spr_2c_087.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/4a/Spr_2c_087.png" /></p>
 
 			<p>Dewgong (M) @ Chesto Berry<br />
 			Level: 39<br />
@@ -380,8 +380,8 @@
 			- Rain Dance<br />
 			- Aurora Beam</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c7/Spr_2c_215.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c7/Spr_2c_215.png" /></p>
 
 			<p>Sneasel (M)<br />
 			Level: 38<br />
@@ -391,8 +391,8 @@
 			- Screech<br />
 			- Slash</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c0/Spr_2c_091.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c0/Spr_2c_091.png" /></p>
 
 			<p>Cloyster (M)<br />
 			Level: 38<br />
@@ -402,8 +402,8 @@
 			- Water Pulse<br />
 			- Ice Shard</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/ff/Spr_2c_131.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/ff/Spr_2c_131.png" /></p>
 
 			<p>Lapras (M)<br />
 			Level: 40<br />
@@ -413,8 +413,8 @@
 			- Ancient Power<br />
 			- Ice Beam</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/3/3f/Spr_2c_221.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/3/3f/Spr_2c_221.png" /></p>
 
 			<p>Mamoswine (M) @ Sitrus Berry<br />
 			Level: 42<br />
@@ -424,11 +424,11 @@
 			- Avalanche<br />
 			- Fury Attack</p>
 			</td>
-			<td style="vertical-align:top">&nbsp;</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/f5/Spr_GS_Clair.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/f5/Spr_GS_Clair.png" /></p>
 
 			<p>Clair<br />
 			Rising Badge<br />
@@ -436,8 +436,8 @@
 
 			<p>DV&#39;s: All 14</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/58/Spr_2c_130.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/58/Spr_2c_130.png" /></p>
 
 			<p>Gyarados (F)<br />
 			Ability: Intimidate<br />
@@ -448,8 +448,8 @@
 			- Dragon Pulse<br />
 			- Aqua Tail</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/61/Spr_2c_193.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/61/Spr_2c_193.png" /></p>
 
 			<p>Yanmega (F)<br />
 			Ability: Speed Boost<br />
@@ -460,8 +460,8 @@
 			- Ancient Power<br />
 			- Dragon Pulse</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/48/Spr_2c_181.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/48/Spr_2c_181.png" /></p>
 
 			<p>Ampharos (F)<br />
 			Ability: Static<br />
@@ -472,8 +472,8 @@
 			- Thunderbolt<br />
 			- Dragon Pulse</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/3/38/Spr_2c_148.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/3/38/Spr_2c_148.png" /></p>
 
 			<p>Dragonair (F)<br />
 			Ability: Shed Skin<br />
@@ -484,8 +484,8 @@
 			- Ice Beam<br />
 			- Dragon Pulse</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b7/Spr_2c_230.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b7/Spr_2c_230.png" /></p>
 
 			<p>Kingdra (F) @ Shell Bell<br />
 			Ability: Sniper<br />
@@ -496,17 +496,17 @@
 			- Dragon Pulse<br />
 			- Surf</p>
 			</td>
-			<td style="vertical-align:top">&nbsp;</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/23/Spr_GS_Will.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/23/Spr_GS_Will.png" /></p>
 
 			<p>Will<br />
 			Psychic type Pok&eacute;mon</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/41/Spr_2c_234.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/4/41/Spr_2c_234.png" /></p>
 
 			<p>Wyrdeer (M) @ Twisted Spoon<br />
 			Level: 48<br />
@@ -516,8 +516,8 @@
 			- Calm Mind<br />
 			- Hypnosis</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/ef/Spr_2c_124.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/ef/Spr_2c_124.png" /></p>
 
 			<p>Jynx @ Bright Powder<br />
 			Level: 49<br />
@@ -527,8 +527,8 @@
 			- Ice Beam<br />
 			- Psychic</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d3/Spr_2c_103.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d3/Spr_2c_103.png" /></p>
 
 			<p>Exeggutor (M) @ Miracle Seed<br />
 			Level: 50<br />
@@ -538,8 +538,8 @@
 			- Seed Bomb<br />
 			- Psychic</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/50/Spr_2c_065.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/50/Spr_2c_065.png" /></p>
 
 			<p>Alakazam (M) @ Lum Berry<br />
 			Level: 50<br />
@@ -549,8 +549,8 @@
 			- Light Screen<br />
 			- Psychic</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/23/Spr_2c_080.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/23/Spr_2c_080.png" /></p>
 
 			<p>Slowbro (M) @ Sitrus Berry<br />
 			Level: 49<br />
@@ -560,8 +560,8 @@
 			- Body Slam<br />
 			- Psychic</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/8f/Spr_2c_178.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/8f/Spr_2c_178.png" /></p>
 
 			<p>Xatu (M) @ Leftovers<br />
 			Level: 51<br />
@@ -573,14 +573,14 @@
 			</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/3/36/Spr_GS_Koga.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/3/36/Spr_GS_Koga.png" /></p>
 
 			<p>Koga<br />
 			Poison type Pok&eacute;mon</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/25/Spr_2c_049.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/25/Spr_2c_049.png" /></p>
 
 			<p>Venomoth (M) @ Silver Powder<br />
 			Level: 50<br />
@@ -590,8 +590,8 @@
 			- Psychic<br />
 			- Toxic</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/0/08/Spr_2c_195.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/0/08/Spr_2c_195.png" /></p>
 
 			<p>Clodsire (M) @ Sitrus Berry<br />
 			Level: 50<br />
@@ -601,8 +601,8 @@
 			- Earthquake<br />
 			- Megahorn</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/57/Spr_2c_205.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/57/Spr_2c_205.png" /></p>
 
 			<p>Forretress (M) @ Silk Scarf<br />
 			Level: 52<br />
@@ -612,8 +612,8 @@
 			- Spikes<br />
 			- Iron Head</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/f2/Spr_2c_089.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/f2/Spr_2c_089.png" /></p>
 
 			<p>Muk (M) @ Bright Powder<br />
 			Level: 51<br />
@@ -623,8 +623,8 @@
 			- Gunk Shot<br />
 			- Toxic</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/fd/Spr_2c_110.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/f/fd/Spr_2c_110.png" /></p>
 
 			<p>Weezing (M) @ Poison Barb<br />
 			Level: 51<br />
@@ -634,8 +634,8 @@
 			- Sludge Bomb<br />
 			- Explosion</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/5b/Spr_2c_169.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/5b/Spr_2c_169.png" /></p>
 
 			<p>Crobat (M) @ Leftovers<br />
 			Level: 53<br />
@@ -647,14 +647,14 @@
 			</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/ba/Spr_GS_Bruno.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/ba/Spr_GS_Bruno.png" /></p>
 
 			<p>Bruno<br />
 			Fighting type Pok&eacute;mon</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/29/Spr_2c_237.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/29/Spr_2c_237.png" /></p>
 
 			<p>Hitmontop @ Quick Claw<br />
 			Level: 51<br />
@@ -664,8 +664,8 @@
 			- Dig<br />
 			- Protect</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c7/Spr_2c_215.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c7/Spr_2c_215.png" /></p>
 
 			<p>Sneasler @ Silver Powder<br />
 			Level: 53<br />
@@ -675,8 +675,8 @@
 			- Close Combat<br />
 			- Gunk Shot</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/69/Spr_2c_106.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/69/Spr_2c_106.png" /></p>
 
 			<p>Hitmonlee @ Focus Band<br />
 			Level: 51<br />
@@ -686,8 +686,8 @@
 			- High Jump Kick<br />
 			- Foresight</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/a/ad/Spr_2c_107.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/a/ad/Spr_2c_107.png" /></p>
 
 			<p>Hitmonchan @ Never-Melt Ice<br />
 			Level: 51<br />
@@ -697,8 +697,8 @@
 			- Poison Jab<br />
 			- Mach Punch</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/85/Spr_2c_095.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/8/85/Spr_2c_095.png" /></p>
 
 			<p>Onix @ Hard Stone<br />
 			Level: 53<br />
@@ -708,8 +708,8 @@
 			- Crunch<br />
 			- Rock Slide</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/a/ad/Spr_2c_068.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/a/ad/Spr_2c_068.png" /></p>
 
 			<p>Machamp @ Leftovers<br />
 			Level: 55<br />
@@ -721,14 +721,14 @@
 			</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/cd/Spr_GS_Karen.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/cd/Spr_GS_Karen.png" /></p>
 
 			<p>Karen<br />
 			Dark type Pok&eacute;mon</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d9/Spr_2c_197.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/d/d9/Spr_2c_197.png" /></p>
 
 			<p>Umbreon (F) @ Leftovers<br />
 			Ability: Synchronize<br />
@@ -740,8 +740,8 @@
 			- Feint Attack<br />
 			- Mean Look</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/26/Spr_2c_053_s.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/2/26/Spr_2c_053_s.png" /></p>
 
 			<p>Persian-Alola (F) @ Pink Bow<br />
 			Ability: Fur Coat<br />
@@ -753,8 +753,8 @@
 			- Screech<br />
 			- Play Rough</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c7/Spr_2c_215.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c7/Spr_2c_215.png" /></p>
 
 			<p>Weavile (F) @ King&#39;s Rock<br />
 			Ability: Pressure<br />
@@ -766,8 +766,8 @@
 			- Night Slash<br />
 			- Ice Punch</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e0/Spr_2c_094.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/e/e0/Spr_2c_094.png" /></p>
 
 			<p>Gengar (F) @ Spell Tag<br />
 			Ability: Cursed Body<br />
@@ -779,8 +779,8 @@
 			- Curse<br />
 			- Destiny Bond</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/6c/Spr_2c_198.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/6c/Spr_2c_198.png" /></p>
 
 			<p>Honchkrow (F) @ Black Glasses<br />
 			Ability: Insomnia<br />
@@ -791,8 +791,8 @@
 			- Pursuit<br />
 			- Brave Bird</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c3/Spr_2c_229.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/c/c3/Spr_2c_229.png" /></p>
 
 			<p>Houndoom (F) @ Charcoal<br />
 			Ability: Early Bird<br />
@@ -805,14 +805,14 @@
 			</td>
 		</tr>
 		<tr>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/54/Spr_GS_Lance.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/54/Spr_GS_Lance.png" /></p>
 
 			<p>Lance<br />
 			Dragon type Pok&eacute;mon</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/58/Spr_2c_130.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/5/58/Spr_2c_130.png" /></p>
 
 			<p>Gyarados (M) @ Life Orb<br />
 			Ability: Intimidate<br />
@@ -824,8 +824,8 @@
 			- Waterfall<br />
 			- Earthquake</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/ba/Spr_2c_149.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/ba/Spr_2c_149.png" /></p>
 
 			<p>Dragonite (M)&nbsp;@ Wide Lens<br />
 			Ability: Inner Focus<br />
@@ -837,8 +837,8 @@
 			- Thunder<br />
 			- Hyper Beam</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b7/Spr_2c_230.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b7/Spr_2c_230.png" /></p>
 
 			<p>Kingdra (M) @ Scope Lens<br />
 			Ability: Sniper<br />
@@ -850,8 +850,8 @@
 			- Surf<br />
 			- Hyper Beam</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b5/Spr_2c_142.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/b/b5/Spr_2c_142.png" /></p>
 
 			<p>Aerodactyl (M) @ King&#39;s Rock<br />
 			Ability: Tough Claws<br />
@@ -863,8 +863,8 @@
 			- Rock Slide<br />
 			- Giga Impact</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/1/1f/Spr_2c_006.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/1/1f/Spr_2c_006.png" /></p>
 
 			<p>Charizard (M) @ Wise Glasses<br />
 			Ability: Solar Power<br />
@@ -875,8 +875,8 @@
 			- Focus Blast<br />
 			- Dragon Pulse</p>
 			</td>
-			<td style="vertical-align:top">
-			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/67/Spr_2c_149_s.png" style="height:56px; width:56px" /></p>
+			<td>
+			<p><img alt="" src="https://archives.bulbagarden.net/media/upload/6/67/Spr_2c_149_s.png" /></p>
 
 			<p>Dragonite (M) @ Leftovers<br />
 			Ability: Multiscale<br />
