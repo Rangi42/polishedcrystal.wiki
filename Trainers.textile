@@ -1,4 +1,4 @@
-<p><sub><sup>Unless listed all teams have max EV&#39;s and DV&#39;s. If a value is not max it will be listed. If an Ability is not listed it is randomized.</sup></sub></p>
+<p>Unless listed all teams have max EV&#39;s and DV&#39;s. If a value is not max it will be listed. If an Ability is not listed it is randomized.</p>
 
 <h1>Gym Leaders &amp; Elite Four</h1>
 
@@ -718,7 +718,6 @@
 			<p><sub><sup>Umbreon (F) @ Leftovers<br />
 			Ability: Synchronize<br />
 			Level: 53<br />
-			Tera Type: Dark<br />
 			EVs: 252 HP / 132 Def<br />
 			- Mud-Slap<br />
 			- Confuse Ray<br />
@@ -731,7 +730,6 @@
 			<p><sub><sup>Persian-Alola (F) @ Pink Bow<br />
 			Ability: Fur Coat<br />
 			Level: 53<br />
-			Tera Type: Dark<br />
 			EVs: 252 HP / 132 Atk<br />
 			- Night Slash<br />
 			- Feint Attack<br />
@@ -744,7 +742,6 @@
 			<p><sub><sup>Weavile (F) @ King&#39;s Rock<br />
 			Ability: Pressure<br />
 			Level: 54<br />
-			Tera Type: Dark<br />
 			EVs: 252 Atk / 132 Spe<br />
 			- Swords Dance<br />
 			- Screech<br />
@@ -757,7 +754,6 @@
 			<p><sub><sup>Gengar (F) @ Spell Tag<br />
 			Ability: Cursed Body<br />
 			Level: 55<br />
-			Tera Type: Ghost<br />
 			EVs: 248 SpA / 132 Spe<br />
 			- Shadow Ball<br />
 			- Will-O-Wisp<br />
@@ -770,7 +766,6 @@
 			<p><sub><sup>Honchkrow (F) @ Black Glasses<br />
 			Ability: Insomnia<br />
 			Level: 55<br />
-			Tera Type: Dark<br />
 			- Drill Peck<br />
 			- Sucker Punch<br />
 			- Pursuit<br />
@@ -782,7 +777,6 @@
 			<p><sub><sup>Houndoom (F) @ Charcoal<br />
 			Ability: Early Bird<br />
 			Level: 57<br />
-			Tera Type: Dark<br />
 			- Roar<br />
 			- Pursuit<br />
 			- Flamethrower<br />
@@ -854,6 +848,7 @@
 			<p><sub><sup>Charizard (M) @ Wise Glasses<br />
 			Ability: Solar Power<br />
 			Level: 57<br />
+			EVs: 164 SpA / 252 Spe<br />
 			Adamant Nature<br />
 			- Flamethrower<br />
 			- Hyper Beam<br />
