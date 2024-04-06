@@ -2,6 +2,12 @@
 
 [The Nuzlocke Challenge](https://bulbapedia.bulbagarden.net/wiki/Nuzlocke_Challenge) is a self-imposed challenge common in the online community throughout Pokémon titles.
 
+- [Nuzlocke Mode](#nuzlocke-mode)
+  - [Notes](#notes)
+  - [Important Notice](#important-notice)
+- [Cheatsheet for Planning](#cheatsheet-for-planning)
+  - [List of Highest Levels](#list-of-highest-levels)
+
 
 ## Nuzlocke Mode
 
@@ -13,12 +19,16 @@ Polished Crystal has an in-game Nuzlocke mode, available in the [initial gamepla
   - This is because the Box's data structure doesn't hold the current HP
 - Forced nicknaming procedures
 - Dupe clause
-- Shiny clause
+- Shiny clause (for the second and later encounters)
 
-Notes:
+### Notes
 - The mode DOESN'T set hard level caps or the item clause.
 - The mode can be turned on/off at any time during the playthrough by resetting the preferences. This might be useful for unlockable side quests such as those beyond the Unown Dex completion.
+- The game balance DOESN'T have Nuzlocking in mind. Happy Nuzlocking!
 
+### Important Notice
+
+The Nuzlocking mode will be replaced by a gerenal option for a simple tracker of Pokémon captures per area.
 
 ## Cheatsheet for Planning
 
