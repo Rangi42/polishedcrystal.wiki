@@ -60,13 +60,18 @@ The Poké Balls now have `Use` option in the item menu to change the ball of a P
 
 ## Moves
 
-Due to the storage limits, about 30% of the moves have been replaced and a few merged together.
-
 - Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
 - Full list of the [[learnsets|Pokemon Learnsets]]
-- A [picture](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png) of the move list table by attributes is also available.
+- [The move list table by attributes](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png?ex=664f92b0&is=664e4130&hm=f835c412cfe73625549b4e8499e2abf42aa675222f57afcad4e70aee717d16fd&)
 
-Some of the new moves have their [name](../blob/master/data/moves/names.asm) shortened a bit due to the character limits; e.g. Dazzling Gleam >> `DazzlinGleam`.
+Due to the 255-move limits, about 30% of the moves have been replaced and a few merged together.
+
+Some of the new moves have their name shortened due to the character limits ([`name.asm`](../blob/master/data/moves/names.asm)), e.g. Dazzling Gleam >> `DazzlinGleam`.
+
+
+### Effect Changes
+
+- Conversion can now pick a move to copy the type from. This is because the moveslots are swappable.
 
 
 ### Explicit Mergers and Renames
@@ -80,7 +85,7 @@ Four moves below have merged others explicitly, and three of them have been rena
 | 111 | Defense Curl | ---             | Harden, Withdraw     | [Harden / Withdraw for the original users](../blob/master/data/pokemon/withdraw_harden_users.asm) |
 | 135 | Soft-Boiled  | *Fresh Snack*   | Milk Drink           | Milk Drink for Miltank |
 | 154 | Fury Swipes  | *Fury Strikes*  | Fury Attack          | [Fury Attack for the original users](../blob/master/data/pokemon/fury_attack_users.asm) |
-| 234 | Morning Sun  | *Healing Light* | Synthesis, Moonlight | [Synthesis for Grass types; <br> Moonlight at night; <br> Morning Sun otherwise](../blob/master/engine/battle/move_effects/healinglight.asm) |
+| 234 | Morning Sun  | *Healing Light* | Synthesis, Moonlight | [Synthesis for Grass type; <br> Moonlight at night; <br> Morning Sun otherwise](../blob/master/engine/battle/move_effects/healinglight.asm) |
 
 In addition, Healing Light's healing amount is now independent from the time of day.
 
@@ -183,12 +188,12 @@ Newer moves have replaced older ones. These apply to both the Modified and Faith
 | 254 | ---           | Disarming Voice |
 | 255 | ---           | (Struggle)      |
 
-\* Only on Modified
+\* *Only on Modified*
 
 
 ### Move Changes on Modified
 
-Canon updates from newer Gens. are excluded here.
+Canon updates from newer Generations are excluded here.
 
 |   # | Move           | Mods                                                                             |
 |----:|----------------|----------------------------------------------------------------------------------|
@@ -218,7 +223,7 @@ Canon updates from newer Gens. are excluded here.
 
 ## Species Availability
 
-The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon, like Houndour, Murkrow, and Misdreavus, are available at sensible locations in Johto without having to wait for Kanto. A few Pokémon have been removed due to storage limits, but the planned [9-bit species project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) will make room for all the original Pokémon.
+The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon like Houndour, Murkrow, and Misdreavus are no longer exclusive to Kanto and can be found at sensible locations in Johto. A few Pokémon have been removed due to storage limits, but the planned [9-bit species project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) will make room for all the original Pokémon.
 
 
 ### Wild Encounters
