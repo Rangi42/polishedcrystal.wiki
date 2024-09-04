@@ -7,6 +7,7 @@
 - [[Gift Pokemon]]
 - [[GitHub Search]]
 - [[Headbutt Trees]]
+- [[Hidden Abilities]]
 - [[IVs and EVs]]
 - [[Map Expansions]]
 - [[Modifications]]
