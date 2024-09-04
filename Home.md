@@ -15,7 +15,7 @@ Not all information might be entirely up to date. The only fully accurate, fully
 
 *Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- ***Read [the release page](../releases)***. The most recent build is **`v3.0.0-beta`** (as of May 2024).
+- ***Read [the release page](../releases)***. The most recent build is **`v3.0.0-beta`** (as of Sept. 2024).
   - You can run a full playthrough in `v3.0.0-beta`, only with [[some unfinished elements|Contributing]] for additional side quests and features.
   - `polishedcrystal-3.0.0-beta-xxxxxxxx.gbc` is the main `modified` version and includes some Pokémon type and base stat [[changes|Modifications]].
   - `polishedcrystal-faithful-3.0.0-beta-xxxxxxxx.gbc` is the alternative `faithful` version which keeps the canon (vanilla) Pokémon stats and move attributes.
@@ -27,36 +27,14 @@ Not all information might be entirely up to date. The only fully accurate, fully
 - Cheating is NOT officially supported. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
   - Cheatcodes for the vanilla would NEVER work for Polished because of the different data structure. In other words, *if you use vanilla codes on Polished, you almost certainly mess up your game/save*, RIP 🪦 
   - The game may update the data structure time after time and therefore has NO cheatcode lists.
-- The current dev branch is [the `9bit` branch](../tree/9bit), which began as [the 9-bit Pokémon ID project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) and is implementing other features and side quests as well. You *may* alpha-test it by building it by yourself or by visiting the `#testing-9bit` Discord channel — at your own risk.
+
+## Alpha-test Info
+- The current dev branch is [the `9bit` branch](../tree/9bit). It'll be the next batch of updates on `v3.0.0-beta`.
+- It began as [the 9-bit Pokémon ID project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) and has been implementing more and more features and side quests. Though still in the alpha phase, it already offers a richer experience than the current `v3.0.0-beta`.
+- *You **may** alpha-test it at your own risk*, by building it by yourself or by visiting the `#testing-9bit` Discord channel.
+- This wiki won't provide data exclusive to it. Browse that branch on the repository instead.
 
 
 ## Pages
 
-Pro tip: The sidebar is available; it could be at the bottom on mobile browsers.
-
-- [[Battle Facilities]]
-- [[Bug-Catching Contest]]
-- [[Breeding]]
-- [[Contributing]] with a list of to-do lists of the project
-- [[Friendship]]
-- [[Gift Pokemon]]
-- [[GitHub Search]]
-- [[Headbutt Trees]]
-- [[IVs and EVs]]
-- [[Map Expansions]]
-- [[Modifications]]
-- [[Nuzlocke]]
-- [[Overworld Weather]]
-- [[Pickup]]
-- [[Pokemon Types, Stats, and Abilities]]
-- [[Pokemon Learnsets]]
-- [[Regional Forms]]
-- [[Roaming Pokemon]]
-- [[Shiny Rates]]
-- [[Storage]]
-- [[Tips and Tricks]]
-- [[Trainer Card Level]]
-- [[Updating Polished Crystal and Save Patching]]
-- [[Utilities]]
-- [[Wild Encounters]]
-- [[Wonder Trade]]
+Use the sidebar of this wiki. It could be at the bottom on mobile browsers.
