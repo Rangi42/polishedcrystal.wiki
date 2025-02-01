@@ -1,18 +1,16 @@
-**Headbutt** is available as a field move. Some Pokémon learn the move via level-up, or a Move Tutor in Ilex Forest teaches it for the cost of a Silver Leaf. Silver Leaves are the price for the various Move Tutors in Polished Crystal. A few Silver Leaves are hidden in Ilex Forest, wild Oddish can hold them, or headbutt trees can drop them along with Gold Leaves (which are used for the Move Relearner in Cianwood City).
+**Headbutt** is available as a field move. Some Pokémon learn the move via level-up, or a Move Tutor in Ilex Forest teaches it for the cost of a Silver Leaf. Silver Leaves are the price for the various Move Tutors in Polished Crystal; a few Silver Leaves are hidden in Ilex Forest, and wild Oddish may hold one.
+
+Headbutting a tree may now yield a [Wing](https://bulbapedia.bulbagarden.net/wiki/Feather).
 
 
 ## Headbutt Encounters
 
 Headbutt encounters in Polished Crystal work in the same way as vanilla: *the rightmost digit of your Trainer ID* determines which trees in an area give rare encounters. Refer to a [Headbutt tree calculator for vanilla](https://www.reddit.com/r/pokemon/comments/72tbz7/a_tool_for_finding_the_right_headbutt_tree_when/) to find which trees to Headbutt; it's at least applicable to the areas without map expansions and thus suffices for e.g. Heracross hunting.
 
-For more detailed hunting, look up your target Pokémon in [the Headbutting encounter tables](../blob/master/data/wild/treemons.asm) to learn which type of area and tree to focus on, and then see [the Headbutt tree map index](../blob/master/data/wild/treemon_maps.asm) to decide which area to go to.
+Notably, Azalea now has several more Headbutt trees so that the rare-encounter tree is accessible to all players, including those whose Trainer ID ends with 7.
 
-
-### Example
-
-- Heracross appears in Azalea, *barring* the digit of *7* — from the westmost Headbutt tree to the eastmost, {0, 1, 2, 3}, {2, 5, 9, 2}, {9, 1, 2, 4, 6, 8}, {2, 5, 9, 2, 6, 9}.
-
+For more detailed hunting, look up your target Pokémon in [the Headbutting encounter tables](../blob/master/data/wild/treemons.asm) to learn which type of area and tree to focus on, and then see [the Headbutt tree map index](../blob/master/data/wild/treemon_maps.asm) to decide which area to visit.
 
 ## Trivia
 
-- There used to be an oversight where several areas had no-encounter Headbutt Trees, which happened to be Silver/Gold Leaf grinding spots. It was resolved in [Oct. 2021](../commit/2b235c7aa8ad5762560b83b06bcfbf329c0e7565). 
+- In vanilla, only the Trainer ID ending with 7 led to no access to rare-encounter trees in Azalea.
