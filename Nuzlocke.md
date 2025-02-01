@@ -2,33 +2,15 @@
 
 [The Nuzlocke Challenge](https://bulbapedia.bulbagarden.net/wiki/Nuzlocke_Challenge) is a self-imposed challenge common in the online community throughout Pokémon titles.
 
-- [Nuzlocke Mode](#nuzlocke-mode)
-  - [Notes](#notes)
-  - [Important Notice](#important-notice)
+- [Important Notice for Nuzlockers](#important-notice-for-nuzlockers)
 - [Cheatsheet for Planning](#cheatsheet-for-planning)
   - [List of Highest Levels](#list-of-highest-levels)
 
+## Important Notice for Nuzlockers
 
-## Nuzlocke Mode
+*Main article: [FAQ § What happened to Nuzlocke Mode?](https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#what-happened-to-nuzlocke-mode)*
 
-Polished Crystal has an in-game Nuzlocke mode, available in the [initial gameplay preferences](../blob/master/FAQ.md#what-are-the-options-at-the-start-of-a-new-game). The mode gives:
-
-- Once-per-area capture limit on encounters
-    - Gift Pokémon including the Starters don't count, but static encounters do
-- Prevention from reviving fainted Pokémon, EXCEPT in the Box
-  - This is because the Box's data structure doesn't hold the current HP
-- Forced nicknaming procedures
-- Dupe clause
-- Shiny clause (for the second and later encounters)
-
-### Notes
-- The mode DOESN'T set hard level caps or the item clause.
-- The mode can be turned on/off at any time during the playthrough by resetting the preferences. This might be useful for unlockable side quests such as those beyond the Unown Dex completion.
-- The game balance DOESN'T have Nuzlocking in mind. Happy Nuzlocking!
-
-### Important Notice
-
-The Nuzlocking mode will be replaced by a gerenal option for a simple tracker of Pokémon captures per area.
+Nuzlockers are now supposed to track restricted elements by themselves. Polished Crystal hasn't been designed around self-imposed play styles. Happy Nuzlocking!
 
 ## Cheatsheet for Planning
 
@@ -36,7 +18,7 @@ The Nuzlocking mode will be replaced by a gerenal option for a simple tracker of
 
 ### List of Highest Levels
 
-To impose more on yourself such as level caps:
+To impose level caps on yourself:
 
 - Falkner: 13
 - Bugsy: 17
@@ -51,7 +33,7 @@ To impose more on yourself such as level caps:
 - Sabrina: 62
 - Misty: 64
 - Erika: 65
-- Brock: 65
+- Brock: 65 (pre-evo 68)
 - Janine: 66
 - Blaine: 69
 - Blue: 70
