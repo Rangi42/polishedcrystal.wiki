@@ -9,9 +9,10 @@ Happy breeding!
 - Egg Moves ([`egg_moves.asm`](../blob/master/data/pokemon/egg_moves.asm))
     - The male parent passes them first, then the female.
 - Mr. PKMN will now exchange your Red Scale with a perfect-IV (6IV) Shiny Ditto.
-- Forms are now inheritable. If the parents are the same species with different forms, either of the two will pass its form to their offspring (50% chance each); otherwise the female (or non-Ditto) parent will. Everstone has no effects on forms.
+- Forms are now inheritable. If the parents are the same species with different forms, either of the two will pass its form to their offspring (50% chance each); otherwise the female (or non-Ditto) parent will do. Everstone has no effects on forms.
 - The caught Poké Ball is also inheritable in the same way.
 - The Everstone for passing Nature, the Power items for the corresponding IVs, and the Destiny Knot for five IVs instead of three are all available.
+- The Mirror Herb for Egg Move transfers between the parents is also applicable, but a transfer now occurs with a probability of 1/256 for each step by the player while the parents are left in the Day Care.
 - The Ability Capsule is now effective when held by parents. It gives a 25% chance of producing Hidden Ability offspring for each parent holding it.
 - After the Ability Capsule check, the female (or non-Ditto) parent now has a 60% chance of passing its Ability, no matter which Ability it has.
 - [The Masuda method](https://bulbapedia.bulbagarden.net/wiki/Masuda_method) is available for Shiny breeding. It's now triggered by a couple of different OTIDs (instead of different languages).
@@ -20,7 +21,6 @@ Happy breeding!
 - Nidorina and Nidoqueen can now breed as part of the Monster/Field Group.
 
 *Notes:*
-- There's an oversight where the form inheritance can lead to a hatch of the event-exclusive offspring. It'll be resolved in the upcoming 9-bit Pokémon-ID update.
 - Online features for Polished have been suggested, which may lead to further modification on the in-game Masuda Method.
 
 
@@ -41,7 +41,7 @@ Happy breeding!
 1. Hatch Eggs while speeding it up with Flame Body or Magma Armor
 1. Keep breeding with a 4IV parent and the 6IV Ditto
 
-Spend wisely Ability Capsules/Patches for Ability swaps and Bottle Caps for IV upgrades. Unfortunately, Mints for Nature swaps are *not effective yet*; they'll be in full use in the upcoming 9-bit update.
+Spend wisely Ability Capsules/Patches for Ability swaps, Bottle Caps for IV upgrades, and Mint Leaves for Nature swaps.
 
 
 ## Trivia
