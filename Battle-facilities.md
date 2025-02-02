@@ -59,7 +59,7 @@ The Battle Factory has arrived at the then construction site at Vermilion.
 
 Choose three Pokémon out of six rental Pokémon to begin a challenge, where the item clause is *not* applied. Enter the hall to fight seven Trainers in a row. Each time you defeat an opponent, you may trade one of your rentals with one of the last opponent's. Earn BPs for winning an opponent and a Mint Leaf\* for winning a series. Challenge Factory Head Thorton\*\* for every 21-win streak. Note that all the Pokémon in the Battle Factory have the maxed-out (252) EVs for each stat.
 
-\* The Mint Leaf has *not* been effective; in future, it'll change a Pokémon's Nature in any way you like as if consolidating all 21 Mints in Gen. VIII.
+\* The Mint Leaf is the ingredient of the Nature-swapping tea offered in Celadon, as if consolidating all 21 Mints in Gen. VIII+.
 
 \*\* Thorton is currently called `Tycoon` instead due to the character limits.
 
