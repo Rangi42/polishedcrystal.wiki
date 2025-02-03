@@ -1,76 +1,86 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Furret](Furret)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl)&nbsp;&#8594;
+&#8592;&nbsp;[Fearow](Fearow)&nbsp;&nbsp;[Noctowl](Noctowl)&nbsp;&#8594;
 ## Hoothoot
 
-| Version   | Type           | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:---------------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Normal, Flying | Insomnia, Keen Eye, Tinted Lens | 60   | 30    | 30    | 36    | 56    | 50      | Flying, Flying |
-| Modified  | ---            | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution          |
-|:-----------------|---------:|:-------------------|
-| Evolve Level     |       20 | [Noctowl](Noctowl) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Normal, Flying | 60 | 30 | 30 | 36 | 56 | 50 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Growl        |
-| 1          | Foresight    |
-| 4          | Hypnosis     |
-| 7          | Peck         |
-| 10         | Confusion    |
-| 13         | Night Shade  |
-| 16         | Zen Headbutt |
-| 19         | Hex          |
-| 22         | Wing Attack  |
-| 25         | Take Down    |
-| 28         | Reflect      |
-| 31         | Air Slash    |
-| 34         | Extrasensory |
-| 37         | Roost        |
-| 40         | Hyper Voice  |
-| 43         | Moonblast    |
-| 46         | Dream Eater  |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Fly          |
-| TM         | Hidden Power |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roost        |
-| TM         | Shadow Ball  |
-| TM         | Steel Wing   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zen Headbutt |
-| ---        | ---          |
-| Egg Move   | Agility      |
-| Egg Move   | Feint Attack |
-| Egg Move   | Night Shade  |
-| Egg Move   | Supersonic   |
-| Egg Move   | Wing Attack  |
-| Egg Move   | Brave Bird   |
-| Egg Move   | Hurricane    |
+### Abilities
 
-&#8592;&nbsp;[Furret](Furret)&nbsp;&nbsp;&nbsp;&nbsp;[Noctowl](Noctowl)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Tinted Lens, Insomnia, Keen Eye |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 20 | Noctowl |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Growl |
+| 1 | Foresight |
+| 4 | Hypnosis |
+| 7 | Peck |
+| 10 | Confusion |
+| 13 | Night Shade |
+| 16 | Zen Headbutt |
+| 19 | Hex |
+| 22 | Wing Attack |
+| 25 | Take Down |
+| 28 | Reflect |
+| 31 | Air Slash |
+| 34 | Extrasensory |
+| 37 | Roost |
+| 40 | Hyper Voice |
+| 43 | Moonblast |
+| 46 | Dream Eater |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Steel Wing |
+| TM/HM | Roost |
+| TM/HM | Flash |
+| TM/HM | Fly |
+| TM/HM | Agility |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Hyper Voice |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Feint Attack |
+| Egg Move | Night Shade |
+| Egg Move | Supersonic |
+| Egg Move | Wing Attack |
+| Egg Move | Brave Bird |
+| Egg Move | Hurricane |
+

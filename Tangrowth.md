@@ -1,73 +1,80 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Rhyperior](Rhyperior)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu)&nbsp;&#8594;
+&#8592;&nbsp;[Tangela](Tangela)&nbsp;&nbsp;[Eevee](Eevee)&nbsp;&#8594;
 ## Tangrowth
 
-| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Grass  | Chlorophyll, Leaf Guard, Regenerator | 100  | 100   | 125   | 110   | 50    | 50      | Plant, Plant |
-| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Wrap         |
-| 4          | Sleep Powder |
-| 7          | Vine Whip    |
-| 10         | Absorb       |
-| 14         | Poisonpowder |
-| 17         | Protect      |
-| 20         | Growth       |
-| 23         | Mega Drain   |
-| 27         | Knock Off    |
-| 30         | Stun Spore   |
-| 33         | Healinglight |
-| 36         | Giga Drain   |
-| 40         | Ancientpower |
-| 43         | Body Slam    |
-| 46         | Pain Split   |
-| 49         | Swords Dance |
-| 50         | Baton Pass   |
-| 53         | Power Whip   |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Focus Blast  |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Grass | 100 | 100 | 125 | 110 | 50 | 50 |
 
-&#8592;&nbsp;[Rhyperior](Rhyperior)&nbsp;&nbsp;&nbsp;&nbsp;[Natu](Natu)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Leaf Guard, Chlorophyll, Regenerator |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Wrap |
+| 4 | Sleep Powder |
+| 7 | Vine Whip |
+| 10 | Absorb |
+| 14 | Poisonpowder |
+| 17 | Protect |
+| 20 | Growth |
+| 23 | Mega Drain |
+| 27 | Knock Off |
+| 30 | Stun Spore |
+| 33 | Healinglight |
+| 36 | Giga Drain |
+| 40 | Ancientpower |
+| 43 | Body Slam |
+| 46 | Pain Split |
+| 49 | Swords Dance |
+| 50 | Baton Pass |
+| 53 | Power Whip |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Bulldoze |
+| TM/HM | Solar Beam |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Sludge Bomb |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Energy Ball |
+| TM/HM | Poison Jab |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Knock Off |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

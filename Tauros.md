@@ -1,76 +1,83 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Pinsir](Pinsir)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp)&nbsp;&#8594;
+&#8592;&nbsp;[Farigiraf](Farigiraf)&nbsp;&nbsp;[Tauros (Paldean)](TaurosPaldean)&nbsp;&#8594;
 ## Tauros
 
-| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Normal | Intimidate, Anger Point, Sheer Force | 75   | 100   | 95    | 40    | 70    | 110     | Ground, Ground |
-| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 3          | Leer         |
-| 5          | Rage         |
-| 8          | Horn Attack  |
-| 11         | Scary Face   |
-| 15         | Pursuit      |
-| 19         | Rest         |
-| 24         | Quick Attack |
-| 29         | Focus Energy |
-| 35         | Take Down    |
-| 41         | Zen Headbutt |
-| 48         | Swagger      |
-| 55         | Thrash       |
-| 63         | Double Edge  |
-| 71         | Giga Impact  |
-| 80         | Outrage      |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulk Up      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Iron Head    |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Solar Beam   |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Whirlpool    |
-| TM         | Wild Charge  |
-| TM         | Zen Headbutt |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Normal | 75 | 100 | 95 | 40 | 70 | 110 |
 
-&#8592;&nbsp;[Pinsir](Pinsir)&nbsp;&nbsp;&nbsp;&nbsp;[Magikarp](Magikarp)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Sheer Force, Intimidate, Anger Point |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 3 | Leer |
+| 5 | Rage |
+| 8 | Horn Attack |
+| 11 | Scary Face |
+| 15 | Pursuit |
+| 19 | Rest |
+| 24 | Quick Attack |
+| 29 | Focus Energy |
+| 35 | Take Down |
+| 41 | Zen Headbutt |
+| 48 | Swagger |
+| 55 | Thrash |
+| 63 | Double Edge |
+| 71 | Giga Impact |
+| 80 | Outrage |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Bulk Up |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Solar Beam |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sandstorm |
+| TM/HM | Fire Blast |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Rock Slide |
+| TM/HM | Wild Charge |
+| TM/HM | Water Pulse |
+| TM/HM | Giga Impact |
+| TM/HM | Stone Edge |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Icy Wind |
+| TM/HM | Iron Head |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |

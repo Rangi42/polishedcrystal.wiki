@@ -1,72 +1,82 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Electrode](Electrode)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&#8594;
+&#8592;&nbsp;[Sunflora](Sunflora)&nbsp;&nbsp;[Exeggutor](Exeggutor)&nbsp;&#8594;
 ## Exeggcute
 
-| Version   | Type           | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:---------------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Grass, Psychic | Chlorophyll, Chlorophyll, Harvest | 60   | 40    | 80    | 60    | 45    | 40      | Plant, Plant |
-| Modified  | ---            | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Evolution Type   | Method       | Evolution                          |
-|:-----------------|:-------------|:-----------------------------------|
-| Evolve Item      | Leaf Stone   | [ExeggutorPlain](ExeggutorPlain)   |
-| Evolve Item      | Odd Souvenir | [ExeggutorAlolan](ExeggutorAlolan) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Psychic, Grass | 60 | 40 | 80 | 60 | 45 | 40 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Hypnosis     |
-| 7          | Reflect      |
-| 11         | Leech Seed   |
-| 14         | Confusion    |
-| 17         | Rage         |
-| 19         | Stun Spore   |
-| 21         | Poisonpowder |
-| 23         | Sleep Powder |
-| 27         | Psybeam      |
-| 33         | Ancientpower |
-| 37         | Healinglight |
-| 43         | Solar Beam   |
-| 47         | Extrasensory |
-| 50         | Psychic M    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Energy Ball  |
-| TM         | Explosion    |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Hidden Power |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Seed Bomb    |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Rollout      |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Mega Drain   |
-| Egg Move   | Healinglight |
-| Egg Move   | Ancientpower |
-| Egg Move   | Reflect      |
+### Abilities
 
-&#8592;&nbsp;[Electrode](Electrode)&nbsp;&nbsp;&nbsp;&nbsp;[ExeggutorPlain](ExeggutorPlain)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Harvest, Chlorophyll |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Form |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Item | Leaf Stone | Exeggutor | Plain Form |
+| - | Evolve Item | Odd Souvenir | Exeggutor | Alolan Form |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Hypnosis |
+| 7 | Reflect |
+| 11 | Leech Seed |
+| 14 | Confusion |
+| 17 | Rage |
+| 19 | Stun Spore |
+| 21 | Poisonpowder |
+| 23 | Sleep Powder |
+| 27 | Psybeam |
+| 33 | Ancientpower |
+| 37 | Healinglight |
+| 43 | Solar Beam |
+| 47 | Extrasensory |
+| 50 | Psychic M |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Solar Beam |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Sludge Bomb |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Energy Ball |
+| TM/HM | Explosion |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Strength |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Rollout |
+| TM/HM | Seed Bomb |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Trick Room |
+| - | - |
+| Egg Move | Mega Drain |
+| Egg Move | Healinglight |
+| Egg Move | Ancientpower |
+| Egg Move | Reflect |
+

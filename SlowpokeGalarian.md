@@ -1,90 +1,94 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[SlowpokePlain](SlowpokePlain)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroPlain](SlowbroPlain)&nbsp;&#8594;
-## SlowpokeGalarian
+&#8592;&nbsp;[Slowpoke](Slowpoke)&nbsp;&nbsp;[Slowbro](Slowbro)&nbsp;&#8594;
+## Slowpoke (Galarian)
 
-| Version   | Type    | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
-|:----------|:--------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
-| Faithful  | Psychic | Gluttony, Own Tempo, Regenerator | 90   | 65    | 65    | 40    | 40    | 15      | Monster, Water 1 |
-| Modified  | ---     | ---                              | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
+### Base Stats
 
-| Evolution Type   | Method     | Evolution                            |
-|:-----------------|:-----------|:-------------------------------------|
-| Evolve Holding   | Kings Rock | [SlowkingGalarian](SlowkingGalarian) |
-| Evolve Level     | 37         | [SlowbroGalarian](SlowbroGalarian)   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Psychic | 90 | 65 | 65 | 40 | 40 | 15 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Curse        |
-| 1          | Tackle       |
-| 5          | Growl        |
-| 9          | Acid         |
-| 14         | Confusion    |
-| 19         | Disable      |
-| 23         | Headbutt     |
-| 28         | Water Pulse  |
-| 32         | Zen Headbutt |
-| 36         | Safeguard    |
-| 41         | Amnesia      |
-| 45         | Psychic M    |
-| 49         | Rain Dance   |
-| 54         | Belly Drum   |
-| 58         | Recover      |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Flash        |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Ice Beam     |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Safeguard    |
-| TM         | Scald        |
-| TM         | Shadow Ball  |
-| TM         | Sleep Talk   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Swift        |
-| TM         | Thunder Wave |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Whirlpool    |
-| TM         | Zen Headbutt |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Pay Day      |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Swagger      |
-| Move Tutor | Trick        |
-| Move Tutor | Zap Cannon   |
-| ---        | ---          |
-| Egg Move   | Belly Drum   |
-| Egg Move   | Future Sight |
-| Egg Move   | Stomp        |
-| Egg Move   | Safeguard    |
-| Egg Move   | Zen Headbutt |
+### Abilities
 
-&#8592;&nbsp;[SlowpokePlain](SlowpokePlain)&nbsp;&nbsp;&nbsp;&nbsp;[SlowbroPlain](SlowbroPlain)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Gluttony, Regenerator, Own Tempo |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Form | Time Of Day |
+|:--------|:-  |:-  |:-  |:-  |:-  |
+| - | Evolve Holding | Kings Rock | Slowking | Galarian Form | Anytime |
+| - | Evolve Level | 37 | Slowbro | Galarian Form |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Curse |
+| 1 | Tackle |
+| 5 | Growl |
+| 9 | Acid |
+| 14 | Confusion |
+| 19 | Disable |
+| 23 | Headbutt |
+| 28 | Water Pulse |
+| 32 | Zen Headbutt |
+| 36 | Safeguard |
+| 41 | Amnesia |
+| 45 | Psychic M |
+| 49 | Rain Dance |
+| 54 | Belly Drum |
+| 58 | Recover |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Scald |
+| TM/HM | Water Pulse |
+| TM/HM | Flash |
+| TM/HM | Thunder Wave |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Aqua Tail |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Icy Wind |
+| TM/HM | Pay Day |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Trick |
+| TM/HM | Trick Room |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |

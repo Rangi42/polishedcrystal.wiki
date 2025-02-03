@@ -1,96 +1,106 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey)&nbsp;&#8594;
+&#8592;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&nbsp;[Rhyperior](Rhyperior)&nbsp;&#8594;
 ## Rhydon
 
-| Version   | Type         | Abilities                          |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups      |
-|:----------|:-------------|:-----------------------------------|-----:|------:|------:|------:|------:|--------:|:----------------|
-| Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless |  105 |   130 |   120 |    45 |    45 |      40 | Monster, Ground |
-| Modified  | ---          | Rock Head, Solid Rock, Reckless    |  110 |   135 |   125 |    48 |    48 |      40 | ---             |
+### Base Stats
 
-| Evolution Type   | Method    | Evolution              |
-|:-----------------|:----------|:-----------------------|
-| Evolve Holding   | Protector | [Rhyperior](Rhyperior) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Ground, Rock | 105 | 130 | 120 | 45 | 45 | 40 |
+| Polished | - | 110 | 130 | 120 | 45 | 50 | 40 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Outrage      |
-| 1          | Tackle       |
-| 1          | Mud Slap     |
-| 1          | Leer         |
-| 3          | Horn Attack  |
-| 6          | Fury Strikes |
-| 9          | Scary Face   |
-| 13         | Magnitude    |
-| 17         | Stomp        |
-| 21         | Bulldoze     |
-| 25         | Ancientpower |
-| 29         | Rock Blast   |
-| 33         | Double Edge  |
-| 37         | Take Down    |
-| 41         | Stone Edge   |
-| 48         | Earthquake   |
-| 55         | Close Combat |
-| 62         | Megahorn     |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Avalanche    |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dragon Pulse |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Iron Tail    |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Shadow Claw  |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Whirlpool    |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Pay Day      |
-| Move Tutor | Rollout      |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| Move Tutor | Zap Cannon   |
+### Abilities
 
-&#8592;&nbsp;[Rhyhorn](Rhyhorn)&nbsp;&nbsp;&nbsp;&nbsp;[Chansey](Chansey)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Reckless, Lightning Rod, Rock Head |
+| Polished | Reckless, Rock Head, Solid Rock |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Time Of Day |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Holding | Protector | Rhyperior | Anytime |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Outrage |
+| 1 | Tackle |
+| 1 | Mud Slap |
+| 1 | Leer |
+| 3 | Horn Attack |
+| 6 | Fury Strikes |
+| 9 | Scary Face |
+| 13 | Magnitude |
+| 17 | Stomp |
+| 21 | Bulldoze |
+| 25 | Ancientpower |
+| 29 | Rock Blast |
+| 33 | Take Down |
+| 37 | Stone Edge |
+| 41 | Double Edge |
+| 48 | Earthquake |
+| 55 | Close Combat |
+| 62 | Megahorn |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sandstorm |
+| TM/HM | Fire Blast |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Dragon Pulse |
+| TM/HM | Shadow Claw |
+| TM/HM | Poison Jab |
+| TM/HM | Avalanche |
+| TM/HM | Giga Impact |
+| TM/HM | Stone Edge |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Aqua Tail |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Pay Day |
+| TM/HM | Rollout |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| TM/HM | Zap Cannon |

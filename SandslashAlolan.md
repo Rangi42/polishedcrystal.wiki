@@ -1,78 +1,86 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[SandslashPlain](SandslashPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranF](NidoranF)&nbsp;&#8594;
-## SandslashAlolan
+&#8592;&nbsp;[Sandslash](Sandslash)&nbsp;&nbsp;[Ekans](Ekans)&nbsp;&#8594;
+## Sandslash (Alolan)
 
-| Version   | Type       | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-----------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Ice, Steel | Snow Cloak, Snow Cloak, Slush Rush | 75   | 100   | 120   | 25    | 65    | 65      | Ground, Ground |
-| Modified  | ---        | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Icicle Spear |
-| 1          | Counter      |
-| 1          | Mirror Coat  |
-| 1          | Icicle Crash |
-| 1          | Slash        |
-| 1          | Defense Curl |
-| 1          | Rollout      |
-| 1          | Metal Claw   |
-| 48         | Hail         |
-| 53         | Blizzard     |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulk Up      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Gyro Ball    |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Iron Head    |
-| TM         | Iron Tail    |
-| TM         | Leech Life   |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Safeguard    |
-| TM         | Shadow Claw  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | X Scissor    |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Knock Off    |
-| Move Tutor | Rollout      |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Steel, Ice | 75 | 100 | 120 | 25 | 65 | 65 |
 
-&#8592;&nbsp;[SandslashPlain](SandslashPlain)&nbsp;&nbsp;&nbsp;&nbsp;[NidoranF](NidoranF)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Slush Rush, Snow Cloak |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Icicle Spear |
+| 1 | Counter |
+| 1 | Mirror Coat |
+| 1 | Icicle Crash |
+| 1 | Slash |
+| 1 | Defense Curl |
+| 1 | Rollout |
+| 1 | Metal Claw |
+| 48 | Hail |
+| 53 | Blizzard |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Bulk Up |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Safeguard |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Leech Life |
+| TM/HM | Focus Blast |
+| TM/HM | X Scissor |
+| TM/HM | Shadow Claw |
+| TM/HM | Poison Jab |
+| TM/HM | Giga Impact |
+| TM/HM | Gyro Ball |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Strength |
+| TM/HM | Agility |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Iron Head |
+| TM/HM | Knock Off |
+| TM/HM | Rollout |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

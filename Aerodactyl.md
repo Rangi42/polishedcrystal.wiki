@@ -1,80 +1,89 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Kabutops](Kabutops)&nbsp;&nbsp;&nbsp;&nbsp;[Snorlax](Snorlax)&nbsp;&#8594;
+&#8592;&nbsp;[Kabutops](Kabutops)&nbsp;&nbsp;[Munchlax](Munchlax)&nbsp;&#8594;
 ## Aerodactyl
 
-| Version   | Type         | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Rock, Flying | Rock Head, Unnerve, Tough Claws | 80   | 105   | 65    | 60    | 75    | 130     | Flying, Flying |
-| Modified  | ---          | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Dragon Rage  |
-| 1          | Dragonbreath |
-| 1          | Wing Attack  |
-| 1          | Supersonic   |
-| 1          | Bite         |
-| 1          | Scary Face   |
-| 9          | Roar         |
-| 13         | Rock Throw   |
-| 17         | Agility      |
-| 25         | Ancientpower |
-| 33         | Crunch       |
-| 41         | Take Down    |
-| 49         | Brave Bird   |
-| 57         | Iron Head    |
-| 65         | Hyper Beam   |
-| 73         | Rock Slide   |
-| 81         | Giga Impact  |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Dragon Claw  |
-| TM         | Dragon Pulse |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Fly          |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Roost        |
-| TM         | Sandstorm    |
-| TM         | Steel Wing   |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Iron Head    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Foresight    |
-| Egg Move   | Pursuit      |
-| Egg Move   | Steel Wing   |
-| Egg Move   | Roost        |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Flying, Rock | 80 | 105 | 65 | 60 | 75 | 130 |
 
-&#8592;&nbsp;[Kabutops](Kabutops)&nbsp;&nbsp;&nbsp;&nbsp;[Snorlax](Snorlax)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Tough Claws, Unnerve, Rock Head |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Dragon Rage |
+| 1 | Dragonbreath |
+| 1 | Wing Attack |
+| 1 | Supersonic |
+| 1 | Bite |
+| 1 | Scary Face |
+| 9 | Roar |
+| 13 | Rock Throw |
+| 17 | Agility |
+| 25 | Ancientpower |
+| 33 | Crunch |
+| 41 | Take Down |
+| 49 | Brave Bird |
+| 57 | Iron Head |
+| 65 | Hyper Beam |
+| 73 | Rock Slide |
+| 81 | Giga Impact |
+| - | - |
+| TM/HM | Dragon Claw |
+| TM/HM | Curse |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sandstorm |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Steel Wing |
+| TM/HM | Rock Slide |
+| TM/HM | Roost |
+| TM/HM | Dragon Pulse |
+| TM/HM | Giga Impact |
+| TM/HM | Stone Edge |
+| TM/HM | Fly |
+| TM/HM | Strength |
+| TM/HM | Agility |
+| TM/HM | Aqua Tail |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Iron Head |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Foresight |
+| Egg Move | Pursuit |
+| Egg Move | Steel Wing |
+| Egg Move | Roost |
+

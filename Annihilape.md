@@ -1,0 +1,94 @@
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
+&#8592;&nbsp;[Primeape](Primeape)&nbsp;&nbsp;[Meowth](Meowth)&nbsp;&#8594;
+## Annihilape
+
+### Base Stats
+
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Ghost, Fighting | 110 | 115 | 80 | 50 | 90 | 90 |
+
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Vital Spirit, Defiant, Inner Focus |
+| Polished | Gorilla Tactics, Defiant, Inner Focus |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Shadow Claw |
+| 1 | Outrage |
+| 1 | Rage |
+| 1 | Scratch |
+| 1 | Low Kick |
+| 1 | Leer |
+| 1 | Focus Energy |
+| 5 | Fury Strikes |
+| 8 | Karate Chop |
+| 12 | Pursuit |
+| 15 | Seismic Toss |
+| 19 | Swagger |
+| 22 | Cross Chop |
+| 26 | Reversal |
+| 30 | Feint Attack |
+| 35 | Thrash |
+| 39 | Close Combat |
+| 44 | Screech |
+| 48 | Gunk Shot |
+| 53 | Outrage |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Bulk Up |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Drain Punch |
+| TM/HM | Acrobatics |
+| TM/HM | Shadow Claw |
+| TM/HM | Poison Jab |
+| TM/HM | Giga Impact |
+| TM/HM | U Turn |
+| TM/HM | Stone Edge |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Pay Day |
+| TM/HM | Seed Bomb |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |

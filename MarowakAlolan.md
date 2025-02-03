@@ -1,90 +1,98 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&#8594;
-## MarowakAlolan
+&#8592;&nbsp;[Marowak](Marowak)&nbsp;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&#8594;
+## Marowak (Alolan)
 
-| Version   | Type        | Abilities                             |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups       |
-|:----------|:------------|:--------------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------|
-| Faithful  | Fire, Ghost | Cursed Body, Lightning Rod, Rock Head |   60 |    80 |   110 |    50 |    80 |      45 | Monster, Monster |
-| Modified  | ---         | ---                                   |   60 |    80 |   110 |    50 |    80 |      70 | ---              |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Swords Dance |
-| 1          | Growl        |
-| 3          | Tackle       |
-| 7          | Astonish     |
-| 11         | Flame Charge |
-| 13         | Leer         |
-| 17         | Hex          |
-| 21         | Bonemerang   |
-| 23         | Will O Wisp  |
-| 27         | Shadow Claw  |
-| 33         | Thrash       |
-| 37         | Knock Off    |
-| 43         | Acrobatics   |
-| 49         | Rock Smash   |
-| 53         | Flare Blitz  |
-| 59         | Pain Split   |
-| 65         | Outrage      |
-| ---        | ---          |
-| TM         | Acrobatics   |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Dark Pulse   |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Fire Blast   |
-| TM         | Flame Charge |
-| TM         | Flamethrower |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Shadow Ball  |
-| TM         | Shadow Claw  |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Iron Head    |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Ghost, Fire | 60 | 80 | 110 | 50 | 80 | 45 |
+| Polished | - | 60 | 80 | 110 | 50 | 80 | 70 |
 
-&#8592;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Hitmonlee](Hitmonlee)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Lightning Rod, Rock Head, Cursed Body |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Swords Dance |
+| 1 | Growl |
+| 3 | Tackle |
+| 7 | Astonish |
+| 11 | Fire Spin |
+| 13 | Leer |
+| 17 | Hex |
+| 21 | Bonemerang |
+| 23 | Will O Wisp |
+| 27 | Shadow Claw |
+| 33 | Thrash |
+| 37 | Knock Off |
+| 43 | Acrobatics |
+| 49 | Rock Smash |
+| 53 | Flare Blitz |
+| 59 | Pain Split |
+| 65 | Outrage |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sandstorm |
+| TM/HM | Fire Blast |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Flame Charge |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | False Swipe |
+| TM/HM | Dark Pulse |
+| TM/HM | Will O Wisp |
+| TM/HM | Acrobatics |
+| TM/HM | Shadow Claw |
+| TM/HM | Giga Impact |
+| TM/HM | Stone Edge |
+| TM/HM | Swords Dance |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Iron Head |
+| TM/HM | Knock Off |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |

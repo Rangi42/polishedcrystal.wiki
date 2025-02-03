@@ -1,68 +1,80 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Vaporeon](Vaporeon)&nbsp;&nbsp;&nbsp;&nbsp;[Flareon](Flareon)&nbsp;&#8594;
+&#8592;&nbsp;[Vaporeon](Vaporeon)&nbsp;&nbsp;[Flareon](Flareon)&nbsp;&#8594;
 ## Jolteon
 
-| Version   | Type     | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:---------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Electric | Volt Absorb, Volt Absorb, Quick Feet | 65   | 65    | 60    | 110   | 95    | 130     | Ground, Ground |
-| Modified  | ---      | Volt Absorb, Static, Quick Feet      | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Growl        |
-| 1          | Tackle       |
-| 1          | Leer         |
-| 1          | Thundershock |
-| 5          | Mud Slap     |
-| 9          | Double Kick  |
-| 13         | Quick Attack |
-| 17         | Double Kick  |
-| 20         | Light Screen |
-| 25         | Pin Missile  |
-| 29         | Agility      |
-| 33         | Thunder Wave |
-| 37         | Thunderbolt  |
-| 41         | Double Edge  |
-| 45         | Thunder      |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Smash   |
-| TM         | Shadow Ball  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Volt Switch  |
-| TM         | Wild Charge  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Pay Day      |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Electric | 65 | 65 | 60 | 110 | 95 | 130 |
 
-&#8592;&nbsp;[Vaporeon](Vaporeon)&nbsp;&nbsp;&nbsp;&nbsp;[Flareon](Flareon)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Quick Feet, Volt Absorb |
+| Polished | Quick Feet, Static, Volt Absorb |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Growl |
+| 1 | Tackle |
+| 1 | Leer |
+| 1 | Thundershock |
+| 5 | Mud Slap |
+| 9 | Double Kick |
+| 13 | Quick Attack |
+| 17 | Double Kick |
+| 20 | Light Screen |
+| 25 | Pin Missile |
+| 29 | Agility |
+| 33 | Thunder Wave |
+| 37 | Thunderbolt |
+| 41 | Double Edge |
+| 45 | Thunder |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Wild Charge |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Volt Switch |
+| TM/HM | Thunder Wave |
+| TM/HM | Strength |
+| TM/HM | Agility |
+| TM/HM | Baton Pass |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Pay Day |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |

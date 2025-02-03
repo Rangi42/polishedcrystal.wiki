@@ -1,71 +1,81 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Donphan](Donphan)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ)&nbsp;&#8594;
+&#8592;&nbsp;[Porygon](Porygon)&nbsp;&nbsp;[Porygon (Z)](PorygonZ)&nbsp;&#8594;
 ## Porygon2
 
-| Version   | Type   | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
-|:----------|:-------|:--------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
-| Faithful  | Normal | Trace, Download, Analytic | 85   | 80    | 90    | 105   | 95    | 60      | Mineral, Mineral |
-| Modified  | ---    | ---                       | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
+### Base Stats
 
-| Evolution Type   | Method       | Evolution    |
-|:-----------------|:-------------|:-------------|
-| Evolve Holding   | Dubious Disc | [[PorygonZ]] |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Normal | 85 | 80 | 90 | 105 | 95 | 60 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Conversion   |
-| 1          | Defense Curl |
-| 7          | Psybeam      |
-| 12         | Agility      |
-| 18         | Recover      |
-| 23         | Growth       |
-| 29         | Aurora Beam  |
-| 34         | Thunder Wave |
-| 40         | Barrier      |
-| 45         | Thunderbolt  |
-| 50         | Tri Attack   |
-| 56         | Mirror Coat  |
-| 62         | Zap Cannon   |
-| 67         | Hyper Beam   |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Blizzard     |
-| TM         | Curse        |
-| TM         | Double Edge  |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Shadow Ball  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Zap Cannon   |
-| ---        | ---          |
-| Move Tutor | Defense Curl |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Trick        |
-| Move Tutor | Zen Headbutt |
+### Abilities
 
-&#8592;&nbsp;[Donphan](Donphan)&nbsp;&nbsp;&nbsp;&nbsp;[PorygonZ](PorygonZ)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Download, Trace, Analytic |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Time Of Day |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Holding | Dubious Disc | Porygon Z | Anytime |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Conversion |
+| 1 | Defense Curl |
+| 7 | Psybeam |
+| 12 | Agility |
+| 18 | Recover |
+| 23 | Growth |
+| 29 | Aurora Beam |
+| 34 | Thunder Wave |
+| 40 | Barrier |
+| 45 | Thunderbolt |
+| 50 | Tri Attack |
+| 56 | Mirror Coat |
+| 62 | Zap Cannon |
+| 67 | Hyper Beam |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Solar Beam |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Thief |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Thunder Wave |
+| TM/HM | Agility |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Icy Wind |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Trick |
+| TM/HM | Trick Room |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |

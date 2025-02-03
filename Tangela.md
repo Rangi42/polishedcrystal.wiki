@@ -1,76 +1,85 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Chansey](Chansey)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&#8594;
+&#8592;&nbsp;[Lickilicky](Lickilicky)&nbsp;&nbsp;[Tangrowth](Tangrowth)&nbsp;&#8594;
 ## Tangela
 
-| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Grass  | Chlorophyll, Leaf Guard, Regenerator | 65   | 55    | 115   | 100   | 40    | 60      | Plant, Plant |
-| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Evolution Type   | Method       | Evolution              |
-|:-----------------|:-------------|:-----------------------|
-| Evolve Move      | Ancientpower | [Tangrowth](Tangrowth) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Grass | 65 | 55 | 115 | 100 | 40 | 60 |
 
-| Level      | Move                      |
-|:-----------|:--------------------------|
-| 1          | Wrap                      |
-| 4          | Sleep Powder              |
-| 7          | Vine Whip                 |
-| 10         | Absorb                    |
-| 14         | Poisonpowder              |
-| 17         | Protect                   |
-| 20         | Growth                    |
-| 23         | Mega Drain                |
-| 27         | Knock Off                 |
-| 30         | Stun Spore                |
-| 33         | Healinglight              |
-| 36         | Giga Drain                |
-| 38         | Ancientpower              |
-| 41         | Body Slam                 |
-| 44         | Pain Split                |
-| 46         | Swords Dance              |
-| 48         | Baton Pass                |
-| 50         | Power Whip                |
-| ---        | ---                       |
-| TM         | Attract                   |
-| TM         | Curse                     |
-| TM         | Cut                       |
-| TM         | Double Team               |
-| TM         | Earthquake                |
-| TM         | Energy Ball               |
-| TM         | Facade                    |
-| TM         | Flash                     |
-| TM         | Giga Drain                |
-| TM         | Giga Impact               |
-| TM         | Hidden Power              |
-| TM         | Hyper Beam                |
-| TM         | Leech Life                |
-| TM         | Protect                   |
-| TM         | Reflect                   |
-| TM         | Rest                      |
-| TM         | Return                    |
-| TM         | Rock Smash                |
-| TM         | Sleep Talk                |
-| TM         | Sludge Bomb               |
-| TM         | Solar Beam                |
-| TM         | Substitute                |
-| TM         | Sunny Day                 |
-| TM         | Swords Dance              |
-| TM         | Thief                     |
-| TM         | Toxic                     |
-| ---        | ---                       |
-| Move Tutor | Body Slam                 |
-| Move Tutor | Double Edge               |
-| Move Tutor | Earth Power               |
-| Move Tutor | Endure                    |
-| Move Tutor | Headbutt                  |
-| Move Tutor | Knock Off                 |
-| Move Tutor | Seed Bomb                 |
-| Move Tutor | Swagger                   |
-| ---        | ---                       |
-| Egg Move   | Confusion                 |
-| Egg Move   | Amnesia ; Requires Hoppip |
-| Egg Move   | Leech Seed                |
+### Abilities
 
-&#8592;&nbsp;[Chansey](Chansey)&nbsp;&nbsp;&nbsp;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Leaf Guard, Chlorophyll, Regenerator |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Move | Ancientpower | Tangrowth |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Wrap |
+| 4 | Sleep Powder |
+| 7 | Vine Whip |
+| 10 | Absorb |
+| 14 | Poisonpowder |
+| 17 | Protect |
+| 20 | Growth |
+| 23 | Mega Drain |
+| 27 | Knock Off |
+| 30 | Stun Spore |
+| 33 | Healinglight |
+| 36 | Giga Drain |
+| 38 | Ancientpower |
+| 41 | Body Slam |
+| 44 | Pain Split |
+| 46 | Swords Dance |
+| 48 | Baton Pass |
+| 50 | Power Whip |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Solar Beam |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Sludge Bomb |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Leech Life |
+| TM/HM | Energy Ball |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Knock Off |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Confusion |
+| Egg Move | Amnesia |
+| Egg Move | Leech Seed |
+

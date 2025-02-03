@@ -1,30 +1,35 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Unown](Unown)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](Girafarig)&nbsp;&#8594;
+&#8592;&nbsp;[Wynaut](Wynaut)&nbsp;&nbsp;[Onix](Onix)&nbsp;&#8594;
 ## Wobbuffet
 
-| Version   | Type    | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
-|:----------|:--------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
-| Faithful  | Psychic | Shadow Tag, Shadow Tag, Shadow Tag | 190  | 33    | 58    | 33    | 58    | 33      | Indeterminate, Indeterminate |
-| Modified  | ---     | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Splash       |
-| 1          | Charm        |
-| 1          | Encore       |
-| 1          | Amnesia      |
-| 1          | Recover      |
-| 1          | Counter      |
-| 1          | Mirror Coat  |
-| 1          | Safeguard    |
-| 1          | Destiny Bond |
-| ---        | ---          |
-| TM         | Safeguard    |
-| ---        | ---          |
-| Move Tutor | Counter      |
-| ---        | ---          |
-| Egg Move   | Charm        |
-| Egg Move   | Encore       |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Psychic | 190 | 33 | 58 | 33 | 58 | 33 |
 
-&#8592;&nbsp;[Unown](Unown)&nbsp;&nbsp;&nbsp;&nbsp;[Girafarig](Girafarig)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Shadow Tag |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Splash |
+| 1 | Charm |
+| 1 | Encore |
+| 1 | Amnesia |
+| 1 | Recover |
+| 1 | Counter |
+| 1 | Mirror Coat |
+| 1 | Safeguard |
+| 1 | Destiny Bond |
+| - | - |
+| TM/HM | Safeguard |
+| TM/HM | Charm |
+| TM/HM | Counter |

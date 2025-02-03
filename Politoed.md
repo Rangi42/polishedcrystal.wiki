@@ -1,69 +1,77 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](Sunkern)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwrath](Poliwrath)&nbsp;&nbsp;[Magikarp](Magikarp)&nbsp;&#8594;
 ## Politoed
 
-| Version   | Type         | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups       |
-|:----------|:-------------|:----------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------|
-| Faithful  | Water        | Water Absorb, Damp, Drizzle |   90 |    75 |    75 |    90 |   100 |      70 | Water 1, Water 1 |
-| Modified  | Water, Grass | ---                         |   90 |    75 |    80 |    90 |   100 |      80 | ---              |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Giga Drain   |
-| 1          | Bubble Beam  |
-| 1          | Hypnosis     |
-| 1          | Double Slap  |
-| 1          | Perish Song  |
-| 27         | Swagger      |
-| 48         | Hyper Voice  |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Focus Blast  |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Scald        |
-| TM         | Sleep Talk   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Surf         |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Waterfall    |
-| TM         | Whirlpool    |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Water | 90 | 75 | 75 | 90 | 100 | 70 |
+| Polished | Water, Grass | 90 | 75 | 80 | 90 | 100 | 80 |
 
-&#8592;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&nbsp;&nbsp;&nbsp;[Sunkern](Sunkern)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Water Absorb, Drizzle, Damp |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Giga Drain |
+| 1 | Bubble Beam |
+| 1 | Hypnosis |
+| 1 | Double Slap |
+| 1 | Perish Song |
+| 27 | Swagger |
+| 48 | Hyper Voice |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Giga Drain |
+| TM/HM | Bulldoze |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Psychic |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Focus Blast |
+| TM/HM | Energy Ball |
+| TM/HM | Scald |
+| TM/HM | Water Pulse |
+| TM/HM | Giga Impact |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

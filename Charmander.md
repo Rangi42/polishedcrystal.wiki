@@ -1,81 +1,91 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Venusaur](Venusaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon)&nbsp;&#8594;
+&#8592;&nbsp;[Venusaur](Venusaur)&nbsp;&nbsp;[Charmeleon](Charmeleon)&nbsp;&#8594;
 ## Charmander
 
-| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
-|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
-| Faithful  | Fire   | Blaze, Solar Power, Flame Body | 39   | 52    | 43    | 60    | 50    | 65      | Monster, Dragon |
-| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution                |
-|:-----------------|---------:|:-------------------------|
-| Evolve Level     |       16 | [Charmeleon](Charmeleon) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Fire | 39 | 52 | 43 | 60 | 50 | 65 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Scratch      |
-| 1          | Growl        |
-| 7          | Ember        |
-| 10         | Smokescreen  |
-| 16         | Metal Claw   |
-| 19         | Dragon Rage  |
-| 25         | Scary Face   |
-| 28         | Flame Charge |
-| 34         | Slash        |
-| 37         | Flamethrower |
-| 43         | Fire Spin    |
-| 46         | Crunch       |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Counter      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dragon Claw  |
-| TM         | Dragon Pulse |
-| TM         | Dynamicpunch |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flame Charge |
-| TM         | Flamethrower |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Shadow Claw  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Swords Dance |
-| TM         | Toxic        |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| ---        | ---          |
-| Egg Move   | Ancientpower |
-| Egg Move   | Belly Drum   |
-| Egg Move   | Bite         |
-| Egg Move   | Crunch       |
-| Egg Move   | Dragon Dance |
-| Egg Move   | Dragonbreath |
-| Egg Move   | Flare Blitz  |
-| Egg Move   | Outrage      |
+### Abilities
 
-&#8592;&nbsp;[Venusaur](Venusaur)&nbsp;&nbsp;&nbsp;&nbsp;[Charmeleon](Charmeleon)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Solar Power, Blaze, Flame Body |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 16 | Charmeleon |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Scratch |
+| 1 | Growl |
+| 7 | Ember |
+| 10 | Smokescreen |
+| 16 | Metal Claw |
+| 19 | Dragon Rage |
+| 25 | Scary Face |
+| 28 | Flame Charge |
+| 34 | Slash |
+| 37 | Flamethrower |
+| 43 | Fire Spin |
+| 46 | Crunch |
+| 52 | Flare Blitz |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Dragon Claw |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Protect |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Flame Charge |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Rock Slide |
+| TM/HM | Dragon Pulse |
+| TM/HM | Will O Wisp |
+| TM/HM | Shadow Claw |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Ancientpower |
+| Egg Move | Belly Drum |
+| Egg Move | Bite |
+| Egg Move | Crunch |
+| Egg Move | Dragon Dance |
+| Egg Move | Dragonbreath |
+| Egg Move | Flare Blitz |
+| Egg Move | Outrage |
+

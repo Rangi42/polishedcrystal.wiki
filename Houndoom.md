@@ -1,69 +1,77 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Houndour](Houndour)&nbsp;&nbsp;&nbsp;&nbsp;[Kingdra](Kingdra)&nbsp;&#8594;
+&#8592;&nbsp;[Houndour](Houndour)&nbsp;&nbsp;[Slugma](Slugma)&nbsp;&#8594;
 ## Houndoom
 
-| Version   | Type       | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-----------|:------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Dark, Fire | Early Bird, Flash Fire, Solar Power | 75   | 90    | 50    | 110   | 80    | 95      | Ground, Ground |
-| Modified  | ---        | ---                                 | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Leer         |
-| 1          | Ember        |
-| 4          | Pursuit      |
-| 8          | Smokescreen  |
-| 13         | Roar         |
-| 16         | Bite         |
-| 20         | Foresight    |
-| 26         | Super Fang   |
-| 30         | Fire Spin    |
-| 35         | Feint Attack |
-| 41         | Destiny Bond |
-| 45         | Will O Wisp  |
-| 50         | Flamethrower |
-| 56         | Crunch       |
-| 60         | Nasty Plot   |
-| 65         | Dark Pulse   |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Counter      |
-| TM         | Curse        |
-| TM         | Dark Pulse   |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flame Charge |
-| TM         | Flamethrower |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Smash   |
-| TM         | Shadow Ball  |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Dark, Fire | 75 | 90 | 50 | 110 | 80 | 95 |
 
-&#8592;&nbsp;[Houndour](Houndour)&nbsp;&nbsp;&nbsp;&nbsp;[Kingdra](Kingdra)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Flash Fire, Solar Power, Early Bird |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Leer |
+| 1 | Ember |
+| 4 | Pursuit |
+| 8 | Smokescreen |
+| 13 | Roar |
+| 16 | Bite |
+| 20 | Foresight |
+| 26 | Super Fang |
+| 30 | Fire Spin |
+| 35 | Feint Attack |
+| 41 | Destiny Bond |
+| 45 | Will O Wisp |
+| 50 | Flamethrower |
+| 56 | Crunch |
+| 60 | Nasty Plot |
+| 65 | Dark Pulse |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Solar Beam |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sludge Bomb |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Flame Charge |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dark Pulse |
+| TM/HM | Will O Wisp |
+| TM/HM | Giga Impact |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |

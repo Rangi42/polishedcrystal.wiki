@@ -1,75 +1,77 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[RattataPlain](RattataPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&#8594;
-## RattataAlolan
+&#8592;&nbsp;[Rattata](Rattata)&nbsp;&nbsp;[Raticate](Raticate)&nbsp;&#8594;
+## Rattata (Alolan)
 
-| Version   | Type         | Abilities                   | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------------|:----------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Dark, Normal | Gluttony, Hustle, Thick Fat | 30   | 56    | 35    | 25    | 35    | 72      | Ground, Ground |
-| Modified  | ---          | ---                         | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution                        |
-|:-----------------|---------:|:---------------------------------|
-| Evolve Level     |       20 | [RaticateAlolan](RaticateAlolan) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Dark, Normal | 30 | 56 | 35 | 25 | 35 | 72 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Leer         |
-| 4          | Quick Attack |
-| 7          | Focus Energy |
-| 10         | Bite         |
-| 13         | Pursuit      |
-| 16         | Hyper Fang   |
-| 19         | Sucker Punch |
-| 22         | Crunch       |
-| 25         | Feint Attack |
-| 28         | Super Fang   |
-| 31         | Double Edge  |
-| 34         | Counter      |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Counter      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dark Pulse   |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | Hidden Power |
-| TM         | Ice Beam     |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Shadow Ball  |
-| TM         | Shadow Claw  |
-| TM         | Sludge Bomb  |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | U Turn       |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
-| Move Tutor | Zen Headbutt |
-| ---        | ---          |
-| Egg Move   | Fury Strikes |
-| Egg Move   | Reversal     |
-| Egg Move   | Screech      |
-| Egg Move   | Bite         |
-| Egg Move   | Counter      |
+### Abilities
 
-&#8592;&nbsp;[RattataPlain](RattataPlain)&nbsp;&nbsp;&nbsp;&nbsp;[RaticatePlain](RaticatePlain)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Hustle, Gluttony, Thick Fat |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Form |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Level | 20 | Raticate | Alolan Form |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Leer |
+| 4 | Quick Attack |
+| 7 | Focus Energy |
+| 10 | Bite |
+| 13 | Pursuit |
+| 16 | Hyper Fang |
+| 19 | Sucker Punch |
+| 22 | Crunch |
+| 25 | Feint Attack |
+| 28 | Super Fang |
+| 31 | Double Edge |
+| 34 | Counter |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dark Pulse |
+| TM/HM | Shadow Claw |
+| TM/HM | U Turn |
+| TM/HM | Cut |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Icy Wind |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |
+| TM/HM | Zen Headbutt |

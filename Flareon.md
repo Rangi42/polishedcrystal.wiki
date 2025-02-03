@@ -1,65 +1,76 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Jolteon](Jolteon)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](Porygon)&nbsp;&#8594;
+&#8592;&nbsp;[Jolteon](Jolteon)&nbsp;&nbsp;[Espeon](Espeon)&nbsp;&#8594;
 ## Flareon
 
-| Version   | Type   | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Fire   | Flash Fire, Flash Fire, Guts | 65   | 130   | 60    | 95    | 110   | 65      | Ground, Ground |
-| Modified  | ---    | Flash Fire, Drought, Guts    | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Growl        |
-| 1          | Tackle       |
-| 1          | Leer         |
-| 1          | Ember        |
-| 5          | Mud Slap     |
-| 9          | Double Kick  |
-| 13         | Quick Attack |
-| 17         | Bite         |
-| 20         | Fire Spin    |
-| 25         | Flame Charge |
-| 29         | Scary Face   |
-| 33         | Smokescreen  |
-| 37         | Flamethrower |
-| 41         | Double Edge  |
-| 45         | Flare Blitz  |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flame Charge |
-| TM         | Flamethrower |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Smash   |
-| TM         | Shadow Ball  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Toxic        |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Pay Day      |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Fire | 65 | 130 | 60 | 95 | 110 | 65 |
 
-&#8592;&nbsp;[Jolteon](Jolteon)&nbsp;&nbsp;&nbsp;&nbsp;[Porygon](Porygon)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Flash Fire, Guts |
+| Polished | Flash Fire, Guts, Drought |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Growl |
+| 1 | Tackle |
+| 1 | Leer |
+| 1 | Ember |
+| 5 | Mud Slap |
+| 9 | Double Kick |
+| 13 | Quick Attack |
+| 17 | Bite |
+| 20 | Fire Spin |
+| 25 | Flame Charge |
+| 29 | Scary Face |
+| 33 | Smokescreen |
+| 37 | Flamethrower |
+| 41 | Double Edge |
+| 45 | Flare Blitz |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Flame Charge |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Will O Wisp |
+| TM/HM | Giga Impact |
+| TM/HM | Strength |
+| TM/HM | Baton Pass |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Pay Day |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |

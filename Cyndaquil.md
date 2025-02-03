@@ -1,76 +1,86 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Meganium](Meganium)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava)&nbsp;&#8594;
+&#8592;&nbsp;[Meganium](Meganium)&nbsp;&nbsp;[Quilava](Quilava)&nbsp;&#8594;
 ## Cyndaquil
 
-| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Fire   | Blaze, Blaze, Flash Fire      | 39   | 52    | 43    | 60    | 50    | 65      | Ground, Ground |
-| Modified  | ---    | Blaze, Flame Body, Flash Fire | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution          |
-|:-----------------|---------:|:-------------------|
-| Evolve Level     |       14 | [Quilava](Quilava) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Fire | 39 | 52 | 43 | 60 | 50 | 65 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Leer         |
-| 6          | Smokescreen  |
-| 10         | Ember        |
-| 13         | Quick Attack |
-| 19         | Defense Curl |
-| 22         | Flame Charge |
-| 28         | Dig          |
-| 31         | Swift        |
-| 37         | Reversal     |
-| 40         | Flamethrower |
-| 46         | Earth Power  |
-| 49         | Rollout      |
-| 55         | Double Edge  |
-| 58         | Earthquake   |
-| 64         | Flare Blitz  |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flame Charge |
-| TM         | Flamethrower |
-| TM         | Hidden Power |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Sleep Talk   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Toxic        |
-| TM         | Wild Charge  |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Rollout      |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Double Kick  |
-| Egg Move   | Extrasensory |
-| Egg Move   | Flare Blitz  |
-| Egg Move   | Foresight    |
-| Egg Move   | Fury Strikes |
-| Egg Move   | Reversal     |
-| Egg Move   | Close Combat |
-| Egg Move   | Thrash       |
-| Egg Move   | Quick Attack |
+### Abilities
 
-&#8592;&nbsp;[Meganium](Meganium)&nbsp;&nbsp;&nbsp;&nbsp;[Quilava](Quilava)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Flash Fire, Blaze |
+| Polished | Flash Fire, Blaze, Flame Body |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 14 | Quilava |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Leer |
+| 6 | Smokescreen |
+| 10 | Ember |
+| 13 | Quick Attack |
+| 19 | Defense Curl |
+| 22 | Flame Charge |
+| 28 | Dig |
+| 31 | Swift |
+| 37 | Reversal |
+| 40 | Flamethrower |
+| 46 | Earth Power |
+| 49 | Rollout |
+| 55 | Double Edge |
+| 58 | Earthquake |
+| 64 | Flare Blitz |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Protect |
+| TM/HM | Iron Tail |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Flame Charge |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Wild Charge |
+| TM/HM | Will O Wisp |
+| TM/HM | Cut |
+| TM/HM | Body Slam |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Rollout |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Double Kick |
+| Egg Move | Extrasensory |
+| Egg Move | Flare Blitz |
+| Egg Move | Foresight |
+| Egg Move | Fury Strikes |
+| Egg Move | Reversal |
+| Egg Move | Close Combat |
+| Egg Move | Thrash |
+| Egg Move | Quick Attack |
+

@@ -1,75 +1,83 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Pineco](Pineco)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](Dunsparce)&nbsp;&#8594;
+&#8592;&nbsp;[Pineco](Pineco)&nbsp;&nbsp;[Nidoran (F)](NidoranF)&nbsp;&#8594;
 ## Forretress
 
-| Version   | Type       | Abilities                | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:-----------|:-------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Bug, Steel | Sturdy, Sturdy, Overcoat | 75   | 90    | 140   | 60    | 60    | 40      | Bug, Bug     |
-| Modified  | ---        | ---                      | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Flash Cannon |
-| 1          | Agility      |
-| 1          | Toxic Spikes |
-| 1          | Tackle       |
-| 1          | Protect      |
-| 6          | Focus Energy |
-| 9          | Bug Bite     |
-| 12         | Substitute   |
-| 17         | Rapid Spin   |
-| 20         | Defense Curl |
-| 23         | Take Down    |
-| 28         | Spikes       |
-| 32         | Reversal     |
-| 36         | Explosion    |
-| 42         | Reflect      |
-| 46         | Gyro Ball    |
-| 50         | Double Edge  |
-| 56         | Zap Cannon   |
-| 60         | Iron Head    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Explosion    |
-| TM         | Facade       |
-| TM         | Flash Cannon |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Gyro Ball    |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Solar Beam   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Toxic        |
-| TM         | Volt Switch  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Iron Head    |
-| Move Tutor | Rollout      |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Steel, Bug | 75 | 90 | 140 | 60 | 60 | 40 |
 
-&#8592;&nbsp;[Pineco](Pineco)&nbsp;&nbsp;&nbsp;&nbsp;[Dunsparce](Dunsparce)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Overcoat, Sturdy |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Flash Cannon |
+| 1 | Agility |
+| 1 | Toxic Spikes |
+| 1 | Tackle |
+| 1 | Protect |
+| 6 | Focus Energy |
+| 9 | Bug Bite |
+| 12 | Substitute |
+| 17 | Rapid Spin |
+| 20 | Defense Curl |
+| 23 | Take Down |
+| 28 | Spikes |
+| 32 | Reversal |
+| 36 | Explosion |
+| 42 | Reflect |
+| 46 | Gyro Ball |
+| 50 | Double Edge |
+| 56 | Zap Cannon |
+| 60 | Iron Head |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Bulldoze |
+| TM/HM | Solar Beam |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Flash Cannon |
+| TM/HM | Sandstorm |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Rock Slide |
+| TM/HM | Explosion |
+| TM/HM | Giga Impact |
+| TM/HM | Volt Switch |
+| TM/HM | Gyro Ball |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Iron Head |
+| TM/HM | Rollout |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |

@@ -1,79 +1,87 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Elekid](Elekid)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;
+&#8592;&nbsp;[Electabuzz](Electabuzz)&nbsp;&nbsp;[Mime Jr.](MimeJr.)&nbsp;&#8594;
 ## Electivire
 
-| Version   | Type               | Abilities                              |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups             |
-|:----------|:-------------------|:---------------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------------|
-| Faithful  | Electric           | Motor Drive, Motor Drive, Vital Spirit |   75 |   123 |    67 |    95 |    85 |      95 | Humanshape, Humanshape |
-| Modified  | Electric, Fighting | ---                                    |   75 |   123 |    67 |    95 |    85 |     105 | ---                    |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Close Combat |
-| 1          | Fire Punch   |
-| 1          | Quick Attack |
-| 1          | Leer         |
-| 5          | Thundershock |
-| 8          | Low Kick     |
-| 12         | Swift        |
-| 15         | Bulk Up      |
-| 19         | Thunder Wave |
-| 22         | Karate Chop  |
-| 26         | Light Screen |
-| 29         | Thunderpunch |
-| 36         | Screech      |
-| 42         | Cross Chop   |
-| 49         | Thunderbolt  |
-| 55         | Thunder      |
-| 62         | Giga Impact  |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Bulk Up      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Flamethrower |
-| TM         | Flash        |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sleep Talk   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Volt Switch  |
-| TM         | Wild Charge  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Electric | 75 | 123 | 67 | 95 | 85 | 95 |
+| Polished | Electric, Fighting | 75 | 123 | 67 | 95 | 85 | 105 |
 
-&#8592;&nbsp;[Elekid](Elekid)&nbsp;&nbsp;&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Vital Spirit, Motor Drive |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Close Combat |
+| 1 | Fire Punch |
+| 1 | Quick Attack |
+| 1 | Leer |
+| 5 | Thundershock |
+| 8 | Low Kick |
+| 12 | Swift |
+| 15 | Bulk Up |
+| 19 | Thunder Wave |
+| 22 | Karate Chop |
+| 26 | Light Screen |
+| 29 | Thunderpunch |
+| 36 | Screech |
+| 42 | Cross Chop |
+| 49 | Thunderbolt |
+| 55 | Thunder |
+| 62 | Giga Impact |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Bulk Up |
+| TM/HM | Hidden Power |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Psychic |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Wild Charge |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Volt Switch |
+| TM/HM | Thunder Wave |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| TM/HM | Zap Cannon |

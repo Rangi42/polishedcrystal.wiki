@@ -1,59 +1,67 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Murkrow](Murkrow)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingPlain](SlowkingPlain)&nbsp;&#8594;
+&#8592;&nbsp;[Murkrow](Murkrow)&nbsp;&nbsp;[Houndour](Houndour)&nbsp;&#8594;
 ## Honchkrow
 
-| Version   | Type         | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups     |
-|:----------|:-------------|:----------------------------|-----:|------:|------:|------:|------:|--------:|:---------------|
-| Faithful  | Dark, Flying | Insomnia, Super Luck, Moxie |  100 |   125 |    52 |   105 |    52 |      71 | Flying, Flying |
-| Modified  | ---          | ---                         |  105 |   125 |    52 |   105 |    52 |      71 | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Sucker Punch |
-| 1          | Astonish     |
-| 1          | Pursuit      |
-| 1          | Haze         |
-| 1          | Wing Attack  |
-| 25         | Swagger      |
-| 35         | Nasty Plot   |
-| 45         | Night Slash  |
-| 55         | Perish Song  |
-| 65         | Brave Bird   |
-| 75         | Dark Pulse   |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Dark Pulse   |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Fly          |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roost        |
-| TM         | Shadow Ball  |
-| TM         | Steel Wing   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Thunder Wave |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Dark, Flying | 100 | 125 | 52 | 105 | 52 | 71 |
+| Polished | - | 105 | 125 | 52 | 105 | 52 | 71 |
 
-&#8592;&nbsp;[Murkrow](Murkrow)&nbsp;&nbsp;&nbsp;&nbsp;[SlowkingPlain](SlowkingPlain)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Super Luck, Insomnia, Moxie |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Sucker Punch |
+| 1 | Astonish |
+| 1 | Pursuit |
+| 1 | Haze |
+| 1 | Wing Attack |
+| 25 | Swagger |
+| 35 | Nasty Plot |
+| 45 | Night Slash |
+| 55 | Perish Song |
+| 65 | Brave Bird |
+| 75 | Dark Pulse |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Steel Wing |
+| TM/HM | Roost |
+| TM/HM | Dark Pulse |
+| TM/HM | Giga Impact |
+| TM/HM | Thunder Wave |
+| TM/HM | Fly |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Icy Wind |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |

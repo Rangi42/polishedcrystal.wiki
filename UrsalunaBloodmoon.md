@@ -1,0 +1,73 @@
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
+&#8592;&nbsp;[Ursaluna](Ursaluna)&nbsp;&nbsp;[Phanpy](Phanpy)&nbsp;&#8594;
+## Ursaluna (Bloodmoon)
+
+### Base Stats
+
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Normal, Ground | 113 | 70 | 120 | 135 | 65 | 52 |
+
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Minds Eye |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | False Swipe |
+| TM/HM | Shadow Claw |
+| TM/HM | Avalanche |
+| TM/HM | Giga Impact |
+| TM/HM | Stone Edge |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Ice Punch |
+| TM/HM | Rollout |
+| TM/HM | Seed Bomb |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| TM/HM | Zap Cannon |

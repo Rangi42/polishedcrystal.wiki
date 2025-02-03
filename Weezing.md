@@ -1,0 +1,69 @@
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
+&#8592;&nbsp;[Koffing](Koffing)&nbsp;&nbsp;[Weezing (Galarian)](WeezingGalarian)&nbsp;&#8594;
+## Weezing
+
+### Base Stats
+
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Poison | 65 | 90 | 120 | 85 | 70 | 60 |
+
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Stench, Neutralizing Gas, Levitate |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 4 | Acid |
+| 7 | Smokescreen |
+| 12 | Endure |
+| 15 | Will O Wisp |
+| 18 | Venoshock |
+| 23 | Rage |
+| 26 | Haze |
+| 29 | Gyro Ball |
+| 34 | Sludge Bomb |
+| 40 | Explosion |
+| 46 | Destiny Bond |
+| 51 | Pain Split |
+| 57 | Fire Blast |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sludge Bomb |
+| TM/HM | Fire Blast |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dark Pulse |
+| TM/HM | Will O Wisp |
+| TM/HM | Explosion |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Gyro Ball |
+| TM/HM | Endure |
+| TM/HM | Rollout |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |

@@ -1,66 +1,77 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Leafeon](Leafeon)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon)&nbsp;&#8594;
+&#8592;&nbsp;[Leafeon](Leafeon)&nbsp;&nbsp;[Sylveon](Sylveon)&nbsp;&#8594;
 ## Glaceon
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Ice    | Snow Cloak, Snow Cloak, Ice Body   | 65   | 60    | 110   | 130   | 95    | 65      | Ground, Ground |
-| Modified  | ---    | Snow Cloak, Snow Warning, Ice Body | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Growl        |
-| 1          | Tackle       |
-| 1          | Leer         |
-| 1          | Icy Wind     |
-| 5          | Mud Slap     |
-| 9          | Double Kick  |
-| 13         | Quick Attack |
-| 17         | Bite         |
-| 20         | Ice Shard    |
-| 25         | Hail         |
-| 29         | Barrier      |
-| 33         | Mirror Coat  |
-| 37         | Ice Beam     |
-| 41         | Double Edge  |
-| 45         | Blizzard     |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Avalanche    |
-| TM         | Blizzard     |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | Giga Impact  |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Smash   |
-| TM         | Shadow Ball  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Pay Day      |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Ice | 65 | 60 | 110 | 130 | 95 | 65 |
 
-&#8592;&nbsp;[Leafeon](Leafeon)&nbsp;&nbsp;&nbsp;&nbsp;[Sylveon](Sylveon)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Snow Cloak, Ice Body |
+| Polished | Snow Warning, Snow Cloak, Ice Body |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Growl |
+| 1 | Tackle |
+| 1 | Leer |
+| 1 | Icy Wind |
+| 5 | Mud Slap |
+| 9 | Double Kick |
+| 13 | Quick Attack |
+| 17 | Bite |
+| 20 | Ice Shard |
+| 25 | Hail |
+| 29 | Barrier |
+| 33 | Mirror Coat |
+| 37 | Ice Beam |
+| 41 | Double Edge |
+| 45 | Blizzard |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Water Pulse |
+| TM/HM | Avalanche |
+| TM/HM | Giga Impact |
+| TM/HM | Strength |
+| TM/HM | Aqua Tail |
+| TM/HM | Baton Pass |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Icy Wind |
+| TM/HM | Pay Day |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

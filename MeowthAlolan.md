@@ -1,84 +1,87 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[MeowthPlain](MeowthPlain)&nbsp;&nbsp;&nbsp;&nbsp;[PersianPlain](PersianPlain)&nbsp;&#8594;
-## MeowthAlolan
+&#8592;&nbsp;[Meowth](Meowth)&nbsp;&nbsp;[Meowth (Galarian)](MeowthGalarian)&nbsp;&#8594;
+## Meowth (Alolan)
 
-| Version   | Type   | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Dark   | Pickup, Tough Claws, Rattled | 40   | 35    | 35    | 50    | 40    | 90      | Ground, Ground |
-| Modified  | ---    | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution                      |
-|:-----------------|---------:|:-------------------------------|
-| Evolve Level     |       28 | [PersianAlolan](PersianAlolan) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Dark | 40 | 35 | 35 | 50 | 40 | 90 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Scratch      |
-| 1          | Growl        |
-| 6          | Bite         |
-| 9          | Astonish     |
-| 14         | Fury Strikes |
-| 17         | Screech      |
-| 22         | Feint Attack |
-| 25         | Pursuit      |
-| 30         | Pay Day      |
-| 33         | Slash        |
-| 38         | Nasty Plot   |
-| 41         | Thief        |
-| 46         | Charm        |
-| 49         | Night Slash  |
-| 55         | Dark Pulse   |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Charm        |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dark Pulse   |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Flash        |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Icy Wind     |
-| TM         | Iron Tail    |
-| TM         | Pay Day      |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Shadow Ball  |
-| TM         | Shadow Claw  |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | U Turn       |
-| TM         | Water Pulse  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
-| ---        | ---          |
-| Egg Move   | Charm        |
-| Egg Move   | Hypnosis     |
-| Egg Move   | Amnesia      |
-| Egg Move   | Leer         |
-| Egg Move   | Night Slash  |
+### Abilities
 
-&#8592;&nbsp;[MeowthPlain](MeowthPlain)&nbsp;&nbsp;&nbsp;&nbsp;[PersianPlain](PersianPlain)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Tough Claws, Pickup, Rattled |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Form |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Level | 28 | Persian | Alolan Form |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Scratch |
+| 1 | Growl |
+| 6 | Bite |
+| 9 | Astonish |
+| 14 | Fury Strikes |
+| 17 | Screech |
+| 22 | Feint Attack |
+| 25 | Pursuit |
+| 30 | Pay Day |
+| 33 | Slash |
+| 38 | Nasty Plot |
+| 41 | Thief |
+| 46 | Charm |
+| 49 | Night Slash |
+| 55 | Dark Pulse |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | False Swipe |
+| TM/HM | Dark Pulse |
+| TM/HM | Water Pulse |
+| TM/HM | Shadow Claw |
+| TM/HM | U Turn |
+| TM/HM | Flash |
+| TM/HM | Cut |
+| TM/HM | Agility |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Icy Wind |
+| TM/HM | Knock Off |
+| TM/HM | Pay Day |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |

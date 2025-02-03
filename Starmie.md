@@ -1,75 +1,84 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Staryu](Staryu)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime)&nbsp;&#8594;
+&#8592;&nbsp;[Staryu](Staryu)&nbsp;&nbsp;[Shellder](Shellder)&nbsp;&#8594;
 ## Starmie
 
-| Version   | Type           | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
-|:----------|:---------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
-| Faithful  | Water, Psychic | Illuminate, Natural Cure, Analytic | 60   | 75    | 85    | 100   | 85    | 115     | Water 3, Water 3 |
-| Modified  | ---            | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Hydro Pump   |
-| 1          | Water Gun    |
-| 1          | Rapid Spin   |
-| 1          | Recover      |
-| 1          | Swift        |
-| 40         | Confuse Ray  |
-| 60         | Tri Attack   |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Avalanche    |
-| TM         | Blizzard     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Dazzlingleam |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Flash Cannon |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Gyro Ball    |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Safeguard    |
-| TM         | Scald        |
-| TM         | Shadow Ball  |
-| TM         | Sleep Talk   |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Waterfall    |
-| TM         | Whirlpool    |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Rollout      |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Swagger      |
-| Move Tutor | Trick        |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Water, Psychic | 60 | 75 | 85 | 100 | 85 | 115 |
 
-&#8592;&nbsp;[Staryu](Staryu)&nbsp;&nbsp;&nbsp;&nbsp;[MrMime](MrMime)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Illuminate, Natural Cure, Analytic |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Hydro Pump |
+| 1 | Water Gun |
+| 1 | Rapid Spin |
+| 1 | Recover |
+| 1 | Swift |
+| 40 | Confuse Ray |
+| 60 | Tri Attack |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Solar Beam |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Flash Cannon |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dazzlingleam |
+| TM/HM | Focus Blast |
+| TM/HM | Energy Ball |
+| TM/HM | Scald |
+| TM/HM | Water Pulse |
+| TM/HM | Avalanche |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Thunder Wave |
+| TM/HM | Gyro Ball |
+| TM/HM | Surf |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Agility |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Icy Wind |
+| TM/HM | Rollout |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Trick |
+| TM/HM | Trick Room |
+| TM/HM | Zap Cannon |

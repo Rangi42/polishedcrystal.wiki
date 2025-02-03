@@ -1,54 +1,64 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Weepinbell](Weepinbell)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacool](Tentacool)&nbsp;&#8594;
+&#8592;&nbsp;[Weepinbell](Weepinbell)&nbsp;&nbsp;[Hoppip](Hoppip)&nbsp;&#8594;
 ## Victreebel
 
-| Version   | Type          | Abilities                          |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
-|:----------|:--------------|:-----------------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
-| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Gluttony |   80 |   105 |    65 |   100 |    70 |      70 | Plant, Plant |
-| Modified  | ---           | ---                                |   80 |   115 |    65 |   110 |    70 |      70 | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Vine Whip    |
-| 1          | Sleep Powder |
-| 1          | Healinglight |
-| 1          | Razor Leaf   |
-| 32         | Sucker Punch |
-| 44         | Swords Dance |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Poison, Grass | 80 | 105 | 65 | 100 | 70 | 70 |
+| Polished | - | 80 | 115 | 65 | 110 | 70 | 70 |
 
-&#8592;&nbsp;[Weepinbell](Weepinbell)&nbsp;&nbsp;&nbsp;&nbsp;[Tentacool](Tentacool)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Gluttony, Chlorophyll |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Vine Whip |
+| 1 | Sleep Powder |
+| 1 | Healinglight |
+| 1 | Razor Leaf |
+| 32 | Sucker Punch |
+| 44 | Swords Dance |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Solar Beam |
+| TM/HM | Return |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Sludge Bomb |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Leech Life |
+| TM/HM | Energy Ball |
+| TM/HM | Poison Jab |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Knock Off |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |

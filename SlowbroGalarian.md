@@ -1,94 +1,104 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[SlowbroPlain](SlowbroPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Magnemite](Magnemite)&nbsp;&#8594;
-## SlowbroGalarian
+&#8592;&nbsp;[Slowbro](Slowbro)&nbsp;&nbsp;[Slowking](Slowking)&nbsp;&#8594;
+## Slowbro (Galarian)
 
-| Version   | Type            | Abilities                          |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups       |
-|:----------|:----------------|:-----------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------|
-| Faithful  | Poison, Psychic | Quick Draw, Own Tempo, Regenerator |   95 |   100 |    95 |   100 |    70 |      30 | Monster, Water 1 |
-| Modified  | ---             | ---                                |   95 |   100 |   100 |   100 |    75 |      30 | ---              |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Gunk Shot    |
-| 1          | Curse        |
-| 1          | Tackle       |
-| 5          | Growl        |
-| 9          | Acid         |
-| 14         | Confusion    |
-| 19         | Disable      |
-| 23         | Headbutt     |
-| 28         | Water Pulse  |
-| 32         | Zen Headbutt |
-| 36         | Safeguard    |
-| 43         | Amnesia      |
-| 49         | Psychic M    |
-| 55         | Rain Dance   |
-| 62         | Belly Drum   |
-| 68         | Recover      |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Avalanche    |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Drain Punch  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Flash        |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Safeguard    |
-| TM         | Scald        |
-| TM         | Shadow Ball  |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Swift        |
-| TM         | Thunder Wave |
-| TM         | Toxic        |
-| TM         | Venoshock    |
-| TM         | Water Pulse  |
-| TM         | Whirlpool    |
-| TM         | Zen Headbutt |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Pay Day      |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Swagger      |
-| Move Tutor | Trick        |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Psychic, Poison | 95 | 100 | 95 | 100 | 70 | 30 |
+| Polished | - | 95 | 100 | 100 | 100 | 75 | 30 |
 
-&#8592;&nbsp;[SlowbroPlain](SlowbroPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Magnemite](Magnemite)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Quick Draw, Regenerator, Own Tempo |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Gunk Shot |
+| 1 | Curse |
+| 1 | Tackle |
+| 5 | Growl |
+| 9 | Acid |
+| 14 | Confusion |
+| 19 | Disable |
+| 23 | Headbutt |
+| 28 | Water Pulse |
+| 32 | Zen Headbutt |
+| 36 | Safeguard |
+| 43 | Amnesia |
+| 49 | Psychic M |
+| 55 | Rain Dance |
+| 62 | Belly Drum |
+| 68 | Recover |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sludge Bomb |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Focus Blast |
+| TM/HM | Scald |
+| TM/HM | Drain Punch |
+| TM/HM | Water Pulse |
+| TM/HM | Poison Jab |
+| TM/HM | Avalanche |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Thunder Wave |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Aqua Tail |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Pay Day |
+| TM/HM | Seismic Toss |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Trick |
+| TM/HM | Trick Room |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |

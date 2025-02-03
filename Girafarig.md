@@ -1,83 +1,97 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmontop](Hitmontop)&nbsp;&nbsp;[Farigiraf](Farigiraf)&nbsp;&#8594;
 ## Girafarig
 
-| Version   | Type            | Abilities                           |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups     |
-|:----------|:----------------|:------------------------------------|-----:|------:|------:|------:|------:|--------:|:---------------|
-| Faithful  | Normal, Psychic | Inner Focus, Early Bird, Sap Sipper |   70 |    80 |    65 |    90 |    65 |      85 | Ground, Ground |
-| Modified  | ---             | ---                                 |   70 |    80 |    65 |   110 |    65 |     105 | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Astonish     |
-| 1          | Tackle       |
-| 1          | Growl        |
-| 1          | Confusion    |
-| 5          | Foresight    |
-| 10         | Pursuit      |
-| 14         | Stomp        |
-| 19         | Psybeam      |
-| 23         | Agility      |
-| 28         | Double Kick  |
-| 32         | Zen Headbutt |
-| 37         | Crunch       |
-| 41         | Baton Pass   |
-| 46         | Nasty Plot   |
-| 50         | Psychic M    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Bulldoze     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Dazzlingleam |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Hidden Power |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Shadow Ball  |
-| TM         | Sleep Talk   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Zap Cannon   |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
-| Move Tutor | Trick        |
-| Move Tutor | Zen Headbutt |
-| ---        | ---          |
-| Egg Move   | Double Kick  |
-| Egg Move   | Foresight    |
-| Egg Move   | Future Sight |
-| Egg Move   | Mean Look    |
-| Egg Move   | Mirror Coat  |
-| Egg Move   | Take Down    |
-| Egg Move   | Amnesia      |
-| Egg Move   | Calm Mind    |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Normal, Psychic | 70 | 80 | 65 | 90 | 65 | 85 |
+| Polished | Dark, Psychic | 70 | 80 | 65 | 100 | 65 | 95 |
 
-&#8592;&nbsp;[Wobbuffet](Wobbuffet)&nbsp;&nbsp;&nbsp;&nbsp;[Pineco](Pineco)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Sap Sipper, Inner Focus, Early Bird |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Astonish |
+| 1 | Tackle |
+| 1 | Growl |
+| 1 | Confusion |
+| 5 | Foresight |
+| 10 | Pursuit |
+| 14 | Stomp |
+| 19 | Psybeam |
+| 23 | Agility |
+| 28 | Double Kick |
+| 32 | Zen Headbutt |
+| 37 | Crunch |
+| 41 | Baton Pass |
+| 46 | Nasty Plot |
+| 50 | Psychic M |
+| 55 | Dark Pulse (Polished) |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dazzlingleam |
+| TM/HM | Energy Ball |
+| TM/HM | Dark Pulse |
+| TM/HM | Flash |
+| TM/HM | Thunder Wave |
+| TM/HM | Strength |
+| TM/HM | Agility |
+| TM/HM | Baton Pass |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |
+| TM/HM | Trick |
+| TM/HM | Trick Room |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Double Kick |
+| Egg Move | Foresight |
+| Egg Move | Future Sight |
+| Egg Move | Mean Look |
+| Egg Move | Mirror Coat |
+| Egg Move | Take Down |
+| Egg Move | Amnesia |
+| Egg Move | Calm Mind |
+

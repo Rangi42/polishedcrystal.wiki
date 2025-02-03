@@ -1,79 +1,91 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[MrMime](MrMime)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx)&nbsp;&#8594;
+&#8592;&nbsp;[Venomoth](Venomoth)&nbsp;&nbsp;[Scizor](Scizor)&nbsp;&#8594;
 ## Scyther
 
-| Version   | Type        | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:------------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Bug, Flying | Swarm, Technician, Steadfast | 70   | 110   | 80    | 55    | 80    | 105     | Bug, Bug     |
-| Modified  | ---         | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Evolution Type   | Method     | Evolution        |
-|:-----------------|:-----------|:-----------------|
-| Evolve Holding   | Metal Coat | [Scizor](Scizor) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Flying, Bug | 70 | 110 | 80 | 55 | 80 | 105 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Quick Attack |
-| 1          | Leer         |
-| 5          | Focus Energy |
-| 9          | Pursuit      |
-| 13         | False Swipe  |
-| 17         | Agility      |
-| 21         | Wing Attack  |
-| 25         | Bug Bite     |
-| 29         | Slash        |
-| 33         | Glare        |
-| 37         | Double Team  |
-| 41         | X Scissor    |
-| 45         | Night Slash  |
-| 49         | Baton Pass   |
-| 50         | Air Slash    |
-| 57         | Swords Dance |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Fly          |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Roost        |
-| TM         | Safeguard    |
-| TM         | Steel Wing   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | U Turn       |
-| TM         | X Scissor    |
-| ---        | ---          |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Knock Off    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Baton Pass   |
-| Egg Move   | Bug Buzz     |
-| Egg Move   | Reversal     |
-| Egg Move   | Counter      |
-| Egg Move   | Safeguard    |
-| Egg Move   | Light Screen |
-| Egg Move   | Night Slash  |
+### Abilities
 
-&#8592;&nbsp;[MrMime](MrMime)&nbsp;&nbsp;&nbsp;&nbsp;[Jynx](Jynx)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Steadfast, Swarm, Technician |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Time Of Day |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Holding | Metal Coat | Scizor | Anytime |
+| - | Evolve Holding | Hard Stone | Kleavor | Anytime |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Quick Attack |
+| 1 | Leer |
+| 5 | Focus Energy |
+| 9 | Pursuit |
+| 13 | False Swipe |
+| 17 | Agility |
+| 21 | Wing Attack |
+| 25 | Bug Bite |
+| 29 | Slash |
+| 33 | Glare |
+| 37 | Double Team |
+| 41 | X Scissor |
+| 45 | Night Slash |
+| 49 | Close Combat |
+| 50 | Air Slash |
+| 57 | Swords Dance |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Steel Wing |
+| TM/HM | Roost |
+| TM/HM | False Swipe |
+| TM/HM | X Scissor |
+| TM/HM | Giga Impact |
+| TM/HM | U Turn |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Fly |
+| TM/HM | Agility |
+| TM/HM | Baton Pass |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Knock Off |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Baton Pass |
+| Egg Move | Bug Buzz |
+| Egg Move | Reversal |
+| Egg Move | Counter |
+| Egg Move | Safeguard |
+| Egg Move | Light Screen |
+| Egg Move | Night Slash |
+

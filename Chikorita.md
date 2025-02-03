@@ -1,75 +1,86 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Mew](Mew)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef)&nbsp;&#8594;
+[Bayleef](Bayleef)&nbsp;&#8594;
 ## Chikorita
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Grass  | Overgrow, Overgrow, Leaf Guard     | 45   | 49    | 65    | 49    | 65    | 45      | Monster, Plant |
-| Modified  | ---    | Overgrow, Natural Cure, Leaf Guard | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution          |
-|:-----------------|---------:|:-------------------|
-| Evolve Level     |       16 | [Bayleef](Bayleef) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Grass | 45 | 49 | 65 | 49 | 65 | 45 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Growl        |
-| 6          | Razor Leaf   |
-| 9          | Poisonpowder |
-| 12         | Healinglight |
-| 17         | Reflect      |
-| 20         | Disarm Voice |
-| 23         | Energy Ball  |
-| 28         | Ancientpower |
-| 31         | Light Screen |
-| 34         | Body Slam    |
-| 39         | Safeguard    |
-| 42         | Play Rough   |
-| 45         | Solar Beam   |
-| 48         | Heal Bell    |
-| 51         | Outrage      |
-| 56         | Moonblast    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Double Team  |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Hidden Power |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Safeguard    |
-| TM         | Sleep Talk   |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Leech Seed   |
-| Egg Move   | Vine Whip    |
-| Egg Move   | Ancientpower |
-| Egg Move   | Counter      |
-| Egg Move   | Swords Dance |
-| Egg Move   | Charm        |
-| Egg Move   | Heal Bell    |
+### Abilities
 
-&#8592;&nbsp;[Mew](Mew)&nbsp;&nbsp;&nbsp;&nbsp;[Bayleef](Bayleef)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Overgrow, Leaf Guard |
+| Polished | Overgrow, Leaf Guard, Natural Cure |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 16 | Bayleef |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Growl |
+| 6 | Razor Leaf |
+| 9 | Poisonpowder |
+| 12 | Healinglight |
+| 17 | Reflect |
+| 17 | Light Screen |
+| 20 | Disarm Voice |
+| 23 | Energy Ball |
+| 28 | Ancientpower |
+| 31 | Dazzlingleam |
+| 34 | Body Slam |
+| 39 | Safeguard |
+| 42 | Play Rough |
+| 45 | Solar Beam |
+| 48 | Heal Bell |
+| 51 | Outrage |
+| 56 | Moonblast |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Safeguard |
+| TM/HM | Solar Beam |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Energy Ball |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Leech Seed |
+| Egg Move | Vine Whip |
+| Egg Move | Ancientpower |
+| Egg Move | Counter |
+| Egg Move | Swords Dance |
+| Egg Move | Charm |
+| Egg Move | Heal Bell |
+

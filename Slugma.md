@@ -1,66 +1,75 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Ursaring](Ursaring)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](Magcargo)&nbsp;&#8594;
+&#8592;&nbsp;[Houndoom](Houndoom)&nbsp;&nbsp;[Magcargo](Magcargo)&nbsp;&#8594;
 ## Slugma
 
-| Version   | Type   | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
-|:----------|:-------|:------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
-| Faithful  | Fire   | Magma Armor, Flame Body, Weak Armor | 40   | 40    | 40    | 70    | 40    | 20      | Indeterminate, Indeterminate |
-| Modified  | ---    | ---                                 | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution            |
-|:-----------------|---------:|:---------------------|
-| Evolve Level     |       38 | [Magcargo](Magcargo) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Fire | 40 | 40 | 40 | 70 | 40 | 20 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Mud Slap     |
-| 6          | Ember        |
-| 8          | Rock Throw   |
-| 13         | Defense Curl |
-| 15         | Fire Spin    |
-| 20         | Smokescreen  |
-| 22         | Ancientpower |
-| 27         | Flame Charge |
-| 29         | Rock Slide   |
-| 34         | Pain Split   |
-| 36         | Amnesia      |
-| 41         | Body Slam    |
-| 43         | Recover      |
-| 48         | Flamethrower |
-| 50         | Earth Power  |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Double Edge  |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flame Charge |
-| TM         | Flamethrower |
-| TM         | Hidden Power |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sleep Talk   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Toxic        |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Defense Curl |
-| Move Tutor | Earth Power  |
-| Move Tutor | Rollout      |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Smokescreen  |
-| Egg Move   | Curse        |
+### Abilities
 
-&#8592;&nbsp;[Ursaring](Ursaring)&nbsp;&nbsp;&nbsp;&nbsp;[Magcargo](Magcargo)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Weak Armor, Magma Armor, Flame Body |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 38 | Magcargo |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Mud Slap |
+| 6 | Ember |
+| 8 | Rock Throw |
+| 13 | Defense Curl |
+| 15 | Fire Spin |
+| 20 | Smokescreen |
+| 22 | Ancientpower |
+| 27 | Flame Charge |
+| 29 | Rock Slide |
+| 34 | Pain Split |
+| 36 | Amnesia |
+| 41 | Body Slam |
+| 43 | Recover |
+| 48 | Flamethrower |
+| 50 | Earth Power |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Flamethrower |
+| TM/HM | Fire Blast |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Flame Charge |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Rock Slide |
+| TM/HM | Will O Wisp |
+| TM/HM | Body Slam |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Rollout |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Smokescreen |
+| Egg Move | Curse |
+

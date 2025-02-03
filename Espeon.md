@@ -1,69 +1,80 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Quagsire](Quagsire)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon)&nbsp;&#8594;
+&#8592;&nbsp;[Flareon](Flareon)&nbsp;&nbsp;[Umbreon](Umbreon)&nbsp;&#8594;
 ## Espeon
 
-| Version   | Type    | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:--------|:---------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Psychic | Synchronize, Synchronize, Magic Bounce | 65   | 65    | 60    | 130   | 95    | 110     | Ground, Ground |
-| Modified  | ---     | Synchronize, Magic Guard, Magic Bounce | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Growl        |
-| 1          | Tackle       |
-| 1          | Leer         |
-| 1          | Confusion    |
-| 5          | Mud Slap     |
-| 9          | Double Kick  |
-| 13         | Quick Attack |
-| 17         | Swift        |
-| 20         | Psybeam      |
-| 25         | Future Sight |
-| 29         | Reflect      |
-| 33         | Healinglight |
-| 37         | Psychic M    |
-| 41         | Double Edge  |
-| 45         | Power Gem    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dazzlingleam |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Shadow Ball  |
-| TM         | Sleep Talk   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Toxic        |
-| TM         | Zap Cannon   |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Pay Day      |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Swagger      |
-| Move Tutor | Trick        |
-| Move Tutor | Zen Headbutt |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Psychic | 65 | 65 | 60 | 130 | 95 | 110 |
 
-&#8592;&nbsp;[Quagsire](Quagsire)&nbsp;&nbsp;&nbsp;&nbsp;[Umbreon](Umbreon)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Magic Bounce, Synchronize |
+| Polished | Magic Bounce, Magic Guard, Synchronize |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Growl |
+| 1 | Tackle |
+| 1 | Leer |
+| 1 | Confusion |
+| 5 | Mud Slap |
+| 9 | Double Kick |
+| 13 | Quick Attack |
+| 17 | Swift |
+| 20 | Psybeam |
+| 25 | Future Sight |
+| 29 | Reflect |
+| 33 | Healinglight |
+| 37 | Psychic M |
+| 41 | Double Edge |
+| 45 | Power Gem |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Dazzlingleam |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Cut |
+| TM/HM | Baton Pass |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Pay Day |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Trick |
+| TM/HM | Trick Room |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |

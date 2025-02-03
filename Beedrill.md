@@ -1,66 +1,77 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Kakuna](Kakuna)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey)&nbsp;&#8594;
+&#8592;&nbsp;[Kakuna](Kakuna)&nbsp;&nbsp;[Ledyba](Ledyba)&nbsp;&#8594;
 ## Beedrill
 
-| Version   | Type        | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
-|:----------|:------------|:----------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
-| Faithful  | Bug, Poison | Swarm, Sniper, Adaptability |   65 |    90 |    40 |    45 |    80 |      75 | Bug, Bug     |
-| Modified  | ---         | ---                         |   65 |   100 |    40 |    45 |    90 |     115 | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Poison Sting |
-| 1          | String Shot  |
-| 1          | Fury Strikes |
-| 1          | U Turn       |
-| 14         | Rage         |
-| 17         | Pursuit      |
-| 20         | Focus Energy |
-| 23         | Venoshock    |
-| 26         | Feint Attack |
-| 29         | Toxic Spikes |
-| 32         | Pin Missile  |
-| 35         | Poison Jab   |
-| 38         | Agility      |
-| 41         | Swords Dance |
-| 44         | Outrage      |
-| ---        | ---          |
-| TM         | Acrobatics   |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Leech Life   |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Roost        |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | U Turn       |
-| TM         | X Scissor    |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Knock Off    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Poison, Bug | 65 | 90 | 40 | 45 | 80 | 75 |
+| Polished | - | 65 | 100 | 40 | 45 | 90 | 115 |
 
-&#8592;&nbsp;[Kakuna](Kakuna)&nbsp;&nbsp;&nbsp;&nbsp;[Pidgey](Pidgey)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Sniper, Swarm, Adaptability |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Poison Sting |
+| 1 | String Shot |
+| 1 | Fury Strikes |
+| 1 | U Turn |
+| 14 | Rage |
+| 17 | Pursuit |
+| 20 | Focus Energy |
+| 23 | Venoshock |
+| 26 | Feint Attack |
+| 29 | Toxic Spikes |
+| 32 | Pin Missile |
+| 35 | Poison Jab |
+| 38 | Agility |
+| 41 | Swords Dance |
+| 44 | Outrage |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Solar Beam |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Leech Life |
+| TM/HM | Roost |
+| TM/HM | False Swipe |
+| TM/HM | X Scissor |
+| TM/HM | Acrobatics |
+| TM/HM | Poison Jab |
+| TM/HM | Giga Impact |
+| TM/HM | U Turn |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Agility |
+| TM/HM | Baton Pass |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Knock Off |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

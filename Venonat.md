@@ -1,65 +1,77 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Parasect](Parasect)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth)&nbsp;&#8594;
+&#8592;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&nbsp;[Venomoth](Venomoth)&nbsp;&#8594;
 ## Venonat
 
-| Version   | Type        | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:------------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Bug, Poison | Compound Eyes, Tinted Lens, Run Away | 60   | 55    | 50    | 40    | 55    | 45      | Bug, Bug     |
-| Modified  | ---         | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution            |
-|:-----------------|---------:|:---------------------|
-| Evolve Level     |       31 | [Venomoth](Venomoth) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Poison, Bug | 60 | 55 | 50 | 40 | 55 | 45 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Disable      |
-| 1          | Foresight    |
-| 5          | Supersonic   |
-| 11         | Confusion    |
-| 13         | Poisonpowder |
-| 17         | Psybeam      |
-| 23         | Bug Bite     |
-| 25         | Stun Spore   |
-| 29         | Sleep Powder |
-| 35         | Leech Life   |
-| 37         | Zen Headbutt |
-| 41         | Baton Pass   |
-| 47         | Psychic M    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Hidden Power |
-| TM         | Leech Life   |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zen Headbutt |
-| ---        | ---          |
-| Egg Move   | Agility      |
-| Egg Move   | Baton Pass   |
-| Egg Move   | Healinglight |
-| Egg Move   | Screech      |
-| Egg Move   | Toxic Spikes |
+### Abilities
 
-&#8592;&nbsp;[Parasect](Parasect)&nbsp;&nbsp;&nbsp;&nbsp;[Venomoth](Venomoth)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Tinted Lens, Run Away, Compound Eyes |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 31 | Venomoth |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Disable |
+| 1 | Foresight |
+| 5 | Supersonic |
+| 11 | Confusion |
+| 13 | Poisonpowder |
+| 17 | Psybeam |
+| 23 | Bug Bite |
+| 25 | Stun Spore |
+| 29 | Sleep Powder |
+| 35 | Leech Life |
+| 37 | Zen Headbutt |
+| 41 | Baton Pass |
+| 47 | Psychic M |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Solar Beam |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Leech Life |
+| TM/HM | Flash |
+| TM/HM | Agility |
+| TM/HM | Baton Pass |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Baton Pass |
+| Egg Move | Healinglight |
+| Egg Move | Screech |
+| Egg Move | Toxic Spikes |
+

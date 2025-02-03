@@ -1,78 +1,87 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Corsola](Corsola)&nbsp;&nbsp;&nbsp;&nbsp;[Octillery](Octillery)&nbsp;&#8594;
+&#8592;&nbsp;[Cursola](Cursola)&nbsp;&nbsp;[Octillery](Octillery)&nbsp;&#8594;
 ## Remoraid
 
-| Version   | Type   | Abilities             | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
-|:----------|:-------|:----------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
-| Faithful  | Water  | Hustle, Sniper, Moody | 35   | 65    | 35    | 65    | 35    | 65      | Water 1, Water 2 |
-| Modified  | ---    | ---                   | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution              |
-|:-----------------|---------:|:-----------------------|
-| Evolve Level     |       25 | [Octillery](Octillery) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Water | 35 | 65 | 35 | 65 | 35 | 65 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Wrap         |
-| 1          | Water Gun    |
-| 6          | Foresight    |
-| 10         | Psybeam      |
-| 14         | Aurora Beam  |
-| 18         | Bubble Beam  |
-| 22         | Focus Energy |
-| 26         | Water Pulse  |
-| 30         | Flamethrower |
-| 34         | Ice Beam     |
-| 38         | Seed Bomb    |
-| 42         | Gunk Shot    |
-| 46         | Hydro Pump   |
-| 50         | Aura Sphere  |
-| 54         | Hyper Beam   |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Curse        |
-| TM         | Double Edge  |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Scald        |
-| TM         | Sleep Talk   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Thunder Wave |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Waterfall    |
-| TM         | Whirlpool    |
-| ---        | ---          |
-| Move Tutor | Defense Curl |
-| Move Tutor | Endure       |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Splash       |
-| Egg Move   | Haze         |
-| Egg Move   | Octazooka    |
-| Egg Move   | Rock Blast   |
-| Egg Move   | Screech      |
-| Egg Move   | Supersonic   |
-| Egg Move   | Aurora Beam  |
-| Egg Move   | Gunk Shot    |
-| Egg Move   | Water Pulse  |
+### Abilities
 
-&#8592;&nbsp;[Corsola](Corsola)&nbsp;&nbsp;&nbsp;&nbsp;[Octillery](Octillery)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Hustle, Sniper, Moody |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 25 | Octillery |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Wrap |
+| 1 | Water Gun |
+| 6 | Foresight |
+| 10 | Psybeam |
+| 14 | Aurora Beam |
+| 18 | Bubble Beam |
+| 22 | Focus Energy |
+| 26 | Water Pulse |
+| 30 | Flamethrower |
+| 34 | Ice Beam |
+| 38 | Seed Bomb |
+| 42 | Gunk Shot |
+| 46 | Hydro Pump |
+| 50 | Aura Sphere |
+| 54 | Hyper Beam |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Scald |
+| TM/HM | Water Pulse |
+| TM/HM | Thunder Wave |
+| TM/HM | Surf |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Icy Wind |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Splash |
+| Egg Move | Haze |
+| Egg Move | Octazooka |
+| Egg Move | Rock Blast |
+| Egg Move | Screech |
+| Egg Move | Supersonic |
+| Egg Move | Aurora Beam |
+| Egg Move | Gunk Shot |
+| Egg Move | Water Pulse |
+

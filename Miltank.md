@@ -1,84 +1,93 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Magmortar](Magmortar)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey)&nbsp;&#8594;
+&#8592;&nbsp;[Tauros (Paldean)](TaurosPaldean)&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;
 ## Miltank
 
-| Version   | Type   | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:-------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Normal | Thick Fat, Scrappy, Sap Sipper | 95   | 80    | 105   | 40    | 70    | 100     | Ground, Ground |
-| Modified  | ---    | ---                            | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 3          | Growl        |
-| 5          | Defense Curl |
-| 8          | Stomp        |
-| 11         | Fresh Snack  |
-| 15         | Dizzy Punch  |
-| 19         | Rollout      |
-| 24         | Body Slam    |
-| 29         | Zen Headbutt |
-| 35         | Seismic Toss |
-| 41         | Gyro Ball    |
-| 48         | Heal Bell    |
-| 50         | Reversal     |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Double Edge  |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Gyro Ball    |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Shadow Ball  |
-| TM         | Solar Beam   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Whirlpool    |
-| TM         | Zen Headbutt |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Defense Curl |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Iron Head    |
-| Move Tutor | Rollout      |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| Move Tutor | Zap Cannon   |
-| ---        | ---          |
-| Egg Move   | Dizzy Punch  |
-| Egg Move   | Reversal     |
-| Egg Move   | Seismic Toss |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Normal | 95 | 80 | 105 | 40 | 70 | 100 |
 
-&#8592;&nbsp;[Magmortar](Magmortar)&nbsp;&nbsp;&nbsp;&nbsp;[Blissey](Blissey)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Sap Sipper, Scrappy, Thick Fat |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 3 | Growl |
+| 5 | Defense Curl |
+| 8 | Stomp |
+| 11 | Fresh Snack |
+| 15 | Dizzy Punch |
+| 19 | Rollout |
+| 24 | Body Slam |
+| 29 | Zen Headbutt |
+| 35 | Seismic Toss |
+| 41 | Gyro Ball |
+| 48 | Heal Bell |
+| 50 | Reversal |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Solar Beam |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sandstorm |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Water Pulse |
+| TM/HM | Giga Impact |
+| TM/HM | Thunder Wave |
+| TM/HM | Gyro Ball |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Iron Head |
+| TM/HM | Rollout |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Dizzy Punch |
+| Egg Move | Reversal |
+| Egg Move | Seismic Toss |
+

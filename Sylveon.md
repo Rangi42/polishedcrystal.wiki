@@ -1,62 +1,70 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Glaceon](Glaceon)
+&#8592;&nbsp;[Glaceon](Glaceon)&nbsp;&nbsp;[Horsea](Horsea)&nbsp;&#8594;
 ## Sylveon
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Fairy  | Cute Charm, Cute Charm, Pixilate   | 95   | 65    | 65    | 110   | 130   | 60      | Ground, Ground |
-| Modified  | ---    | Cute Charm, Serene Grace, Pixilate | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Growl        |
-| 1          | Tackle       |
-| 1          | Leer         |
-| 1          | Disarm Voice |
-| 5          | Mud Slap     |
-| 9          | Double Kick  |
-| 13         | Quick Attack |
-| 17         | Swift        |
-| 20         | Drain Kiss   |
-| 25         | Skill Swap   |
-| 29         | Heal Bell    |
-| 33         | Light Screen |
-| 37         | Moonblast    |
-| 41         | Double Edge  |
-| 45         | Play Rough   |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dazzlingleam |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Safeguard    |
-| TM         | Shadow Ball  |
-| TM         | Sleep Talk   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Pay Day      |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Fairy | 95 | 65 | 65 | 110 | 130 | 60 |
 
-&#8592;&nbsp;[Glaceon](Glaceon)
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Cute Charm, Pixilate |
+| Polished | Cute Charm, Serene Grace, Pixilate |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Growl |
+| 1 | Tackle |
+| 1 | Leer |
+| 1 | Disarm Voice |
+| 5 | Mud Slap |
+| 9 | Double Kick |
+| 13 | Quick Attack |
+| 17 | Swift |
+| 20 | Draining Kiss |
+| 25 | Skill Swap |
+| 29 | Heal Bell |
+| 33 | Light Screen |
+| 37 | Moonblast |
+| 41 | Double Edge |
+| 45 | Play Rough |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Dazzlingleam |
+| TM/HM | Flash |
+| TM/HM | Cut |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Hyper Voice |
+| TM/HM | Pay Day |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

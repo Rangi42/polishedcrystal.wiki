@@ -1,69 +1,78 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Paras](Paras)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat)&nbsp;&#8594;
+&#8592;&nbsp;[Paras](Paras)&nbsp;&nbsp;[Poliwag](Poliwag)&nbsp;&#8594;
 ## Parasect
 
-| Version   | Type       | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
-|:----------|:-----------|:-----------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
-| Faithful  | Bug, Grass | Effect Spore, Dry Skin, Damp |   60 |    95 |    80 |    60 |    80 |      30 | Bug, Plant   |
-| Modified  | ---        | ---                          |   60 |   115 |   100 |    60 |    80 |      30 | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Shadow Claw  |
-| 1          | Scratch      |
-| 2          | Sleep Powder |
-| 4          | Stun Spore   |
-| 6          | Poisonpowder |
-| 11         | Absorb       |
-| 17         | Bug Bite     |
-| 22         | Spore        |
-| 29         | Slash        |
-| 37         | Growth       |
-| 44         | Giga Drain   |
-| 51         | Leech Life   |
-| 59         | Healinglight |
-| 66         | X Scissor    |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Counter      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Hyper Beam   |
-| TM         | Leech Life   |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Shadow Claw  |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | X Scissor    |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Grass, Bug | 60 | 95 | 80 | 60 | 80 | 30 |
+| Polished | - | 60 | 115 | 100 | 60 | 80 | 30 |
 
-&#8592;&nbsp;[Paras](Paras)&nbsp;&nbsp;&nbsp;&nbsp;[Venonat](Venonat)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Dry Skin, Effect Spore, Damp |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Shadow Claw |
+| 1 | Scratch |
+| 2 | Sleep Powder |
+| 4 | Stun Spore |
+| 6 | Poisonpowder |
+| 11 | Absorb |
+| 17 | Bug Bite |
+| 22 | Spore |
+| 29 | Slash |
+| 37 | Growth |
+| 44 | Giga Drain |
+| 51 | Leech Life |
+| 59 | Healinglight |
+| 66 | X Scissor |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Solar Beam |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Leech Life |
+| TM/HM | Energy Ball |
+| TM/HM | False Swipe |
+| TM/HM | X Scissor |
+| TM/HM | Shadow Claw |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Knock Off |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

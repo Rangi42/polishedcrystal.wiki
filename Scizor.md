@@ -1,77 +1,87 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Qwilfish](Qwilfish)&nbsp;&nbsp;&nbsp;&nbsp;[Shuckle](Shuckle)&nbsp;&#8594;
+&#8592;&nbsp;[Scyther](Scyther)&nbsp;&nbsp;[Kleavor](Kleavor)&nbsp;&#8594;
 ## Scizor
 
-| Version   | Type       | Abilities                      | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:-----------|:-------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Bug, Steel | Swarm, Technician, Light Metal | 70   | 130   | 100   | 55    | 80    | 65      | Bug, Bug     |
-| Modified  | ---        | ---                            | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Metal Claw   |
-| 1          | Bullet Punch |
-| 1          | Quick Attack |
-| 1          | Leer         |
-| 5          | Focus Energy |
-| 9          | Pursuit      |
-| 13         | False Swipe  |
-| 17         | Agility      |
-| 21         | Wing Attack  |
-| 25         | Bug Bite     |
-| 29         | Slash        |
-| 33         | Bug Buzz     |
-| 37         | Defense Curl |
-| 41         | X Scissor    |
-| 45         | Crunch       |
-| 49         | Close Combat |
-| 50         | Iron Head    |
-| 57         | Swords Dance |
-| ---        | ---          |
-| TM         | Acrobatics   |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Flash Cannon |
-| TM         | Fly          |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Head    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Roost        |
-| TM         | Safeguard    |
-| TM         | Sandstorm    |
-| TM         | Steel Wing   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | U Turn       |
-| TM         | X Scissor    |
-| ---        | ---          |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Knock Off    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Steel, Bug | 70 | 130 | 100 | 55 | 80 | 65 |
 
-&#8592;&nbsp;[Qwilfish](Qwilfish)&nbsp;&nbsp;&nbsp;&nbsp;[Shuckle](Shuckle)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Light Metal, Swarm, Technician |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Metal Claw |
+| 1 | Bullet Punch |
+| 1 | Quick Attack |
+| 1 | Leer |
+| 5 | Focus Energy |
+| 9 | Pursuit |
+| 13 | False Swipe |
+| 17 | Agility |
+| 21 | Wing Attack |
+| 25 | Bug Bite |
+| 29 | Slash |
+| 33 | Bug Buzz |
+| 37 | Defense Curl |
+| 41 | X Scissor |
+| 45 | Crunch |
+| 49 | Close Combat |
+| 50 | Iron Head |
+| 57 | Swords Dance |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flash Cannon |
+| TM/HM | Sandstorm |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Steel Wing |
+| TM/HM | Roost |
+| TM/HM | False Swipe |
+| TM/HM | X Scissor |
+| TM/HM | Acrobatics |
+| TM/HM | Giga Impact |
+| TM/HM | U Turn |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Fly |
+| TM/HM | Strength |
+| TM/HM | Agility |
+| TM/HM | Baton Pass |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Iron Head |
+| TM/HM | Knock Off |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |

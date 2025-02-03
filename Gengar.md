@@ -1,84 +1,94 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Haunter](Haunter)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix)&nbsp;&#8594;
+&#8592;&nbsp;[Haunter](Haunter)&nbsp;&nbsp;[Unown](Unown)&nbsp;&#8594;
 ## Gengar
 
-| Version   | Type          | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
-|:----------|:--------------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
-| Faithful  | Ghost, Poison | Cursed Body, Cursed Body, Shadow Tag | 60   | 65    | 60    | 130   | 75    | 110     | Indeterminate, Indeterminate |
-| Modified  | ---           | Cursed Body, Levitate, Shadow Tag    | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Shadow Claw  |
-| 1          | Hypnosis     |
-| 1          | Lick         |
-| 5          | Disable      |
-| 8          | Mean Look    |
-| 12         | Curse        |
-| 15         | Night Shade  |
-| 19         | Confuse Ray  |
-| 22         | Sucker Punch |
-| 28         | Pain Split   |
-| 33         | Shadow Ball  |
-| 39         | Dream Eater  |
-| 44         | Dark Pulse   |
-| 50         | Destiny Bond |
-| 55         | Hex          |
-| 61         | Perish Song  |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Counter      |
-| TM         | Curse        |
-| TM         | Dark Pulse   |
-| TM         | Dazzlingleam |
-| TM         | Double Team  |
-| TM         | Drain Punch  |
-| TM         | Dynamicpunch |
-| TM         | Energy Ball  |
-| TM         | Explosion    |
-| TM         | Facade       |
-| TM         | Focus Blast  |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Icy Wind     |
-| TM         | Leech Life   |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Shadow Ball  |
-| TM         | Shadow Claw  |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| Move Tutor | Trick        |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Ghost, Poison | 60 | 65 | 60 | 130 | 75 | 110 |
 
-&#8592;&nbsp;[Haunter](Haunter)&nbsp;&nbsp;&nbsp;&nbsp;[Onix](Onix)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Shadow Tag, Cursed Body |
+| Polished | Shadow Tag, Cursed Body, Levitate |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Shadow Claw |
+| 1 | Hypnosis |
+| 1 | Lick |
+| 5 | Disable |
+| 8 | Mean Look |
+| 12 | Curse |
+| 15 | Night Shade |
+| 19 | Confuse Ray |
+| 22 | Sucker Punch |
+| 28 | Pain Split |
+| 33 | Shadow Ball |
+| 39 | Dream Eater |
+| 44 | Dark Pulse |
+| 50 | Destiny Bond |
+| 55 | Hex |
+| 61 | Perish Song |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Giga Drain |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dazzlingleam |
+| TM/HM | Leech Life |
+| TM/HM | Focus Blast |
+| TM/HM | Energy Ball |
+| TM/HM | Dark Pulse |
+| TM/HM | Drain Punch |
+| TM/HM | Will O Wisp |
+| TM/HM | Explosion |
+| TM/HM | Shadow Claw |
+| TM/HM | Poison Jab |
+| TM/HM | Giga Impact |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Knock Off |
+| TM/HM | Seismic Toss |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| TM/HM | Trick |
+| TM/HM | Trick Room |
+| TM/HM | Zap Cannon |

@@ -1,85 +1,93 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Nidorino](Nidorino)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy)&nbsp;&#8594;
+&#8592;&nbsp;[Nidorino](Nidorino)&nbsp;&nbsp;[Yanma](Yanma)&nbsp;&#8594;
 ## Nidoking
 
-| Version   | Type           | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
-|:----------|:---------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
-| Faithful  | Poison, Ground | Poison Point, Rivalry, Sheer Force | 81   | 102   | 77    | 85    | 75    | 85      | Monster, Ground |
-| Modified  | ---            | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Megahorn     |
-| 1          | Peck         |
-| 1          | Focus Energy |
-| 1          | Double Kick  |
-| 1          | Poison Sting |
-| 23         | Outrage      |
-| 35         | Thrash       |
-| 43         | Earth Power  |
-| 58         | Megahorn     |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Avalanche    |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dragon Pulse |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Iron Tail    |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Shadow Ball  |
-| TM         | Shadow Claw  |
-| TM         | Sludge Bomb  |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Whirlpool    |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Ground, Poison | 81 | 102 | 77 | 85 | 75 | 85 |
 
-&#8592;&nbsp;[Nidorino](Nidorino)&nbsp;&nbsp;&nbsp;&nbsp;[Clefairy](Clefairy)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Sheer Force, Poison Point, Rivalry |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Megahorn |
+| 1 | Peck |
+| 1 | Focus Energy |
+| 1 | Double Kick |
+| 1 | Poison Sting |
+| 23 | Outrage |
+| 35 | Thrash |
+| 43 | Earth Power |
+| 58 | Megahorn |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sludge Bomb |
+| TM/HM | Sandstorm |
+| TM/HM | Fire Blast |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Dragon Pulse |
+| TM/HM | Water Pulse |
+| TM/HM | Shadow Claw |
+| TM/HM | Poison Jab |
+| TM/HM | Avalanche |
+| TM/HM | Giga Impact |
+| TM/HM | Stone Edge |
+| TM/HM | Cut |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Aqua Tail |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |

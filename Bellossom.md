@@ -1,54 +1,66 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Ampharos](Ampharos)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&#8594;
+&#8592;&nbsp;[Vileplume](Vileplume)&nbsp;&nbsp;[Drowzee](Drowzee)&nbsp;&#8594;
 ## Bellossom
 
-| Version   | Type         | Abilities                             |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
-|:----------|:-------------|:--------------------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
-| Faithful  | Grass        | Chlorophyll, Chlorophyll, Chlorophyll |   75 |    80 |    95 |    90 |   100 |      50 | Plant, Plant |
-| Modified  | Grass, Fairy | Chlorophyll, Chlorophyll, Own Tempo   |   75 |    80 |    95 |   100 |   110 |      50 | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Mega Drain   |
-| 1          | Heal Bell    |
-| 1          | Sunny Day    |
-| 1          | Stun Spore   |
-| 39         | Growth       |
-| 49         | Moonblast    |
-| 59         | Petal Dance  |
-| 69         | Play Rough   |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dazzlingleam |
-| TM         | Double Team  |
-| TM         | Drain Punch  |
-| TM         | Endure       |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Safeguard    |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Grass | 75 | 80 | 95 | 90 | 100 | 50 |
+| Polished | Fairy, Grass | 75 | 80 | 95 | 100 | 110 | 50 |
 
-&#8592;&nbsp;[Ampharos](Ampharos)&nbsp;&nbsp;&nbsp;&nbsp;[Sudowoodo](Sudowoodo)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Chlorophyll |
+| Polished | Chlorophyll, Own Tempo |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Mega Drain |
+| 1 | Heal Bell |
+| 1 | Sunny Day |
+| 1 | Stun Spore |
+| 39 | Growth |
+| 49 | Moonblast |
+| 59 | Petal Dance |
+| 69 | Play Rough |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Safeguard |
+| TM/HM | Solar Beam |
+| TM/HM | Return |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Dazzlingleam |
+| TM/HM | Energy Ball |
+| TM/HM | Drain Punch |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Baton Pass |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Hyper Voice |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

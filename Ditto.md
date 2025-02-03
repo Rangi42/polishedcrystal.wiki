@@ -1,15 +1,26 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Lapras](Lapras)&nbsp;&nbsp;&nbsp;&nbsp;[Eevee](Eevee)&nbsp;&#8594;
+&#8592;&nbsp;[Alakazam](Alakazam)&nbsp;&nbsp;[Pineco](Pineco)&nbsp;&#8594;
 ## Ditto
 
-| Version   | Type   | Abilities                |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
-|:----------|:-------|:-------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
-| Faithful  | Normal | Limber, Limber, Imposter |   48 |    48 |    48 |    48 |    48 |      48 | Ditto, Ditto |
-| Modified  | ---    | ---                      |   78 |    28 |    48 |    28 |    48 |     108 | ---          |
+### Base Stats
 
-|   Level | Move      |
-|--------:|:----------|
-|       1 | Transform |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Normal | 48 | 48 | 48 | 48 | 48 | 48 |
+| Polished | - | 78 | 28 | 48 | 28 | 48 | 108 |
 
-&#8592;&nbsp;[Lapras](Lapras)&nbsp;&nbsp;&nbsp;&nbsp;[Eevee](Eevee)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Limber, Imposter |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Transform |
+| - | - |
+| TM/HM | Tmhm |

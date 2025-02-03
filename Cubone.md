@@ -1,90 +1,100 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[ExeggutorAlolan](ExeggutorAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;
+&#8592;&nbsp;[Rapidash (Galarian)](RapidashGalarian)&nbsp;&nbsp;[Marowak](Marowak)&nbsp;&#8594;
 ## Cubone
 
-| Version   | Type   | Abilities                              | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
-|:----------|:-------|:---------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
-| Faithful  | Ground | Rock Head, Lightning Rod, Battle Armor | 50   | 50    | 95    | 40    | 50    | 35      | Monster, Monster |
-| Modified  | ---    | Rock Head, Cursed Body, Battle Armor   | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
+### Base Stats
 
-| Evolution Type   | Method       | Evolution                      |
-|:-----------------|:-------------|:-------------------------------|
-| Evolve Level     | 28           | [MarowakPlain](MarowakPlain)   |
-| Evolve Item      | Odd Souvenir | [MarowakAlolan](MarowakAlolan) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Ground | 50 | 50 | 95 | 40 | 50 | 35 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Growl        |
-| 3          | Tackle       |
-| 7          | Mud Slap     |
-| 11         | Headbutt     |
-| 13         | Leer         |
-| 17         | Focus Energy |
-| 21         | Bonemerang   |
-| 23         | Rage         |
-| 27         | Low Kick     |
-| 31         | False Swipe  |
-| 33         | Thrash       |
-| 37         | Magnitude    |
-| 41         | Rock Smash   |
-| 43         | Double Edge  |
-| 47         | Reversal     |
-| 51         | Outrage      |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Hidden Power |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Shadow Claw  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Iron Head    |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| ---        | ---          |
-| Egg Move   | Ancientpower |
-| Egg Move   | Belly Drum   |
-| Egg Move   | Double Kick  |
-| Egg Move   | Perish Song  |
-| Egg Move   | Screech      |
-| Egg Move   | Rock Slide   |
-| Egg Move   | Swords Dance |
-| Egg Move   | Iron Head    |
+### Abilities
 
-&#8592;&nbsp;[ExeggutorAlolan](ExeggutorAlolan)&nbsp;&nbsp;&nbsp;&nbsp;[MarowakPlain](MarowakPlain)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Battle Armor, Lightning Rod, Rock Head |
+| Polished | Battle Armor, Rock Head, Cursed Body |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 28 | Marowak |
+| - | Evolve Item | Odd Souvenir | Marowak | Alolan Form |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Growl |
+| 3 | Tackle |
+| 7 | Mud Slap |
+| 11 | Headbutt |
+| 13 | Leer |
+| 17 | Focus Energy |
+| 21 | Bonemerang |
+| 23 | Rage |
+| 27 | Low Kick |
+| 31 | False Swipe |
+| 33 | Thrash |
+| 37 | Magnitude |
+| 41 | Rock Smash |
+| 43 | Double Edge |
+| 47 | Reversal |
+| 51 | Outrage |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Protect |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sandstorm |
+| TM/HM | Fire Blast |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | False Swipe |
+| TM/HM | Shadow Claw |
+| TM/HM | Swords Dance |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Iron Head |
+| TM/HM | Knock Off |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Ancientpower |
+| Egg Move | Belly Drum |
+| Egg Move | Double Kick |
+| Egg Move | Perish Song |
+| Egg Move | Screech |
+| Egg Move | Rock Slide |
+| Egg Move | Swords Dance |
+| Egg Move | Iron Head |
+

@@ -1,0 +1,87 @@
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+
+&#8592;&nbsp;[Girafarig](Girafarig)&nbsp;&nbsp;[Tauros](Tauros)&nbsp;&#8594;
+## Farigiraf
+
+### Base Stats
+
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Normal, Psychic | 120 | 90 | 70 | 110 | 70 | 60 |
+| Polished | Dark, Psychic | 120 | 90 | 70 | 120 | 70 | 70 |
+
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Sap Sipper, Cud Chew, Armor Tail |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Astonish |
+| 1 | Tackle |
+| 1 | Growl |
+| 1 | Confusion |
+| 5 | Foresight |
+| 10 | Pursuit |
+| 14 | Stomp |
+| 19 | Psybeam |
+| 23 | Agility |
+| 28 | Double Kick |
+| 32 | Zen Headbutt |
+| 37 | Crunch |
+| 41 | Baton Pass |
+| 46 | Nasty Plot |
+| 50 | Psychic M |
+| 55 | Dark Pulse (Polished) |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dazzlingleam |
+| TM/HM | Energy Ball |
+| TM/HM | Dark Pulse |
+| TM/HM | Flash |
+| TM/HM | Thunder Wave |
+| TM/HM | Strength |
+| TM/HM | Agility |
+| TM/HM | Baton Pass |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |
+| TM/HM | Trick |
+| TM/HM | Trick Room |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |

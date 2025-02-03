@@ -1,81 +1,89 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi)&nbsp;&#8594;
-## HoOh
+&#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;[Mewtwo](Mewtwo)&nbsp;&#8594;
+## Ho (Oh)
 
-| Version   | Type         | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:-------------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Fire, Flying | Pressure, Pressure, Regenerator   | 106  | 130   | 90    | 110   | 154   | 90      | None, None   |
-| Modified  | ---          | Pressure, Cloud Nine, Regenerator | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Roar         |
-| 9          | Gust         |
-| 15         | Dragonbreath |
-| 23         | Extrasensory |
-| 29         | Sunny Day    |
-| 37         | Fire Blast   |
-| 43         | Solar Beam   |
-| 50         | Sacred Fire  |
-| 57         | Ancientpower |
-| 65         | Safeguard    |
-| 71         | Recover      |
-| 79         | Future Sight |
-| 85         | Light Screen |
-| 93         | Calm Mind    |
-| 99         | Brave Bird   |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Bulldoze     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Earth Power  |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flame Charge |
-| TM         | Flamethrower |
-| TM         | Flash        |
-| TM         | Fly          |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Head    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Smash   |
-| TM         | Roost        |
-| TM         | Safeguard    |
-| TM         | Sandstorm    |
-| TM         | Shadow Ball  |
-| TM         | Solar Beam   |
-| TM         | Steel Wing   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Will O Wisp  |
-| TM         | Zen Headbutt |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Endure       |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Fire, Flying | 106 | 130 | 90 | 110 | 154 | 90 |
 
-&#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;&nbsp;&nbsp;[Celebi](Celebi)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Pressure, Regenerator |
+| Polished | Pressure, Drought, Regenerator |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Roar |
+| 9 | Gust |
+| 15 | Dragonbreath |
+| 23 | Extrasensory |
+| 29 | Sunny Day |
+| 37 | Fire Blast |
+| 43 | Solar Beam |
+| 50 | Sacred Fire |
+| 57 | Ancientpower |
+| 65 | Safeguard |
+| 71 | Recover |
+| 79 | Future Sight |
+| 85 | Light Screen |
+| 93 | Calm Mind |
+| 99 | Brave Bird |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Giga Drain |
+| TM/HM | Safeguard |
+| TM/HM | Bulldoze |
+| TM/HM | Solar Beam |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Flamethrower |
+| TM/HM | Sandstorm |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Flame Charge |
+| TM/HM | Rest |
+| TM/HM | Steel Wing |
+| TM/HM | Roost |
+| TM/HM | Will O Wisp |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Thunder Wave |
+| TM/HM | Fly |
+| TM/HM | Strength |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Hyper Voice |
+| TM/HM | Iron Head |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |

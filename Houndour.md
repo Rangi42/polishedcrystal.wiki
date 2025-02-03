@@ -1,78 +1,88 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Skarmory](Skarmory)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom)&nbsp;&#8594;
+&#8592;&nbsp;[Honchkrow](Honchkrow)&nbsp;&nbsp;[Houndoom](Houndoom)&nbsp;&#8594;
 ## Houndour
 
-| Version   | Type       | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-----------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Dark, Fire | Early Bird, Flash Fire, Unnerve | 45   | 60    | 30    | 80    | 50    | 65      | Ground, Ground |
-| Modified  | ---        | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution            |
-|:-----------------|---------:|:---------------------|
-| Evolve Level     |       24 | [Houndoom](Houndoom) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Dark, Fire | 45 | 60 | 30 | 80 | 50 | 65 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Leer         |
-| 1          | Ember        |
-| 4          | Pursuit      |
-| 8          | Smokescreen  |
-| 13         | Roar         |
-| 16         | Bite         |
-| 20         | Foresight    |
-| 25         | Super Fang   |
-| 28         | Fire Spin    |
-| 32         | Feint Attack |
-| 37         | Destiny Bond |
-| 40         | Will O Wisp  |
-| 44         | Flamethrower |
-| 49         | Crunch       |
-| 52         | Nasty Plot   |
-| 56         | Dark Pulse   |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Counter      |
-| TM         | Curse        |
-| TM         | Dark Pulse   |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flame Charge |
-| TM         | Flamethrower |
-| TM         | Hidden Power |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Smash   |
-| TM         | Shadow Ball  |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Destiny Bond |
-| Egg Move   | Fire Spin    |
-| Egg Move   | Pursuit      |
-| Egg Move   | Rage         |
-| Egg Move   | Reversal     |
-| Egg Move   | Counter      |
-| Egg Move   | Will O Wisp  |
+### Abilities
 
-&#8592;&nbsp;[Skarmory](Skarmory)&nbsp;&nbsp;&nbsp;&nbsp;[Houndoom](Houndoom)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Flash Fire, Unnerve, Early Bird |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 24 | Houndoom |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Leer |
+| 1 | Ember |
+| 4 | Pursuit |
+| 8 | Smokescreen |
+| 13 | Roar |
+| 16 | Bite |
+| 20 | Foresight |
+| 25 | Super Fang |
+| 28 | Fire Spin |
+| 32 | Feint Attack |
+| 37 | Destiny Bond |
+| 40 | Will O Wisp |
+| 44 | Flamethrower |
+| 49 | Crunch |
+| 52 | Nasty Plot |
+| 56 | Dark Pulse |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Protect |
+| TM/HM | Solar Beam |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sludge Bomb |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Flame Charge |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dark Pulse |
+| TM/HM | Will O Wisp |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Destiny Bond |
+| Egg Move | Fire Spin |
+| Egg Move | Pursuit |
+| Egg Move | Rage |
+| Egg Move | Reversal |
+| Egg Move | Counter |
+| Egg Move | Will O Wisp |
+

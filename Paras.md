@@ -1,76 +1,86 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Vileplume](Vileplume)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect)&nbsp;&#8594;
+&#8592;&nbsp;[Jumpluff](Jumpluff)&nbsp;&nbsp;[Parasect](Parasect)&nbsp;&#8594;
 ## Paras
 
-| Version   | Type       | Abilities                    | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:-----------|:-----------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Bug, Grass | Effect Spore, Dry Skin, Damp | 35   | 70    | 55    | 45    | 55    | 25      | Bug, Plant   |
-| Modified  | ---        | ---                          | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution            |
-|:-----------------|---------:|:---------------------|
-| Evolve Level     |       24 | [Parasect](Parasect) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Grass, Bug | 35 | 70 | 55 | 45 | 55 | 25 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Scratch      |
-| 2          | Sleep Powder |
-| 4          | Stun Spore   |
-| 6          | Poisonpowder |
-| 11         | Absorb       |
-| 17         | Bug Bite     |
-| 22         | Spore        |
-| 27         | Slash        |
-| 33         | Growth       |
-| 38         | Giga Drain   |
-| 43         | Leech Life   |
-| 49         | Healinglight |
-| 54         | X Scissor    |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Counter      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Leech Life   |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | X Scissor    |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Agility      |
-| Egg Move   | Leech Seed   |
-| Egg Move   | Metal Claw   |
-| Egg Move   | Psybeam      |
-| Egg Move   | Pursuit      |
-| Egg Move   | Screech      |
-| Egg Move   | Shadow Claw  |
+### Abilities
 
-&#8592;&nbsp;[Vileplume](Vileplume)&nbsp;&nbsp;&nbsp;&nbsp;[Parasect](Parasect)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Dry Skin, Effect Spore, Damp |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 24 | Parasect |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Scratch |
+| 2 | Sleep Powder |
+| 4 | Stun Spore |
+| 6 | Poisonpowder |
+| 11 | Absorb |
+| 17 | Bug Bite |
+| 22 | Spore |
+| 27 | Slash |
+| 33 | Growth |
+| 38 | Giga Drain |
+| 43 | Leech Life |
+| 49 | Healinglight |
+| 54 | X Scissor |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Solar Beam |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Leech Life |
+| TM/HM | Energy Ball |
+| TM/HM | False Swipe |
+| TM/HM | X Scissor |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Knock Off |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Leech Seed |
+| Egg Move | Metal Claw |
+| Egg Move | Psybeam |
+| Egg Move | Pursuit |
+| Egg Move | Screech |
+| Egg Move | Shadow Claw |
+

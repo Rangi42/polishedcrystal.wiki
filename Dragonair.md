@@ -1,74 +1,83 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Dratini](Dratini)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite)&nbsp;&#8594;
+&#8592;&nbsp;[Dratini](Dratini)&nbsp;&nbsp;[Dragonite](Dragonite)&nbsp;&#8594;
 ## Dragonair
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
-| Faithful  | Dragon | Shed Skin, Shed Skin, Marvel Scale | 61   | 84    | 65    | 70    | 70    | 70      | Water 1, Dragon |
-| Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution              |
-|:-----------------|---------:|:-----------------------|
-| Evolve Level     |       55 | [Dragonite](Dragonite) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Dragon | 61 | 84 | 65 | 70 | 70 | 70 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Wrap         |
-| 1          | Leer         |
-| 5          | Thunder Wave |
-| 11         | Aqua Jet     |
-| 15         | Dragon Rage  |
-| 21         | Headbutt     |
-| 25         | Agility      |
-| 33         | Dragonbreath |
-| 39         | Aqua Tail    |
-| 47         | Barrier      |
-| 53         | Safeguard    |
-| 61         | Dragon Dance |
-| 67         | Outrage      |
-| 75         | Hyper Beam   |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Dragon Pulse |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Fly          |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Safeguard    |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Swift        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Waterfall    |
-| TM         | Whirlpool    |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
+### Abilities
 
-&#8592;&nbsp;[Dratini](Dratini)&nbsp;&nbsp;&nbsp;&nbsp;[Dragonite](Dragonite)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Marvel Scale, Shed Skin |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 55 | Dragonite |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Wrap |
+| 1 | Leer |
+| 5 | Thunder Wave |
+| 11 | Aqua Jet |
+| 15 | Dragon Rage |
+| 21 | Headbutt |
+| 25 | Agility |
+| 33 | Dragonbreath |
+| 39 | Aqua Tail |
+| 47 | Barrier |
+| 53 | Safeguard |
+| 61 | Dragon Dance |
+| 67 | Outrage |
+| 75 | Hyper Beam |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Dragon Pulse |
+| TM/HM | Water Pulse |
+| TM/HM | Thunder Wave |
+| TM/HM | Fly |
+| TM/HM | Surf |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Agility |
+| TM/HM | Aqua Tail |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Icy Wind |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |

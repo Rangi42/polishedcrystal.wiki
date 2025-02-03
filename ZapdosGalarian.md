@@ -1,64 +1,71 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&#8594;
-## ZapdosGalarian
+&#8592;&nbsp;[Zapdos](Zapdos)&nbsp;&nbsp;[Moltres](Moltres)&nbsp;&#8594;
+## Zapdos (Galarian)
 
-| Version   | Type             | Abilities                 | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:-----------------|:--------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Fighting, Flying | Defiant, Defiant, Defiant | 90   | 125   | 90    | 85    | 90    | 100     | None, None   |
-| Modified  | ---              | ---                       | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Peck         |
-| 1          | Low Kick     |
-| 1          | Leer         |
-| 8          | Focus Energy |
-| 15         | Protect      |
-| 22         | Counter      |
-| 29         | Ancientpower |
-| 36         | Agility      |
-| 43         | Rock Smash   |
-| 50         | Drill Peck   |
-| 57         | Bulk Up      |
-| 64         | Light Screen |
-| 71         | Close Combat |
-| 78         | Brave Bird   |
-| 85         | Hi Jump Kick |
-| 92         | Hurricane    |
-| 99         | Reversal     |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Body Slam    |
-| TM         | Bulk Up      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Fly          |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Hyper Beam   |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Smash   |
-| TM         | Steel Wing   |
-| TM         | Substitute   |
-| TM         | Swift        |
-| TM         | Toxic        |
-| TM         | U Turn       |
-| ---        | ---          |
-| Move Tutor | Agility      |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Knock Off    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Flying, Fighting | 90 | 125 | 90 | 85 | 90 | 100 |
 
-&#8592;&nbsp;[ZapdosPlain](ZapdosPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MoltresPlain](MoltresPlain)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Defiant |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Peck |
+| 1 | Low Kick |
+| 1 | Leer |
+| 8 | Focus Energy |
+| 15 | Protect |
+| 22 | Counter |
+| 29 | Ancientpower |
+| 36 | Agility |
+| 43 | Rock Smash |
+| 50 | Drill Peck |
+| 57 | Bulk Up |
+| 64 | Light Screen |
+| 71 | Close Combat |
+| 78 | Brave Bird |
+| 85 | Hi Jump Kick |
+| 92 | Hurricane |
+| 99 | Reversal |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Bulk Up |
+| TM/HM | Hidden Power |
+| TM/HM | Hone Claws |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Bulldoze |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Steel Wing |
+| TM/HM | False Swipe |
+| TM/HM | Giga Impact |
+| TM/HM | U Turn |
+| TM/HM | Fly |
+| TM/HM | Agility |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Knock Off |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

@@ -1,68 +1,79 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&#8594;
+&#8592;&nbsp;[Heracross](Heracross)&nbsp;&nbsp;[Weezing](Weezing)&nbsp;&#8594;
 ## Koffing
 
-| Version   | Type   | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
-|:----------|:-------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
-| Faithful  | Poison | Levitate, Neutralizing Gas, Stench | 40   | 65    | 95    | 60    | 45    | 35      | Indeterminate, Indeterminate |
-| Modified  | ---    | ---                                | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution                    |
-|:-----------------|---------:|:-----------------------------|
-| Evolve Level     |       35 | [WeezingPlain](WeezingPlain) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Poison | 40 | 65 | 95 | 60 | 45 | 35 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 4          | Acid         |
-| 7          | Smokescreen  |
-| 12         | Endure       |
-| 15         | Will O Wisp  |
-| 18         | Venoshock    |
-| 23         | Rage         |
-| 26         | Haze         |
-| 29         | Gyro Ball    |
-| 34         | Sludge Bomb  |
-| 37         | Explosion    |
-| 40         | Destiny Bond |
-| 42         | Pain Split   |
-| 45         | Fire Blast   |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Dark Pulse   |
-| TM         | Double Team  |
-| TM         | Explosion    |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Flash        |
-| TM         | Gyro Ball    |
-| TM         | Hidden Power |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Shadow Ball  |
-| TM         | Sludge Bomb  |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Endure       |
-| Move Tutor | Rollout      |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
-| ---        | ---          |
-| Egg Move   | Psybeam      |
-| Egg Move   | Screech      |
-| Egg Move   | Destiny Bond |
-| Egg Move   | Pain Split   |
+### Abilities
 
-&#8592;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&nbsp;&nbsp;&nbsp;[WeezingPlain](WeezingPlain)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Stench, Neutralizing Gas, Levitate |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Form | Time Of Day |
+|:--------|:-  |:-  |:-  |:-  |:-  |
+| - | Evolve Holding | Charcoal | Weezing | Galarian Form | Anytime |
+| - | Evolve Level | 35 | Weezing |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 4 | Acid |
+| 7 | Smokescreen |
+| 12 | Endure |
+| 15 | Will O Wisp |
+| 18 | Venoshock |
+| 23 | Rage |
+| 26 | Haze |
+| 29 | Gyro Ball |
+| 34 | Sludge Bomb |
+| 37 | Explosion |
+| 40 | Destiny Bond |
+| 42 | Pain Split |
+| 45 | Fire Blast |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sludge Bomb |
+| TM/HM | Fire Blast |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dark Pulse |
+| TM/HM | Will O Wisp |
+| TM/HM | Explosion |
+| TM/HM | Flash |
+| TM/HM | Gyro Ball |
+| TM/HM | Endure |
+| TM/HM | Rollout |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Psybeam |
+| Egg Move | Screech |
+| Egg Move | Destiny Bond |
+| Egg Move | Pain Split |
+

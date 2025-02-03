@@ -1,73 +1,84 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Mareep](Mareep)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos)&nbsp;&#8594;
+&#8592;&nbsp;[Mareep](Mareep)&nbsp;&nbsp;[Ampharos](Ampharos)&nbsp;&#8594;
 ## Flaaffy
 
-| Version   | Type     | Abilities                   |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups      |
-|:----------|:---------|:----------------------------|-----:|------:|------:|------:|------:|--------:|:----------------|
-| Faithful  | Electric | Static, Static, Static      |   70 |    55 |    55 |    80 |    60 |      45 | Monster, Ground |
-| Modified  | ---      | Static, Static, Motor Drive |   70 |    60 |    60 |    85 |    65 |      50 | ---             |
+### Base Stats
 
-| Evolution Type   | Method        | Evolution            |
-|:-----------------|:--------------|:---------------------|
-| Evolve Level     | (Faithful) 30 | [Ampharos](Ampharos) |
-| Evolve Level     | (Modified) 36 | [Ampharos](Ampharos) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Electric | 70 | 55 | 55 | 80 | 60 | 45 |
+| Polished | - | 70 | 60 | 60 | 85 | 65 | 50 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Growl        |
-| 4          | Thunder Wave |
-| 8          | Thundershock |
-| 11         | Mud Slap     |
-| 16         | Spark        |
-| 20         | Heal Bell    |
-| 25         | Take Down    |
-| 29         | Confuse Ray  |
-| 34         | Power Gem    |
-| 38         | Thunderbolt  |
-| 43         | Safeguard    |
-| 47         | Dazzlingleam |
-| 52         | Light Screen |
-| 56         | Thunder      |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Counter      |
-| TM         | Curse        |
-| TM         | Dazzlingleam |
-| TM         | Double Edge  |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Hidden Power |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Safeguard    |
-| TM         | Sleep Talk   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Swift        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Volt Switch  |
-| TM         | Wild Charge  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Defense Curl |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| Move Tutor | Zap Cannon   |
+### Abilities
 
-&#8592;&nbsp;[Mareep](Mareep)&nbsp;&nbsp;&nbsp;&nbsp;[Ampharos](Ampharos)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Static |
+| Polished | Static, Motor Drive |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| Faithful | Evolve Level | 30 | Ampharos |
+| Polished | Evolve Level | 36 | Ampharos |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Growl |
+| 4 | Thunder Wave |
+| 8 | Thundershock |
+| 11 | Mud Slap |
+| 16 | Spark |
+| 20 | Heal Bell |
+| 25 | Take Down |
+| 29 | Confuse Ray |
+| 34 | Power Gem |
+| 38 | Thunderbolt |
+| 43 | Safeguard |
+| 47 | Dazzlingleam |
+| 52 | Light Screen |
+| 56 | Thunder |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Dazzlingleam |
+| TM/HM | Wild Charge |
+| TM/HM | Flash |
+| TM/HM | Volt Switch |
+| TM/HM | Thunder Wave |
+| TM/HM | Strength |
+| TM/HM | Agility |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| TM/HM | Zap Cannon |

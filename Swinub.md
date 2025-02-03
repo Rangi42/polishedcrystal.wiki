@@ -1,78 +1,88 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Magcargo](Magcargo)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine)&nbsp;&#8594;
+&#8592;&nbsp;[Delibird](Delibird)&nbsp;&nbsp;[Piloswine](Piloswine)&nbsp;&#8594;
 ## Swinub
 
-| Version   | Type        | Abilities                        | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:------------|:---------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Ice, Ground | Oblivious, Snow Cloak, Thick Fat | 50   | 50    | 40    | 30    | 30    | 50      | Ground, Ground |
-| Modified  | ---         | ---                              | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution              |
-|:-----------------|---------:|:-----------------------|
-| Evolve Level     |       33 | [Piloswine](Piloswine) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Ground, Ice | 50 | 50 | 40 | 30 | 30 | 50 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Foresight    |
-| 5          | Bite         |
-| 8          | Ice Shard    |
-| 11         | Mud Slap     |
-| 14         | Endure       |
-| 18         | Magnitude    |
-| 21         | Icy Wind     |
-| 24         | Icicle Crash |
-| 28         | Take Down    |
-| 35         | Bulldoze     |
-| 37         | Reversal     |
-| 40         | Earthquake   |
-| 44         | Blizzard     |
-| 48         | Amnesia      |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Ice Beam     |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Avalanche    |
-| Egg Move   | Bite         |
-| Egg Move   | Take Down    |
-| Egg Move   | Body Slam    |
-| Egg Move   | Rock Slide   |
-| Egg Move   | Ancientpower |
-| Egg Move   | Icicle Crash |
-| Egg Move   | Icicle Spear |
+### Abilities
 
-&#8592;&nbsp;[Magcargo](Magcargo)&nbsp;&nbsp;&nbsp;&nbsp;[Piloswine](Piloswine)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Oblivious, Snow Cloak, Thick Fat |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 33 | Piloswine |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Foresight |
+| 5 | Bite |
+| 8 | Ice Shard |
+| 11 | Mud Slap |
+| 14 | Endure |
+| 18 | Magnitude |
+| 21 | Icy Wind |
+| 24 | Icicle Crash |
+| 28 | Take Down |
+| 35 | Bulldoze |
+| 37 | Reversal |
+| 40 | Earthquake |
+| 44 | Blizzard |
+| 48 | Amnesia |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Sandstorm |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Rock Slide |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Icy Wind |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Avalanche |
+| Egg Move | Bite |
+| Egg Move | Take Down |
+| Egg Move | Body Slam |
+| Egg Move | Rock Slide |
+| Egg Move | Ancientpower |
+| Egg Move | Icicle Crash |
+| Egg Move | Icicle Spear |
+

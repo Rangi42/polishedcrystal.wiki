@@ -1,75 +1,84 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Jynx](Jynx)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](Magmar)&nbsp;&#8594;
+&#8592;&nbsp;[Elekid](Elekid)&nbsp;&nbsp;[Electivire](Electivire)&nbsp;&#8594;
 ## Electabuzz
 
-| Version   | Type     | Abilities                    |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups             |
-|:----------|:---------|:-----------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------------|
-| Faithful  | Electric | Static, Static, Vital Spirit |   65 |    83 |    57 |    95 |    85 |     105 | Humanshape, Humanshape |
-| Modified  | ---      | ---                          |   65 |    88 |    57 |    95 |    85 |     105 | ---                    |
+### Base Stats
 
-| Evolution Type   | Method      | Evolution                |
-|:-----------------|:------------|:-------------------------|
-| Evolve Holding   | Electirizer | [Electivire](Electivire) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Electric | 65 | 83 | 57 | 95 | 85 | 105 |
+| Polished | - | 65 | 88 | 57 | 95 | 85 | 105 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Quick Attack |
-| 1          | Leer         |
-| 5          | Thundershock |
-| 8          | Low Kick     |
-| 12         | Swift        |
-| 15         | Bulk Up      |
-| 19         | Thunder Wave |
-| 22         | Karate Chop  |
-| 26         | Light Screen |
-| 29         | Thunderpunch |
-| 36         | Screech      |
-| 42         | Cross Chop   |
-| 49         | Thunderbolt  |
-| 55         | Thunder      |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Bulk Up      |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Sleep Talk   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Volt Switch  |
-| TM         | Wild Charge  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| Move Tutor | Zap Cannon   |
+### Abilities
 
-&#8592;&nbsp;[Jynx](Jynx)&nbsp;&nbsp;&nbsp;&nbsp;[Magmar](Magmar)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Static, Vital Spirit |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Time Of Day |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Holding | Electirizer | Electivire | Anytime |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Quick Attack |
+| 1 | Leer |
+| 5 | Thundershock |
+| 8 | Low Kick |
+| 12 | Swift |
+| 15 | Bulk Up |
+| 19 | Thunder Wave |
+| 22 | Karate Chop |
+| 26 | Light Screen |
+| 29 | Thunderpunch |
+| 36 | Screech |
+| 42 | Cross Chop |
+| 49 | Thunderbolt |
+| 55 | Thunder |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Bulk Up |
+| TM/HM | Hidden Power |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Focus Blast |
+| TM/HM | Wild Charge |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Volt Switch |
+| TM/HM | Thunder Wave |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| TM/HM | Zap Cannon |

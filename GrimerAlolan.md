@@ -1,75 +1,77 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain)&nbsp;&#8594;
-## GrimerAlolan
+&#8592;&nbsp;[Grimer](Grimer)&nbsp;&nbsp;[Muk](Muk)&nbsp;&#8594;
+## Grimer (Alolan)
 
-| Version   | Type         | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups                   |
-|:----------|:-------------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------------|
-| Faithful  | Poison, Dark | Poison Touch, Gluttony, Corrosion | 80   | 80    | 50    | 40    | 50    | 25      | Indeterminate, Indeterminate |
-| Modified  | ---          | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---                          |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution              |
-|:-----------------|---------:|:-----------------------|
-| Evolve Level     |       38 | [MukAlolan](MukAlolan) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Dark, Poison | 80 | 80 | 50 | 40 | 50 | 25 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Acid         |
-| 4          | Defense Curl |
-| 7          | Bite         |
-| 12         | Disable      |
-| 15         | Venoshock    |
-| 18         | Haze         |
-| 21         | Minimize     |
-| 26         | Feint Attack |
-| 29         | Knock Off    |
-| 32         | Crunch       |
-| 37         | Screech      |
-| 40         | Gunk Shot    |
-| 43         | Pain Split   |
-| 46         | Explosion    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Explosion    |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Giga Drain   |
-| TM         | Hidden Power |
-| TM         | Knock Off    |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Shadow Ball  |
-| TM         | Sludge Bomb  |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | Venoshock    |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| ---        | ---          |
-| Egg Move   | Haze         |
-| Egg Move   | Lick         |
-| Egg Move   | Mean Look    |
-| Egg Move   | Scary Face   |
-| Egg Move   | Pursuit      |
+### Abilities
 
-&#8592;&nbsp;[GrimerPlain](GrimerPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MukPlain](MukPlain)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Gluttony, Poison Touch, Corrosion |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Form |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Level | 38 | Muk | Alolan Form |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Acid |
+| 4 | Defense Curl |
+| 7 | Bite |
+| 12 | Disable |
+| 15 | Venoshock |
+| 18 | Haze |
+| 21 | Minimize |
+| 26 | Feint Attack |
+| 29 | Knock Off |
+| 32 | Crunch |
+| 37 | Screech |
+| 40 | Gunk Shot |
+| 43 | Pain Split |
+| 46 | Toxic Spikes |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Giga Drain |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sludge Bomb |
+| TM/HM | Fire Blast |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Explosion |
+| TM/HM | Poison Jab |
+| TM/HM | Stone Edge |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Ice Punch |
+| TM/HM | Knock Off |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |

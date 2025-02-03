@@ -1,64 +1,72 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Politoed](Politoed)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora)&nbsp;&#8594;
+&#8592;&nbsp;[Yanmega](Yanmega)&nbsp;&nbsp;[Sunflora](Sunflora)&nbsp;&#8594;
 ## Sunkern
 
-| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Grass  | Chlorophyll, Solar Power, Early Bird | 30   | 30    | 30    | 30    | 30    | 30      | Plant, Plant |
-| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Evolution Type   | Method    | Evolution            |
-|:-----------------|:----------|:---------------------|
-| Evolve Item      | Sun Stone | [Sunflora](Sunflora) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Grass | 30 | 30 | 30 | 30 | 30 | 30 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Splash       |
-| 1          | Absorb       |
-| 4          | Growth       |
-| 7          | Defense Curl |
-| 10         | Mega Drain   |
-| 13         | Leech Seed   |
-| 16         | Razor Leaf   |
-| 19         | Protect      |
-| 22         | Giga Drain   |
-| 25         | Agility      |
-| 28         | Healinglight |
-| 31         | Earth Power  |
-| 34         | Solar Beam   |
-| 37         | Double Edge  |
-| 40         | Sunny Day    |
-| 43         | Seed Bomb    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Double Edge  |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Hidden Power |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Safeguard    |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Defense Curl |
-| Move Tutor | Earth Power  |
-| Move Tutor | Rollout      |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Swagger      |
+### Abilities
 
-&#8592;&nbsp;[Politoed](Politoed)&nbsp;&nbsp;&nbsp;&nbsp;[Sunflora](Sunflora)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Solar Power, Chlorophyll, Early Bird |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Item | Sun Stone | Sunflora |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Splash |
+| 1 | Absorb |
+| 4 | Growth |
+| 7 | Defense Curl |
+| 10 | Mega Drain |
+| 13 | Leech Seed |
+| 16 | Razor Leaf |
+| 19 | Protect |
+| 22 | Giga Drain |
+| 25 | Agility |
+| 28 | Healinglight |
+| 31 | Earth Power |
+| 34 | Solar Beam |
+| 37 | Double Edge |
+| 40 | Sunny Day |
+| 43 | Seed Bomb |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Safeguard |
+| TM/HM | Solar Beam |
+| TM/HM | Return |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Energy Ball |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Rollout |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

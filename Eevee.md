@@ -1,71 +1,87 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Ditto](Ditto)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](Vaporeon)&nbsp;&#8594;
+&#8592;&nbsp;[Tangrowth](Tangrowth)&nbsp;&nbsp;[Vaporeon](Vaporeon)&nbsp;&#8594;
 ## Eevee
 
-| Version   | Type   | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Normal | Run Away, Adaptability, Anticipation | 55   | 55    | 50    | 45    | 65    | 55      | Ground, Ground |
-| Modified  | ---    | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Evolution Type   | Method       | Evolution            |
-|:-----------------|:-------------|:---------------------|
-| Evolve Item      | Thunderstone | [Jolteon](Jolteon)   |
-| Evolve Item      | Water Stone  | [Vaporeon](Vaporeon) |
-| Evolve Item      | Fire Stone   | [Flareon](Flareon)   |
-| Evolve Item      | Shiny Stone  | [Sylveon](Sylveon)   |
-| Evolve Location  | Ilex Forest  | [Leafeon](Leafeon)   |
-| Evolve Location  | Ice Path     | [Glaceon](Glaceon)   |
-| Evolve Happiness | Tr Mornday   | [Espeon](Espeon)     |
-| Evolve Happiness | Tr Evenite   | [Umbreon](Umbreon)   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Normal | 55 | 55 | 50 | 45 | 65 | 55 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Growl        |
-| 1          | Tackle       |
-| 1          | Leer         |
-| 5          | Mud Slap     |
-| 9          | Double Kick  |
-| 10         | Swift        |
-| 13         | Quick Attack |
-| 17         | Bite         |
-| 20         | Heal Bell    |
-| 23         | Thief        |
-| 25         | Take Down    |
-| 29         | Charm        |
-| 33         | Baton Pass   |
-| 37         | Double Edge  |
-| 41         | Growth       |
-| 45         | Reversal     |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Hidden Power |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Shadow Ball  |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Pay Day      |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Charm        |
+### Abilities
 
-&#8592;&nbsp;[Ditto](Ditto)&nbsp;&nbsp;&nbsp;&nbsp;[Vaporeon](Vaporeon)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Anticipation, Run Away, Adaptability |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Item | Thunderstone | Jolteon |
+| - | Evolve Item | Water Stone | Vaporeon |
+| - | Evolve Item | Fire Stone | Flareon |
+| - | Evolve Item | Sun Stone | Espeon |
+| - | Evolve Item | Moon Stone | Umbreon |
+| - | Evolve Item | Leaf Stone | Leafeon |
+| - | Evolve Item | Ice Stone | Glaceon |
+| - | Evolve Item | Shiny Stone | Sylveon |
+| - | Evolve Location | Ilex Forest | Leafeon |
+| - | Evolve Location | Ice Path | Glaceon |
+| - | Evolve Happiness | Morning/Day | Espeon |
+| - | Evolve Happiness | Evening/Night | Umbreon |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Growl |
+| 1 | Tackle |
+| 1 | Leer |
+| 5 | Mud Slap |
+| 9 | Double Kick |
+| 10 | Swift |
+| 13 | Quick Attack |
+| 17 | Bite |
+| 20 | Heal Bell |
+| 23 | Thief |
+| 25 | Take Down |
+| 29 | Charm |
+| 33 | Baton Pass |
+| 37 | Double Edge |
+| 41 | Growth |
+| 45 | Reversal |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Baton Pass |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Pay Day |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+

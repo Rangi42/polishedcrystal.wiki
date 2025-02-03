@@ -1,89 +1,99 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon)&nbsp;&#8594;
+&#8592;&nbsp;[Kangaskhan](Kangaskhan)&nbsp;&nbsp;[Rhydon](Rhydon)&nbsp;&#8594;
 ## Rhyhorn
 
-| Version   | Type         | Abilities                          | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
-|:----------|:-------------|:-----------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
-| Faithful  | Ground, Rock | Lightning Rod, Rock Head, Reckless | 80   | 85    | 95    | 30    | 30    | 25      | Monster, Ground |
-| Modified  | ---          | Rock Head, Solid Rock, Reckless    | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution        |
-|:-----------------|---------:|:-----------------|
-| Evolve Level     |       42 | [Rhydon](Rhydon) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Ground, Rock | 80 | 85 | 95 | 30 | 30 | 25 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 1          | Mud Slap     |
-| 1          | Leer         |
-| 3          | Horn Attack  |
-| 6          | Fury Strikes |
-| 9          | Scary Face   |
-| 13         | Magnitude    |
-| 17         | Stomp        |
-| 21         | Bulldoze     |
-| 25         | Ancientpower |
-| 29         | Rock Blast   |
-| 33         | Double Edge  |
-| 37         | Take Down    |
-| 41         | Stone Edge   |
-| 45         | Earthquake   |
-| 49         | Close Combat |
-| 53         | Megahorn     |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dragon Pulse |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Hidden Power |
-| TM         | Ice Beam     |
-| TM         | Iron Tail    |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Rollout      |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
-| ---        | ---          |
-| Egg Move   | Crunch       |
-| Egg Move   | Magnitude    |
-| Egg Move   | Pursuit      |
-| Egg Move   | Reversal     |
-| Egg Move   | Thrash       |
-| Egg Move   | Rock Slide   |
-| Egg Move   | Counter      |
+### Abilities
 
-&#8592;&nbsp;[WeezingGalarian](WeezingGalarian)&nbsp;&nbsp;&nbsp;&nbsp;[Rhydon](Rhydon)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Reckless, Lightning Rod, Rock Head |
+| Polished | Reckless, Rock Head, Solid Rock |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 42 | Rhydon |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 1 | Mud Slap |
+| 1 | Leer |
+| 3 | Horn Attack |
+| 6 | Fury Strikes |
+| 9 | Scary Face |
+| 13 | Magnitude |
+| 17 | Stomp |
+| 21 | Bulldoze |
+| 25 | Ancientpower |
+| 29 | Rock Blast |
+| 33 | Take Down |
+| 37 | Stone Edge |
+| 41 | Double Edge |
+| 45 | Earthquake |
+| 49 | Close Combat |
+| 53 | Megahorn |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sandstorm |
+| TM/HM | Fire Blast |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Dragon Pulse |
+| TM/HM | Poison Jab |
+| TM/HM | Stone Edge |
+| TM/HM | Swords Dance |
+| TM/HM | Strength |
+| TM/HM | Aqua Tail |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Icy Wind |
+| TM/HM | Rollout |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Crunch |
+| Egg Move | Magnitude |
+| Egg Move | Pursuit |
+| Egg Move | Reversal |
+| Egg Move | Thrash |
+| Egg Move | Rock Slide |
+| Egg Move | Counter |
+

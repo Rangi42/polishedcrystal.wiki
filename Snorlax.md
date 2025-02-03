@@ -1,87 +1,95 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&#8594;
+&#8592;&nbsp;[Munchlax](Munchlax)&nbsp;&nbsp;[Bulbasaur](Bulbasaur)&nbsp;&#8594;
 ## Snorlax
 
-| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
-|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
-| Faithful  | Normal | Immunity, Thick Fat, Gluttony | 160  | 110   | 65    | 65    | 110   | 30      | Monster, Monster |
-| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tackle       |
-| 4          | Defense Curl |
-| 9          | Amnesia      |
-| 12         | Lick         |
-| 17         | Rage         |
-| 20         | Take Down    |
-| 25         | Body Slam    |
-| 28         | Rest         |
-| 33         | Sleep Talk   |
-| 36         | Rollout      |
-| 41         | Outrage      |
-| 44         | Belly Drum   |
-| 49         | Crunch       |
-| 50         | Close Combat |
-| 57         | Giga Impact  |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Double Edge  |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flamethrower |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Pay Day      |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Seismic Toss |
-| TM         | Shadow Ball  |
-| TM         | Solar Beam   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Whirlpool    |
-| TM         | Wild Charge  |
-| TM         | Zen Headbutt |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Defense Curl |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Iron Head    |
-| Move Tutor | Rollout      |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Normal | 160 | 110 | 65 | 65 | 110 | 30 |
 
-&#8592;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&nbsp;&nbsp;&nbsp;[ArticunoPlain](ArticunoPlain)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Gluttony, Immunity, Thick Fat |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tackle |
+| 4 | Defense Curl |
+| 9 | Amnesia |
+| 12 | Lick |
+| 17 | Rage |
+| 20 | Take Down |
+| 25 | Body Slam |
+| 28 | Rest |
+| 33 | Sleep Talk |
+| 36 | Rollout |
+| 41 | Outrage |
+| 44 | Belly Drum |
+| 49 | Crunch |
+| 50 | Close Combat |
+| 57 | Giga Impact |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Solar Beam |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Sandstorm |
+| TM/HM | Fire Blast |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Wild Charge |
+| TM/HM | Water Pulse |
+| TM/HM | Giga Impact |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Iron Head |
+| TM/HM | Pay Day |
+| TM/HM | Rollout |
+| TM/HM | Seed Bomb |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |

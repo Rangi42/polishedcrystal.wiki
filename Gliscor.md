@@ -1,80 +1,90 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Gligar](Gligar)&nbsp;&nbsp;&nbsp;&nbsp;[Steelix](Steelix)&nbsp;&#8594;
+&#8592;&nbsp;[Gligar](Gligar)&nbsp;&nbsp;[Delibird](Delibird)&nbsp;&#8594;
 ## Gliscor
 
-| Version   | Type           | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:---------------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Ground, Flying | Hyper Cutter, Sand Veil, Poison Heal | 75   | 95    | 125   | 45    | 75    | 95      | Bug, Bug     |
-| Modified  | ---            | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Poison Jab   |
-| 4          | Mud Slap     |
-| 7          | Defense Curl |
-| 10         | Quick Attack |
-| 13         | Wing Attack  |
-| 16         | Bug Bite     |
-| 19         | Feint Attack |
-| 22         | Acrobatics   |
-| 27         | Slash        |
-| 30         | U Turn       |
-| 35         | Screech      |
-| 40         | X Scissor    |
-| 45         | Knock Off    |
-| 50         | Swords Dance |
-| 55         | Night Slash  |
-| ---        | ---          |
-| TM         | Acrobatics   |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dark Pulse   |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Earth Power  |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Fly          |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Roost        |
-| TM         | Sandstorm    |
-| TM         | Sludge Bomb  |
-| TM         | Steel Wing   |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | U Turn       |
-| TM         | X Scissor    |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Knock Off    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Ground, Flying | 75 | 95 | 125 | 45 | 75 | 95 |
 
-&#8592;&nbsp;[Gligar](Gligar)&nbsp;&nbsp;&nbsp;&nbsp;[Steelix](Steelix)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Poison Heal, Hyper Cutter, Sand Veil |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Poison Jab |
+| 4 | Mud Slap |
+| 7 | Defense Curl |
+| 10 | Quick Attack |
+| 13 | Wing Attack |
+| 16 | Bug Bite |
+| 19 | Feint Attack |
+| 22 | Acrobatics |
+| 27 | Slash |
+| 30 | U Turn |
+| 35 | Screech |
+| 40 | X Scissor |
+| 45 | Knock Off |
+| 50 | Swords Dance |
+| 55 | Night Slash |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Sandstorm |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Steel Wing |
+| TM/HM | Rock Slide |
+| TM/HM | Roost |
+| TM/HM | False Swipe |
+| TM/HM | X Scissor |
+| TM/HM | Dark Pulse |
+| TM/HM | Acrobatics |
+| TM/HM | Poison Jab |
+| TM/HM | Giga Impact |
+| TM/HM | U Turn |
+| TM/HM | Stone Edge |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Fly |
+| TM/HM | Strength |
+| TM/HM | Agility |
+| TM/HM | Aqua Tail |
+| TM/HM | Baton Pass |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Knock Off |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

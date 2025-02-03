@@ -1,70 +1,78 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](MeowthPlain)&nbsp;&#8594;
-## DugtrioAlolan
+&#8592;&nbsp;[Dugtrio](Dugtrio)&nbsp;&nbsp;[Mankey](Mankey)&nbsp;&#8594;
+## Dugtrio (Alolan)
 
-| Version   | Type          | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:--------------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Ground, Steel | Sand Veil, Tangling Hair, Sand Force | 35   | 100   | 60    | 50    | 70    | 110     | Ground, Ground |
-| Modified  | ---           | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tri Attack   |
-| 1          | Night Slash  |
-| 1          | Mud Slap     |
-| 1          | Metal Claw   |
-| 1          | Charm        |
-| 4          | Growl        |
-| 7          | Astonish     |
-| 10         | Agility      |
-| 14         | Magnitude    |
-| 18         | Bulldoze     |
-| 22         | Sucker Punch |
-| 25         | Ancientpower |
-| 30         | Earth Power  |
-| 35         | Dig          |
-| 41         | Iron Head    |
-| 47         | Earthquake   |
-| 53         | Night Slash  |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Flash Cannon |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Hyper Beam   |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Shadow Claw  |
-| TM         | Sludge Bomb  |
-| TM         | Stone Edge   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Agility      |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Iron Head    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Steel, Ground | 35 | 100 | 60 | 50 | 70 | 110 |
 
-&#8592;&nbsp;[DugtrioPlain](DugtrioPlain)&nbsp;&nbsp;&nbsp;&nbsp;[MeowthPlain](MeowthPlain)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Tangling Hair, Sand Force, Sand Veil |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tri Attack |
+| 1 | Night Slash |
+| 1 | Mud Slap |
+| 1 | Metal Claw |
+| 1 | Charm |
+| 4 | Growl |
+| 7 | Astonish |
+| 10 | Agility |
+| 14 | Magnitude |
+| 18 | Bulldoze |
+| 22 | Sucker Punch |
+| 25 | Ancientpower |
+| 30 | Earth Power |
+| 35 | Dig |
+| 41 | Iron Head |
+| 47 | Earthquake |
+| 53 | Night Slash |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Bulldoze |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flash Cannon |
+| TM/HM | Sludge Bomb |
+| TM/HM | Sandstorm |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Shadow Claw |
+| TM/HM | Giga Impact |
+| TM/HM | Stone Edge |
+| TM/HM | Cut |
+| TM/HM | Agility |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Iron Head |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |

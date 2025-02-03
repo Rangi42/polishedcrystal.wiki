@@ -1,69 +1,78 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Munchlax](Munchlax)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior)&nbsp;&#8594;
+&#8592;&nbsp;[Magneton](Magneton)&nbsp;&nbsp;[Voltorb](Voltorb)&nbsp;&#8594;
 ## Magnezone
 
-| Version   | Type            | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
-|:----------|:----------------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
-| Faithful  | Electric, Steel | Magnet Pull, Sturdy, Analytic   | 70   | 70    | 115   | 130   | 90    | 60      | Mineral, Mineral |
-| Modified  | ---             | Magnet Pull, Levitate, Analytic | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Tri Attack   |
-| 1          | Mirror Coat  |
-| 1          | Barrier      |
-| 1          | Supersonic   |
-| 1          | Tackle       |
-| 5          | Thundershock |
-| 7          | Thunder Wave |
-| 11         | Quick Attack |
-| 13         | Light Screen |
-| 17         | Sonic Boom   |
-| 19         | Spark        |
-| 23         | Swift        |
-| 25         | Screech      |
-| 29         | Thunderbolt  |
-| 33         | Flash Cannon |
-| 39         | Explosion    |
-| 43         | Hidden Power |
-| 49         | Agility      |
-| 53         | Gyro Ball    |
-| 59         | Thunder      |
-| 63         | Zap Cannon   |
-| ---        | ---          |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Explosion    |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Flash Cannon |
-| TM         | Giga Impact  |
-| TM         | Gyro Ball    |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Sleep Talk   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thunder      |
-| TM         | Thunder Wave |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Volt Switch  |
-| TM         | Wild Charge  |
-| ---        | ---          |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Iron Head    |
-| Move Tutor | Rollout      |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Electric, Steel | 70 | 70 | 115 | 130 | 90 | 60 |
 
-&#8592;&nbsp;[Munchlax](Munchlax)&nbsp;&nbsp;&nbsp;&nbsp;[Rhyperior](Rhyperior)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Magnet Pull, Sturdy, Analytic |
+| Polished | Magnet Pull, Analytic, Levitate |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Tri Attack |
+| 1 | Mirror Coat |
+| 1 | Barrier |
+| 1 | Supersonic |
+| 1 | Tackle |
+| 5 | Thundershock |
+| 7 | Thunder Wave |
+| 11 | Quick Attack |
+| 13 | Light Screen |
+| 17 | Sonic Boom |
+| 19 | Spark |
+| 23 | Swift |
+| 25 | Screech |
+| 29 | Thunderbolt |
+| 33 | Flash Cannon |
+| 39 | Explosion |
+| 43 | Hidden Power |
+| 49 | Agility |
+| 53 | Gyro Ball |
+| 59 | Thunder |
+| 63 | Zap Cannon |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Flash Cannon |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Wild Charge |
+| TM/HM | Explosion |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Volt Switch |
+| TM/HM | Thunder Wave |
+| TM/HM | Gyro Ball |
+| TM/HM | Agility |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Iron Head |
+| TM/HM | Rollout |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |

@@ -1,67 +1,75 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Tyrogue](Tyrogue)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](Elekid)&nbsp;&#8594;
+&#8592;&nbsp;[Hitmonchan](Hitmonchan)&nbsp;&nbsp;[Girafarig](Girafarig)&nbsp;&#8594;
 ## Hitmontop
 
-| Version   | Type     | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups             |
-|:----------|:---------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------|
-| Faithful  | Fighting | Intimidate, Technician, Steadfast | 50   | 95    | 95    | 35    | 110   | 70      | Humanshape, Humanshape |
-| Modified  | ---      | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---                    |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Low Kick     |
-| 1          | Bulk Up      |
-| 6          | Focus Energy |
-| 10         | Pursuit      |
-| 15         | Quick Attack |
-| 19         | Rapid Spin   |
-| 24         | Feint Attack |
-| 28         | Counter      |
-| 33         | Double Kick  |
-| 37         | Agility      |
-| 42         | Gyro Ball    |
-| 46         | Foresight    |
-| 50         | Protect      |
-| 55         | Close Combat |
-| 60         | Reversal     |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Bulk Up      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Focus Blast  |
-| TM         | Gyro Ball    |
-| TM         | Hidden Power |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Sleep Talk   |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Rollout      |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Fighting | 50 | 95 | 95 | 35 | 110 | 70 |
 
-&#8592;&nbsp;[Tyrogue](Tyrogue)&nbsp;&nbsp;&nbsp;&nbsp;[Elekid](Elekid)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Steadfast, Intimidate, Technician |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Low Kick |
+| 1 | Bulk Up |
+| 6 | Focus Energy |
+| 10 | Pursuit |
+| 15 | Quick Attack |
+| 19 | Rapid Spin |
+| 24 | Feint Attack |
+| 28 | Counter |
+| 33 | Double Kick |
+| 37 | Agility |
+| 42 | Gyro Ball |
+| 46 | Foresight |
+| 50 | Protect |
+| 55 | Close Combat |
+| 60 | Reversal |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Bulk Up |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sandstorm |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Stone Edge |
+| TM/HM | Gyro Ball |
+| TM/HM | Strength |
+| TM/HM | Agility |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Rollout |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |

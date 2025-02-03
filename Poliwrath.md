@@ -1,68 +1,78 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](Abra)&nbsp;&#8594;
+&#8592;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&nbsp;[Politoed](Politoed)&nbsp;&#8594;
 ## Poliwrath
 
-| Version   | Type            | Abilities                      |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups       |
-|:----------|:----------------|:-------------------------------|-----:|------:|------:|------:|------:|--------:|:-----------------|
-| Faithful  | Water, Fighting | Water Absorb, Damp, Swift Swim |   90 |    95 |    95 |    70 |    90 |      70 | Water 1, Water 1 |
-| Modified  | ---             | ---                            |   90 |    95 |   100 |    70 |    90 |      70 | ---              |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Bubble Beam  |
-| 1          | Hypnosis     |
-| 1          | Double Slap  |
-| 1          | Close Combat |
-| 32         | Dynamicpunch |
-| 43         | Earth Power  |
-| 53         | Cross Chop   |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Bulk Up      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Scald        |
-| TM         | Sleep Talk   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Surf         |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Waterfall    |
-| TM         | Whirlpool    |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Water, Fighting | 90 | 95 | 95 | 70 | 90 | 70 |
+| Polished | - | 90 | 95 | 100 | 70 | 90 | 70 |
 
-&#8592;&nbsp;[Poliwhirl](Poliwhirl)&nbsp;&nbsp;&nbsp;&nbsp;[Abra](Abra)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Water Absorb, Swift Swim, Damp |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Bubble Beam |
+| 1 | Hypnosis |
+| 1 | Double Slap |
+| 1 | Close Combat |
+| 32 | Dynamicpunch |
+| 43 | Earth Power |
+| 53 | Cross Chop |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Bulk Up |
+| TM/HM | Hidden Power |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Psychic |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Scald |
+| TM/HM | Drain Punch |
+| TM/HM | Water Pulse |
+| TM/HM | Poison Jab |
+| TM/HM | Giga Impact |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Baton Pass |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

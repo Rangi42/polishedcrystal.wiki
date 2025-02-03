@@ -1,74 +1,83 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Shuckle](Shuckle)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel)&nbsp;&#8594;
+&#8592;&nbsp;[Pinsir](Pinsir)&nbsp;&nbsp;[Koffing](Koffing)&nbsp;&#8594;
 ## Heracross
 
-| Version   | Type          | Abilities               | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:--------------|:------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Bug, Fighting | Moxie, Guts, Skill Link | 80   | 125   | 75    | 40    | 95    | 85      | Bug, Bug     |
-| Modified  | ---           | ---                     | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Night Slash  |
-| 1          | Tackle       |
-| 1          | Leer         |
-| 1          | Horn Attack  |
-| 1          | Endure       |
-| 7          | Bug Bite     |
-| 10         | Fury Strikes |
-| 16         | Low Kick     |
-| 19         | Counter      |
-| 25         | Aerial Ace   |
-| 28         | Seismic Toss |
-| 31         | Pin Missile  |
-| 34         | Take Down    |
-| 37         | Megahorn     |
-| 43         | Close Combat |
-| 46         | Reversal     |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Bulk Up      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Shadow Claw  |
-| TM         | Stone Edge   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Rock Blast   |
-| Egg Move   | Defense Curl |
-| Egg Move   | Pursuit      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Fighting, Bug | 80 | 125 | 75 | 40 | 95 | 85 |
 
-&#8592;&nbsp;[Shuckle](Shuckle)&nbsp;&nbsp;&nbsp;&nbsp;[Sneasel](Sneasel)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Skill Link, Guts, Moxie |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Night Slash |
+| 1 | Tackle |
+| 1 | Leer |
+| 1 | Horn Attack |
+| 1 | Endure |
+| 7 | Bug Bite |
+| 10 | Fury Strikes |
+| 16 | Low Kick |
+| 19 | Counter |
+| 25 | Aerial Ace |
+| 28 | Seismic Toss |
+| 31 | Pin Missile |
+| 34 | Take Down |
+| 37 | Megahorn |
+| 43 | Close Combat |
+| 46 | Reversal |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Bulk Up |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | False Swipe |
+| TM/HM | Shadow Claw |
+| TM/HM | Giga Impact |
+| TM/HM | Stone Edge |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Knock Off |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Rock Blast |
+| Egg Move | Defense Curl |
+| Egg Move | Pursuit |
+

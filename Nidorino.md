@@ -1,69 +1,78 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[NidoranM](NidoranM)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](Nidoking)&nbsp;&#8594;
+&#8592;&nbsp;[Nidoran (M)](NidoranM)&nbsp;&nbsp;[Nidoking](Nidoking)&nbsp;&#8594;
 ## Nidorino
 
-| Version   | Type   | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups      |
-|:----------|:-------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:----------------|
-| Faithful  | Poison | Poison Point, Rivalry, Hustle | 61   | 72    | 57    | 55    | 55    | 65      | Monster, Ground |
-| Modified  | ---    | ---                           | ---  | ---   | ---   | ---   | ---   | ---     | ---             |
+### Base Stats
 
-| Evolution Type   | Method     | Evolution            |
-|:-----------------|:-----------|:---------------------|
-| Evolve Item      | Moon Stone | [Nidoking](Nidoking) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Poison | 61 | 72 | 57 | 55 | 55 | 65 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Leer         |
-| 1          | Peck         |
-| 7          | Focus Energy |
-| 9          | Double Kick  |
-| 13         | Poison Sting |
-| 20         | Fury Strikes |
-| 23         | Horn Attack  |
-| 28         | Sweet Kiss   |
-| 35         | Toxic Spikes |
-| 38         | Healinglight |
-| 43         | Poison Jab   |
-| 50         | Charm        |
-| 58         | Megahorn     |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Counter      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Ice Beam     |
-| TM         | Iron Tail    |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Shadow Claw  |
-| TM         | Sludge Bomb  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Thief        |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
+### Abilities
 
-&#8592;&nbsp;[NidoranM](NidoranM)&nbsp;&nbsp;&nbsp;&nbsp;[Nidoking](Nidoking)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Hustle, Poison Point, Rivalry |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Item | Moon Stone | Nidoking |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Leer |
+| 1 | Peck |
+| 7 | Focus Energy |
+| 9 | Double Kick |
+| 13 | Poison Sting |
+| 20 | Fury Strikes |
+| 23 | Horn Attack |
+| 28 | Sweet Kiss |
+| 35 | Toxic Spikes |
+| 38 | Healinglight |
+| 43 | Poison Jab |
+| 50 | Charm |
+| 58 | Megahorn |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Water Pulse |
+| TM/HM | Shadow Claw |
+| TM/HM | Poison Jab |
+| TM/HM | Cut |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |

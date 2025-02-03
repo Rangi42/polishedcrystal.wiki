@@ -1,74 +1,83 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Entei](Entei)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar)&nbsp;&#8594;
+&#8592;&nbsp;[Entei](Entei)&nbsp;&nbsp;[Dratini](Dratini)&nbsp;&#8594;
 ## Suicune
 
-| Version   | Type   | Abilities                           | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups   |
-|:----------|:-------|:------------------------------------|:-----|:------|:------|:------|:------|:--------|:-------------|
-| Faithful  | Water  | Pressure, Pressure, Inner Focus     | 100  | 75    | 115   | 90    | 115   | 85      | None, None   |
-| Modified  | ---    | Pressure, Inner Focus, Water Absorb | ---  | ---   | ---   | ---   | ---   | ---     | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Bite         |
-| 1          | Leer         |
-| 8          | Bubble Beam  |
-| 15         | Rain Dance   |
-| 22         | Gust         |
-| 29         | Aurora Beam  |
-| 36         | Light Screen |
-| 43         | Mirror Coat  |
-| 50         | Air Slash    |
-| 57         | Extremespeed |
-| 64         | Extrasensory |
-| 71         | Hydro Pump   |
-| 78         | Calm Mind    |
-| 85         | Hyper Beam   |
-| 92         | Blizzard     |
-| 99         | Hidden Power |
-| ---        | ---          |
-| TM         | Avalanche    |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Facade       |
-| TM         | Giga Impact  |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Iron Head    |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Scald        |
-| TM         | Shadow Ball  |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Swift        |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Waterfall    |
-| TM         | Whirlpool    |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Water | 100 | 75 | 115 | 90 | 115 | 85 |
 
-&#8592;&nbsp;[Entei](Entei)&nbsp;&nbsp;&nbsp;&nbsp;[Larvitar](Larvitar)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Pressure, Inner Focus |
+| Polished | Water Absorb, Pressure, Inner Focus |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Bite |
+| 1 | Leer |
+| 8 | Bubble Beam |
+| 15 | Rain Dance |
+| 22 | Gust |
+| 29 | Aurora Beam |
+| 36 | Light Screen |
+| 43 | Mirror Coat |
+| 50 | Air Slash |
+| 57 | Extremespeed |
+| 64 | Extrasensory |
+| 71 | Hydro Pump |
+| 78 | Calm Mind |
+| 85 | Hyper Beam |
+| 92 | Blizzard |
+| 99 | Hidden Power |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Bulldoze |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Sandstorm |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Scald |
+| TM/HM | Water Pulse |
+| TM/HM | Avalanche |
+| TM/HM | Giga Impact |
+| TM/HM | Cut |
+| TM/HM | Surf |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Agility |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Icy Wind |
+| TM/HM | Iron Head |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

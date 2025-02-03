@@ -1,55 +1,65 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Gloom](Gloom)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras)&nbsp;&#8594;
+&#8592;&nbsp;[Gloom](Gloom)&nbsp;&nbsp;[Bellossom](Bellossom)&nbsp;&#8594;
 ## Vileplume
 
-| Version   | Type          | Abilities                              |   HP |   Atk |   Def |   SAt |   SDf |   Speed | Egg Groups   |
-|:----------|:--------------|:---------------------------------------|-----:|------:|------:|------:|------:|--------:|:-------------|
-| Faithful  | Grass, Poison | Chlorophyll, Chlorophyll, Effect Spore |   75 |    80 |    85 |   110 |    90 |      50 | Plant, Plant |
-| Modified  | ---           | ---                                    |   75 |    80 |    85 |   110 |   100 |      50 | ---          |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Mega Drain   |
-| 1          | Heal Bell    |
-| 1          | Poisonpowder |
-| 1          | Stun Spore   |
-| 39         | Growth       |
-| 49         | Moonblast    |
-| 59         | Petal Dance  |
-| 69         | Solar Beam   |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dazzlingleam |
-| TM         | Double Team  |
-| TM         | Drain Punch  |
-| TM         | Endure       |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Safeguard    |
-| TM         | Sleep Talk   |
-| TM         | Sludge Bomb  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swords Dance |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Seed Bomb    |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Poison, Grass | 75 | 80 | 85 | 110 | 90 | 50 |
+| Polished | - | 75 | 80 | 85 | 120 | 100 | 50 |
 
-&#8592;&nbsp;[Gloom](Gloom)&nbsp;&nbsp;&nbsp;&nbsp;[Paras](Paras)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Effect Spore, Chlorophyll |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Mega Drain |
+| 1 | Heal Bell |
+| 1 | Poisonpowder |
+| 1 | Stun Spore |
+| 39 | Growth |
+| 49 | Moonblast |
+| 59 | Petal Dance |
+| 69 | Solar Beam |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Venoshock |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Giga Drain |
+| TM/HM | Safeguard |
+| TM/HM | Solar Beam |
+| TM/HM | Return |
+| TM/HM | Double Team |
+| TM/HM | Sludge Bomb |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Dazzlingleam |
+| TM/HM | Energy Ball |
+| TM/HM | Drain Punch |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Hyper Voice |
+| TM/HM | Seed Bomb |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

@@ -1,79 +1,86 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Kabuto](Kabuto)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&#8594;
+&#8592;&nbsp;[Kabuto](Kabuto)&nbsp;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&#8594;
 ## Kabutops
 
-| Version   | Type        | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
-|:----------|:------------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
-| Faithful  | Rock, Water | Swift Swim, Battle Armor, Weak Armor | 60   | 115   | 105   | 65    | 70    | 80      | Water 1, Water 3 |
-| Modified  | ---         | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Slash        |
-| 1          | Low Kick     |
-| 1          | Scratch      |
-| 1          | Defense Curl |
-| 6          | Absorb       |
-| 11         | Mud Slap     |
-| 16         | Rock Throw   |
-| 21         | Leer         |
-| 26         | Endure       |
-| 31         | Aqua Jet     |
-| 36         | Mega Drain   |
-| 45         | Screech      |
-| 54         | Ancientpower |
-| 63         | Leech Life   |
-| 72         | Night Slash  |
-| 81         | Shell Smash  |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Blizzard     |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Giga Drain   |
-| TM         | Giga Impact  |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Iron Head    |
-| TM         | Leech Life   |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Sandstorm    |
-| TM         | Scald        |
-| TM         | Sleep Talk   |
-| TM         | Stone Edge   |
-| TM         | Substitute   |
-| TM         | Surf         |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Waterfall    |
-| TM         | Whirlpool    |
-| TM         | X Scissor    |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Headbutt     |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Knock Off    |
-| Move Tutor | Rollout      |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Swagger      |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Water, Rock | 60 | 115 | 105 | 65 | 70 | 80 |
 
-&#8592;&nbsp;[Kabuto](Kabuto)&nbsp;&nbsp;&nbsp;&nbsp;[Aerodactyl](Aerodactyl)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Weak Armor, Battle Armor, Swift Swim |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Slash |
+| 1 | Low Kick |
+| 1 | Scratch |
+| 1 | Defense Curl |
+| 6 | Absorb |
+| 11 | Mud Slap |
+| 16 | Rock Throw |
+| 21 | Leer |
+| 26 | Endure |
+| 31 | Aqua Jet |
+| 36 | Mega Drain |
+| 45 | Screech |
+| 54 | Ancientpower |
+| 63 | Leech Life |
+| 72 | Night Slash |
+| 81 | Shell Smash |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Hone Claws |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Giga Drain |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Sandstorm |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Rock Slide |
+| TM/HM | Leech Life |
+| TM/HM | Scald |
+| TM/HM | X Scissor |
+| TM/HM | Water Pulse |
+| TM/HM | Giga Impact |
+| TM/HM | Stone Edge |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Surf |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Aqua Tail |
+| TM/HM | Body Slam |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Icy Wind |
+| TM/HM | Iron Head |
+| TM/HM | Knock Off |
+| TM/HM | Rollout |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |

@@ -1,80 +1,89 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Quilava](Quilava)&nbsp;&nbsp;&nbsp;&nbsp;[Totodile](Totodile)&nbsp;&#8594;
+&#8592;&nbsp;[Quilava](Quilava)&nbsp;&nbsp;[Typhlosion (Hisuian)](TyphlosionHisuian)&nbsp;&#8594;
 ## Typhlosion
 
-| Version   | Type         | Abilities                     | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------------|:------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Fire         | Blaze, Blaze, Flash Fire      | 78   | 84    | 78    | 109   | 85    | 100     | Ground, Ground |
-| Modified  | Fire, Ground | Blaze, Flame Body, Flash Fire | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Fire Punch   |
-| 1          | Tackle       |
-| 1          | Leer         |
-| 6          | Smokescreen  |
-| 10         | Ember        |
-| 13         | Quick Attack |
-| 20         | Defense Curl |
-| 24         | Flame Charge |
-| 31         | Swift        |
-| 35         | Dig          |
-| 43         | Reversal     |
-| 48         | Flamethrower |
-| 56         | Earth Power  |
-| 61         | Rollout      |
-| 69         | Double Edge  |
-| 74         | Earthquake   |
-| 81         | Flare Blitz  |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Earthquake   |
-| TM         | Facade       |
-| TM         | Fire Blast   |
-| TM         | Flame Charge |
-| TM         | Flamethrower |
-| TM         | Focus Blast  |
-| TM         | Giga Impact  |
-| TM         | Gyro Ball    |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Slide   |
-| TM         | Rock Smash   |
-| TM         | Seismic Toss |
-| TM         | Shadow Claw  |
-| TM         | Solar Beam   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Toxic        |
-| TM         | Wild Charge  |
-| TM         | Will O Wisp  |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Earth Power  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Rollout      |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| Faithful | Fire | 78 | 84 | 78 | 109 | 85 | 100 |
+| Polished | Ground, Fire | - | - | - | - | - | - |
 
-&#8592;&nbsp;[Quilava](Quilava)&nbsp;&nbsp;&nbsp;&nbsp;[Totodile](Totodile)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Flash Fire, Blaze |
+| Polished | Flash Fire, Blaze, Flame Body |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Fire Punch |
+| 1 | Tackle |
+| 1 | Leer |
+| 6 | Smokescreen |
+| 10 | Ember |
+| 13 | Quick Attack |
+| 20 | Defense Curl |
+| 24 | Flame Charge |
+| 31 | Swift |
+| 35 | Dig |
+| 43 | Reversal |
+| 48 | Flamethrower |
+| 56 | Earth Power |
+| 61 | Rollout |
+| 69 | Double Edge |
+| 74 | Earthquake |
+| 81 | Flare Blitz |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Bulldoze |
+| TM/HM | Solar Beam |
+| TM/HM | Iron Tail |
+| TM/HM | Earthquake |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Flamethrower |
+| TM/HM | Fire Blast |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Flame Charge |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Rock Slide |
+| TM/HM | Focus Blast |
+| TM/HM | Wild Charge |
+| TM/HM | Will O Wisp |
+| TM/HM | Shadow Claw |
+| TM/HM | Giga Impact |
+| TM/HM | Gyro Ball |
+| TM/HM | Cut |
+| TM/HM | Strength |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Earth Power |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Rollout |
+| TM/HM | Seismic Toss |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |

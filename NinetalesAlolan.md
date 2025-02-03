@@ -1,60 +1,68 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&#8594;
-## NinetalesAlolan
+&#8592;&nbsp;[Ninetales](Ninetales)&nbsp;&nbsp;[Growlithe](Growlithe)&nbsp;&#8594;
+## Ninetales (Alolan)
 
-| Version   | Type       | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-----------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Ice, Fairy | Snow Cloak, Snow Cloak, Snow Warning | 73   | 67    | 75    | 81    | 100   | 109     | Ground, Ground |
-| Modified  | ---        | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Dazzlingleam |
-| 1          | Nasty Plot   |
-| 1          | Ice Beam     |
-| 1          | Ice Shard    |
-| 1          | Confuse Ray  |
-| 1          | Safeguard    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Avalanche    |
-| TM         | Blizzard     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Dark Pulse   |
-| TM         | Dazzlingleam |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Giga Impact  |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Safeguard    |
-| TM         | Shadow Ball  |
-| TM         | Solar Beam   |
-| TM         | Substitute   |
-| TM         | Swift        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Agility      |
-| Move Tutor | Body Slam    |
-| Move Tutor | Charm        |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Headbutt     |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zen Headbutt |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Fairy, Ice | 73 | 67 | 75 | 81 | 100 | 109 |
 
-&#8592;&nbsp;[NinetalesPlain](NinetalesPlain)&nbsp;&nbsp;&nbsp;&nbsp;[Jigglypuff](Jigglypuff)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Snow Warning, Snow Cloak |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Dazzlingleam |
+| 1 | Nasty Plot |
+| 1 | Ice Beam |
+| 1 | Ice Shard |
+| 1 | Confuse Ray |
+| 1 | Safeguard |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Solar Beam |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Dazzlingleam |
+| TM/HM | Dark Pulse |
+| TM/HM | Avalanche |
+| TM/HM | Giga Impact |
+| TM/HM | Agility |
+| TM/HM | Baton Pass |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Icy Wind |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zen Headbutt |

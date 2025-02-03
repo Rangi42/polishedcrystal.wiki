@@ -1,86 +1,95 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Gyarados](Gyarados)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](Ditto)&nbsp;&#8594;
+&#8592;&nbsp;[Blissey](Blissey)&nbsp;&nbsp;[Omanyte](Omanyte)&nbsp;&#8594;
 ## Lapras
 
-| Version   | Type       | Abilities                            | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups       |
-|:----------|:-----------|:-------------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------|
-| Faithful  | Water, Ice | Water Absorb, Shell Armor, Hydration | 130  | 85    | 80    | 85    | 95    | 60      | Monster, Water 1 |
-| Modified  | ---        | ---                                  | ---  | ---   | ---   | ---   | ---   | ---     | ---              |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Ancientpower |
-| 1          | Dragon Rage  |
-| 1          | Dragonbreath |
-| 1          | Sing         |
-| 1          | Growl        |
-| 1          | Water Gun    |
-| 4          | Bite         |
-| 7          | Confuse Ray  |
-| 10         | Ice Shard    |
-| 14         | Water Pulse  |
-| 18         | Body Slam    |
-| 22         | Rain Dance   |
-| 27         | Perish Song  |
-| 32         | Ice Beam     |
-| 37         | Future Sight |
-| 43         | Safeguard    |
-| 47         | Hydro Pump   |
-| 50         | Outrage      |
-| 54         | Megahorn     |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Avalanche    |
-| TM         | Blizzard     |
-| TM         | Bulldoze     |
-| TM         | Curse        |
-| TM         | Double Team  |
-| TM         | Dragon Pulse |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Giga Impact  |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Ice Beam     |
-| TM         | Iron Head    |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Roar         |
-| TM         | Rock Smash   |
-| TM         | Safeguard    |
-| TM         | Solar Beam   |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Surf         |
-| TM         | Thunder      |
-| TM         | Thunderbolt  |
-| TM         | Toxic        |
-| TM         | Water Pulse  |
-| TM         | Waterfall    |
-| TM         | Whirlpool    |
-| TM         | Zen Headbutt |
-| ---        | ---          |
-| Move Tutor | Aqua Tail    |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Icy Wind     |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
-| ---        | ---          |
-| Egg Move   | Aurora Beam  |
-| Egg Move   | Dragon Dance |
-| Egg Move   | Foresight    |
-| Egg Move   | Future Sight |
-| Egg Move   | Heal Bell    |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Water, Ice | 130 | 85 | 80 | 85 | 95 | 60 |
 
-&#8592;&nbsp;[Gyarados](Gyarados)&nbsp;&nbsp;&nbsp;&nbsp;[Ditto](Ditto)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Water Absorb, Shell Armor, Hydration |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Ancientpower |
+| 1 | Dragon Rage |
+| 1 | Dragonbreath |
+| 1 | Sing |
+| 1 | Growl |
+| 1 | Water Gun |
+| 4 | Bite |
+| 7 | Confuse Ray |
+| 10 | Ice Shard |
+| 14 | Water Pulse |
+| 18 | Body Slam |
+| 22 | Rain Dance |
+| 27 | Perish Song |
+| 32 | Ice Beam |
+| 37 | Future Sight |
+| 43 | Safeguard |
+| 47 | Hydro Pump |
+| 50 | Outrage |
+| 54 | Megahorn |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Roar |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Bulldoze |
+| TM/HM | Solar Beam |
+| TM/HM | Iron Tail |
+| TM/HM | Thunderbolt |
+| TM/HM | Thunder |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Dragon Pulse |
+| TM/HM | Water Pulse |
+| TM/HM | Avalanche |
+| TM/HM | Giga Impact |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Waterfall |
+| TM/HM | Aqua Tail |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Icy Wind |
+| TM/HM | Iron Head |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Aurora Beam |
+| Egg Move | Dragon Dance |
+| Egg Move | Foresight |
+| Egg Move | Future Sight |
+| Egg Move | Heal Bell |
+

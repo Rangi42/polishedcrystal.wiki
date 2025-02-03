@@ -1,92 +1,102 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Heracross](Heracross)&nbsp;&nbsp;&nbsp;&nbsp;[Weavile](Weavile)&nbsp;&#8594;
+&#8592;&nbsp;[Magcargo](Magcargo)&nbsp;&nbsp;[Sneasel (Hisuian)](SneaselHisuian)&nbsp;&#8594;
 ## Sneasel
 
-| Version   | Type      | Abilities                         | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:----------|:----------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Dark, Ice | Inner Focus, Keen Eye, Pickpocket | 55   | 95    | 55    | 35    | 75    | 115     | Ground, Ground |
-| Modified  | ---       | ---                               | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Evolution Type   | Method     | Evolution          |
-|:-----------------|:-----------|:-------------------|
-| Evolve Holding   | Razor Claw | [Weavile](Weavile) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Dark, Ice | 55 | 95 | 55 | 35 | 75 | 115 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Scratch      |
-| 1          | Leer         |
-| 1          | Bite         |
-| 8          | Quick Attack |
-| 10         | Feint Attack |
-| 14         | Ice Shard    |
-| 16         | Fury Strikes |
-| 20         | Agility      |
-| 22         | Metal Claw   |
-| 25         | Hone Claws   |
-| 28         | Icicle Crash |
-| 32         | Screech      |
-| 35         | Slash        |
-| 40         | Healinglight |
-| 44         | X Scissor    |
-| 47         | Crunch       |
-| ---        | ---          |
-| TM         | Aerial Ace   |
-| TM         | Attract      |
-| TM         | Avalanche    |
-| TM         | Blizzard     |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dark Pulse   |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Dynamicpunch |
-| TM         | Facade       |
-| TM         | False Swipe  |
-| TM         | Hail         |
-| TM         | Hidden Power |
-| TM         | Hone Claws   |
-| TM         | Ice Beam     |
-| TM         | Icy Wind     |
-| TM         | Iron Tail    |
-| TM         | Poison Jab   |
-| TM         | Protect      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Rock Smash   |
-| TM         | Shadow Ball  |
-| TM         | Shadow Claw  |
-| TM         | Strength     |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Surf         |
-| TM         | Swift        |
-| TM         | Swords Dance |
-| TM         | Thief        |
-| TM         | Toxic        |
-| TM         | Whirlpool    |
-| TM         | X Scissor    |
-| ---        | ---          |
-| Move Tutor | Counter      |
-| Move Tutor | Defense Curl |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Endure       |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Knock Off    |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Swagger      |
-| ---        | ---          |
-| Egg Move   | Bite         |
-| Egg Move   | Foresight    |
-| Egg Move   | Pursuit      |
-| Egg Move   | Counter      |
-| Egg Move   | Reflect      |
-| Egg Move   | Icicle Crash |
-| Egg Move   | Ice Shard    |
+### Abilities
 
-&#8592;&nbsp;[Heracross](Heracross)&nbsp;&nbsp;&nbsp;&nbsp;[Weavile](Weavile)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Keen Eye, Pickpocket, Inner Focus |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution | Time Of Day |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Holding | Razor Claw | Weavile | Evening/Night |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Scratch |
+| 1 | Leer |
+| 1 | Bite |
+| 8 | Quick Attack |
+| 10 | Feint Attack |
+| 14 | Ice Shard |
+| 16 | Fury Strikes |
+| 20 | Agility |
+| 22 | Metal Claw |
+| 25 | Hone Claws |
+| 28 | Icicle Crash |
+| 32 | Screech |
+| 35 | Slash |
+| 40 | Healinglight |
+| 44 | X Scissor |
+| 47 | Crunch |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hail |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hone Claws |
+| TM/HM | Ice Beam |
+| TM/HM | Blizzard |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Shadow Ball |
+| TM/HM | Rock Smash |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Swift |
+| TM/HM | Aerial Ace |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | False Swipe |
+| TM/HM | X Scissor |
+| TM/HM | Dark Pulse |
+| TM/HM | Shadow Claw |
+| TM/HM | Poison Jab |
+| TM/HM | Avalanche |
+| TM/HM | Swords Dance |
+| TM/HM | Cut |
+| TM/HM | Surf |
+| TM/HM | Strength |
+| TM/HM | Whirlpool |
+| TM/HM | Agility |
+| TM/HM | Counter |
+| TM/HM | Defense Curl |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Icy Wind |
+| TM/HM | Knock Off |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| - | - |
+| Egg Move | Bite |
+| Egg Move | Foresight |
+| Egg Move | Pursuit |
+| Egg Move | Counter |
+| Egg Move | Reflect |
+| Egg Move | Icicle Crash |
+| Egg Move | Ice Shard |
+

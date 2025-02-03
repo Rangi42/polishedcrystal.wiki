@@ -1,69 +1,79 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Poliwrath](Poliwrath)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](Kadabra)&nbsp;&#8594;
+&#8592;&nbsp;[Hypno](Hypno)&nbsp;&nbsp;[Kadabra](Kadabra)&nbsp;&#8594;
 ## Abra
 
-| Version   | Type    | Abilities                       | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups             |
-|:----------|:--------|:--------------------------------|:-----|:------|:------|:------|:------|:--------|:-----------------------|
-| Faithful  | Psychic | Synchronize, Magic Guard, Trace | 25   | 20    | 15    | 105   | 55    | 90      | Humanshape, Humanshape |
-| Modified  | ---     | ---                             | ---  | ---   | ---   | ---   | ---   | ---     | ---                    |
+### Base Stats
 
-| Evolution Type   |   Method | Evolution          |
-|:-----------------|---------:|:-------------------|
-| Evolve Level     |       16 | [Kadabra](Kadabra) |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Psychic | 25 | 20 | 15 | 105 | 55 | 90 |
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Teleport     |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Calm Mind    |
-| TM         | Curse        |
-| TM         | Dazzlingleam |
-| TM         | Double Team  |
-| TM         | Drain Punch  |
-| TM         | Dynamicpunch |
-| TM         | Energy Ball  |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Hidden Power |
-| TM         | Iron Tail    |
-| TM         | Light Screen |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Reflect      |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Safeguard    |
-| TM         | Shadow Ball  |
-| TM         | Sleep Talk   |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Thief        |
-| TM         | Thunder Wave |
-| TM         | Toxic        |
-| TM         | Zap Cannon   |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Counter      |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Endure       |
-| Move Tutor | Fire Punch   |
-| Move Tutor | Headbutt     |
-| Move Tutor | Ice Punch    |
-| Move Tutor | Knock Off    |
-| Move Tutor | Seismic Toss |
-| Move Tutor | Skill Swap   |
-| Move Tutor | Swagger      |
-| Move Tutor | Thunderpunch |
-| Move Tutor | Trick        |
-| Move Tutor | Zen Headbutt |
-| ---        | ---          |
-| Egg Move   | Barrier      |
-| Egg Move   | Encore       |
-| Egg Move   | Light Screen |
-| Egg Move   | Knock Off    |
+### Abilities
 
-&#8592;&nbsp;[Poliwrath](Poliwrath)&nbsp;&nbsp;&nbsp;&nbsp;[Kadabra](Kadabra)&nbsp;&#8594;
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| - | Trace, Magic Guard, Synchronize |
+
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 16 | Kadabra |
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Teleport |
+| - | - |
+| TM/HM | Dynamicpunch |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Light Screen |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Safeguard |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Reflect |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Thief |
+| TM/HM | Dazzlingleam |
+| TM/HM | Energy Ball |
+| TM/HM | Drain Punch |
+| TM/HM | Flash |
+| TM/HM | Thunder Wave |
+| TM/HM | Body Slam |
+| TM/HM | Counter |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Fire Punch |
+| TM/HM | Headbutt |
+| TM/HM | Ice Punch |
+| TM/HM | Knock Off |
+| TM/HM | Seismic Toss |
+| TM/HM | Skill Swap |
+| TM/HM | Sleep Talk |
+| TM/HM | Swagger |
+| TM/HM | Thunderpunch |
+| TM/HM | Trick |
+| TM/HM | Trick Room |
+| TM/HM | Zap Cannon |
+| TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Barrier |
+| Egg Move | Encore |
+| Egg Move | Light Screen |
+| Egg Move | Knock Off |
+

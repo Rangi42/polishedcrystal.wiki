@@ -1,64 +1,75 @@
-&#8593;[Back to Pokemon Learnsets](Pokemon-Learnsets)
+&#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Espeon](Espeon)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](Murkrow)&nbsp;&#8594;
+&#8592;&nbsp;[Espeon](Espeon)&nbsp;&nbsp;[Leafeon](Leafeon)&nbsp;&#8594;
 ## Umbreon
 
-| Version   | Type   | Abilities                             | HP   | Atk   | Def   | SAt   | SDf   | Speed   | Egg Groups     |
-|:----------|:-------|:--------------------------------------|:-----|:------|:------|:------|:------|:--------|:---------------|
-| Faithful  | Dark   | Synchronize, Synchronize, Inner Focus | 95   | 65    | 110   | 60    | 130   | 65      | Ground, Ground |
-| Modified  | ---    | Synchronize, Magic Guard, Inner Focus | ---  | ---   | ---   | ---   | ---   | ---     | ---            |
+### Base Stats
 
-| Level      | Move         |
-|:-----------|:-------------|
-| 1          | Growl        |
-| 1          | Tackle       |
-| 1          | Leer         |
-| 1          | Pursuit      |
-| 5          | Mud Slap     |
-| 9          | Double Kick  |
-| 13         | Quick Attack |
-| 17         | Confuse Ray  |
-| 20         | Feint Attack |
-| 25         | Toxic        |
-| 29         | Screech      |
-| 33         | Healinglight |
-| 37         | Sucker Punch |
-| 41         | Double Edge  |
-| 45         | Mean Look    |
-| ---        | ---          |
-| TM         | Attract      |
-| TM         | Curse        |
-| TM         | Cut          |
-| TM         | Dark Pulse   |
-| TM         | Dig          |
-| TM         | Double Team  |
-| TM         | Endure       |
-| TM         | Facade       |
-| TM         | Flash        |
-| TM         | Giga Impact  |
-| TM         | Hidden Power |
-| TM         | Hyper Beam   |
-| TM         | Iron Tail    |
-| TM         | Protect      |
-| TM         | Psychic      |
-| TM         | Rain Dance   |
-| TM         | Rest         |
-| TM         | Return       |
-| TM         | Shadow Ball  |
-| TM         | Substitute   |
-| TM         | Sunny Day    |
-| TM         | Swift        |
-| TM         | Toxic        |
-| ---        | ---          |
-| Move Tutor | Body Slam    |
-| Move Tutor | Double Edge  |
-| Move Tutor | Dream Eater  |
-| Move Tutor | Headbutt     |
-| Move Tutor | Hyper Voice  |
-| Move Tutor | Pay Day      |
-| Move Tutor | Sleep Talk   |
-| Move Tutor | Sucker Punch |
-| Move Tutor | Swagger      |
-| Move Tutor | Zap Cannon   |
+| Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
+|:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
+| - | Dark | 95 | 65 | 110 | 60 | 130 | 65 |
 
-&#8592;&nbsp;[Espeon](Espeon)&nbsp;&nbsp;&nbsp;&nbsp;[Murkrow](Murkrow)&nbsp;&#8594;
+### Abilities
+
+| Version             | Abilities                  |
+|:--------------------|:---------------------------|
+| Faithful | Inner Focus, Synchronize |
+| Polished | Inner Focus, Magic Guard, Synchronize |
+
+
+### Learnset
+
+| Level | Move |
+|--------|-------|
+| 1 | Growl |
+| 1 | Tackle |
+| 1 | Leer |
+| 1 | Pursuit |
+| 5 | Mud Slap |
+| 9 | Double Kick |
+| 13 | Quick Attack |
+| 17 | Confuse Ray |
+| 20 | Feint Attack |
+| 25 | Toxic |
+| 29 | Screech |
+| 33 | Healinglight |
+| 37 | Sucker Punch |
+| 41 | Double Edge |
+| 45 | Mean Look |
+| - | - |
+| TM/HM | Curse |
+| TM/HM | Calm Mind |
+| TM/HM | Toxic |
+| TM/HM | Hidden Power |
+| TM/HM | Sunny Day |
+| TM/HM | Hyper Beam |
+| TM/HM | Protect |
+| TM/HM | Rain Dance |
+| TM/HM | Iron Tail |
+| TM/HM | Return |
+| TM/HM | Dig |
+| TM/HM | Psychic |
+| TM/HM | Shadow Ball |
+| TM/HM | Double Team |
+| TM/HM | Swift |
+| TM/HM | Substitute |
+| TM/HM | Facade |
+| TM/HM | Rest |
+| TM/HM | Attract |
+| TM/HM | Dark Pulse |
+| TM/HM | Giga Impact |
+| TM/HM | Flash |
+| TM/HM | Cut |
+| TM/HM | Baton Pass |
+| TM/HM | Body Slam |
+| TM/HM | Charm |
+| TM/HM | Double Edge |
+| TM/HM | Dream Eater |
+| TM/HM | Endure |
+| TM/HM | Headbutt |
+| TM/HM | Hyper Voice |
+| TM/HM | Pay Day |
+| TM/HM | Sleep Talk |
+| TM/HM | Sucker Punch |
+| TM/HM | Swagger |
+| TM/HM | Zap Cannon |
