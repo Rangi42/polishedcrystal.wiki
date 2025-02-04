@@ -14,13 +14,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Weak Armor, Cursed Body |
+| - | Weak Armor, Weak Armor, Cursed Body |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 38 | Cursola |
+
+### Egg Groups
+
+Water_1, Water_3
 
 ### Learnset
 
@@ -85,3 +89,15 @@
 | TM/HM | Rollout |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Barrier |
+| Egg Move | Confuse Ray |
+| Egg Move | Haze |
+| Egg Move | Amnesia |
+| Egg Move | Screech |
+| Egg Move | Rock Slide |
+| Egg Move | Safeguard |
+| Egg Move | Calm Mind |
+| Egg Move | Water Pulse |
+| Egg Move | Icicle Spear |
+

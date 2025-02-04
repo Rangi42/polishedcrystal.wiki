@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Steel, Ice | 75 | 100 | 120 | 25 | 65 | 65 |
+| - | Ice, Steel | 75 | 100 | 120 | 25 | 65 | 65 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Slush Rush, Snow Cloak |
+| - | Snow Cloak, Snow Cloak, Slush Rush |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -84,3 +88,12 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Amnesia |
+| Egg Move | Rapid Spin |
+| Egg Move | Safeguard |
+| Egg Move | Reversal |
+| Egg Move | Icicle Crash |
+| Egg Move | Icicle Spear |
+| Egg Move | Night Slash |
+

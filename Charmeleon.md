@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Solar Power, Blaze, Flame Body |
+| - | Blaze, Solar Power, Flame Body |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 36 | Charizard |
+
+### Egg Groups
+
+Monster, Dragon
 
 ### Learnset
 
@@ -79,3 +83,13 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Ancientpower |
+| Egg Move | Belly Drum |
+| Egg Move | Bite |
+| Egg Move | Crunch |
+| Egg Move | Dragon Dance |
+| Egg Move | Dragonbreath |
+| Egg Move | Flare Blitz |
+| Egg Move | Outrage |
+

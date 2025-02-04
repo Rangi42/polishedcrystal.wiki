@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Happiness | Anytime | Togetic |
 
+### Egg Groups
+
+None
+
 ### Learnset
 
 | Level | Move |

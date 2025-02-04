@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Flash Fire, Justified, Intimidate |
+| - | Intimidate, Flash Fire, Justified |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

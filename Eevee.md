@@ -13,7 +13,7 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Anticipation, Run Away, Adaptability |
+| - | Run Away, Adaptability, Anticipation |
 
 ### Evolution Data
 
@@ -31,6 +31,10 @@
 | - | Evolve Location | Ice Path | Glaceon |
 | - | Evolve Happiness | Morning/Day | Espeon |
 | - | Evolve Happiness | Evening/Night | Umbreon |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

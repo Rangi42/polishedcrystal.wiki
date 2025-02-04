@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Super Luck, Insomnia, Moxie |
+| - | Insomnia, Super Luck, Moxie |
 
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 
@@ -65,3 +69,13 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Confuse Ray |
+| Egg Move | Drill Peck |
+| Egg Move | Perish Song |
+| Egg Move | Quick Attack |
+| Egg Move | Screech |
+| Egg Move | Wing Attack |
+| Egg Move | Brave Bird |
+| Egg Move | Roost |
+

@@ -7,13 +7,13 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Flying, Bug | 70 | 110 | 80 | 55 | 80 | 105 |
+| - | Bug, Flying | 70 | 110 | 80 | 55 | 80 | 105 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Steadfast, Swarm, Technician |
+| - | Swarm, Technician, Steadfast |
 
 ### Evolution Data
 
@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Metal Coat | Scizor | Anytime |
 | - | Evolve Holding | Hard Stone | Kleavor | Anytime |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

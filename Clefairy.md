@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Cute Charm, Magic Guard |
+| - | Cute Charm, Magic Guard, Cute Charm |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Moon Stone | Clefable |
+
+### Egg Groups
+
+Fairy
 
 ### Learnset
 
@@ -104,3 +108,10 @@
 | TM/HM | Trick |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Calm Mind |
+| Egg Move | Belly Drum |
+| Egg Move | Amnesia |
+| Egg Move | Splash |
+| Egg Move | Fresh Snack |
+

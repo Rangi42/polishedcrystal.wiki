@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Grass | 60 | 62 | 63 | 80 | 80 | 60 |
+| - | Grass, Poison | 60 | 62 | 63 | 80 | 80 | 60 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Overgrow, Effect Spore, Chlorophyll |
+| - | Overgrow, Chlorophyll, Effect Spore |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 32 | Venusaur |
+
+### Egg Groups
+
+Monster, Plant
 
 ### Learnset
 
@@ -74,3 +78,10 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Petal Dance |
+| Egg Move | Light Screen |
+| Egg Move | Safeguard |
+| Egg Move | Power Whip |
+

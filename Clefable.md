@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Cute Charm, Unaware, Magic Guard |
+| - | Cute Charm, Magic Guard, Unaware |
 
+
+### Egg Groups
+
+Fairy
 
 ### Learnset
 
@@ -88,3 +92,10 @@
 | TM/HM | Trick |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Calm Mind |
+| Egg Move | Belly Drum |
+| Egg Move | Amnesia |
+| Egg Move | Splash |
+| Egg Move | Fresh Snack |
+

@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Static, Aftermath, Soundproof |
+| - | Soundproof, Static, Aftermath |
 
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

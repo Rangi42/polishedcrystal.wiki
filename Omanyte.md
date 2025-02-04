@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Water, Rock | 35 | 40 | 100 | 90 | 55 | 35 |
+| - | Rock, Water | 35 | 40 | 100 | 90 | 55 | 35 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Weak Armor, Shell Armor, Swift Swim |
+| - | Swift Swim, Shell Armor, Weak Armor |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 40 | Omastar |
+
+### Egg Groups
+
+Water_1, Water_3
 
 ### Learnset
 

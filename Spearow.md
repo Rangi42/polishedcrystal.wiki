@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sniper, Keen Eye |
+| - | Keen Eye, Keen Eye, Sniper |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 20 | Fearow |
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 

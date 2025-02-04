@@ -13,14 +13,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Flash Fire, Drought |
-| Polished | Forewarn, Flash Fire, Drought |
+| Faithful | Flash Fire, Flash Fire, Drought |
+| Polished | Flash Fire, Forewarn, Drought |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Item | Fire Stone | Ninetales | Plain Form |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -82,3 +86,14 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Flame Charge |
+| Egg Move | Disable |
+| Egg Move | Flare Blitz |
+| Egg Move | Hypnosis |
+| Egg Move | Feint Attack |
+| Egg Move | Extrasensory |
+| Egg Move | Charm |
+| Egg Move | Energy Ball |
+| Egg Move | Roar |
+

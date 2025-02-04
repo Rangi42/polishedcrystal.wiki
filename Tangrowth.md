@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Leaf Guard, Chlorophyll, Regenerator |
+| - | Chlorophyll, Leaf Guard, Regenerator |
 
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 
@@ -78,3 +82,8 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Confusion |
+| Egg Move | Amnesia |
+| Egg Move | Leech Seed |
+

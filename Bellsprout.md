@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Grass | 50 | 75 | 35 | 70 | 30 | 40 |
+| - | Grass, Poison | 50 | 75 | 35 | 70 | 30 | 40 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Gluttony, Chlorophyll |
+| - | Chlorophyll, Chlorophyll, Gluttony |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 21 | Weepinbell |
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 

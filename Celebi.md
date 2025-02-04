@@ -8,15 +8,19 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Psychic, Grass | 100 | 100 | 100 | 100 | 100 | 100 |
-| Polished | Fairy, Grass | - | - | - | - | - | - |
+| Polished | Grass, Fairy | - | - | - | - | - | - |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Natural Cure |
-| Polished | Magic Guard, Natural Cure |
+| Faithful | Natural Cure, Natural Cure, Natural Cure |
+| Polished | Natural Cure, Natural Cure, Magic Guard |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

@@ -8,14 +8,18 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Normal, Psychic | 120 | 90 | 70 | 110 | 70 | 60 |
-| Polished | Dark, Psychic | 120 | 90 | 70 | 120 | 70 | 70 |
+| Polished | Psychic, Dark | 120 | 90 | 70 | 120 | 70 | 70 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sap Sipper, Cud Chew, Armor Tail |
+| - | Cud Chew, Armor Tail, Sap Sipper |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

@@ -7,20 +7,24 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Flying, Poison | 75 | 80 | 70 | 65 | 75 | 90 |
+| - | Poison, Flying | 75 | 80 | 70 | 65 | 75 | 90 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Infiltrator, Inner Focus |
-| Polished | Anticipation, Infiltrator, Inner Focus |
+| Faithful | Inner Focus, Inner Focus, Infiltrator |
+| Polished | Inner Focus, Anticipation, Infiltrator |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Happiness | Anytime | Crobat |
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 
@@ -78,3 +82,13 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Feint Attack |
+| Egg Move | Gust |
+| Egg Move | Hypnosis |
+| Egg Move | Nasty Plot |
+| Egg Move | Pursuit |
+| Egg Move | Quick Attack |
+| Egg Move | Zen Headbutt |
+| Egg Move | Brave Bird |
+

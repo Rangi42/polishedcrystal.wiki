@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Weak Armor, Magma Armor, Flame Body |
+| - | Magma Armor, Flame Body, Weak Armor |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 38 | Magcargo |
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 

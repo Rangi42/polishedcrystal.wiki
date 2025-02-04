@@ -14,13 +14,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Vital Spirit, Flame Body |
+| - | Flame Body, Flame Body, Vital Spirit |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 30 | Magmar |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

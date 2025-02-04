@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | No Guard, Guts, Steadfast |
+| - | Guts, No Guard, Steadfast |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -82,3 +86,12 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Bullet Punch |
+| Egg Move | Encore |
+| Egg Move | Bulk Up |
+| Egg Move | Light Screen |
+| Egg Move | Mach Punch |
+| Egg Move | Close Combat |
+| Egg Move | Knock Off |
+

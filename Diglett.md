@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Arena Trap, Sand Force, Sand Veil |
+| - | Sand Veil, Arena Trap, Sand Force |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 26 | Dugtrio |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -74,3 +78,11 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Ancientpower |
+| Egg Move | Feint Attack |
+| Egg Move | Headbutt |
+| Egg Move | Pursuit |
+| Egg Move | Reversal |
+| Egg Move | Screech |
+

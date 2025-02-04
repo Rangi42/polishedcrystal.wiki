@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Berserk |
+| - | Berserk, Berserk, Berserk |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

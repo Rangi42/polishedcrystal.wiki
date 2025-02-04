@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Steel, Ground | 10 | 55 | 30 | 35 | 45 | 90 |
+| - | Ground, Steel | 10 | 55 | 30 | 35 | 45 | 90 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Tangling Hair, Sand Force, Sand Veil |
+| - | Sand Veil, Tangling Hair, Sand Force |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Level | 26 | Dugtrio | Alolan Form |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -76,3 +80,11 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Ancientpower |
+| Egg Move | Feint Attack |
+| Egg Move | Headbutt |
+| Egg Move | Pursuit |
+| Egg Move | Reversal |
+| Egg Move | Screech |
+

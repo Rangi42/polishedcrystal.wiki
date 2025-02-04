@@ -13,14 +13,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Overgrow, Leaf Guard |
-| Polished | Overgrow, Leaf Guard, Natural Cure |
+| Faithful | Overgrow, Overgrow, Leaf Guard |
+| Polished | Overgrow, Natural Cure, Leaf Guard |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 16 | Bayleef |
+
+### Egg Groups
+
+Monster, Plant
 
 ### Learnset
 

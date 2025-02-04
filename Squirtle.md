@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 16 | Wartortle |
 
+### Egg Groups
+
+Monster, Water_1
+
 ### Learnset
 
 | Level | Move |

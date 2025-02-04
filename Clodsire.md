@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Ground, Poison | 130 | 75 | 60 | 45 | 100 | 20 |
+| Faithful | Poison, Ground | 130 | 75 | 60 | 45 | 100 | 20 |
 | Polished | - | 130 | 85 | 70 | 45 | 100 | 20 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Water Absorb, Unaware, Poison Point |
+| - | Poison Point, Water Absorb, Unaware |
 
+
+### Egg Groups
+
+Water_1, Ground
 
 ### Learnset
 
@@ -82,3 +86,12 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Counter |
+| Egg Move | Double Kick |
+| Egg Move | Encore |
+| Egg Move | Recover |
+| Egg Move | Body Slam |
+| Egg Move | Ancientpower |
+| Egg Move | Safeguard |
+

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Clear Body, Rain Dish, Liquid Ooze |
+| - | Clear Body, Liquid Ooze, Rain Dish |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 30 | Tentacruel |
+
+### Egg Groups
+
+Water_3
 
 ### Learnset
 

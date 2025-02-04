@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Pressure, Pickpocket |
-| Polished | Pressure, Pickpocket, Technician |
+| Faithful | Pressure, Pressure, Pickpocket |
+| Polished | Pressure, Technician, Pickpocket |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -89,3 +93,12 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Bite |
+| Egg Move | Foresight |
+| Egg Move | Pursuit |
+| Egg Move | Counter |
+| Egg Move | Reflect |
+| Egg Move | Icicle Crash |
+| Egg Move | Ice Shard |
+

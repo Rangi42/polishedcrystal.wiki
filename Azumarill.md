@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Fairy, Water | 100 | 50 | 80 | 60 | 80 | 50 |
+| Faithful | Water, Fairy | 100 | 50 | 80 | 60 | 80 | 50 |
 | Polished | - | 100 | 50 | 80 | 90 | 80 | 50 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sap Sipper, Huge Power, Thick Fat |
+| - | Thick Fat, Huge Power, Sap Sipper |
 
+
+### Egg Groups
+
+Water_1, Fairy
 
 ### Learnset
 
@@ -82,3 +86,13 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Belly Drum |
+| Egg Move | Foresight |
+| Egg Move | Future Sight |
+| Egg Move | Perish Song |
+| Egg Move | Supersonic |
+| Egg Move | Light Screen |
+| Egg Move | Amnesia |
+| Egg Move | Calm Mind |
+

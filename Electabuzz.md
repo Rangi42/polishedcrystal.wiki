@@ -14,13 +14,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Static, Vital Spirit |
+| - | Static, Static, Vital Spirit |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Electirizer | Electivire | Anytime |
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -82,3 +86,9 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Barrier |
+| Egg Move | Cross Chop |
+| Egg Move | Karate Chop |
+| Egg Move | Bulk Up |
+

@@ -7,7 +7,7 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Ground, Ice | 100 | 100 | 80 | 60 | 60 | 50 |
+| - | Ice, Ground | 100 | 100 | 80 | 60 | 60 | 50 |
 
 ### Abilities
 
@@ -20,6 +20,10 @@
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Move | Ancientpower | Mamoswine |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -82,3 +86,13 @@
 | TM/HM | Icy Wind |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Avalanche |
+| Egg Move | Bite |
+| Egg Move | Take Down |
+| Egg Move | Body Slam |
+| Egg Move | Rock Slide |
+| Egg Move | Ancientpower |
+| Egg Move | Icicle Crash |
+| Egg Move | Icicle Spear |
+

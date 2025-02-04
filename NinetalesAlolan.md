@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fairy, Ice | 73 | 67 | 75 | 81 | 100 | 109 |
+| - | Ice, Fairy | 73 | 67 | 75 | 81 | 100 | 109 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Snow Warning, Snow Cloak |
+| - | Snow Cloak, Snow Cloak, Snow Warning |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -66,3 +70,13 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Disable |
+| Egg Move | Blizzard |
+| Egg Move | Hypnosis |
+| Egg Move | Feint Attack |
+| Egg Move | Extrasensory |
+| Egg Move | Charm |
+| Egg Move | Ice Beam |
+| Egg Move | Roar |
+

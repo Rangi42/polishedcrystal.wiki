@@ -8,14 +8,18 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Fire | 65 | 100 | 70 | 80 | 80 | 105 |
-| Polished | Fairy, Fire | - | - | - | - | - | - |
+| Polished | Fire, Fairy | - | - | - | - | - | - |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Flash Fire, Run Away, Flame Body |
+| - | Run Away, Flash Fire, Flame Body |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -74,3 +78,13 @@
 | TM/HM | Pay Day |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Double Kick |
+| Egg Move | Hypnosis |
+| Egg Move | Healinglight |
+| Egg Move | Thrash |
+| Egg Move | Quick Attack |
+| Egg Move | Extremespeed |
+| Egg Move | Play Rough |
+

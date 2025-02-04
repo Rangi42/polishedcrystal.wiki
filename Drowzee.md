@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Forewarn, Insomnia, Inner Focus |
+| - | Insomnia, Forewarn, Inner Focus |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 26 | Hypno |
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 

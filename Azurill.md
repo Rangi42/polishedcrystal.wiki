@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fairy, Normal | 50 | 20 | 40 | 20 | 40 | 20 |
+| - | Normal, Fairy | 50 | 20 | 40 | 20 | 40 | 20 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sap Sipper, Huge Power, Thick Fat |
+| - | Thick Fat, Huge Power, Sap Sipper |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Happiness | Anytime | Marill |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

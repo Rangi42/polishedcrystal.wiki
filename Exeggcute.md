@@ -7,13 +7,13 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Psychic, Grass | 60 | 40 | 80 | 60 | 45 | 40 |
+| - | Grass, Psychic | 60 | 40 | 80 | 60 | 45 | 40 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Harvest, Chlorophyll |
+| - | Chlorophyll, Chlorophyll, Harvest |
 
 ### Evolution Data
 
@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Item | Leaf Stone | Exeggutor | Plain Form |
 | - | Evolve Item | Odd Souvenir | Exeggutor | Alolan Form |
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 

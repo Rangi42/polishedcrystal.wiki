@@ -13,31 +13,36 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Unnerve, Pickup, Technician |
+| - | Pickup, Technician, Unnerve |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
-| - | Evolve Level | 28 | Perrserker |
+| - | Evolve Level | 28 | Persian |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
 | Level | Move |
 |--------|-------|
-| 1 | Astonish |
+| 1 | Scratch |
 | 1 | Growl |
-| 4 | Hone Claws |
-| 8 | Scratch |
-| 12 | Pay Day |
-| 16 | Metal Claw |
-| 20 | Pursuit |
-| 24 | Swagger |
-| 29 | Fury Strikes |
-| 32 | Screech |
-| 36 | Slash |
-| 40 | Crunch |
-| 44 | Thrash |
+| 6 | Bite |
+| 9 | Astonish |
+| 14 | Fury Strikes |
+| 17 | Screech |
+| 22 | Feint Attack |
+| 25 | Pursuit |
+| 30 | Pay Day |
+| 33 | Slash |
+| 38 | Nasty Plot |
+| 41 | Thief |
+| 46 | Charm |
+| 49 | Night Slash |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Toxic |
@@ -83,3 +88,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Hypnosis |
+| Egg Move | Amnesia |
+| Egg Move | Leer |
+| Egg Move | Night Slash |
+

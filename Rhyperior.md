@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Lightning Rod, Reckless, Solid Rock |
+| - | Lightning Rod, Solid Rock, Reckless |
 
+
+### Egg Groups
+
+Monster, Ground
 
 ### Learnset
 
@@ -102,3 +106,12 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Crunch |
+| Egg Move | Magnitude |
+| Egg Move | Pursuit |
+| Egg Move | Reversal |
+| Egg Move | Thrash |
+| Egg Move | Rock Slide |
+| Egg Move | Counter |
+

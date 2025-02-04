@@ -13,7 +13,7 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Quick Feet, Unnerve, Guts |
+| - | Guts, Quick Feet, Unnerve |
 
 ### Evolution Data
 
@@ -23,6 +23,10 @@
 | - | Evolve Location | Sinjoh Ruins | Ursaluna |
 | - | Evolve Location | Mystri Stage | Ursaluna |
 | - | Evolve Location | Murky Swamp | Ursaluna | Ursaluna Bloodmoon Form |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -97,3 +101,17 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Belly Drum |
+| Egg Move | Cross Chop |
+| Egg Move | Crunch |
+| Egg Move | Focus Energy |
+| Egg Move | Metal Claw |
+| Egg Move | Play Rough |
+| Egg Move | Take Down |
+| Egg Move | Seismic Toss |
+| Egg Move | Counter |
+| Egg Move | Gunk Shot |
+| Egg Move | Night Slash |
+| Egg Move | Close Combat |
+

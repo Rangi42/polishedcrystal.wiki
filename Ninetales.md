@@ -8,15 +8,19 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Fire | 73 | 76 | 75 | 81 | 100 | 100 |
-| Polished | Ghost, Fire | - | - | - | - | - | - |
+| Polished | Fire, Ghost | - | - | - | - | - | - |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Flash Fire, Drought |
-| Polished | Forewarn, Flash Fire, Drought |
+| Faithful | Flash Fire, Flash Fire, Drought |
+| Polished | Flash Fire, Forewarn, Drought |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -67,3 +71,14 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Flame Charge |
+| Egg Move | Disable |
+| Egg Move | Flare Blitz |
+| Egg Move | Hypnosis |
+| Egg Move | Feint Attack |
+| Egg Move | Extrasensory |
+| Egg Move | Charm |
+| Egg Move | Energy Ball |
+| Egg Move | Roar |
+

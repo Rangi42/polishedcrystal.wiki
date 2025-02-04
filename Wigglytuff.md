@@ -7,7 +7,7 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Fairy, Normal | 140 | 70 | 45 | 85 | 50 | 45 |
+| Faithful | Normal, Fairy | 140 | 70 | 45 | 85 | 50 | 45 |
 | Polished | - | 148 | 70 | 55 | 85 | 65 | 45 |
 
 ### Abilities
@@ -17,6 +17,10 @@
 | Faithful | Cute Charm, Competitive, Frisk |
 | Polished | Cute Charm, Competitive, Soundproof |
 
+
+### Egg Groups
+
+Fairy
 
 ### Learnset
 
@@ -89,3 +93,8 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Feint Attack |
+| Egg Move | Perish Song |
+| Egg Move | Moonblast |
+

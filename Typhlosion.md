@@ -8,15 +8,19 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Fire | 78 | 84 | 78 | 109 | 85 | 100 |
-| Polished | Ground, Fire | - | - | - | - | - | - |
+| Polished | Fire, Ground | - | - | - | - | - | - |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Flash Fire, Blaze |
-| Polished | Flash Fire, Blaze, Flame Body |
+| Faithful | Blaze, Blaze, Flash Fire |
+| Polished | Blaze, Flame Body, Flash Fire |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -87,3 +91,14 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Double Kick |
+| Egg Move | Extrasensory |
+| Egg Move | Flare Blitz |
+| Egg Move | Foresight |
+| Egg Move | Fury Strikes |
+| Egg Move | Reversal |
+| Egg Move | Close Combat |
+| Egg Move | Thrash |
+| Egg Move | Quick Attack |
+

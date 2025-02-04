@@ -8,14 +8,18 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Grass | 75 | 75 | 55 | 105 | 85 | 30 |
-| Polished | Fire, Grass | 75 | 55 | 75 | 105 | 85 | 85 |
+| Polished | Grass, Fire | 75 | 55 | 75 | 105 | 85 | 85 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Solar Power, Chlorophyll, Early Bird |
+| - | Chlorophyll, Solar Power, Early Bird |
 
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 

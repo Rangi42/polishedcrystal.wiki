@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Water Stone | Starmie |
 
+### Egg Groups
+
+Water_3
+
 ### Learnset
 
 | Level | Move |

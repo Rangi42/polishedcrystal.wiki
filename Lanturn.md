@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Water Absorb, Illuminate, Volt Absorb |
+| - | Volt Absorb, Illuminate, Water Absorb |
 
+
+### Egg Groups
+
+Water_2
 
 ### Learnset
 
@@ -76,3 +80,11 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Haze |
+| Egg Move | Psybeam |
+| Egg Move | Screech |
+| Egg Move | Supersonic |
+| Egg Move | Water Pulse |
+

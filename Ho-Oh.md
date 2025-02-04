@@ -1,7 +1,7 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
 &#8592;&nbsp;[Lugia](Lugia)&nbsp;&nbsp;[Mewtwo](Mewtwo)&nbsp;&#8594;
-## Ho (Oh)
+## Ho-Oh
 
 ### Base Stats
 
@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Pressure, Regenerator |
+| Faithful | Pressure, Pressure, Regenerator |
 | Polished | Pressure, Drought, Regenerator |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

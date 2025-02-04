@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Run Away, Shield Dust |
+| - | Shield Dust, Shield Dust, Run Away |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 7 | Metapod |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

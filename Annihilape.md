@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Ghost, Fighting | 110 | 115 | 80 | 50 | 90 | 90 |
+| - | Fighting, Ghost | 110 | 115 | 80 | 50 | 90 | 90 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Vital Spirit, Defiant, Inner Focus |
-| Polished | Gorilla Tactics, Defiant, Inner Focus |
+| Faithful | Vital Spirit, Inner Focus, Defiant |
+| Polished | Gorilla Tactics, Inner Focus, Defiant |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -92,3 +96,14 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Encore |
+| Egg Move | Foresight |
+| Egg Move | Bulk Up |
+| Egg Move | Reversal |
+| Egg Move | Rock Slide |
+| Egg Move | Counter |
+| Egg Move | Gunk Shot |
+| Egg Move | Night Slash |
+| Egg Move | Close Combat |
+

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Quick Feet, Honey Gather, Pickup |
+| - | Pickup, Quick Feet, Honey Gather |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 30 | Ursaring |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

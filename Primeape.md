@@ -13,14 +13,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Vital Spirit, Defiant, Anger Point |
-| Polished | Gorilla Tactics, Defiant, Anger Point |
+| Faithful | Vital Spirit, Anger Point, Defiant |
+| Polished | Gorilla Tactics, Anger Point, Defiant |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Move | Outrage | Annihilape |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -94,3 +98,14 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Encore |
+| Egg Move | Foresight |
+| Egg Move | Bulk Up |
+| Egg Move | Reversal |
+| Egg Move | Rock Slide |
+| Egg Move | Counter |
+| Egg Move | Gunk Shot |
+| Egg Move | Night Slash |
+| Egg Move | Close Combat |
+

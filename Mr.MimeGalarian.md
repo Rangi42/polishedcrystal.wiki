@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Psychic, Ice | 50 | 65 | 65 | 90 | 90 | 100 |
+| - | Ice, Psychic | 50 | 65 | 65 | 90 | 90 | 100 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Screen Cleaner, Vital Spirit, Ice Body |
+| - | Vital Spirit, Screen Cleaner, Ice Body |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -98,3 +102,10 @@
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Confuse Ray |
+| Egg Move | Future Sight |
+| Egg Move | Hypnosis |
+| Egg Move | Nasty Plot |
+| Egg Move | Trick |
+

@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Water, Rock | 70 | 60 | 125 | 115 | 70 | 55 |
+| - | Rock, Water | 70 | 60 | 125 | 115 | 70 | 55 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Weak Armor, Shell Armor, Swift Swim |
+| - | Swift Swim, Shell Armor, Weak Armor |
 
+
+### Egg Groups
+
+Water_1, Water_3
 
 ### Learnset
 
@@ -75,3 +79,13 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Aurora Beam |
+| Egg Move | Bubble Beam |
+| Egg Move | Haze |
+| Egg Move | Spikes |
+| Egg Move | Toxic Spikes |
+| Egg Move | Supersonic |
+| Egg Move | Water Pulse |
+| Egg Move | Knock Off |
+

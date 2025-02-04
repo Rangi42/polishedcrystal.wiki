@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Flash Fire, Rock Head, Intimidate |
+| - | Intimidate, Flash Fire, Rock Head |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Item | Fire Stone | Arcanine | Hisuian Form |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -81,3 +85,14 @@
 | TM/HM | Headbutt |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Double Kick |
+| Egg Move | Fire Spin |
+| Egg Move | Healinglight |
+| Egg Move | Thrash |
+| Egg Move | Crunch |
+| Egg Move | Flare Blitz |
+| Egg Move | Body Slam |
+| Egg Move | Safeguard |
+| Egg Move | Close Combat |
+

@@ -14,7 +14,7 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Static, Lightning Rod |
+| - | Static, Static, Lightning Rod |
 
 ### Evolution Data
 
@@ -22,6 +22,10 @@
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Item | Thunderstone | Raichu | Plain Form |
 | - | Evolve Item | Odd Souvenir | Raichu | Alolan Form |
+
+### Egg Groups
+
+Ground, Fairy
 
 ### Learnset
 
@@ -89,3 +93,9 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Disarm Voice |
+| Egg Move | Double Slap |
+| Egg Move | Encore |
+| Egg Move | Reversal |
+

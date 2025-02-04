@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Static, Aftermath, Soundproof |
+| - | Soundproof, Static, Aftermath |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 30 | Electrode |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

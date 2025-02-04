@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Vital Spirit, Defiant, Anger Point |
+| - | Vital Spirit, Anger Point, Defiant |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 28 | Primeape |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

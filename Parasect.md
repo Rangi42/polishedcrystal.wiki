@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Grass, Bug | 60 | 95 | 80 | 60 | 80 | 30 |
+| Faithful | Bug, Grass | 60 | 95 | 80 | 60 | 80 | 30 |
 | Polished | - | 60 | 115 | 100 | 60 | 80 | 30 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Dry Skin, Effect Spore, Damp |
+| - | Effect Spore, Dry Skin, Damp |
 
+
+### Egg Groups
+
+Bug, Plant
 
 ### Learnset
 
@@ -76,3 +80,12 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Leech Seed |
+| Egg Move | Metal Claw |
+| Egg Move | Psybeam |
+| Egg Move | Pursuit |
+| Egg Move | Screech |
+| Egg Move | Shadow Claw |
+

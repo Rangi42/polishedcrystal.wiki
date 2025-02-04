@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Flying, Ice | 45 | 55 | 45 | 65 | 45 | 75 |
+| Faithful | Ice, Flying | 45 | 55 | 45 | 65 | 45 | 75 |
 | Polished | - | 55 | 85 | 55 | 95 | 55 | 105 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Hustle, Vital Spirit, Insomnia |
+| - | Vital Spirit, Hustle, Insomnia |
 
+
+### Egg Groups
+
+Water_1, Ground
 
 ### Learnset
 

@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Mold Breaker, Hyper Cutter, Moxie |
+| - | Hyper Cutter, Mold Breaker, Moxie |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

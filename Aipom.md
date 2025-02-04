@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Move | Double Slap | Ambipom |
 
+### Egg Groups
+
+Ground
+
 ### Learnset
 
 | Level | Move |

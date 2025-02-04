@@ -17,6 +17,10 @@
 | - | Torrent, Rain Dish, Mega Launcher |
 
 
+### Egg Groups
+
+Monster, Water_1
+
 ### Learnset
 
 | Level | Move |
@@ -94,3 +98,11 @@
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Confusion |
+| Egg Move | Crunch |
+| Egg Move | Foresight |
+| Egg Move | Haze |
+| Egg Move | Mirror Coat |
+| Egg Move | Aqua Jet |
+

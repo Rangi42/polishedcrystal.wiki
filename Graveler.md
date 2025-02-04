@@ -7,7 +7,7 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Ground, Rock | 55 | 95 | 115 | 45 | 45 | 35 |
+| - | Rock, Ground | 55 | 95 | 115 | 45 | 45 | 35 |
 
 ### Abilities
 
@@ -20,6 +20,10 @@
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Item | Linking Cord | Golem | Plain Form |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 
@@ -80,3 +84,6 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Rock Slide |
+

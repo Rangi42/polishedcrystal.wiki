@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Static, Pressure |
-| Polished | Drizzle, Static, Pressure |
+| Faithful | Pressure, Pressure, Static |
+| Polished | Pressure, Drizzle, Static |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

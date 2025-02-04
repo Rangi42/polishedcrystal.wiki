@@ -14,13 +14,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Static, Vital Spirit |
+| - | Static, Static, Vital Spirit |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 30 | Electabuzz |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

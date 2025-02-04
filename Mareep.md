@@ -13,14 +13,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Static |
-| Polished | Static, Motor Drive |
+| Faithful | Static, Static, Static |
+| Polished | Static, Static, Motor Drive |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 15 | Flaaffy |
+
+### Egg Groups
+
+Monster, Ground
 
 ### Learnset
 

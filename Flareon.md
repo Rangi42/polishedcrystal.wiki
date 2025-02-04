@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Flash Fire, Guts |
-| Polished | Flash Fire, Guts, Drought |
+| Faithful | Flash Fire, Flash Fire, Guts |
+| Polished | Flash Fire, Drought, Guts |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -74,3 +78,6 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Charm |
+

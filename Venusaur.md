@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Grass | 80 | 82 | 83 | 100 | 100 | 80 |
+| - | Grass, Poison | 80 | 82 | 83 | 100 | 100 | 80 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Overgrow, Thick Fat, Chlorophyll |
+| - | Overgrow, Chlorophyll, Thick Fat |
 
+
+### Egg Groups
+
+Monster, Plant
 
 ### Learnset
 
@@ -78,3 +82,10 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Petal Dance |
+| Egg Move | Light Screen |
+| Egg Move | Safeguard |
+| Egg Move | Power Whip |
+

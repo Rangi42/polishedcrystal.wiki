@@ -8,15 +8,19 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Grass | 75 | 80 | 95 | 90 | 100 | 50 |
-| Polished | Fairy, Grass | 75 | 80 | 95 | 100 | 110 | 50 |
+| Polished | Grass, Fairy | 75 | 80 | 95 | 100 | 110 | 50 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Chlorophyll |
-| Polished | Chlorophyll, Own Tempo |
+| Faithful | Chlorophyll, Chlorophyll, Chlorophyll |
+| Polished | Chlorophyll, Chlorophyll, Own Tempo |
 
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 
@@ -64,3 +68,9 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Razor Leaf |
+| Egg Move | Healinglight |
+| Egg Move | Swords Dance |
+

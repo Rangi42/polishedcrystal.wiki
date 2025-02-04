@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Rattled, Run Away, Intimidate |
+| - | Intimidate, Run Away, Rattled |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 23 | Granbull |
+
+### Egg Groups
+
+Ground, Fairy
 
 ### Learnset
 

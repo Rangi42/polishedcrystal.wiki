@@ -7,20 +7,24 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Ground, Rock | 50 | 64 | 50 | 45 | 50 | 41 |
+| - | Rock, Ground | 50 | 64 | 50 | 45 | 50 | 41 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Guts, Sand Veil |
-| Polished | Battle Armor, Guts, Sand Veil |
+| Faithful | Guts, Guts, Sand Veil |
+| Polished | Guts, Battle Armor, Sand Veil |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 30 | Pupitar |
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 

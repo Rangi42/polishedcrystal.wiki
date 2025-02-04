@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Gluttony, Pickup, Thick Fat |
+| - | Pickup, Thick Fat, Gluttony |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Happiness | Anytime | Snorlax |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

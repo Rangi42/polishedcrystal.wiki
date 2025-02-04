@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Tough Claws, Battle Armor, Steely Spirit |
+| - | Battle Armor, Tough Claws, Steely Spirit |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 28 | Perrserker |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -78,3 +82,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Hypnosis |
+| Egg Move | Amnesia |
+| Egg Move | Leer |
+| Egg Move | Night Slash |
+

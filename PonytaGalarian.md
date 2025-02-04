@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Anticipation, Run Away, Pastel Veil |
+| - | Run Away, Pastel Veil, Anticipation |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Level | 40 | Rapidash | Galarian Form |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -67,3 +71,15 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Double Kick |
+| Egg Move | Hypnosis |
+| Egg Move | Healinglight |
+| Egg Move | Thrash |
+| Egg Move | Quick Attack |
+| Egg Move | Psybeam |
+| Egg Move | Psychic M |
+| Egg Move | Extremespeed |
+| Egg Move | Play Rough |
+

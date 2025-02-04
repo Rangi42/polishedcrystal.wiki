@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Rock, Bug | 70 | 130 | 95 | 45 | 75 | 85 |
+| - | Bug, Rock | 70 | 130 | 95 | 45 | 75 | 85 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sheer Force, Sharpness, Swarm |
+| - | Swarm, Sheer Force, Sharpness |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 
@@ -74,3 +78,12 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Baton Pass |
+| Egg Move | Bug Buzz |
+| Egg Move | Reversal |
+| Egg Move | Counter |
+| Egg Move | Safeguard |
+| Egg Move | Light Screen |
+| Egg Move | Night Slash |
+

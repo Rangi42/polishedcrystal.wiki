@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Tough Claws, Pickup, Rattled |
+| - | Pickup, Tough Claws, Rattled |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Level | 28 | Persian | Alolan Form |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -85,3 +89,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Hypnosis |
+| Egg Move | Amnesia |
+| Egg Move | Leer |
+| Egg Move | Night Slash |
+

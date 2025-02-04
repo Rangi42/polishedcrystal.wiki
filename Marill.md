@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fairy, Water | 70 | 20 | 50 | 20 | 50 | 40 |
+| - | Water, Fairy | 70 | 20 | 50 | 20 | 50 | 40 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sap Sipper, Huge Power, Thick Fat |
+| - | Thick Fat, Huge Power, Sap Sipper |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 18 | Azumarill |
+
+### Egg Groups
+
+Water_1, Fairy
 
 ### Learnset
 
@@ -82,3 +86,13 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Belly Drum |
+| Egg Move | Foresight |
+| Egg Move | Future Sight |
+| Egg Move | Perish Song |
+| Egg Move | Supersonic |
+| Egg Move | Light Screen |
+| Egg Move | Amnesia |
+| Egg Move | Calm Mind |
+

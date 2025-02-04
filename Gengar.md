@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Shadow Tag, Cursed Body |
-| Polished | Shadow Tag, Cursed Body, Levitate |
+| Faithful | Cursed Body, Cursed Body, Shadow Tag |
+| Polished | Cursed Body, Levitate, Shadow Tag |
 
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -92,3 +96,12 @@
 | TM/HM | Trick |
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Astonish |
+| Egg Move | Disable |
+| Egg Move | Haze |
+| Egg Move | Perish Song |
+| Egg Move | Scary Face |
+| Egg Move | Nasty Plot |
+| Egg Move | Feint Attack |
+

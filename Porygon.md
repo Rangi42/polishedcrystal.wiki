@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Download, Trace, Analytic |
+| - | Trace, Download, Analytic |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Up Grade | Porygon2 | Anytime |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

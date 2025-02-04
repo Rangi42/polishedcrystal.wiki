@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Mold Breaker, Intimidate, Moxie |
+| - | Intimidate, Moxie, Mold Breaker |
 
+
+### Egg Groups
+
+Water_2, Dragon
 
 ### Learnset
 

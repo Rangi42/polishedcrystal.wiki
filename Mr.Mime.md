@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Fairy, Psychic | 40 | 45 | 65 | 100 | 120 | 90 |
+| Faithful | Psychic, Fairy | 40 | 45 | 65 | 100 | 120 | 90 |
 | Polished | - | 50 | 45 | 65 | 100 | 125 | 100 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Filter, Soundproof, Technician |
+| - | Soundproof, Filter, Technician |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -93,3 +97,10 @@
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Confuse Ray |
+| Egg Move | Future Sight |
+| Egg Move | Hypnosis |
+| Egg Move | Nasty Plot |
+| Egg Move | Trick |
+

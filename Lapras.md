@@ -16,6 +16,10 @@
 | - | Water Absorb, Shell Armor, Hydration |
 
 
+### Egg Groups
+
+Monster, Water_1
+
 ### Learnset
 
 | Level | Move |

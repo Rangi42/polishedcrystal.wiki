@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Overcoat, Shell Armor, Skill Link |
+| - | Shell Armor, Skill Link, Overcoat |
 
+
+### Egg Groups
+
+Water_3
 
 ### Learnset
 
@@ -65,3 +69,13 @@
 | TM/HM | Rollout |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Barrier |
+| Egg Move | Bubble Beam |
+| Egg Move | Rapid Spin |
+| Egg Move | Screech |
+| Egg Move | Take Down |
+| Egg Move | Water Pulse |
+| Egg Move | Icicle Spear |
+| Egg Move | Rock Blast |
+

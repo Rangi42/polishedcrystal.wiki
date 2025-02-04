@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sniper, Swift Swim, Damp |
+| - | Swift Swim, Sniper, Damp |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 32 | Seadra |
+
+### Egg Groups
+
+Water_1, Dragon
 
 ### Learnset
 

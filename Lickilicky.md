@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Oblivious, Cloud Nine, Own Tempo |
+| - | Own Tempo, Oblivious, Cloud Nine |
 
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 
@@ -95,3 +99,6 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Thrash |
+

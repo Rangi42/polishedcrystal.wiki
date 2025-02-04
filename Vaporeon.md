@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Water Absorb, Hydration |
+| Faithful | Water Absorb, Water Absorb, Hydration |
 | Polished | Water Absorb, Drizzle, Hydration |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -79,3 +83,6 @@
 | TM/HM | Pay Day |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+

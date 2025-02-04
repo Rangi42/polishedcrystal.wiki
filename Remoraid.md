@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 25 | Octillery |
 
+### Egg Groups
+
+Water_1, Water_2
+
 ### Learnset
 
 | Level | Move |

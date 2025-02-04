@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Pressure, Flame Body |
+| Faithful | Pressure, Pressure, Flame Body |
 | Polished | Pressure, Drought, Flame Body |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

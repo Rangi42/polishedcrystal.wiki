@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Dragon, Grass | 95 | 105 | 85 | 125 | 75 | 45 |
+| - | Grass, Dragon | 95 | 105 | 85 | 125 | 75 | 45 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Harvest, Frisk |
+| - | Frisk, Frisk, Harvest |
 
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 
@@ -71,3 +75,9 @@
 | TM/HM | Swagger |
 | TM/HM | Trick Room |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Mega Drain |
+| Egg Move | Healinglight |
+| Egg Move | Ancientpower |
+| Egg Move | Reflect |
+

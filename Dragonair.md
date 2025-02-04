@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Marvel Scale, Shed Skin |
+| - | Shed Skin, Shed Skin, Marvel Scale |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 55 | Dragonite |
+
+### Egg Groups
+
+Water_1, Dragon
 
 ### Learnset
 
@@ -81,3 +85,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Extremespeed |
+| Egg Move | Haze |
+| Egg Move | Supersonic |
+| Egg Move | Water Pulse |
+| Egg Move | Aqua Jet |
+

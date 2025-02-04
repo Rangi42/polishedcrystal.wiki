@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Bug | 60 | 55 | 50 | 40 | 55 | 45 |
+| - | Bug, Poison | 60 | 55 | 50 | 40 | 55 | 45 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Tinted Lens, Run Away, Compound Eyes |
+| - | Compound Eyes, Tinted Lens, Run Away |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 31 | Venomoth |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

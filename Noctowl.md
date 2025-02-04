@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Tinted Lens, Insomnia, Keen Eye |
+| - | Insomnia, Keen Eye, Tinted Lens |
 
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 
@@ -74,3 +78,12 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Feint Attack |
+| Egg Move | Night Shade |
+| Egg Move | Supersonic |
+| Egg Move | Wing Attack |
+| Egg Move | Brave Bird |
+| Egg Move | Hurricane |
+

@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Vital Spirit, Flame Body |
+| - | Flame Body, Flame Body, Vital Spirit |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -79,3 +83,13 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Barrier |
+| Egg Move | Belly Drum |
+| Egg Move | Cross Chop |
+| Egg Move | Flare Blitz |
+| Egg Move | Focus Energy |
+| Egg Move | Karate Chop |
+| Egg Move | Mach Punch |
+| Egg Move | Screech |
+

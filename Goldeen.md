@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Lightning Rod, Water Veil, Swift Swim |
+| - | Swift Swim, Water Veil, Lightning Rod |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 33 | Seaking |
+
+### Egg Groups
+
+Water_2
 
 ### Learnset
 

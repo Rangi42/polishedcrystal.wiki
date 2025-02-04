@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Stench, Poison Touch, Sticky Hold |
+| - | Stench, Sticky Hold, Poison Touch |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 38 | Muk |
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -76,3 +80,10 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Haze |
+| Egg Move | Lick |
+| Egg Move | Mean Look |
+| Egg Move | Scary Face |
+| Egg Move | Shadow Claw |
+

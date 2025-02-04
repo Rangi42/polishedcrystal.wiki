@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sturdy, Sand Veil |
+| - | Sturdy, Sturdy, Sand Veil |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -74,3 +78,13 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Focus Energy |
+| Egg Move | Play Rough |
+| Egg Move | Water Gun |
+| Egg Move | Body Slam |
+| Egg Move | Ancientpower |
+| Egg Move | Gunk Shot |
+| Egg Move | Ice Shard |
+| Egg Move | Encore |
+

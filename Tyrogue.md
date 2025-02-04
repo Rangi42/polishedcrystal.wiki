@@ -13,7 +13,7 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Vital Spirit, Steadfast, Guts |
+| - | Guts, Steadfast, Vital Spirit |
 
 ### Evolution Data
 
@@ -22,6 +22,10 @@
 | - | Evolve Stat | 20 | Hitmonchan | Atk less than Def |
 | - | Evolve Stat | 20 | Hitmonlee | Atk greater than Def |
 | - | Evolve Stat | 20 | Hitmontop | Atk equals Def |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

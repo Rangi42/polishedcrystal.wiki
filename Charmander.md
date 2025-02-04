@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Solar Power, Blaze, Flame Body |
+| - | Blaze, Solar Power, Flame Body |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 16 | Charmeleon |
+
+### Egg Groups
+
+Monster, Dragon
 
 ### Learnset
 

@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 36 | Blastoise |
 
+### Egg Groups
+
+Monster, Water_1
+
 ### Learnset
 
 | Level | Move |
@@ -81,3 +85,11 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Confusion |
+| Egg Move | Crunch |
+| Egg Move | Foresight |
+| Egg Move | Haze |
+| Egg Move | Mirror Coat |
+| Egg Move | Aqua Jet |
+

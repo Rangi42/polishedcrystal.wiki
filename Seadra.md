@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sniper, Poison Point, Damp |
+| - | Poison Point, Sniper, Damp |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Dragon Scale | Kingdra | Anytime |
+
+### Egg Groups
+
+Water_1, Dragon
 
 ### Learnset
 
@@ -69,3 +73,13 @@
 | TM/HM | Icy Wind |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Aurora Beam |
+| Egg Move | Disable |
+| Egg Move | Dragon Rage |
+| Egg Move | Dragonbreath |
+| Egg Move | Octazooka |
+| Egg Move | Splash |
+| Egg Move | Haze |
+| Egg Move | Water Pulse |
+

@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Weak Armor, Magma Armor, Flame Body |
+| - | Magma Armor, Flame Body, Weak Armor |
 
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -76,3 +80,7 @@
 | TM/HM | Rollout |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Smokescreen |
+| Egg Move | Curse |
+

@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Dark, Rock | 100 | 134 | 110 | 95 | 100 | 61 |
+| - | Rock, Dark | 100 | 134 | 110 | 95 | 100 | 61 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Unnerve, Sand Stream |
-| Polished | Battle Armor, Unnerve, Sand Stream |
+| Faithful | Sand Stream, Sand Stream, Unnerve |
+| Polished | Sand Stream, Battle Armor, Unnerve |
 
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 
@@ -100,3 +104,12 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Dragon Dance |
+| Egg Move | Focus Energy |
+| Egg Move | Pursuit |
+| Egg Move | Stomp |
+| Egg Move | Outrage |
+| Egg Move | Ancientpower |
+| Egg Move | Iron Head |
+

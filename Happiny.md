@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Serene Grace, Natural Cure |
+| - | Natural Cure, Serene Grace, Natural Cure |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Oval Stone | Chansey | Morning/Day |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

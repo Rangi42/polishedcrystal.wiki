@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Unnerve, Shed Skin, Intimidate |
+| - | Intimidate, Shed Skin, Unnerve |
 
+
+### Egg Groups
+
+Ground, Dragon
 
 ### Learnset
 
@@ -73,3 +77,9 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Crunch |
+| Egg Move | Disable |
+| Egg Move | Pursuit |
+| Egg Move | Scary Face |
+

@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sniper, Swift Swim, Damp |
+| - | Swift Swim, Sniper, Damp |
 
+
+### Egg Groups
+
+Water_1, Dragon
 
 ### Learnset
 
@@ -67,3 +71,13 @@
 | TM/HM | Iron Head |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Aurora Beam |
+| Egg Move | Disable |
+| Egg Move | Dragon Rage |
+| Egg Move | Dragonbreath |
+| Egg Move | Octazooka |
+| Egg Move | Splash |
+| Egg Move | Haze |
+| Egg Move | Water Pulse |
+

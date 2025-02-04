@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Big Pecks, Tangled Feet, Keen Eye |
+| - | Keen Eye, Tangled Feet, Big Pecks |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 18 | Pidgeotto |
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 

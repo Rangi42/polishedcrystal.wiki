@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Electric, Rock | 80 | 120 | 130 | 55 | 65 | 45 |
+| - | Rock, Electric | 80 | 120 | 130 | 55 | 65 | 45 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Magnet Pull, Galvanize, Sturdy |
+| - | Magnet Pull, Sturdy, Galvanize |
 
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 
@@ -86,3 +90,6 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Rock Slide |
+

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Flash Fire, Run Away, Flame Body |
+| - | Run Away, Flash Fire, Flame Body |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 40 | Rapidash |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -70,3 +74,13 @@
 | TM/HM | Pay Day |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Double Kick |
+| Egg Move | Hypnosis |
+| Egg Move | Healinglight |
+| Egg Move | Thrash |
+| Egg Move | Quick Attack |
+| Egg Move | Extremespeed |
+| Egg Move | Play Rough |
+

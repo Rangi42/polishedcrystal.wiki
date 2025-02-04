@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Trace, Magic Guard, Synchronize |
+| - | Synchronize, Magic Guard, Trace |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Linking Cord | Alakazam |
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -86,3 +90,9 @@
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Barrier |
+| Egg Move | Encore |
+| Egg Move | Light Screen |
+| Egg Move | Knock Off |
+

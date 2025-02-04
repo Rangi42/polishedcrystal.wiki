@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Static, Aftermath, Soundproof |
+| - | Soundproof, Static, Aftermath |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Item | Leaf Stone | Electrode | Hisuian Form |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

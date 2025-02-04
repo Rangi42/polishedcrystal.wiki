@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Electric, Rock | 55 | 95 | 115 | 45 | 45 | 35 |
+| - | Rock, Electric | 55 | 95 | 115 | 45 | 45 | 35 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Magnet Pull, Galvanize, Sturdy |
+| - | Magnet Pull, Sturdy, Galvanize |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Item | Linking Cord | Golem | Alolan Form |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 
@@ -85,3 +89,6 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Rock Slide |
+

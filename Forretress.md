@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Steel, Bug | 75 | 90 | 140 | 60 | 60 | 40 |
+| - | Bug, Steel | 75 | 90 | 140 | 60 | 60 | 40 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Overcoat, Sturdy |
+| - | Sturdy, Sturdy, Overcoat |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 
@@ -81,3 +85,9 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Pin Missile |
+| Egg Move | Swift |
+| Egg Move | Reflect |
+| Egg Move | Toxic Spikes |
+

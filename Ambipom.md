@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Skill Link, Pickup, Technician |
+| - | Technician, Pickup, Skill Link |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -87,3 +91,7 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Counter |
+| Egg Move | Pursuit |
+

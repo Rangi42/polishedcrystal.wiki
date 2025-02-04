@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Limber, Imposter |
+| - | Limber, Limber, Imposter |
 
+
+### Egg Groups
+
+Ditto
 
 ### Learnset
 

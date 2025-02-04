@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Rattled, Swift Swim |
+| - | Swift Swim, Swift Swim, Rattled |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 20 | Gyarados |
+
+### Egg Groups
+
+Water_2, Dragon
 
 ### Learnset
 

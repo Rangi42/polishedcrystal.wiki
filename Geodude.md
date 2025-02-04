@@ -7,7 +7,7 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Ground, Rock | 40 | 80 | 100 | 30 | 30 | 20 |
+| - | Rock, Ground | 40 | 80 | 100 | 30 | 30 | 20 |
 
 ### Abilities
 
@@ -20,6 +20,10 @@
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 25 | Graveler |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 
@@ -80,3 +84,6 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Rock Slide |
+

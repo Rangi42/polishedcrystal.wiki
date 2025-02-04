@@ -7,20 +7,24 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Ground, Rock | 70 | 84 | 70 | 65 | 70 | 51 |
+| - | Rock, Ground | 70 | 84 | 70 | 65 | 70 | 51 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Shed Skin |
-| Polished | Battle Armor, Shed Skin |
+| Faithful | Shed Skin, Shed Skin, Shed Skin |
+| Polished | Shed Skin, Shed Skin, Battle Armor |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 55 | Tyranitar |
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 
@@ -75,3 +79,12 @@
 | TM/HM | Iron Head |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Dragon Dance |
+| Egg Move | Focus Energy |
+| Egg Move | Pursuit |
+| Egg Move | Stomp |
+| Egg Move | Outrage |
+| Egg Move | Ancientpower |
+| Egg Move | Iron Head |
+

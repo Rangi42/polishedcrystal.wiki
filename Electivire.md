@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Vital Spirit, Motor Drive |
+| - | Motor Drive, Motor Drive, Vital Spirit |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -85,3 +89,9 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Barrier |
+| Egg Move | Cross Chop |
+| Egg Move | Karate Chop |
+| Egg Move | Bulk Up |
+

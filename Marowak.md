@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Battle Armor, Lightning Rod, Rock Head |
+| - | Rock Head, Lightning Rod, Battle Armor |
 
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 
@@ -86,3 +90,13 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Ancientpower |
+| Egg Move | Belly Drum |
+| Egg Move | Double Kick |
+| Egg Move | Perish Song |
+| Egg Move | Screech |
+| Egg Move | Rock Slide |
+| Egg Move | Swords Dance |
+| Egg Move | Iron Head |
+

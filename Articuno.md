@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Flying, Ice | 90 | 85 | 100 | 95 | 125 | 85 |
+| - | Ice, Flying | 90 | 85 | 100 | 95 | 125 | 85 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Pressure, Snow Cloak |
-| Polished | Snow Warning, Pressure, Snow Cloak |
+| Faithful | Pressure, Pressure, Snow Cloak |
+| Polished | Pressure, Snow Warning, Snow Cloak |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

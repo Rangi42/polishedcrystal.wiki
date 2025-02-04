@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Multiscale, Inner Focus |
-| Polished | Multiscale, Marvel Scale, Inner Focus |
+| Faithful | Inner Focus, Inner Focus, Multiscale |
+| Polished | Inner Focus, Marvel Scale, Multiscale |
 
+
+### Egg Groups
+
+Water_1, Dragon
 
 ### Learnset
 
@@ -106,3 +110,10 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Extremespeed |
+| Egg Move | Haze |
+| Egg Move | Supersonic |
+| Egg Move | Water Pulse |
+| Egg Move | Aqua Jet |
+

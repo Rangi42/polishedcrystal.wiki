@@ -13,14 +13,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Flash Fire, Blaze |
-| Polished | Flash Fire, Blaze, Flame Body |
+| Faithful | Blaze, Blaze, Flash Fire |
+| Polished | Blaze, Flame Body, Flash Fire |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 14 | Quilava |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

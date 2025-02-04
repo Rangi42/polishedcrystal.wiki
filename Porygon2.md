@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Download, Trace, Analytic |
+| - | Trace, Download, Analytic |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Dubious Disc | Porygon Z | Anytime |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

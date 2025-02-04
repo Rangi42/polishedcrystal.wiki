@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Inner Focus, Scrappy, Early Bird |
-| Polished | Scrappy, Parental Bond, Early Bird |
+| Faithful | Early Bird, Scrappy, Inner Focus |
+| Polished | Early Bird, Scrappy, Parental Bond |
 
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 

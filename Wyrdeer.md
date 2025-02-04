@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sap Sipper, Intimidate, Frisk |
+| - | Intimidate, Frisk, Sap Sipper |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -83,3 +87,9 @@
 | TM/HM | Swagger |
 | TM/HM | Trick Room |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Bite |
+| Egg Move | Double Kick |
+| Egg Move | Extrasensory |
+| Egg Move | Rage |
+

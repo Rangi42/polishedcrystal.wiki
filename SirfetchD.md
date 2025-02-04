@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Steadfast, Scrappy |
+| - | Steadfast, Steadfast, Scrappy |
 
+
+### Egg Groups
+
+Flying, Ground
 
 ### Learnset
 

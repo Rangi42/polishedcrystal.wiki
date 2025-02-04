@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Static, Motor Drive |
+| - | Static, Static, Motor Drive |
 
+
+### Egg Groups
+
+Ground, Fairy
 
 ### Learnset
 
@@ -77,3 +81,9 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Disarm Voice |
+| Egg Move | Double Slap |
+| Egg Move | Encore |
+| Egg Move | Reversal |
+

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Pickup, Sand Veil |
+| - | Pickup, Pickup, Sand Veil |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 25 | Donphan |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

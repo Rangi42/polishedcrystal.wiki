@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Hustle, Run Away, Guts |
+| - | Run Away, Guts, Hustle |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 20 | Raticate |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -76,3 +80,10 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Fury Strikes |
+| Egg Move | Reversal |
+| Egg Move | Screech |
+| Egg Move | Bite |
+| Egg Move | Counter |
+

@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Clear Body, Rain Dish, Liquid Ooze |
+| - | Clear Body, Liquid Ooze, Rain Dish |
 
+
+### Egg Groups
+
+Water_3
 
 ### Learnset
 
@@ -75,3 +79,12 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Aurora Beam |
+| Egg Move | Confuse Ray |
+| Egg Move | Haze |
+| Egg Move | Mirror Coat |
+| Egg Move | Rapid Spin |
+| Egg Move | Safeguard |
+| Egg Move | Knock Off |
+

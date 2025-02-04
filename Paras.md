@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Grass, Bug | 35 | 70 | 55 | 45 | 55 | 25 |
+| - | Bug, Grass | 35 | 70 | 55 | 45 | 55 | 25 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Dry Skin, Effect Spore, Damp |
+| - | Effect Spore, Dry Skin, Damp |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 24 | Parasect |
+
+### Egg Groups
+
+Bug, Plant
 
 ### Learnset
 

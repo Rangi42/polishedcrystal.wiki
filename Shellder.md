@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Overcoat, Shell Armor, Skill Link |
+| - | Shell Armor, Skill Link, Overcoat |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Water Stone | Cloyster |
+
+### Egg Groups
+
+Water_3
 
 ### Learnset
 

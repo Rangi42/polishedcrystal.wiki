@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Water Absorb, Swift Swim, Damp |
+| - | Water Absorb, Damp, Swift Swim |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 25 | Poliwhirl |
+
+### Egg Groups
+
+Water_1
 
 ### Learnset
 

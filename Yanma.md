@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Flying, Bug | 65 | 65 | 45 | 75 | 45 | 95 |
+| - | Bug, Flying | 65 | 65 | 45 | 75 | 45 | 95 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Speed Boost, Frisk, Compound Eyes |
+| - | Speed Boost, Compound Eyes, Frisk |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Move | Ancientpower | Yanmega |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

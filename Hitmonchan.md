@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Iron Fist, Inner Focus, Keen Eye |
+| - | Keen Eye, Iron Fist, Inner Focus |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -77,3 +81,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Bullet Punch |
+| Egg Move | Hi Jump Kick |
+| Egg Move | Mach Punch |
+| Egg Move | Pursuit |
+| Egg Move | Rapid Spin |
+

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Ice Body, Hydration, Thick Fat |
+| - | Thick Fat, Hydration, Ice Body |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 34 | Dewgong |
+
+### Egg Groups
+
+Water_1, Ground
 
 ### Learnset
 

@@ -13,7 +13,7 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Water Absorb, Swift Swim, Damp |
+| - | Water Absorb, Damp, Swift Swim |
 
 ### Evolution Data
 
@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Water Stone | Poliwrath |
 | - | Evolve Holding | Kings Rock | Politoed | Anytime |
+
+### Egg Groups
+
+Water_1
 
 ### Learnset
 
@@ -79,3 +83,10 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Encore |
+| Egg Move | Haze |
+| Egg Move | Splash |
+| Egg Move | Bubble Beam |
+| Egg Move | Water Pulse |
+

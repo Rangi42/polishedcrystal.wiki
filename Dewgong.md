@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Ice Body, Hydration, Thick Fat |
+| - | Thick Fat, Hydration, Ice Body |
 
+
+### Egg Groups
+
+Water_1, Ground
 
 ### Learnset
 
@@ -74,3 +78,12 @@
 | TM/HM | Pay Day |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Disable |
+| Egg Move | Lick |
+| Egg Move | Peck |
+| Egg Move | Perish Song |
+| Egg Move | Encore |
+| Egg Move | Water Pulse |
+| Egg Move | Icicle Spear |
+

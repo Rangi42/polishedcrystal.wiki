@@ -7,20 +7,24 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Flying, Poison | 40 | 45 | 35 | 30 | 40 | 55 |
+| - | Poison, Flying | 40 | 45 | 35 | 30 | 40 | 55 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Infiltrator, Inner Focus |
-| Polished | Anticipation, Infiltrator, Inner Focus |
+| Faithful | Inner Focus, Inner Focus, Infiltrator |
+| Polished | Inner Focus, Anticipation, Infiltrator |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 22 | Golbat |
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 

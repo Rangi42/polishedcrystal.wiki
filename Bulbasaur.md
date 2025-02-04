@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Grass | 45 | 49 | 49 | 65 | 65 | 45 |
+| - | Grass, Poison | 45 | 49 | 49 | 65 | 65 | 45 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Overgrow, Effect Spore, Chlorophyll |
+| - | Overgrow, Chlorophyll, Effect Spore |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 16 | Ivysaur |
+
+### Egg Groups
+
+Monster, Plant
 
 ### Learnset
 

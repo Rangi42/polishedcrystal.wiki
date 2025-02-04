@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Pressure, Inner Focus |
-| Polished | Water Absorb, Pressure, Inner Focus |
+| Faithful | Pressure, Pressure, Inner Focus |
+| Polished | Pressure, Inner Focus, Water Absorb |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

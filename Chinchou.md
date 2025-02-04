@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Water Absorb, Illuminate, Volt Absorb |
+| - | Volt Absorb, Illuminate, Water Absorb |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 27 | Lanturn |
+
+### Egg Groups
+
+Water_2
 
 ### Learnset
 

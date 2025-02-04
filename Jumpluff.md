@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Flying, Grass | 75 | 55 | 70 | 55 | 95 | 110 |
+| Faithful | Grass, Flying | 75 | 55 | 70 | 55 | 95 | 110 |
 | Polished | - | 95 | 55 | 70 | 55 | 95 | 110 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Infiltrator, Leaf Guard, Chlorophyll |
+| - | Chlorophyll, Leaf Guard, Infiltrator |
 
+
+### Egg Groups
+
+Fairy, Plant
 
 ### Learnset
 
@@ -77,3 +81,7 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Encore |
+| Egg Move | Seed Bomb |
+

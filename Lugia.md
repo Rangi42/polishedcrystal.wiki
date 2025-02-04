@@ -1,22 +1,26 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Tyranitar](Tyranitar)&nbsp;&nbsp;[Ho (Oh)](HoOh)&nbsp;&#8594;
+&#8592;&nbsp;[Tyranitar](Tyranitar)&nbsp;&nbsp;[Ho-Oh](Ho-Oh)&nbsp;&#8594;
 ## Lugia
 
 ### Base Stats
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Flying, Psychic | 106 | 90 | 130 | 90 | 154 | 110 |
+| Faithful | Psychic, Flying | 106 | 90 | 130 | 90 | 154 | 110 |
 | Polished | Water, Flying | - | - | - | - | - | - |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Multiscale, Pressure |
-| Polished | Drizzle, Multiscale, Pressure |
+| Faithful | Pressure, Pressure, Multiscale |
+| Polished | Pressure, Drizzle, Multiscale |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

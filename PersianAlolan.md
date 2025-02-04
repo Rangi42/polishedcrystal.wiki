@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Rattled, Fur Coat, Technician |
+| - | Fur Coat, Technician, Rattled |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -86,3 +90,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Hypnosis |
+| Egg Move | Amnesia |
+| Egg Move | Leer |
+| Egg Move | Night Slash |
+

@@ -8,14 +8,18 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Ghost | 60 | 60 | 60 | 105 | 105 | 105 |
-| Polished | Fairy, Ghost | 60 | 60 | 60 | 110 | 110 | 110 |
+| Polished | Ghost, Fairy | 60 | 60 | 60 | 110 | 110 | 110 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Levitate |
+| - | Levitate, Levitate, Levitate |
 
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -73,3 +77,8 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Trick |
+| - | - |
+| Egg Move | Destiny Bond |
+| Egg Move | Nasty Plot |
+| Egg Move | Screech |
+

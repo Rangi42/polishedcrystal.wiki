@@ -7,20 +7,24 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Flying, Grass | 55 | 45 | 50 | 45 | 65 | 80 |
+| Faithful | Grass, Flying | 55 | 45 | 50 | 45 | 65 | 80 |
 | Polished | - | 65 | 45 | 50 | 45 | 65 | 80 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Infiltrator, Leaf Guard, Chlorophyll |
+| - | Chlorophyll, Leaf Guard, Infiltrator |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 27 | Jumpluff |
+
+### Egg Groups
+
+Fairy, Plant
 
 ### Learnset
 
@@ -79,3 +83,7 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Encore |
+| Egg Move | Seed Bomb |
+

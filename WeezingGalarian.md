@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fairy, Poison | 65 | 90 | 120 | 85 | 70 | 60 |
+| - | Poison, Fairy | 65 | 90 | 120 | 85 | 70 | 60 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Neutralizing Gas, White Smoke, Levitate |
+| - | Levitate, Neutralizing Gas, White Smoke |
 
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -68,3 +72,9 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Psybeam |
+| Egg Move | Screech |
+| Egg Move | Destiny Bond |
+| Egg Move | Pain Split |
+

@@ -8,14 +8,18 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Normal | 125 | 100 | 80 | 85 | 75 | 55 |
-| Polished | Dragon, Normal | - | - | - | - | - | - |
+| Polished | Normal, Dragon | - | - | - | - | - | - |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Rattled, Serene Grace, Run Away |
+| - | Serene Grace, Run Away, Rattled |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -101,3 +105,12 @@
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Astonish |
+| Egg Move | Bite |
+| Egg Move | Rage |
+| Egg Move | Ancientpower |
+| Egg Move | Rock Slide |
+| Egg Move | Hex |
+

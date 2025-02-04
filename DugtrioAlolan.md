@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Steel, Ground | 35 | 100 | 60 | 50 | 70 | 110 |
+| - | Ground, Steel | 35 | 100 | 60 | 50 | 70 | 110 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Tangling Hair, Sand Force, Sand Veil |
+| - | Sand Veil, Tangling Hair, Sand Force |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -76,3 +80,11 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Ancientpower |
+| Egg Move | Feint Attack |
+| Egg Move | Headbutt |
+| Egg Move | Pursuit |
+| Egg Move | Reversal |
+| Egg Move | Screech |
+

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Static, Lightning Rod |
+| - | Static, Static, Lightning Rod |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Happiness | Anytime | Pikachu |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

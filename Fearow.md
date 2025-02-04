@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sniper, Keen Eye |
+| - | Keen Eye, Keen Eye, Sniper |
 
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 
@@ -64,3 +68,10 @@
 | TM/HM | Endure |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Astonish |
+| Egg Move | Feint Attack |
+| Egg Move | Quick Attack |
+| Egg Move | Scary Face |
+| Egg Move | Tri Attack |
+

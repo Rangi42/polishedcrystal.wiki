@@ -14,14 +14,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Reckless, Lightning Rod, Rock Head |
-| Polished | Reckless, Rock Head, Solid Rock |
+| Faithful | Lightning Rod, Rock Head, Reckless |
+| Polished | Rock Head, Solid Rock, Reckless |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Protector | Rhyperior | Anytime |
+
+### Egg Groups
+
+Monster, Ground
 
 ### Learnset
 
@@ -104,3 +108,12 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Crunch |
+| Egg Move | Magnitude |
+| Egg Move | Pursuit |
+| Egg Move | Reversal |
+| Egg Move | Thrash |
+| Egg Move | Rock Slide |
+| Egg Move | Counter |
+

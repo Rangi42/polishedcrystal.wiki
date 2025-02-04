@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Flying, Psychic | 40 | 50 | 45 | 70 | 45 | 70 |
+| - | Psychic, Flying | 40 | 50 | 45 | 70 | 45 | 70 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Magic Bounce, Early Bird, Synchronize |
+| - | Synchronize, Early Bird, Magic Bounce |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 25 | Xatu |
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 

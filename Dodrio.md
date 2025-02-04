@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Run Away, Tangled Feet, Early Bird |
+| - | Run Away, Early Bird, Tangled Feet |
 
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 
@@ -67,3 +71,10 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Feint Attack |
+| Egg Move | Haze |
+| Egg Move | Supersonic |
+| Egg Move | Quick Attack |
+| Egg Move | Brave Bird |
+

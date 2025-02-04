@@ -14,13 +14,17 @@
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
 | Faithful | Magnet Pull, Sturdy, Analytic |
-| Polished | Magnet Pull, Analytic, Levitate |
+| Polished | Magnet Pull, Levitate, Analytic |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 30 | Magneton |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

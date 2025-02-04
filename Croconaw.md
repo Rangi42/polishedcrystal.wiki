@@ -13,14 +13,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Torrent, Sheer Force |
-| Polished | Torrent, Sheer Force, Guts |
+| Faithful | Torrent, Torrent, Sheer Force |
+| Polished | Torrent, Guts, Sheer Force |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 30 | Feraligatr |
+
+### Egg Groups
+
+Monster, Water_1
 
 ### Learnset
 
@@ -87,3 +91,14 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Dragon Dance |
+| Egg Move | Metal Claw |
+| Egg Move | Crunch |
+| Egg Move | Thrash |
+| Egg Move | Hydro Pump |
+| Egg Move | Ancientpower |
+| Egg Move | Rock Slide |
+| Egg Move | Water Pulse |
+| Egg Move | Aqua Jet |
+

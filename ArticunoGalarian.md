@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Flying, Psychic | 90 | 85 | 85 | 125 | 100 | 95 |
+| - | Psychic, Flying | 90 | 85 | 85 | 125 | 100 | 95 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Competitive |
+| - | Competitive, Competitive, Competitive |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

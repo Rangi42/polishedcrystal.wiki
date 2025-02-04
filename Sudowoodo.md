@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Rattled, Rock Head, Sturdy |
+| - | Sturdy, Rock Head, Rattled |
 
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 
@@ -76,3 +80,7 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Defense Curl |
+| Egg Move | Explosion |
+

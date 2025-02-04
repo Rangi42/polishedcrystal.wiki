@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Gluttony, Immunity, Thick Fat |
+| - | Immunity, Thick Fat, Gluttony |
 
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 
@@ -93,3 +97,11 @@
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Counter |
+| Egg Move | Curse |
+| Egg Move | Double Edge |
+| Egg Move | Lick |
+| Egg Move | Gunk Shot |
+

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Hustle, Gluttony, Thick Fat |
+| - | Gluttony, Hustle, Thick Fat |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Level | 20 | Raticate | Alolan Form |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -75,3 +79,10 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Fury Strikes |
+| Egg Move | Reversal |
+| Egg Move | Screech |
+| Egg Move | Bite |
+| Egg Move | Counter |
+

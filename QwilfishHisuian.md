@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Swift Swim, Intimidate, Poison Point |
+| - | Poison Point, Swift Swim, Intimidate |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 33 | Overqwil |
+
+### Egg Groups
+
+Water_2
 
 ### Learnset
 

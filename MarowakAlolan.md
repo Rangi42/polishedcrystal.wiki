@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Ghost, Fire | 60 | 80 | 110 | 50 | 80 | 45 |
+| Faithful | Fire, Ghost | 60 | 80 | 110 | 50 | 80 | 45 |
 | Polished | - | 60 | 80 | 110 | 50 | 80 | 70 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Lightning Rod, Rock Head, Cursed Body |
+| - | Cursed Body, Lightning Rod, Rock Head |
 
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 
@@ -96,3 +100,13 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Ancientpower |
+| Egg Move | Belly Drum |
+| Egg Move | Double Kick |
+| Egg Move | Perish Song |
+| Egg Move | Screech |
+| Egg Move | Rock Slide |
+| Egg Move | Swords Dance |
+| Egg Move | Iron Head |
+

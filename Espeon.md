@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Magic Bounce, Synchronize |
-| Polished | Magic Bounce, Magic Guard, Synchronize |
+| Faithful | Synchronize, Synchronize, Magic Bounce |
+| Polished | Synchronize, Magic Guard, Magic Bounce |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -78,3 +82,6 @@
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Charm |
+

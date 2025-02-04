@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sand Rush, Sand Veil |
+| - | Sand Veil, Sand Veil, Sand Rush |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -87,3 +91,10 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Metal Claw |
+| Egg Move | Rapid Spin |
+| Egg Move | Safeguard |
+| Egg Move | Counter |
+| Egg Move | Night Slash |
+

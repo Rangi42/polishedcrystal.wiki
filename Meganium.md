@@ -8,15 +8,19 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Grass | 80 | 82 | 100 | 83 | 100 | 80 |
-| Polished | Fairy, Grass | - | - | - | - | - | - |
+| Polished | Grass, Fairy | - | - | - | - | - | - |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Overgrow, Leaf Guard |
-| Polished | Overgrow, Leaf Guard, Natural Cure |
+| Faithful | Overgrow, Overgrow, Leaf Guard |
+| Polished | Overgrow, Natural Cure, Leaf Guard |
 
+
+### Egg Groups
+
+Monster, Plant
 
 ### Learnset
 
@@ -80,3 +84,12 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Leech Seed |
+| Egg Move | Vine Whip |
+| Egg Move | Ancientpower |
+| Egg Move | Counter |
+| Egg Move | Swords Dance |
+| Egg Move | Charm |
+| Egg Move | Heal Bell |
+

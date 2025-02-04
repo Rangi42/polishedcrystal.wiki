@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Oblivious, Cloud Nine, Own Tempo |
+| - | Own Tempo, Oblivious, Cloud Nine |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Move | Rollout | Lickilicky |
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 

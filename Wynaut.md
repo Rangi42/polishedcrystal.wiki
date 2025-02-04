@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Shadow Tag |
+| - | Shadow Tag, Shadow Tag, Shadow Tag |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 15 | Wobbuffet |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

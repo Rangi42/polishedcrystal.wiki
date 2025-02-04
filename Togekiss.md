@@ -16,6 +16,10 @@
 | - | Hustle, Serene Grace, Super Luck |
 
 
+### Egg Groups
+
+Flying, Fairy
+
 ### Learnset
 
 | Level | Move |
@@ -76,3 +80,11 @@
 | TM/HM | Swagger |
 | TM/HM | Trick |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Extrasensory |
+| Egg Move | Foresight |
+| Egg Move | Future Sight |
+| Egg Move | Healinglight |
+| Egg Move | Nasty Plot |
+| Egg Move | Peck |
+

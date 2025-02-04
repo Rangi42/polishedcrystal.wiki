@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Hustle, Poison Point, Rivalry |
+| - | Poison Point, Rivalry, Hustle |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 16 | Nidorina |
+
+### Egg Groups
+
+Monster, Ground
 
 ### Learnset
 
@@ -78,3 +82,11 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Disable |
+| Egg Move | Focus Energy |
+| Egg Move | Pursuit |
+| Egg Move | Supersonic |
+| Egg Move | Take Down |
+

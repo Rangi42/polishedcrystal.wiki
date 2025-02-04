@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Poison, Grass | 75 | 80 | 85 | 110 | 90 | 50 |
+| Faithful | Grass, Poison | 75 | 80 | 85 | 110 | 90 | 50 |
 | Polished | - | 75 | 80 | 85 | 120 | 100 | 50 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Effect Spore, Chlorophyll |
+| - | Chlorophyll, Chlorophyll, Effect Spore |
 
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 
@@ -63,3 +67,9 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Razor Leaf |
+| Egg Move | Healinglight |
+| Egg Move | Swords Dance |
+

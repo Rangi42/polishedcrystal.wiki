@@ -7,7 +7,7 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Ground, Rock | 80 | 120 | 130 | 55 | 65 | 45 |
+| - | Rock, Ground | 80 | 120 | 130 | 55 | 65 | 45 |
 
 ### Abilities
 
@@ -15,6 +15,10 @@
 |:--------------------|:---------------------------|
 | - | Rock Head, Sturdy, Sand Veil |
 
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 
@@ -81,3 +85,6 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Rock Slide |
+

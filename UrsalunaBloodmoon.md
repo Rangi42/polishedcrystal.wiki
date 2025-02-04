@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Normal, Ground | 113 | 70 | 120 | 135 | 65 | 52 |
+| - | Ground, Normal | 113 | 70 | 120 | 135 | 65 | 52 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Minds Eye |
+| - | Minds Eye, Minds Eye, Minds Eye |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 
@@ -71,3 +75,17 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Belly Drum |
+| Egg Move | Cross Chop |
+| Egg Move | Crunch |
+| Egg Move | Focus Energy |
+| Egg Move | Metal Claw |
+| Egg Move | Play Rough |
+| Egg Move | Take Down |
+| Egg Move | Seismic Toss |
+| Egg Move | Counter |
+| Egg Move | Gunk Shot |
+| Egg Move | Night Slash |
+| Egg Move | Close Combat |
+

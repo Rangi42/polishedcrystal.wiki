@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Dark, Poison | 105 | 105 | 75 | 65 | 100 | 50 |
+| - | Poison, Dark | 105 | 105 | 75 | 65 | 100 | 50 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Gluttony, Poison Touch, Corrosion |
+| - | Poison Touch, Gluttony, Corrosion |
 
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -76,3 +80,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Haze |
+| Egg Move | Lick |
+| Egg Move | Mean Look |
+| Egg Move | Scary Face |
+| Egg Move | Pursuit |
+

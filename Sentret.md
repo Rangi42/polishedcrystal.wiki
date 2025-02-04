@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Frisk, Run Away, Keen Eye |
+| - | Run Away, Keen Eye, Frisk |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 15 | Furret |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

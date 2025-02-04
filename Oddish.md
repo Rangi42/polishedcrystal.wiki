@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Grass | 45 | 50 | 55 | 75 | 65 | 30 |
+| - | Grass, Poison | 45 | 50 | 55 | 75 | 65 | 30 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Run Away, Chlorophyll |
+| - | Chlorophyll, Chlorophyll, Run Away |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 21 | Gloom |
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 

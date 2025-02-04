@@ -8,14 +8,18 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Psychic | 106 | 110 | 90 | 154 | 90 | 130 |
-| Polished | Steel, Psychic | 106 | 110 | 100 | 134 | 100 | 130 |
+| Polished | Psychic, Steel | 106 | 110 | 100 | 134 | 100 | 130 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Unnerve, Pressure, Insomnia |
+| - | Pressure, Insomnia, Unnerve |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

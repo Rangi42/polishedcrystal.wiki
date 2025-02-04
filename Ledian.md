@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Flying, Bug | 55 | 35 | 50 | 55 | 110 | 85 |
-| Polished | Fighting, Bug | 55 | 95 | 50 | 35 | 110 | 85 |
+| Faithful | Bug, Flying | 55 | 35 | 50 | 55 | 110 | 85 |
+| Polished | Bug, Fighting | 55 | 95 | 50 | 35 | 110 | 85 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Iron Fist, Swarm, Early Bird |
+| - | Swarm, Early Bird, Iron Fist |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 
@@ -80,3 +84,12 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Dizzy Punch |
+| Egg Move | Encore |
+| Egg Move | Psybeam |
+| Egg Move | Screech |
+| Egg Move | Light Screen |
+| Egg Move | Knock Off |
+| Egg Move | Drain Punch |
+

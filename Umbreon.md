@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Inner Focus, Synchronize |
-| Polished | Inner Focus, Magic Guard, Synchronize |
+| Faithful | Synchronize, Synchronize, Inner Focus |
+| Polished | Synchronize, Magic Guard, Inner Focus |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -73,3 +77,6 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Charm |
+

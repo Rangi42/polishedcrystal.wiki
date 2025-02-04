@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sniper, Moody, Suction Cups |
+| - | Suction Cups, Sniper, Moody |
 
+
+### Egg Groups
+
+Water_1, Water_2
 
 ### Learnset
 
@@ -79,3 +83,14 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Splash |
+| Egg Move | Haze |
+| Egg Move | Octazooka |
+| Egg Move | Rock Blast |
+| Egg Move | Screech |
+| Egg Move | Supersonic |
+| Egg Move | Aurora Beam |
+| Egg Move | Gunk Shot |
+| Egg Move | Water Pulse |
+

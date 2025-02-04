@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Flash Fire, Unnerve, Early Bird |
+| - | Early Bird, Flash Fire, Unnerve |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 24 | Houndoom |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

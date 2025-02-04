@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Frisk, Run Away, Keen Eye |
+| - | Run Away, Keen Eye, Frisk |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -93,3 +97,12 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Trick |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Focus Energy |
+| Egg Move | Pursuit |
+| Egg Move | Reversal |
+| Egg Move | Slash |
+| Egg Move | Double Edge |
+| Egg Move | Trick |
+

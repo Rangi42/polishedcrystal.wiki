@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Flash Fire, Solar Power, Early Bird |
+| - | Early Bird, Flash Fire, Solar Power |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -75,3 +79,12 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Destiny Bond |
+| Egg Move | Fire Spin |
+| Egg Move | Pursuit |
+| Egg Move | Rage |
+| Egg Move | Reversal |
+| Egg Move | Counter |
+| Egg Move | Will O Wisp |
+

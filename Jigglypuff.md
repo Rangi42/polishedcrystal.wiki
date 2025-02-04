@@ -7,7 +7,7 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fairy, Normal | 115 | 45 | 20 | 45 | 25 | 20 |
+| - | Normal, Fairy | 115 | 45 | 20 | 45 | 25 | 20 |
 
 ### Abilities
 
@@ -21,6 +21,10 @@
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Moon Stone | Wigglytuff |
+
+### Egg Groups
+
+Fairy
 
 ### Learnset
 
@@ -99,3 +103,8 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Feint Attack |
+| Egg Move | Perish Song |
+| Egg Move | Moonblast |
+

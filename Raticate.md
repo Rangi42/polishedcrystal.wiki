@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Hustle, Run Away, Guts |
+| - | Run Away, Guts, Hustle |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -79,3 +83,10 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Fury Strikes |
+| Egg Move | Reversal |
+| Egg Move | Screech |
+| Egg Move | Bite |
+| Egg Move | Counter |
+

@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fighting, Poison | 55 | 95 | 55 | 35 | 75 | 115 |
+| - | Poison, Fighting | 55 | 95 | 55 | 35 | 75 | 115 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Keen Eye, Pickpocket, Inner Focus |
+| - | Inner Focus, Keen Eye, Pickpocket |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Razor Claw | Sneasler | Morning/Day |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

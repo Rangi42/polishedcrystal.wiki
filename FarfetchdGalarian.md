@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Steadfast, Scrappy |
+| - | Steadfast, Steadfast, Scrappy |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Crit | Anytime | Sirfetch D |
+
+### Egg Groups
+
+Flying, Ground
 
 ### Learnset
 
@@ -67,3 +71,11 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Foresight |
+| Egg Move | Gust |
+| Egg Move | Quick Attack |
+| Egg Move | Steel Wing |
+| Egg Move | Night Slash |
+| Egg Move | Roost |
+

@@ -8,14 +8,18 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Normal, Psychic | 70 | 80 | 65 | 90 | 65 | 85 |
-| Polished | Dark, Psychic | 70 | 80 | 65 | 100 | 65 | 95 |
+| Polished | Psychic, Dark | 70 | 80 | 65 | 100 | 65 | 95 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sap Sipper, Inner Focus, Early Bird |
+| - | Inner Focus, Early Bird, Sap Sipper |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

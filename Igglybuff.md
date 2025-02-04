@@ -7,7 +7,7 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fairy, Normal | 90 | 30 | 15 | 40 | 20 | 15 |
+| - | Normal, Fairy | 90 | 30 | 15 | 40 | 20 | 15 |
 
 ### Abilities
 
@@ -21,6 +21,10 @@
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Happiness | Anytime | Jigglypuff |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

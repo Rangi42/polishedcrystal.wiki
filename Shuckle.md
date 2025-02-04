@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Rock, Bug | 20 | 10 | 230 | 10 | 230 | 5 |
+| - | Bug, Rock | 20 | 10 | 230 | 10 | 230 | 5 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Gluttony, Sturdy, Contrary |
-| Polished | Gluttony, Contrary, Solid Rock |
+| Faithful | Sturdy, Gluttony, Contrary |
+| Polished | Solid Rock, Gluttony, Contrary |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

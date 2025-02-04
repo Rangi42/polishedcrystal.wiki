@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Snow Cloak, Ice Body |
-| Polished | Snow Warning, Snow Cloak, Ice Body |
+| Faithful | Snow Cloak, Snow Cloak, Ice Body |
+| Polished | Snow Cloak, Snow Warning, Ice Body |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -75,3 +79,6 @@
 | TM/HM | Pay Day |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+

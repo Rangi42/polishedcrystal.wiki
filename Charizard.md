@@ -8,15 +8,19 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Fire, Flying | 78 | 84 | 78 | 109 | 85 | 100 |
-| Polished | Dragon, Fire | 78 | 94 | 78 | 99 | 85 | 100 |
+| Polished | Fire, Dragon | 78 | 94 | 78 | 99 | 85 | 100 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Solar Power, Drought, Blaze |
-| Polished | Tough Claws, Solar Power, Blaze |
+| Faithful | Blaze, Solar Power, Drought |
+| Polished | Blaze, Solar Power, Tough Claws |
 
+
+### Egg Groups
+
+Monster, Dragon
 
 ### Learnset
 
@@ -95,3 +99,13 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Ancientpower |
+| Egg Move | Belly Drum |
+| Egg Move | Bite |
+| Egg Move | Crunch |
+| Egg Move | Dragon Dance |
+| Egg Move | Dragonbreath |
+| Egg Move | Flare Blitz |
+| Egg Move | Outrage |
+

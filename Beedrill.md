@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Poison, Bug | 65 | 90 | 40 | 45 | 80 | 75 |
+| Faithful | Bug, Poison | 65 | 90 | 40 | 45 | 80 | 75 |
 | Polished | - | 65 | 100 | 40 | 45 | 90 | 115 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sniper, Swarm, Adaptability |
+| - | Swarm, Sniper, Adaptability |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

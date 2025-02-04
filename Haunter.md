@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Levitate |
+| - | Levitate, Levitate, Levitate |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Linking Cord | Gengar |
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -84,3 +88,12 @@
 | TM/HM | Trick |
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Astonish |
+| Egg Move | Disable |
+| Egg Move | Haze |
+| Egg Move | Perish Song |
+| Egg Move | Scary Face |
+| Egg Move | Nasty Plot |
+| Egg Move | Feint Attack |
+

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Solar Power, Chlorophyll, Early Bird |
+| - | Chlorophyll, Solar Power, Early Bird |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Sun Stone | Sunflora |
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 

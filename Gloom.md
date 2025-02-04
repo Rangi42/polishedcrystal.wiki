@@ -7,13 +7,13 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Grass | 60 | 65 | 70 | 85 | 75 | 40 |
+| - | Grass, Poison | 60 | 65 | 70 | 85 | 75 | 40 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Stench, Chlorophyll |
+| - | Chlorophyll, Chlorophyll, Stench |
 
 ### Evolution Data
 
@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Leaf Stone | Vileplume |
 | - | Evolve Item | Sun Stone | Bellossom |
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 
@@ -70,3 +74,9 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Razor Leaf |
+| Egg Move | Healinglight |
+| Egg Move | Swords Dance |
+

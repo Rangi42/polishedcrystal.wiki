@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fighting, Poison | 80 | 130 | 60 | 40 | 80 | 120 |
+| - | Poison, Fighting | 80 | 130 | 60 | 40 | 80 | 120 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Unburden, Pressure, Poison Touch |
-| Polished | Unburden, Poison Touch, Technician |
+| Faithful | Pressure, Unburden, Poison Touch |
+| Polished | Technician, Unburden, Poison Touch |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

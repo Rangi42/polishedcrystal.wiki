@@ -13,14 +13,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Overgrow, Leaf Guard |
-| Polished | Overgrow, Leaf Guard, Natural Cure |
+| Faithful | Overgrow, Overgrow, Leaf Guard |
+| Polished | Overgrow, Natural Cure, Leaf Guard |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 32 | Meganium |
+
+### Egg Groups
+
+Monster, Plant
 
 ### Learnset
 
@@ -77,3 +81,12 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Leech Seed |
+| Egg Move | Vine Whip |
+| Egg Move | Ancientpower |
+| Egg Move | Counter |
+| Egg Move | Swords Dance |
+| Egg Move | Charm |
+| Egg Move | Heal Bell |
+

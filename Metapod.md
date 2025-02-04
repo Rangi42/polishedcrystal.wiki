@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Shed Skin |
+| - | Shed Skin, Shed Skin, Shed Skin |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 10 | Butterfree |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

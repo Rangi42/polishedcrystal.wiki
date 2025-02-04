@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Levitate |
+| - | Levitate, Levitate, Levitate |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 25 | Haunter |
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 

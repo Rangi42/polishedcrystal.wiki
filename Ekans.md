@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Unnerve, Shed Skin, Intimidate |
+| - | Intimidate, Shed Skin, Unnerve |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 22 | Arbok |
+
+### Egg Groups
+
+Ground, Dragon
 
 ### Learnset
 

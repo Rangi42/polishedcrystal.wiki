@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Water Absorb, Water Veil, Swift Swim |
+| - | Swift Swim, Water Absorb, Water Veil |
 
+
+### Egg Groups
+
+Water_1
 
 ### Learnset
 
@@ -77,3 +81,10 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Haze |
+| Egg Move | Mirror Coat |
+| Egg Move | Splash |
+| Egg Move | Hydro Pump |
+| Egg Move | Gunk Shot |
+

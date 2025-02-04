@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Psychic, Grass | 95 | 95 | 85 | 125 | 75 | 55 |
+| - | Grass, Psychic | 95 | 95 | 85 | 125 | 75 | 55 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Harvest, Chlorophyll |
+| - | Chlorophyll, Chlorophyll, Harvest |
 
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 
@@ -65,3 +69,9 @@
 | TM/HM | Swagger |
 | TM/HM | Trick Room |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Mega Drain |
+| Egg Move | Healinglight |
+| Egg Move | Ancientpower |
+| Egg Move | Reflect |
+

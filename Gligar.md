@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Hyper Cutter, Immunity, Sand Veil |
+| - | Hyper Cutter, Sand Veil, Immunity |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Razor Fang | Gliscor | Evening/Night |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

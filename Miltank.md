@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sap Sipper, Scrappy, Thick Fat |
+| - | Thick Fat, Scrappy, Sap Sipper |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

@@ -7,7 +7,7 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Ground, Ice | 110 | 130 | 80 | 70 | 60 | 80 |
+| - | Ice, Ground | 110 | 130 | 80 | 70 | 60 | 80 |
 
 ### Abilities
 
@@ -15,6 +15,10 @@
 |:--------------------|:---------------------------|
 | - | Oblivious, Snow Cloak, Thick Fat |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -79,3 +83,13 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Avalanche |
+| Egg Move | Bite |
+| Egg Move | Take Down |
+| Egg Move | Body Slam |
+| Egg Move | Rock Slide |
+| Egg Move | Ancientpower |
+| Egg Move | Icicle Crash |
+| Egg Move | Icicle Spear |
+

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Tinted Lens, Insomnia, Keen Eye |
+| - | Insomnia, Keen Eye, Tinted Lens |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 20 | Noctowl |
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 

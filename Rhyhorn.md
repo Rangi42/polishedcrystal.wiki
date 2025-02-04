@@ -13,14 +13,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Reckless, Lightning Rod, Rock Head |
-| Polished | Reckless, Rock Head, Solid Rock |
+| Faithful | Lightning Rod, Rock Head, Reckless |
+| Polished | Rock Head, Solid Rock, Reckless |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 42 | Rhydon |
+
+### Egg Groups
+
+Monster, Ground
 
 ### Learnset
 

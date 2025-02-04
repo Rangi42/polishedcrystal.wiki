@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Water Absorb, Water Veil, Swift Swim |
+| - | Swift Swim, Water Absorb, Water Veil |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Party | Remoraid | Mantine |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

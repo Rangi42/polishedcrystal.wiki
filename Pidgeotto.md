@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Big Pecks, Tangled Feet, Keen Eye |
+| - | Keen Eye, Tangled Feet, Big Pecks |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 36 | Pidgeot |
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 
@@ -65,3 +69,14 @@
 | TM/HM | Endure |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Peck |
+| Egg Move | Feint Attack |
+| Egg Move | Foresight |
+| Egg Move | Pursuit |
+| Egg Move | Air Slash |
+| Egg Move | Steel Wing |
+| Egg Move | Charm |
+| Egg Move | Extremespeed |
+| Egg Move | Brave Bird |
+

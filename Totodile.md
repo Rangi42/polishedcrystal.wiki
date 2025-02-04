@@ -13,14 +13,18 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Torrent, Sheer Force |
-| Polished | Torrent, Sheer Force, Guts |
+| Faithful | Torrent, Torrent, Sheer Force |
+| Polished | Torrent, Guts, Sheer Force |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 18 | Croconaw |
+
+### Egg Groups
+
+Monster, Water_1
 
 ### Learnset
 

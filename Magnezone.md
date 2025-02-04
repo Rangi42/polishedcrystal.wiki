@@ -14,8 +14,12 @@
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
 | Faithful | Magnet Pull, Sturdy, Analytic |
-| Polished | Magnet Pull, Analytic, Levitate |
+| Polished | Magnet Pull, Levitate, Analytic |
 
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

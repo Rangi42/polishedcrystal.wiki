@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sheer Force, Sand Force, Sturdy |
+| - | Sheer Force, Sturdy, Sand Force |
 
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 
@@ -83,3 +87,9 @@
 | TM/HM | Rollout |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Defense Curl |
+| Egg Move | Rock Slide |
+| Egg Move | Earthquake |
+| Egg Move | Rock Blast |
+

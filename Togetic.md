@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Shiny Stone | Togekiss |
 
+### Egg Groups
+
+Flying, Fairy
+
 ### Learnset
 
 | Level | Move |
@@ -92,3 +96,11 @@
 | TM/HM | Trick |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Extrasensory |
+| Egg Move | Foresight |
+| Egg Move | Future Sight |
+| Egg Move | Healinglight |
+| Egg Move | Nasty Plot |
+| Egg Move | Peck |
+

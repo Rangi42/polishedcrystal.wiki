@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Poison, Bug | 70 | 90 | 70 | 60 | 70 | 40 |
-| Polished | Dark, Bug | 70 | 90 | 70 | 60 | 70 | 80 |
+| Faithful | Bug, Poison | 70 | 90 | 70 | 60 | 70 | 40 |
+| Polished | Bug, Dark | 70 | 90 | 70 | 60 | 70 | 80 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sniper, Insomnia, Swarm |
+| - | Swarm, Insomnia, Sniper |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 
@@ -76,3 +80,14 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Baton Pass |
+| Egg Move | Disable |
+| Egg Move | Megahorn |
+| Egg Move | Psybeam |
+| Egg Move | Pursuit |
+| Egg Move | Sonic Boom |
+| Egg Move | Poison Jab |
+| Egg Move | Night Slash |
+| Egg Move | Toxic Spikes |
+

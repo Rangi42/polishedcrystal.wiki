@@ -14,8 +14,8 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Static |
-| Polished | Static, Motor Drive |
+| Faithful | Static, Static, Static |
+| Polished | Static, Static, Motor Drive |
 
 ### Evolution Data
 
@@ -23,6 +23,10 @@
 |:--------|:-  |:-  |:-  |
 | Faithful | Evolve Level | 30 | Ampharos |
 | Polished | Evolve Level | 36 | Ampharos |
+
+### Egg Groups
+
+Monster, Ground
 
 ### Learnset
 
@@ -82,3 +86,13 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Reflect |
+| Egg Move | Mud Slap |
+| Egg Move | Screech |
+| Egg Move | Thunderbolt |
+| Egg Move | Take Down |
+| Egg Move | Body Slam |
+| Egg Move | Safeguard |
+

@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fairy, Psychic | 65 | 100 | 70 | 80 | 80 | 105 |
+| - | Psychic, Fairy | 65 | 100 | 70 | 80 | 80 | 105 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Anticipation, Run Away, Pastel Veil |
+| - | Run Away, Pastel Veil, Anticipation |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -69,3 +73,15 @@
 | TM/HM | Swagger |
 | TM/HM | Trick Room |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Double Kick |
+| Egg Move | Hypnosis |
+| Egg Move | Healinglight |
+| Egg Move | Thrash |
+| Egg Move | Quick Attack |
+| Egg Move | Psybeam |
+| Egg Move | Psychic M |
+| Egg Move | Extremespeed |
+| Egg Move | Play Rough |
+

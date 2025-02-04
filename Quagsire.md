@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Water Absorb, Unaware, Damp |
+| - | Damp, Water Absorb, Unaware |
 
+
+### Egg Groups
+
+Water_1, Ground
 
 ### Learnset
 
@@ -85,3 +89,12 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Counter |
+| Egg Move | Double Kick |
+| Egg Move | Encore |
+| Egg Move | Recover |
+| Egg Move | Body Slam |
+| Egg Move | Ancientpower |
+| Egg Move | Safeguard |
+

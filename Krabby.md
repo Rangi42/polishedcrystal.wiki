@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sheer Force, Shell Armor, Hyper Cutter |
+| - | Hyper Cutter, Shell Armor, Sheer Force |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 28 | Kingler |
+
+### Egg Groups
+
+Water_3
 
 ### Learnset
 

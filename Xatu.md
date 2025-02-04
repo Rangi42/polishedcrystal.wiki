@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Flying, Psychic | 65 | 75 | 70 | 95 | 70 | 95 |
+| Faithful | Psychic, Flying | 65 | 75 | 70 | 95 | 70 | 95 |
 | Polished | - | 65 | 75 | 70 | 100 | 70 | 100 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Magic Bounce, Early Bird, Synchronize |
+| - | Synchronize, Early Bird, Magic Bounce |
 
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 
@@ -80,3 +84,12 @@
 | TM/HM | Trick |
 | TM/HM | Trick Room |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Drill Peck |
+| Egg Move | Feint Attack |
+| Egg Move | Haze |
+| Egg Move | Quick Attack |
+| Egg Move | Steel Wing |
+| Egg Move | Zen Headbutt |
+| Egg Move | Roost |
+

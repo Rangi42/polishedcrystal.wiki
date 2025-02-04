@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Synchronize |
-| Polished | Magic Guard, Synchronize |
+| Faithful | Synchronize, Synchronize, Synchronize |
+| Polished | Synchronize, Synchronize, Magic Guard |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

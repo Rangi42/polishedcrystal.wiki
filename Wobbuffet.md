@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Shadow Tag |
+| - | Shadow Tag, Shadow Tag, Shadow Tag |
 
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -33,3 +37,7 @@
 | TM/HM | Safeguard |
 | TM/HM | Charm |
 | TM/HM | Counter |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Encore |
+

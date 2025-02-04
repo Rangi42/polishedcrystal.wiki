@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Levitate |
+| - | Levitate, Levitate, Levitate |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

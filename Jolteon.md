@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Quick Feet, Volt Absorb |
-| Polished | Quick Feet, Static, Volt Absorb |
+| Faithful | Volt Absorb, Volt Absorb, Quick Feet |
+| Polished | Volt Absorb, Static, Quick Feet |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -78,3 +82,6 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Charm |
+

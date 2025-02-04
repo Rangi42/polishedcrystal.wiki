@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Marvel Scale, Shed Skin |
+| - | Shed Skin, Shed Skin, Marvel Scale |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 30 | Dragonair |
+
+### Egg Groups
+
+Water_1, Dragon
 
 ### Learnset
 

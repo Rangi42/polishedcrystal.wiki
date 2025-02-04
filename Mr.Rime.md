@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Psychic, Ice | 80 | 85 | 75 | 110 | 100 | 70 |
+| - | Ice, Psychic | 80 | 85 | 75 | 110 | 100 | 70 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Screen Cleaner, Ice Body, Tangled Feet |
+| - | Tangled Feet, Screen Cleaner, Ice Body |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -98,3 +102,10 @@
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Confuse Ray |
+| Egg Move | Future Sight |
+| Egg Move | Hypnosis |
+| Egg Move | Nasty Plot |
+| Egg Move | Trick |
+

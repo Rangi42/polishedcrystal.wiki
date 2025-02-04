@@ -14,7 +14,7 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Rattled, Serene Grace, Run Away |
+| Faithful | Serene Grace, Run Away, Rattled |
 | Polished | Serene Grace, Run Away, Sand Stream |
 
 ### Evolution Data
@@ -22,6 +22,10 @@
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 32 | Dudunsparce |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

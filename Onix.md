@@ -7,20 +7,24 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Ground, Rock | 35 | 45 | 160 | 30 | 45 | 70 |
+| Faithful | Rock, Ground | 35 | 45 | 160 | 30 | 45 | 70 |
 | Polished | - | 35 | 80 | 160 | 30 | 45 | 70 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Weak Armor, Rock Head, Sturdy |
+| - | Rock Head, Sturdy, Weak Armor |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Metal Coat | Steelix | Anytime |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

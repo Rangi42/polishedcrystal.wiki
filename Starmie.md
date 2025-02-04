@@ -16,6 +16,10 @@
 | - | Illuminate, Natural Cure, Analytic |
 
 
+### Egg Groups
+
+Water_3
+
 ### Learnset
 
 | Level | Move |

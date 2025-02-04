@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Normal, Ground | 130 | 140 | 105 | 45 | 80 | 50 |
+| - | Ground, Normal | 130 | 140 | 105 | 45 | 80 | 50 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Unnerve, Guts, Bulletproof |
+| - | Guts, Bulletproof, Unnerve |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -111,3 +115,17 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Belly Drum |
+| Egg Move | Cross Chop |
+| Egg Move | Crunch |
+| Egg Move | Focus Energy |
+| Egg Move | Metal Claw |
+| Egg Move | Play Rough |
+| Egg Move | Take Down |
+| Egg Move | Seismic Toss |
+| Egg Move | Counter |
+| Egg Move | Gunk Shot |
+| Egg Move | Night Slash |
+| Egg Move | Close Combat |
+

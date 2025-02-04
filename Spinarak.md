@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Bug | 40 | 60 | 40 | 40 | 40 | 30 |
+| - | Bug, Poison | 40 | 60 | 40 | 40 | 40 | 30 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sniper, Insomnia, Swarm |
+| - | Swarm, Insomnia, Sniper |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 22 | Ariados |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Swift Swim, Cloud Nine, Damp |
+| - | Damp, Cloud Nine, Swift Swim |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 33 | Golduck |
+
+### Egg Groups
+
+Water_1, Ground
 
 ### Learnset
 

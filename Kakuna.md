@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Bug | 45 | 25 | 50 | 25 | 25 | 35 |
+| - | Bug, Poison | 45 | 25 | 50 | 25 | 25 | 35 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Shed Skin |
+| - | Shed Skin, Shed Skin, Shed Skin |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 10 | Beedrill |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

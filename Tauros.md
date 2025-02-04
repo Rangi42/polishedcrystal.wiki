@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sheer Force, Intimidate, Anger Point |
+| - | Intimidate, Anger Point, Sheer Force |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

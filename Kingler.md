@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sheer Force, Shell Armor, Hyper Cutter |
+| - | Hyper Cutter, Shell Armor, Sheer Force |
 
+
+### Egg Groups
+
+Water_3
 
 ### Learnset
 
@@ -74,3 +78,11 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Haze |
+| Egg Move | Amnesia |
+| Egg Move | Dig |
+| Egg Move | Calm Mind |
+| Egg Move | Knock Off |
+

@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Water, Rock | 30 | 80 | 90 | 55 | 45 | 55 |
+| - | Rock, Water | 30 | 80 | 90 | 55 | 45 | 55 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Weak Armor, Battle Armor, Swift Swim |
+| - | Swift Swim, Battle Armor, Weak Armor |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 40 | Kabutops |
+
+### Egg Groups
+
+Water_1, Water_3
 
 ### Learnset
 

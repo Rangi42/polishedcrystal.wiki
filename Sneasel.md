@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Keen Eye, Pickpocket, Inner Focus |
+| - | Inner Focus, Keen Eye, Pickpocket |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Razor Claw | Weavile | Evening/Night |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

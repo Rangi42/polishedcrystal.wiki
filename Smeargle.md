@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Moody, Technician, Own Tempo |
+| - | Own Tempo, Technician, Moody |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

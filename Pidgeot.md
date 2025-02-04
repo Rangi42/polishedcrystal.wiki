@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | No Guard, Tangled Feet, Keen Eye |
+| - | Keen Eye, Tangled Feet, No Guard |
 
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 
@@ -63,3 +67,14 @@
 | TM/HM | Endure |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Peck |
+| Egg Move | Feint Attack |
+| Egg Move | Foresight |
+| Egg Move | Pursuit |
+| Egg Move | Air Slash |
+| Egg Move | Steel Wing |
+| Egg Move | Charm |
+| Egg Move | Extremespeed |
+| Egg Move | Brave Bird |
+

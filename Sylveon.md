@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Cute Charm, Pixilate |
+| Faithful | Cute Charm, Cute Charm, Pixilate |
 | Polished | Cute Charm, Serene Grace, Pixilate |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -68,3 +72,6 @@
 | TM/HM | Skill Swap |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+

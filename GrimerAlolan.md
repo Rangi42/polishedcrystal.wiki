@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Dark, Poison | 80 | 80 | 50 | 40 | 50 | 25 |
+| - | Poison, Dark | 80 | 80 | 50 | 40 | 50 | 25 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Gluttony, Poison Touch, Corrosion |
+| - | Poison Touch, Gluttony, Corrosion |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Level | 38 | Muk | Alolan Form |
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -75,3 +79,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Haze |
+| Egg Move | Lick |
+| Egg Move | Mean Look |
+| Egg Move | Scary Face |
+| Egg Move | Pursuit |
+

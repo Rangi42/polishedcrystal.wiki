@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Flying, Grass | 35 | 35 | 40 | 35 | 55 | 50 |
+| - | Grass, Flying | 35 | 35 | 40 | 35 | 55 | 50 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Infiltrator, Leaf Guard, Chlorophyll |
+| - | Chlorophyll, Leaf Guard, Infiltrator |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 18 | Skiploom |
+
+### Egg Groups
+
+Fairy, Plant
 
 ### Learnset
 

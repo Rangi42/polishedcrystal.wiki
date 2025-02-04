@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Steadfast, Intimidate, Technician |
+| - | Intimidate, Technician, Steadfast |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -73,3 +77,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Bullet Punch |
+| Egg Move | Hi Jump Kick |
+| Egg Move | Mach Punch |
+| Egg Move | Pursuit |
+| Egg Move | Rapid Spin |
+

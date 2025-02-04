@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Flying, Rock | 80 | 105 | 65 | 60 | 75 | 130 |
+| - | Rock, Flying | 80 | 105 | 65 | 60 | 75 | 130 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Tough Claws, Unnerve, Rock Head |
+| - | Rock Head, Unnerve, Tough Claws |
 
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 

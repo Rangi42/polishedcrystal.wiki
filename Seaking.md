@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Lightning Rod, Water Veil, Swift Swim |
+| - | Swift Swim, Water Veil, Lightning Rod |
 
+
+### Egg Groups
+
+Water_2
 
 ### Learnset
 
@@ -71,3 +75,9 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Aqua Tail |
+| Egg Move | Hydro Pump |
+| Egg Move | Psybeam |
+| Egg Move | Quick Attack |
+

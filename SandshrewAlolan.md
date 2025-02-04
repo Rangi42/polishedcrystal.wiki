@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Steel, Ice | 50 | 75 | 90 | 10 | 35 | 40 |
+| - | Ice, Steel | 50 | 75 | 90 | 10 | 35 | 40 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Slush Rush, Snow Cloak |
+| - | Snow Cloak, Snow Cloak, Slush Rush |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Item | Ice Stone | Sandslash | Alolan Form |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -92,3 +96,12 @@
 | TM/HM | Seismic Toss |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Amnesia |
+| Egg Move | Rapid Spin |
+| Egg Move | Safeguard |
+| Egg Move | Reversal |
+| Egg Move | Icicle Crash |
+| Egg Move | Icicle Spear |
+| Egg Move | Night Slash |
+

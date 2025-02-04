@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Unnerve, Limber, Technician |
+| - | Limber, Technician, Unnerve |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -85,3 +89,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Charm |
+| Egg Move | Hypnosis |
+| Egg Move | Amnesia |
+| Egg Move | Leer |
+| Egg Move | Night Slash |
+

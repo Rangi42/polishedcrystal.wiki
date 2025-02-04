@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Leaf Guard, Chlorophyll |
-| Polished | Chlorophyll, Leaf Guard, Natural Cure |
+| Faithful | Leaf Guard, Leaf Guard, Chlorophyll |
+| Polished | Leaf Guard, Natural Cure, Chlorophyll |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -78,3 +82,6 @@
 | TM/HM | Seed Bomb |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Charm |
+

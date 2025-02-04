@@ -1,6 +1,6 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Ho (Oh)](HoOh)&nbsp;&nbsp;[Mewtwo (Armored)](MewtwoArmored)&nbsp;&#8594;
+&#8592;&nbsp;[Ho-Oh](Ho-Oh)&nbsp;&nbsp;[Mewtwo (Armored)](MewtwoArmored)&nbsp;&#8594;
 ## Mewtwo
 
 ### Base Stats
@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Unnerve, Pressure, Insomnia |
+| - | Pressure, Insomnia, Unnerve |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

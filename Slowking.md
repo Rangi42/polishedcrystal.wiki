@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Oblivious, Regenerator, Own Tempo |
+| - | Oblivious, Own Tempo, Regenerator |
 
+
+### Egg Groups
+
+Monster, Water_1
 
 ### Learnset
 

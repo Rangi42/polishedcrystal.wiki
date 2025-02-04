@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Weak Armor, Perish Body |
+| - | Weak Armor, Weak Armor, Perish Body |
 
+
+### Egg Groups
+
+Water_1, Water_3
 
 ### Learnset
 
@@ -84,3 +88,15 @@
 | TM/HM | Rollout |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Barrier |
+| Egg Move | Confuse Ray |
+| Egg Move | Haze |
+| Egg Move | Amnesia |
+| Egg Move | Screech |
+| Egg Move | Rock Slide |
+| Egg Move | Safeguard |
+| Egg Move | Calm Mind |
+| Egg Move | Water Pulse |
+| Egg Move | Icicle Spear |
+

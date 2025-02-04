@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Cute Charm, Magic Guard |
+| - | Cute Charm, Magic Guard, Cute Charm |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Happiness | Anytime | Clefairy |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

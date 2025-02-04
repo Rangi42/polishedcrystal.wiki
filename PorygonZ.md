@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Download, Adaptability, Analytic |
+| - | Adaptability, Download, Analytic |
 
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

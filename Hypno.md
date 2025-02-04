@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Forewarn, Insomnia, Inner Focus |
+| - | Insomnia, Forewarn, Inner Focus |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -84,3 +88,8 @@
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Barrier |
+| Egg Move | Light Screen |
+| Egg Move | Belly Drum |
+

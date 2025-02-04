@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Super Luck, Prankster, Insomnia |
+| - | Insomnia, Super Luck, Prankster |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Dusk Stone | Honchkrow |
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 

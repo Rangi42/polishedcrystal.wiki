@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | No Guard, Guts, Steadfast |
+| - | Guts, No Guard, Steadfast |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 28 | Machoke |
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 

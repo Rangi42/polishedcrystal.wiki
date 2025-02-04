@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Trace, Magic Guard, Synchronize |
+| - | Synchronize, Magic Guard, Trace |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 16 | Kadabra |
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 

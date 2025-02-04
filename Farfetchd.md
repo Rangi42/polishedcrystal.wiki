@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Inner Focus, Defiant, Keen Eye |
+| - | Keen Eye, Inner Focus, Defiant |
 
+
+### Egg Groups
+
+Flying, Ground
 
 ### Learnset
 
@@ -77,3 +81,11 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Foresight |
+| Egg Move | Gust |
+| Egg Move | Quick Attack |
+| Egg Move | Steel Wing |
+| Egg Move | Night Slash |
+| Egg Move | Roost |
+

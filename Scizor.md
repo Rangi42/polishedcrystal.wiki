@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Steel, Bug | 70 | 130 | 100 | 55 | 80 | 65 |
+| - | Bug, Steel | 70 | 130 | 100 | 55 | 80 | 65 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Light Metal, Swarm, Technician |
+| - | Swarm, Technician, Light Metal |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 
@@ -85,3 +89,12 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Baton Pass |
+| Egg Move | Bug Buzz |
+| Egg Move | Reversal |
+| Egg Move | Counter |
+| Egg Move | Safeguard |
+| Egg Move | Light Screen |
+| Egg Move | Night Slash |
+

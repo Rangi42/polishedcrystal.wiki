@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Oblivious, Regenerator, Own Tempo |
+| - | Oblivious, Own Tempo, Regenerator |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 25 | Graveler |
+
+### Egg Groups
+
+Monster, Water_1
 
 ### Learnset
 
@@ -92,3 +96,10 @@
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Belly Drum |
+| Egg Move | Future Sight |
+| Egg Move | Stomp |
+| Egg Move | Safeguard |
+| Egg Move | Zen Headbutt |
+

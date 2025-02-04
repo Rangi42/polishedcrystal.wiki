@@ -7,13 +7,13 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Fairy, Psychic | 20 | 25 | 45 | 70 | 90 | 60 |
+| - | Psychic, Fairy | 20 | 25 | 45 | 70 | 90 | 60 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Filter, Soundproof, Technician |
+| - | Soundproof, Filter, Technician |
 
 ### Evolution Data
 
@@ -22,6 +22,10 @@
 | - | Evolve Location | Ice Path | Mr  Mime | Galarian Form |
 | - | Evolve Level | 30 | Mr  Mime |
 | - | Evolve Item | Ice Stone | Mr  Mime | Galarian Form |
+
+### Egg Groups
+
+None
 
 ### Learnset
 
@@ -84,3 +88,10 @@
 | TM/HM | Swagger |
 | TM/HM | Trick |
 | TM/HM | Trick Room |
+| - | - |
+| Egg Move | Confuse Ray |
+| Egg Move | Future Sight |
+| Egg Move | Hypnosis |
+| Egg Move | Nasty Plot |
+| Egg Move | Trick |
+

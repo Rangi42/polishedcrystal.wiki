@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Serene Grace, Natural Cure |
+| - | Natural Cure, Serene Grace, Natural Cure |
 
+
+### Egg Groups
+
+Fairy
 
 ### Learnset
 
@@ -101,3 +105,6 @@
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Heal Bell |
+

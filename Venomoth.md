@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Poison, Bug | 70 | 65 | 60 | 90 | 75 | 90 |
+| Faithful | Bug, Poison | 70 | 65 | 60 | 90 | 75 | 90 |
 | Polished | - | 70 | 65 | 60 | 115 | 75 | 90 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Wonder Skin, Tinted Lens, Shield Dust |
+| - | Shield Dust, Tinted Lens, Wonder Skin |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 
@@ -75,3 +79,10 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Baton Pass |
+| Egg Move | Healinglight |
+| Egg Move | Screech |
+| Egg Move | Toxic Spikes |
+

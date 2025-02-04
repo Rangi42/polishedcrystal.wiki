@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Quick Feet, Intimidate, Rattled |
+| - | Intimidate, Quick Feet, Rattled |
 
+
+### Egg Groups
+
+Ground, Fairy
 
 ### Learnset
 
@@ -88,3 +92,13 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Feint Attack |
+| Egg Move | Leer |
+| Egg Move | Metronome |
+| Egg Move | Reflect |
+| Egg Move | Crunch |
+| Egg Move | Heal Bell |
+| Egg Move | Lick |
+| Egg Move | Close Combat |
+

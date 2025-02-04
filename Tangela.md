@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Leaf Guard, Chlorophyll, Regenerator |
+| - | Chlorophyll, Leaf Guard, Regenerator |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Move | Ancientpower | Tangrowth |
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 

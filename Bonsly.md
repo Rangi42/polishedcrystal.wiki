@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Rattled, Rock Head, Sturdy |
+| - | Sturdy, Rock Head, Rattled |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Move | Rock Throw | Sudowoodo |
+
+### Egg Groups
+
+None
 
 ### Learnset
 

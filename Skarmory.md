@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sturdy, Weak Armor, Keen Eye |
+| - | Keen Eye, Sturdy, Weak Armor |
 
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 

@@ -13,7 +13,7 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Gluttony, Regenerator, Own Tempo |
+| - | Gluttony, Own Tempo, Regenerator |
 
 ### Evolution Data
 
@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Kings Rock | Slowking | Galarian Form | Anytime |
 | - | Evolve Level | 37 | Slowbro | Galarian Form |
+
+### Egg Groups
+
+Monster, Water_1
 
 ### Learnset
 
@@ -92,3 +96,10 @@
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Belly Drum |
+| Egg Move | Future Sight |
+| Egg Move | Stomp |
+| Egg Move | Safeguard |
+| Egg Move | Zen Headbutt |
+

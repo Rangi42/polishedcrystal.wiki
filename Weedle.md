@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Bug | 40 | 35 | 30 | 20 | 20 | 50 |
+| - | Bug, Poison | 40 | 35 | 30 | 20 | 20 | 50 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Run Away, Shield Dust |
+| - | Shield Dust, Shield Dust, Run Away |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 7 | Kakuna |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

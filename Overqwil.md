@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Swift Swim, Intimidate, Poison Point |
+| - | Poison Point, Swift Swim, Intimidate |
 
+
+### Egg Groups
+
+Water_2
 
 ### Learnset
 

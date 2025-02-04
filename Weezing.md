@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Stench, Neutralizing Gas, Levitate |
+| - | Levitate, Neutralizing Gas, Stench |
 
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
@@ -67,3 +71,9 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Psybeam |
+| Egg Move | Screech |
+| Egg Move | Destiny Bond |
+| Egg Move | Pain Split |
+

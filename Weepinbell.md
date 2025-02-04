@@ -7,19 +7,23 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Poison, Grass | 65 | 90 | 50 | 85 | 45 | 55 |
+| - | Grass, Poison | 65 | 90 | 50 | 85 | 45 | 55 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Gluttony, Chlorophyll |
+| - | Chlorophyll, Chlorophyll, Gluttony |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Leaf Stone | Victreebel |
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 
@@ -70,3 +74,11 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Encore |
+| Egg Move | Leech Life |
+| Egg Move | Swords Dance |
+| Egg Move | Reflect |
+| Egg Move | Healinglight |
+| Egg Move | Power Whip |
+

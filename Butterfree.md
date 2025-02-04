@@ -7,16 +7,20 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Flying, Bug | 60 | 45 | 50 | 90 | 80 | 70 |
-| Polished | Psychic, Bug | 60 | 45 | 50 | 110 | 110 | 80 |
+| Faithful | Bug, Flying | 60 | 45 | 50 | 90 | 80 | 70 |
+| Polished | Bug, Psychic | 60 | 45 | 50 | 110 | 110 | 80 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Tinted Lens, Compound Eyes |
-| Polished | Levitate, Tinted Lens, Compound Eyes |
+| Faithful | Compound Eyes, Compound Eyes, Tinted Lens |
+| Polished | Compound Eyes, Levitate, Tinted Lens |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

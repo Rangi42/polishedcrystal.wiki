@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Ground, Poison | 81 | 102 | 77 | 85 | 75 | 85 |
+| - | Poison, Ground | 81 | 102 | 77 | 85 | 75 | 85 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sheer Force, Poison Point, Rivalry |
+| - | Poison Point, Rivalry, Sheer Force |
 
+
+### Egg Groups
+
+Monster, Ground
 
 ### Learnset
 
@@ -91,3 +95,12 @@
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
+| - | - |
+| Egg Move | Amnesia |
+| Egg Move | Confusion |
+| Egg Move | Disable |
+| Egg Move | Supersonic |
+| Egg Move | Take Down |
+| Egg Move | Calm Mind |
+| Egg Move | Counter |
+

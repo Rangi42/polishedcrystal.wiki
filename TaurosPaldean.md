@@ -7,14 +7,18 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| - | Water, Fighting | 75 | 110 | 105 | 30 | 70 | 100 |
+| - | Fighting, Water | 75 | 110 | 105 | 30 | 70 | 100 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Cud Chew, Intimidate, Anger Point |
+| - | Intimidate, Anger Point, Cud Chew |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

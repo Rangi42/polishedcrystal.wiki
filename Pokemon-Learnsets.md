@@ -658,7 +658,7 @@
 
 [Lugia](Lugia)
 
-[Ho (Oh)](HoOh)
+[Ho-Oh](Ho-Oh)
 
 [Mewtwo](Mewtwo)
 

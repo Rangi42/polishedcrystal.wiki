@@ -13,9 +13,13 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Pressure, Inner Focus |
-| Polished | Flash Fire, Pressure, Inner Focus |
+| Faithful | Pressure, Pressure, Inner Focus |
+| Polished | Pressure, Inner Focus, Flash Fire |
 
+
+### Egg Groups
+
+None
 
 ### Learnset
 

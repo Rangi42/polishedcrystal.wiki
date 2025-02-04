@@ -7,8 +7,8 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Flying, Bug | 86 | 76 | 86 | 116 | 56 | 95 |
-| Polished | Dragon, Bug | - | - | - | - | - | - |
+| Faithful | Bug, Flying | 86 | 76 | 86 | 116 | 56 | 95 |
+| Polished | Bug, Dragon | - | - | - | - | - | - |
 
 ### Abilities
 
@@ -17,6 +17,10 @@
 | Faithful | Speed Boost, Tinted Lens, Frisk |
 | Polished | Speed Boost, Tinted Lens, Levitate |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 
@@ -78,3 +82,8 @@
 | TM/HM | Headbutt |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Feint Attack |
+| Egg Move | Leech Life |
+| Egg Move | Reversal |
+

@@ -13,7 +13,7 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Stench, Neutralizing Gas, Levitate |
+| - | Levitate, Neutralizing Gas, Stench |
 
 ### Evolution Data
 
@@ -21,6 +21,10 @@
 |:--------|:-  |:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Charcoal | Weezing | Galarian Form | Anytime |
 | - | Evolve Level | 35 | Weezing |
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 

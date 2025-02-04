@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Flash Fire, Rock Head, Intimidate |
+| - | Intimidate, Flash Fire, Rock Head |
 
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 
@@ -70,3 +74,14 @@
 | TM/HM | Iron Head |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Double Kick |
+| Egg Move | Fire Spin |
+| Egg Move | Healinglight |
+| Egg Move | Thrash |
+| Egg Move | Crunch |
+| Egg Move | Flare Blitz |
+| Egg Move | Body Slam |
+| Egg Move | Safeguard |
+| Egg Move | Close Combat |
+

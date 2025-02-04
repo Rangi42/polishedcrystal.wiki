@@ -14,7 +14,7 @@
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
 | Faithful | Magnet Pull, Sturdy, Analytic |
-| Polished | Magnet Pull, Analytic, Levitate |
+| Polished | Magnet Pull, Levitate, Analytic |
 
 ### Evolution Data
 
@@ -23,6 +23,10 @@
 | - | Evolve Item | Thunderstone | Magnezone |
 | - | Evolve Location | Magnet Tunnel | Magnezone |
 | - | Evolve Location | Dim Cave | Magnezone |
+
+### Egg Groups
+
+Mineral
 
 ### Learnset
 

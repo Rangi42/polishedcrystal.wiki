@@ -14,8 +14,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Swift Swim, Cloud Nine, Damp |
+| - | Damp, Cloud Nine, Swift Swim |
 
+
+### Egg Groups
+
+Water_1, Ground
 
 ### Learnset
 
@@ -88,3 +92,15 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Confuse Ray |
+| Egg Move | Cross Chop |
+| Egg Move | Encore |
+| Egg Move | Foresight |
+| Egg Move | Future Sight |
+| Egg Move | Hypnosis |
+| Egg Move | Psybeam |
+| Egg Move | Ice Beam |
+| Egg Move | Light Screen |
+| Egg Move | Psychic M |
+

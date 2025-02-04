@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Hustle, Poison Point, Rivalry |
+| - | Poison Point, Rivalry, Hustle |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Moon Stone | Nidoking |
+
+### Egg Groups
+
+Monster, Ground
 
 ### Learnset
 
@@ -76,3 +80,12 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Amnesia |
+| Egg Move | Confusion |
+| Egg Move | Disable |
+| Egg Move | Supersonic |
+| Egg Move | Take Down |
+| Egg Move | Calm Mind |
+| Egg Move | Counter |
+

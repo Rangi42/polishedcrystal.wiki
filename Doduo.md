@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Run Away, Tangled Feet, Early Bird |
+| - | Run Away, Early Bird, Tangled Feet |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 31 | Dodrio |
+
+### Egg Groups
+
+Flying
 
 ### Learnset
 

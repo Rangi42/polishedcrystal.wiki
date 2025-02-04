@@ -8,14 +8,18 @@
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
 | Faithful | Electric | 90 | 75 | 85 | 115 | 90 | 55 |
-| Polished | Dragon, Electric | 95 | 75 | 90 | 125 | 95 | 65 |
+| Polished | Electric, Dragon | 95 | 75 | 90 | 125 | 95 | 65 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Static, Mold Breaker |
+| - | Static, Static, Mold Breaker |
 
+
+### Egg Groups
+
+Monster, Ground
 
 ### Learnset
 
@@ -86,3 +90,13 @@
 | TM/HM | Swagger |
 | TM/HM | Thunderpunch |
 | TM/HM | Zap Cannon |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Reflect |
+| Egg Move | Mud Slap |
+| Egg Move | Screech |
+| Egg Move | Thunderbolt |
+| Egg Move | Take Down |
+| Egg Move | Body Slam |
+| Egg Move | Safeguard |
+

@@ -14,7 +14,7 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Sap Sipper, Intimidate, Frisk |
+| - | Intimidate, Frisk, Sap Sipper |
 
 ### Evolution Data
 
@@ -24,6 +24,10 @@
 | - | Evolve Location | Snowtop Mountain | Wyrdeer |
 | - | Evolve Location | Sinjoh Ruins | Wyrdeer |
 | - | Evolve Location | Mystri Stage | Wyrdeer |
+
+### Egg Groups
+
+Ground
 
 ### Learnset
 

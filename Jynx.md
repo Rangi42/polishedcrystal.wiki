@@ -7,7 +7,7 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Psychic, Ice | 65 | 50 | 35 | 115 | 95 | 95 |
+| Faithful | Ice, Psychic | 65 | 50 | 35 | 115 | 95 | 95 |
 | Polished | - | 70 | 60 | 40 | 120 | 100 | 95 |
 
 ### Abilities
@@ -15,8 +15,12 @@
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
 | Faithful | Oblivious, Forewarn, Dry Skin |
-| Polished | Oblivious, Dry Skin, Filter |
+| Polished | Oblivious, Filter, Dry Skin |
 
+
+### Egg Groups
+
+Humanshape
 
 ### Learnset
 
@@ -89,3 +93,7 @@
 | TM/HM | Trick |
 | TM/HM | Trick Room |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Bulk Up |
+| Egg Move | Nasty Plot |
+

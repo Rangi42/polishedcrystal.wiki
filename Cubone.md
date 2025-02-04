@@ -13,8 +13,8 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Battle Armor, Lightning Rod, Rock Head |
-| Polished | Battle Armor, Rock Head, Cursed Body |
+| Faithful | Rock Head, Lightning Rod, Battle Armor |
+| Polished | Rock Head, Cursed Body, Battle Armor |
 
 ### Evolution Data
 
@@ -22,6 +22,10 @@
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 28 | Marowak |
 | - | Evolve Item | Odd Souvenir | Marowak | Alolan Form |
+
+### Egg Groups
+
+Monster
 
 ### Learnset
 

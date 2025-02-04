@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Poison, Grass | 80 | 105 | 65 | 100 | 70 | 70 |
+| Faithful | Grass, Poison | 80 | 105 | 65 | 100 | 70 | 70 |
 | Polished | - | 80 | 115 | 65 | 110 | 70 | 70 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Gluttony, Chlorophyll |
+| - | Chlorophyll, Chlorophyll, Gluttony |
 
+
+### Egg Groups
+
+Plant
 
 ### Learnset
 
@@ -62,3 +66,11 @@
 | TM/HM | Sleep Talk |
 | TM/HM | Sucker Punch |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Encore |
+| Egg Move | Leech Life |
+| Egg Move | Swords Dance |
+| Egg Move | Reflect |
+| Egg Move | Healinglight |
+| Egg Move | Power Whip |
+

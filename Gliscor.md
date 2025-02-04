@@ -13,8 +13,12 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Poison Heal, Hyper Cutter, Sand Veil |
+| - | Hyper Cutter, Sand Veil, Poison Heal |
 
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 
@@ -88,3 +92,11 @@
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Agility |
+| Egg Move | Baton Pass |
+| Egg Move | Metal Claw |
+| Egg Move | Wing Attack |
+| Egg Move | Counter |
+| Egg Move | Night Slash |
+

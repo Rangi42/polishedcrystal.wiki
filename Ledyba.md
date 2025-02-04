@@ -7,20 +7,24 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Flying, Bug | 40 | 20 | 30 | 40 | 80 | 55 |
+| Faithful | Bug, Flying | 40 | 20 | 30 | 40 | 80 | 55 |
 | Polished | - | 40 | 40 | 30 | 20 | 80 | 55 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Rattled, Swarm, Early Bird |
+| - | Swarm, Early Bird, Rattled |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 18 | Ledian |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

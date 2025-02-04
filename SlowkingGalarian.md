@@ -7,15 +7,19 @@
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Psychic, Poison | 95 | 65 | 80 | 110 | 110 | 30 |
+| Faithful | Poison, Psychic | 95 | 65 | 80 | 110 | 110 | 30 |
 | Polished | - | 95 | 65 | 80 | 110 | 120 | 30 |
 
 ### Abilities
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Gluttony, Regenerator, Own Tempo |
+| - | Gluttony, Own Tempo, Regenerator |
 
+
+### Egg Groups
+
+Monster, Water_1
 
 ### Learnset
 
@@ -103,3 +107,10 @@
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Belly Drum |
+| Egg Move | Future Sight |
+| Egg Move | Stomp |
+| Egg Move | Safeguard |
+| Egg Move | Zen Headbutt |
+

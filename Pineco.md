@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Overcoat, Sturdy |
+| - | Sturdy, Sturdy, Overcoat |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Level | 31 | Forretress |
+
+### Egg Groups
+
+Bug
 
 ### Learnset
 

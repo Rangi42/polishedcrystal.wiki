@@ -13,13 +13,17 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| - | Levitate |
+| - | Levitate, Levitate, Levitate |
 
 ### Evolution Data
 
 | Version | Type | Method | Evolution |
 |:--------|:-  |:-  |:-  |
 | - | Evolve Item | Dusk Stone | Mismagius |
+
+### Egg Groups
+
+Indeterminate
 
 ### Learnset
 
