@@ -107,12 +107,13 @@ Call Elm in-game for Evolution info. Here are some notable points:
   - A few evolve by levelling up with the related held item, e.g. Galarian Weezing and Kleavor.
   - A few use the same method as their Kanto/Johto counterpart, e.g. Alolan Meowth and Galarian Slowpoke.
   - The Strange Souvenir (named `Odd Souvenir` in-game) is now an Evolution item for *branch* Evolutions of Alola.
+  - As a parity measure, Hisuian Typhlosion can't be obtained by Evolution.
+  - Bloodmoon Ursaluna is obtainable by Evolution with a certain requirement.
 - Due to the [move-database restriction](#moves), move-based Evolutions may assign another move, or even use another method.
   - Dunsparce and Hisuian Qwilfish: level-up
   - Stantler: location
   - Mime Jr.: level-up for Kanto; location/stone for Galar
 - In the Regular version, Flaaffy now evolves into Ampharos at Lv. 36 instead of 30.
-- Ursaring may now evolve to Bloodmoon Ursaluna with a certain requirement.
 
 
 ### Roamers
