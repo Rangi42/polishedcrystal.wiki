@@ -14,16 +14,18 @@ This is a community-driven wiki for Polished Crystal — by players, for players
 
 *Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- ***Read the [release](../releases) page***. As of Feb. 2025, the latest official build is **`v3.1.x`**, tagged at `Latest` on GitHub.
+- ***Read the [release](../releases) page***. As of Feb. 2025, the latest official build is **`v3.1.x`**, tagged as `Latest` on GitHub.
   - You can run a full playthrough in `v3.1.x`.
+    - [Known issues](../issues) and a few new side-quest things are [[work in progress|Contributing]].
   - `polishedcrystal-3.1.x.gbc` is the main `regular` version, which includes [[modifications]] on moves and Pokémon.
   - `polishedcrystal-faithful-3.1.x.gbc` is the alternative `faithful` version, which omits some non-canon changes.
-  - Do NOT play the debug build (`polishedcrystal-debug`) unless you're testing for the devs.
+  - Avoid playing the debug build (`polishedcrystal-debug`) unless you're testing for the devs.
 - The upgrade of your save file from `v3.0.0-beta` or `v3.0.0` (previously `9bit`) is available by the [Polished Crystal Save Patcher](https://github.com/fellowship-of-the-roms/polished-save-patcher). Back up your save before patching, and follow the patcher's instructions.
-- `v2.2.0`, which was finished in Sept. 2016 (and tagged later in 2017 as such), is obsolete and out of support; the upgrade of `v2.2.0` saves is NOT available.
-- Cheating is NOT officially supported. Asking the devs for cheatcodes is disallowed. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
-  - Cheatcodes for the vanilla would NEVER work for Polished because of the different data structure. In other words, *if you use vanilla codes on Polished, you almost certainly mess up your game/save*, RIP 🪦 
-  - The game may update the data structure time after time and therefore has NO cheatcode lists.
+- `v2.2.0`, which was finished in Sept. 2016 (and tagged later in 2017 as such), is obsolete and out of support; the upgrade of `v2.2.0` saves is unavailable.
+- Cheating isn't officially supported. Asking the devs for cheat codes is disallowed. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
+  - Applying cheat codes for the vanilla to this game would not only be ineffective but also detrimental because of the different data structure. In other words, *if you use vanilla codes on Polished, you almost certainly mess up your game/save*, RIP 🪦 
+  - The game may update the data structure time after time and therefore can't have cheat-code lists. Refrain from mindlessly follow cheat codes shared a while ago. Consider learning and performing hex-editing, or looking for code experts in the Discord chat.
+- Asking the devs for the estimated time of arrival (ETA) is also disallowed. (That's a general rule in the fan-game community; fan games don't revolve around schedules or deadlines.) Follow the `#development` channel in the Discord server.
 
 ### Info for Testers
 
