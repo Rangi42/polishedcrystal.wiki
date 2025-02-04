@@ -1,67 +1,138 @@
-A number of modifications have been made to [Pokémon stats](#Pokémon-stats), [moves](#moves), and [species availability](#species-availability) due to storage space. Some changes are exclusive to the Modified version of Polished Crystal while the others apply to both the Faithful and Modified versions.
+As shown in the official [README](../blob/master/README.md) and [FAQ](../blob/master/FAQ.md), Polished Crystal contains a wide variety of modifications on [Pokémon stats](#Pokémon-stats), [moves](#moves), [species availability](#species-availability), and so on. Some changes are exclusive to the Regular version while the others apply to both Regular and Faithful.
 
-- Moves and Pokémon types are updated to match Gen. VI, VII and VIII with a few more changes on top of that in the Modified version.
-- Pokémon species and moves are both limited to one byte (or 8 bits) each: 254 species and 255 moves.
-  - #0 (`$00`) and #255 (`$ff`) are special cases and normally unavailable, but the game has enabled the latter to serve as the Egg and Struggle, respectively.
-  - The "9-bit species" project is [planned](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back), and a "10-bit move" project has been suggested; these will take time.
-    - The [`9bit` branch](../tree/9bit) has begun for the former with adding back the replaced species.
-- See also [the list of "Faithful" conditionals in the code](../search?q=DEF+FAITHFUL) (via GitHub's search).
+*See also: the list of [`Faithful` conditionals](../search?q=DEF+FAITHFUL) in the code (via GitHub's search)*
+
+The basic data and mechanics to which this game applies additioanl changes is essentially up to date (Gen. VI–IX). Due to its modernization principles, it assumes you're familiar with canon features in the recent titles. Learning them on other websites (e.g. Serebii, Smogon, Bulbapedia) may be crucial.
+
+Polished Crystal sometimes runs ahead of the canon: e.g. it implemented the Defense buff on Ice-type Pokémon in Hail before Gen. IX did that in Snow.
 
 
 ## Contents
 
-- [Pokémon Stats](#Pokémon-stats)
-- [Moves](#moves)
-- [Battle Mechanics](#battle-mechanics)
+- [Contents](#contents)
+- [General Mechanics](#general-mechanics)
+- [Pokémon Stats](#pokémon-stats)
+  - [Hidden Abilities](#hidden-abilities)
+  - [Custom Shiny Coloration](#custom-shiny-coloration)
+  - [Caught Ball](#caught-ball)
 - [Species Availability](#species-availability)
-- [Overworld Effects](#overworld-effects)
-- [Other Game Mechanics](#other-game-mechanics)
-- [Trivia](#trivia)
+  - [Wild Encounters](#wild-encounters)
+  - [Forms](#forms)
+  - [Evolutions](#evolutions)
+  - [Roamers](#roamers)
+- [Moves](#moves)
+  - [Explicit Mergers and Renames](#explicit-mergers-and-renames)
+  - [Common Learnset Consolidations](#common-learnset-consolidations)
+  - [Later Generation Moves](#later-generation-moves)
+  - [Move Stat Changes](#move-stat-changes)
+    - [All Versions](#all-versions)
+    - [Regular](#regular)
+  - [Easter Eggs](#easter-eggs)
+
+
+## General Mechanics
+
+- [[IVs and EVs]] / [[Friendship]] / [[Breeding]]
+- Revamped Pokédex and PC storage
+- [[Utilities]], e.g. Bill's grandpa now living in Goldenrod instead of Route 25 for earlier access to Evolution stones.
+- Time of day now has Evening for the third section, between Day and Night: 5 am - 9 am - 5 pm - 9 pm - 5 am. ([`misc_constants.asm`](../blob/master/constants/misc_constants.asm))
+- The Shiny icon is now a star as it was from FR/LG to LGP/E. It'll be yellow as in FR/LG when its color is available.
+- The Masuda method of Shiny breeding is now triggered by a pair of Pokémon of different OTIDs. ([[Breeding]])
+- The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor. While the Abilities don't stack with each other, they do with the Oval Charm.
+- In the Regular version, the Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item\* as do Compound Eyes and Super Luck. The item and the Abilities don't stack with each other.
+
+\* The boost by the Amulet Coin was implemented ahead of the Abilities; it has remained effective.
 
 
 ## Pokémon Stats
 
-The base stats have been updated to match later Gens. The Modified version has additional stat increases to make Pokémon such as Kantonian Farfetch'd more viable.
+*Main database: the [`base_stats`](../tree/master/data/pokemon/base_stats) directory*
 
-- Full table of each Pokemon's [[types, stats and Abilities|Pokemon Types, Stats, and Abilities]]
-- Full list in the code at the [`base_stats` directory](../tree/master/data/pokemon/base_stats)
+Refer to the in-game Pokédex.\* The Regular version features numerous enhancements on stats: base stat buffs, non-canon assignments of types and Abilities including Mega-based ones, and so on. [Canon base-stat changes](https://bulbapedia.bulbagarden.net/wiki/Base_stats#Changes) are still applied to Faithful.
+
+\* The handy table of [[types, stats and Abilities by Pokémon|Pokemon Types, Stats, and Abilities]] is currently out of date; updates are in progress.
 
 
 ### Hidden Abilities
 
-Pokémon can have a Hidden Ability.
-
-↪️ [[Hidden Abilities]]
+Pokémon can have a [[Hidden Ability|Hidden Abilities]]. The Ability Patch is available as a [[battle facility|battle facilities]] reward, and there are several more ways of Hidden Ability access.
 
 
 ### Custom Shiny Coloration
 
-*Not to be confused with the `IVs vary color` option for the [[IVs|IVs and EVs#IVs]]*
+*Not to be confused with the [[IV-based|IVs and EVs#IVs]] the `Color variation` option*
 
-The game has given some Shiny Pokémon new color: blue Pikachu, sky-blue Dragonite, and more.
+Some Shiny Pokémon gets new color: blue Pikachu, sky-blue Dragonite, and more.
 
-The Red Gyarados in the Lake of Rage is now a [[special form|Regional Forms]] instead of Shiny Pokémon. Shiny Gyarados is now gold as is its pre-evolution, while "Shiny Red Gyarados" remains red.
+Red Gyarados in the Lake of Rage is now a [special form](#forms) instead of Shiny Pokémon. Shiny Gyarados is now gold as is its pre-Evolution, while "Shiny Red Gyarados" remains red.
 
 
 ### Caught Ball
 
-The Poké Balls now have `Use` option in the item menu to change the ball of a Pokémon in your party. The old ball will be discarded. Enjoy your fashion any time!
+Balls now have `Use` option in the item menu to change the ball of a Pokémon in your party. The old ball will be discarded. Enjoy your fashion any time!
+
+
+## Species Availability
+
+Thanks to the Pokédex expansion, Polished Crystal contains 289 species PLUS [[regional forms]] and cosmetic variants, all of whom can be caught in the game. Some Pokémon like Houndour, Murkrow, and Misdreavus are no longer exclusive to Kanto and can be found at sensible locations in Johto. More fully-evolved Pokémon can appear in the wild, such as Steelix.
+
+The Pokédex before the expansion has been archived in [[8-bit Pokédex]].
+
+
+### Wild Encounters
+
+*Main database: the [`wild`](../tree/master/data/wild) directory*
+
+See [[wild encounters]] to learn how to understand the main database. [Evening](#general-mechanics) has a 60% chance of giving Day wild encounters and 40% of Night. ([`wildmons.asm`](../blob/master/engine/overworld/wildmons.asm))
+
+
+### Forms
+
+- [[Regional forms]] of the species pertaining to Gen. I–II appear in this game: Alolan, Galarian, Hisuian, and Paldean, as well as Kitakami.
+  - Paradox Pokémon are NOT planned.
+- There are cosmetic variants like Arbok with different belly patterns, Magikarp with [Magikarp Jump](https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon:_Magikarp_Jump)-based patterns, and more. Some may have a special role in the story, such as Red Gyarados and [Spiky-eared Pichu](https://bulbapedia.bulbagarden.net/wiki/Spiky-eared_Pichu).
+
+
+### Evolutions
+
+*Main database: [`evos_attacks.asm`](../blob/master/data/pokemon/evos_attacks.asm)*
+
+Call Elm in-game for Evolution info. Here are some notable points:
+- The Linking Cord appears in the game. Standard trade Evolutions now require it, instead of Link Trade.
+- Item trade Evolutions don't need the Linking Cord; they evolve by levelling up while holding the required item.
+- Location-based Evolutions occur; most (but *not all*) cases allow stone-based Evolution as a second method.
+- All Eeveelutions now accept the corresponding Evolution stone. Espeon and Umbreon retains the Friendship method, while Sylveon doesn't.
+- Region-based Evolutions vary in methods:
+  - Many retains the original requirement, e.g. Alolan Sandslash.
+  - A few evolve by levelling up with the related held item, e.g. Galarian Weezing and Kleavor.
+  - A few use the same method as their Kanto/Johto counterpart, e.g. Alolan Meowth and Galarian Slowpoke.
+  - The Strange Souvenir (named `Odd Souvenir` in-game) is now an Evolution item for *branch* Evolutions of Alola.
+- Due to the [move-database restriction](#moves), move-based Evolutions may assign another move, or even use another method.
+  - Dunsparce and Hisuian Qwilfish: level-up
+  - Stantler: location
+  - Mime Jr.: level-up for Kanto; location/stone for Galar
+- In the Regular version, Flaaffy now evolves into Ampharos at Lv. 36 instead of 30.
+- Ursaring may now evolve to Bloodmoon Ursaluna with a certain requirement.
+
+
+### Roamers
+
+Entei and Raikou [[roam|Roaming Pokemon]] and, as in later Generations, if they faint uncaught they'll reappear when you enter the Hall of Fame. This game also allows you to release the caught ones to make them reappear in that way, which serves as a re-roll.
 
 
 ## Moves
 
-- Full list at [`moves.asm`](../blob/master/data/moves/moves.asm)
-- Full list of the [[learnsets|Pokemon Learnsets]]
-- [The move list table by attributes](https://cdn.discordapp.com/attachments/332698009060114434/754778965410971729/moves.png?ex=664f92b0&is=664e4130&hm=f835c412cfe73625549b4e8499e2abf42aa675222f57afcad4e70aee717d16fd&)
+*Main database: [`moves.asm`](../blob/master/data/moves/moves.asm)*
 
-Due to the 255-move limits, about 30% of the moves have been replaced and a few merged together.
+The move database hasn't been expanded yet, limiting its size to 254.\* About 30% of the moves in vanilla have been replaced with the ones from later Generations, and a few merged together. Some newer moves have their name shortened due to the character limit, e.g. Dazzling Gleam >> `DazzlinGleam`. ([`name.asm`](../blob/master/data/moves/names.asm))
 
-Some of the new moves have their name shortened due to the character limits ([`name.asm`](../blob/master/data/moves/names.asm)), e.g. Dazzling Gleam >> `DazzlinGleam`.
+See also:
+- The [[learnset|Pokemon Learnsets]] page
+- The [move chart by attributes](https://discord.com/channels/332698009060114434/332698009060114434/754778965691859005) (on Discord)
 
+Some older moves have also received animation updates.
 
-### Effect Changes
-
-- Conversion can now pick a move to copy the type from. This is because the moveslots are swappable.
+\* It's usually 253 in the 8-bit structure as #0 and #255 (`$00, $FF`) are reserved for special cases, but Polished Crystal uses a trick allocating Struggle to #255, saving one slot. Move database expansion to 10 bits has been suggested; it's a long way to go.
 
 
 ### Explicit Mergers and Renames
@@ -82,30 +153,30 @@ In addition, Healing Light's healing amount is now independent from the time of 
 
 ### Common Learnset Consolidations
 
-The 255-move limits result in many changes on the learnsets, which are based on Gen. VII. There are some implicit mergers on top of the explicit four. Below are common replacements, though they aren't universal due to the balancing:
+The structural limit results in many changes on the modern learnsets. There are some implicit mergers on top of the explicit four. Below are common replacements, though they aren't universal due to the balancing:
 
-- Pound &#8594; Tackle
-- Tail Whip &#8594; Leer
-- Bind, Constrict &#8594; Wrap
-- Sand Attack &#8594; Mud-Slap
-- Detect &#8594; Protect
-- Spider Web &#8594; Mean Look
-- Flail &#8594; Reversal
-- Heal Pulse, Aqua Ring, etc &#8594; Recover and similar
-- Superpower, Hammer Arm &#8594; Close Combat
-- Jump Kick &#8594; High Jump Kick
+- Pound → Tackle
+- Tail Whip → Leer
+- Bind, Constrict → Wrap
+- Sand Attack → Mud-Slap
+- Detect → Protect
+- Spider Web → Mean Look
+- Flail → Reversal
+- Heal Pulse, Aqua Ring, etc → Recover and similar
+- Superpower, Hammer Arm → Close Combat
+- Jump Kick → High Jump Kick
 
 
-### Later Gen. Moves
+### Later Generation Moves
 
-Newer moves have replaced older ones. These apply to both the Modified and Faithful version, barring Brick Break.
+Newer moves have replaced older ones. These apply to both Regular and Faithful, barring Brick Break.
 
 |   # | Old           | New             |
 |----:|---------------|-----------------|
 |   1 | Pound         | Acrobatics      |
 |   4 | Comet Punch   | Aereal Ace      |
 |   5 | Mega Punch    | Dragon Claw     |
-|  11 | Vicegrip      | X-Scissor       |
+|  11 | Vice Grip     | X-Scissor       |
 |  12 | Guillotine    | Night Slash     |
 |  13 | Razor Wind    | Air Slash       |
 |  18 | Whirlwind     | Sucker Punch    |
@@ -128,7 +199,7 @@ Newer moves have replaced older ones. These apply to both the Modified and Faith
 | 110 | (Withdraw)    | Aqua Tail       |
 | 117 | Bide          | Flash Cannon    |
 | 119 | Mirror Move   | Scald           |
-| 120 | Selfdestruct  | Trick Room      |
+| 120 | Self-Destruct | Trick Room      |
 | 121 | Egg Bomb      | Skill Swap      |
 | 123 | Smog          | Gunk Shot       |
 | 124 | Sludge        | Venoshock       |
@@ -154,7 +225,7 @@ Newer moves have replaced older ones. These apply to both the Modified and Faith
 | 172 | Flame Wheel   | Flame Charge    |
 | 173 | Snore         | Hyper Voice     |
 | 175 | Flail         | Gyro Ball       |
-| 176 | Conversion2   | Energy Ball     |
+| 176 | Conversion 2  | Energy Ball     |
 | 178 | Cotton Spore  | Seed Bomb       |
 | 180 | Spite         | Astonish        |
 | 181 | Powder Snow   | Ice Shard       |
@@ -178,97 +249,43 @@ Newer moves have replaced older ones. These apply to both the Modified and Faith
 | 254 | ---           | Disarming Voice |
 | 255 | ---           | (Struggle)      |
 
-\* *Only on Modified*
+\* *Only on Regular*
 
 
-### Move Changes on Modified
+### Move Stat Changes
 
-Canon updates from newer Generations are excluded here.
+#### All Versions
 
-|   # | Move           | Mods                                                                             |
-|----:|----------------|----------------------------------------------------------------------------------|
-|  15 | Cut            | BP: 50 &#8594; 60 <br> Type: Normal &#8594; Steel <br> Acc.: 95% &#8594; 100%    |
-|  19 | Fly            | Acc. : 95% &#8594; 100%                                                          |
-|  36 | Take Down      | Acc.: 85% &#8594; 100% <br> PP: 20 &#8594; 15                                    |
-|  47 | Sing           | Acc.: 55% &#8594; 75%                                                            |
-|  48 | Supersonic     | Acc.: 55% &#8594; 65%                                                            |
-|  70 | Strength       | Type: Normal &#8594; Fighting                                                    |
-|  83 | Fire Spin      | BP: 35 &#8594; 40 <br> Acc.: 85% &#8594; 90%                                     |
-|  91 | Dig            | BP: 80 &#8594; 90                                                                |
-| 118 | Metronome      | Type: Normal &#8594; ??? <br> PP: 10 &#8594; 20                                  |
-| 152 | Crabhammer     | Acc.: 90% &#8594; 95%                                                            |
-| 154 | *Fury Strikes* | BP: 18 &#8594; 20 <br> Acc.: 80% &#8594; 85%                                     |
-| 190 | Octazooka      | BP: 65 &#8594; 75 <br> Acc.: 85% &#8594; 95% <br> Effect chance: 50% &#8594; 30% |
-| 220 | Pain Split     | Type: Normal &#8594; Ghost                                                       |
-| 229 | Rapid Spin     | PP: 40 &#8594; 20                                                                |
-| 237 | Hidden Power   | Type: Normal &#8594; ??? <br> Can become Fairy type <br> BP: 60 &#8594; 70       |
-| 250 | Whirlpool      | BP: 35 &#8594; 40 <br> Acc.: 85% &#8594; 90%                                     |
-| 255 | Struggle       | Type: Normal &#8594; ???                                                         |
+Canon updates from newer Generations are omitted here.
 
+|    # | Move           | Changes                                  |
+| ---: | -------------- | ---------------------------------------- |
+|  160 | Conversion     | Now selects a move to copy the type from |
+|  255 | Struggle       | Type: Normal → ???                       |
 
-## Battle Mechanics
+#### Regular
 
-- Only on Modified, the Hail weather now boosts Ice-type Pokémon's Defense.
-
-
-## Species Availability
-
-The entire Pokédex of 254 Pokémon can be caught in one game. Some Pokémon like Houndour, Murkrow, and Misdreavus are no longer exclusive to Kanto and can be found at sensible locations in Johto. A few Pokémon have been removed due to storage limits, but the planned [9-bit species project](../blob/master/FAQ.md#i-want-the-missing-pok%C3%A9mon-back) will make room for all the original Pokémon.
-
-
-### Wild Encounters
-
-- Full list of wild encounters in the code at [`wild` directory](../tree/master/data/wild)
-- [Evening](#other-game-mechanics) has a 60% chance of giving Day wild encounters and 40% of Night. ([`wildmons.asm`](../blob/master/engine/overworld/wildmons.asm))
+|    # | Move           | Changes                                                        |
+| ---: | -------------- | -------------------------------------------------------------- |
+|   15 | Cut            | BP: 50 → 60 <br> Type: Normal → Steel <br> Acc.: 95% → 100%    |
+|   19 | Fly            | Acc. : 95% → 100%                                              |
+|   36 | Take Down      | Acc.: 85% → 100% <br> PP: 20 → 15                              |
+|   47 | Sing           | Acc.: 55% → 75%                                                |
+|   48 | Supersonic     | Acc.: 55% → 65%                                                |
+|   70 | Strength       | Type: Normal → Fighting                                        |
+|   83 | Fire Spin      | BP: 35 → 40 <br> Acc.: 85% → 90%                               |
+|   91 | Dig            | BP: 80 → 90                                                    |
+|  118 | Metronome      | Type: Normal → ??? <br> PP: 10 → 20                            |
+|  119 | Scald          | BP: 80 → 70                                                    |
+|  152 | Crabhammer     | Acc.: 90% → 95%                                                |
+|  154 | *Fury Strikes* | BP: 18 → 20 <br> Acc.: 80% → 85%                               |
+|  190 | Octazooka      | BP: 65 → 75 <br> Acc.: 85% → 95% <br> Effect chance: 50% → 30% |
+|  220 | Pain Split     | Type: Normal → Ghost                                           |
+|  229 | Rapid Spin     | PP: 40 → 20                                                    |
+|  237 | Hidden Power   | Type: Normal → ??? <br> Can become Fairy type <br> BP: 60 → 70 |
+|  250 | Whirlpool      | BP: 35 → 40 <br> Acc.: 85% → 90%                               |
 
 
-### Pokédex Changes
+### Easter Eggs
 
-- Added: Leafeon, Glaceon, Sylveon, Togekiss, Weavile, Honchkrow, Mismagius, Electivire, Magmortar, Magnezone, Tangrowth, Rhyperior, Porygon-Z, Yanmega, Gliscor, Mamoswine, and Munchlax.
-- Removed: Spearow, Fearow, Lickitung, Goldeen, Seaking, Hoppip, Skiploom, Jumpluff, Aipom, Stantler, Cleffa, Igglybuff, Smoochum, and Delibird.
-
-↪️ [[8-bit Pokédex]]
-
-
-### Forms
-
-Alolan and Galarian forms exist in the game. Some are currently in the process of being added, so they cannot be obtained yet.
-
-↪️ [[Regional Forms]]
-
-
-### Evolutions
-
-- New evolution methods work, like Eevee evolving into Glaceon near Ice Rock, or Yanma evolving into Yanmega when knowing AncientPower.
-- Item-trade evolutions (like Seadra holding a Dragon Scale) now evolve by leveling up while holding the item.
-- Machoke, Graveler (both Forms), Haunter, and Kadabra now evolve by [having 50 EVs](../blob/master/constants/pokemon_data_constants.asm#L258) in Attack, Defense, Speed, and Special Attack, respectively.
-- Magneton evolves into Magnezone near the Lodestone in Rock Tunnel.
-- Only on Modified, Flaaffy evolves into Ampharos at Lv. 36 instead of 30.
-
-↪️ [`evos_attacks.asm`](../blob/master/data/pokemon/evos_attacks.asm)
-
-
-### Roamers
-
-Entei and Raikou roam and, as in later Generations, if they faint uncaught they'll reappear when you beat the Champion. Polished Crystal also allows you to release the caught ones to make them reappear in that way, which serves as a re-roll.
-
-
-## Overworld Effects
-
-- The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor. While the Abilities don't stack with each other, they do with the Oval Charm.
-- Only on Modified, an Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item as does Compound Eyes. The two don't stack with each other.
-
-
-## Other Game Mechanics
-
-- [[IVs and EVs]]
-- [[Utilities]], e.g. Bill's grandpa now living in Goldenrod instead of Route 25 for earlier access to Evolution stones
-- Time of day now has Evening for the third section, between Day and Night: 5 am - 9 am - 5 pm - 9 pm - 5 am ([`misc_constants.asm`](../blob/master/constants/misc_constants.asm))
-- The Shiny icon is now a star as it was from FR/LG to LGP/E. It'll be yellow as in FR/LG when its color is available.
-- The Masuda method of Shiny breeding is now triggered by a pair of Pokémon of different OTIDs. ([`daycare.asm`](../blob/master/engine/events/daycare.asm))
-
-
-## Trivia
-
-- The additional effect of the Amulet Coin on Modified was implemented ahead of the Abilities and remains effective.
-- Among the learnset mods, [[Eevee]] has taken a Tutor move that its evolutions can't be taught, namely Earth Power; it was a "Prism Tutor move" for Eevee.
+- [[Eevee]] can learn Earth Power from the Tutor, while its Evolutions can't. This is an intentional behavior, inspired by "Prism Tutor move".
