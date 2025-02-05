@@ -41,7 +41,7 @@ None
 | 29 | Rock Slide |
 | 33 | Counter |
 | 36 | Sucker Punch |
-| 40 | Double Edge |
+| 40 | Double-Edge |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Calm Mind |

@@ -43,7 +43,7 @@ Ground
 | 1 | Growl |
 | 1 | Tackle |
 | 1 | Leer |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Double Kick |
 | 10 | Swift |
 | 13 | Quick Attack |
@@ -53,7 +53,7 @@ Ground
 | 25 | Take Down |
 | 29 | Charm |
 | 33 | Baton Pass |
-| 37 | Double Edge |
+| 37 | Double-Edge |
 | 41 | Growth |
 | 45 | Reversal |
 | - | - |

@@ -40,7 +40,7 @@ Bug
 | 37 | Leech Life |
 | 41 | Zen Headbutt |
 | 47 | Baton Pass |
-| 55 | Psychic M |
+| 55 | Psychic |
 | 59 | Bug Buzz |
 | - | - |
 | TM/HM | Curse |

@@ -40,7 +40,7 @@ Bug
 | 36 | Explosion |
 | 42 | Reflect |
 | 46 | Gyro Ball |
-| 50 | Double Edge |
+| 50 | Double-Edge |
 | 56 | Zap Cannon |
 | 60 | Iron Head |
 | - | - |

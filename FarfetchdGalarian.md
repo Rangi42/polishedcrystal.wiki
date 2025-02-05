@@ -30,7 +30,7 @@ Flying, Ground
 | Level | Move |
 |--------|-------|
 | 1 | Peck |
-| 1 | Mud Slap |
+| 1 | Mud-Slap |
 | 5 | Leer |
 | 10 | Quick Attack |
 | 15 | Rock Smash (Faithful) |

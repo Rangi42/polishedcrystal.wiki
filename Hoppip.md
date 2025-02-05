@@ -44,7 +44,7 @@ Fairy, Plant
 | 28 | Acrobatics |
 | 31 | Encore |
 | 34 | Agility |
-| 37 | U Turn |
+| 37 | U-turn |
 | 40 | Amnesia |
 | 43 | Giga Drain |
 | 46 | Dazzlingleam |

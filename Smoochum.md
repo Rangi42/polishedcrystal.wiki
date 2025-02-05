@@ -39,7 +39,7 @@ None
 | 20 | Sing |
 | 24 | Mean Look |
 | 28 | Ice Punch |
-| 32 | Psychic M |
+| 32 | Psychic |
 | 36 | Sweet Kiss |
 | 40 | Nasty Plot |
 | 44 | Perish Song |

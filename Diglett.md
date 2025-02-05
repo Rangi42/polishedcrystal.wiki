@@ -29,7 +29,7 @@ Ground
 
 | Level | Move |
 |--------|-------|
-| 1 | Mud Slap |
+| 1 | Mud-Slap |
 | 1 | Scratch |
 | 1 | Charm |
 | 4 | Growl |

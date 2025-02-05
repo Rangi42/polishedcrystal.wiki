@@ -28,7 +28,7 @@ Flying, Ground
 | 1 | Poison Jab |
 | 1 | Baton Pass |
 | 1 | Peck |
-| 1 | Mud Slap |
+| 1 | Mud-Slap |
 | 1 | Leer |
 | 7 | Fury Strikes |
 | 9 | Aerial Ace |

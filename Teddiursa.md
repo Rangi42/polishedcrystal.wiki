@@ -44,7 +44,7 @@ Ground
 | 43 | Crunch |
 | 50 | Thrash |
 | 57 | Close Combat |
-| 64 | Double Edge |
+| 64 | Double-Edge |
 | - | - |
 | TM/HM | Dynamicpunch |
 | TM/HM | Curse |

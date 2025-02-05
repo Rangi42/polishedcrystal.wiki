@@ -43,7 +43,7 @@ Bug
 | 29 | Agility |
 | 33 | Bug Buzz |
 | 36 | Air Slash |
-| 40 | Double Edge |
+| 40 | Double-Edge |
 | - | - |
 | TM/HM | Dynamicpunch |
 | TM/HM | Curse |

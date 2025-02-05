@@ -29,7 +29,7 @@ Ground
 | 1 | Tackle |
 | 1 | Leer |
 | 1 | Icy Wind |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Double Kick |
 | 13 | Quick Attack |
 | 17 | Bite |
@@ -38,7 +38,7 @@ Ground
 | 29 | Barrier |
 | 33 | Mirror Coat |
 | 37 | Ice Beam |
-| 41 | Double Edge |
+| 41 | Double-Edge |
 | 45 | Blizzard |
 | - | - |
 | TM/HM | Curse |

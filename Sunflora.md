@@ -41,7 +41,7 @@ Plant
 | 31 | Earth Power (Faithful) |
 | 31 | Flamethrower (Polished) |
 | 34 | Solar Beam |
-| 37 | Double Edge |
+| 37 | Double-Edge |
 | 40 | Sunny Day |
 | 43 | Seed Bomb |
 | 50 | Fire Blast (Polished) |

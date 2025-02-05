@@ -37,7 +37,7 @@ Monster, Water_1
 | 32 | Zen Headbutt |
 | 36 | Safeguard |
 | 43 | Amnesia |
-| 49 | Psychic M |
+| 49 | Psychic |
 | 55 | Rain Dance |
 | 62 | Belly Drum |
 | 68 | Recover |

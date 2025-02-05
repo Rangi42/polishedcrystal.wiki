@@ -44,7 +44,7 @@ Humanshape
 | 36 | Mirror Coat |
 | 40 | Sucker Punch |
 | 44 | Ice Beam |
-| 48 | Psychic M |
+| 48 | Psychic |
 | 52 | Confuse Ray |
 | - | - |
 | TM/HM | Dynamicpunch |

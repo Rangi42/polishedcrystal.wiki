@@ -28,7 +28,7 @@ Monster, Ground
 | 1 | Outrage |
 | 1 | Poison Jab |
 | 1 | Tackle |
-| 1 | Mud Slap |
+| 1 | Mud-Slap |
 | 1 | Leer |
 | 3 | Horn Attack |
 | 6 | Fury Strikes |
@@ -40,7 +40,7 @@ Monster, Ground
 | 29 | Rock Blast |
 | 33 | Take Down |
 | 37 | Stone Edge |
-| 41 | Double Edge |
+| 41 | Double-Edge |
 | 48 | Earthquake |
 | 55 | Close Combat |
 | 62 | Megahorn |

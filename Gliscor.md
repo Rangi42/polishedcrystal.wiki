@@ -25,7 +25,7 @@ Bug
 | Level | Move |
 |--------|-------|
 | 1 | Poison Jab |
-| 4 | Mud Slap |
+| 4 | Mud-Slap |
 | 7 | Defense Curl |
 | 10 | Quick Attack |
 | 13 | Wing Attack |
@@ -33,9 +33,9 @@ Bug
 | 19 | Feint Attack |
 | 22 | Acrobatics |
 | 27 | Slash |
-| 30 | U Turn |
+| 30 | U-turn |
 | 35 | Screech |
-| 40 | X Scissor |
+| 40 | X-Scissor |
 | 45 | Knock Off |
 | 50 | Swords Dance |
 | 55 | Night Slash |

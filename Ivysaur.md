@@ -35,11 +35,11 @@ Monster, Plant
 | 9 | Vine Whip |
 | 13 | Poisonpowder |
 | 13 | Sleep Powder |
-| 15 | Mud Slap |
+| 15 | Mud-Slap |
 | 20 | Razor Leaf |
 | 23 | Take Down |
 | 28 | Growth |
-| 31 | Double Edge |
+| 31 | Double-Edge |
 | 36 | Ancientpower |
 | 39 | Healinglight |
 | 44 | Seed Bomb |

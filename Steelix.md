@@ -44,7 +44,7 @@ Mineral
 | 40 | Iron Head |
 | 43 | Dig |
 | 46 | Stone Edge |
-| 49 | Double Edge |
+| 49 | Double-Edge |
 | 52 | Earthquake |
 | - | - |
 | TM/HM | Curse |

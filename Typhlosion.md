@@ -40,7 +40,7 @@ Ground
 | 48 | Flamethrower |
 | 56 | Earth Power |
 | 61 | Rollout |
-| 69 | Double Edge |
+| 69 | Double-Edge |
 | 74 | Earthquake |
 | 81 | Flare Blitz |
 | - | - |

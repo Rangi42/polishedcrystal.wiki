@@ -35,7 +35,7 @@ Water_1
 | 5 | Hypnosis |
 | 8 | Double Slap |
 | 11 | Aqua Jet |
-| 15 | Mud Slap |
+| 15 | Mud-Slap |
 | 18 | Rain Dance |
 | 21 | Body Slam |
 | 27 | Bubble Beam |

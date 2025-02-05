@@ -42,7 +42,7 @@ Bug
 | 37 | Agility |
 | 41 | Healinglight |
 | 43 | Air Slash |
-| 47 | Psychic M |
+| 47 | Psychic |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Toxic |

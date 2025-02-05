@@ -29,7 +29,7 @@ Ground
 | 1 | Tackle |
 | 1 | Leer |
 | 1 | Ember |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Double Kick |
 | 13 | Quick Attack |
 | 17 | Bite |
@@ -38,7 +38,7 @@ Ground
 | 29 | Scary Face |
 | 33 | Smokescreen |
 | 37 | Flamethrower |
-| 41 | Double Edge |
+| 41 | Double-Edge |
 | 45 | Flare Blitz |
 | - | - |
 | TM/HM | Curse |

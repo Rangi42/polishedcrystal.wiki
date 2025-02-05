@@ -31,7 +31,7 @@ Ground
 | 6 | Astonish |
 | 8 | Pursuit |
 | 11 | Screech |
-| 13 | Mud Slap |
+| 13 | Mud-Slap |
 | 16 | Fury Strikes |
 | 18 | Ancientpower |
 | 21 | Body Slam |
@@ -41,7 +41,7 @@ Ground
 | 31 | Dragon Dance |
 | 33 | Dig |
 | 36 | Glare |
-| 38 | Double Edge |
+| 38 | Double-Edge |
 | 41 | Earthquake |
 | 43 | Air Slash |
 | 46 | Hex |

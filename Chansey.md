@@ -45,7 +45,7 @@ Fairy
 | 44 | Body Slam |
 | 50 | Light Screen |
 | 57 | Substitute |
-| 65 | Double Edge |
+| 65 | Double-Edge |
 | - | - |
 | TM/HM | Dynamicpunch |
 | TM/HM | Curse |

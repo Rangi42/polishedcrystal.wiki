@@ -43,7 +43,7 @@ Ground
 | 32 | Screech |
 | 35 | Slash |
 | 40 | Swords Dance |
-| 44 | X Scissor |
+| 44 | X-Scissor |
 | 47 | Close Combat |
 | 50 | Gunk Shot |
 | - | - |

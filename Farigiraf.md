@@ -39,7 +39,7 @@ Ground
 | 37 | Crunch |
 | 41 | Baton Pass |
 | 46 | Nasty Plot |
-| 50 | Psychic M |
+| 50 | Psychic |
 | 55 | Dark Pulse (Polished) |
 | - | - |
 | TM/HM | Curse |

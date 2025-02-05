@@ -41,7 +41,7 @@ None
 | 33 | Ancientpower |
 | 37 | Safeguard |
 | 41 | Baton Pass |
-| 45 | Double Edge |
+| 45 | Double-Edge |
 | 49 | Extrasensory |
 | 53 | Play Rough |
 | - | - |

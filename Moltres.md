@@ -36,7 +36,7 @@ None
 | 43 | Flamethrower |
 | 50 | Air Slash |
 | 57 | Sunny Day |
-| 64 | Will O Wisp |
+| 64 | Will-O-Wisp |
 | 71 | Fire Blast |
 | 78 | Brave Bird |
 | 85 | Roost |

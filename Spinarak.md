@@ -42,7 +42,7 @@ Bug
 | 29 | Mean Look |
 | 33 | Agility |
 | 36 | Pin Missile |
-| 40 | Psychic M |
+| 40 | Psychic |
 | 43 | Poison Jab |
 | 47 | Leech Life |
 | 50 | Feint Attack |

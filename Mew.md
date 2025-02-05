@@ -32,7 +32,7 @@ None
 | 1 | Confusion |
 | 10 | Headbutt |
 | 20 | Metronome |
-| 30 | Psychic M |
+| 30 | Psychic |
 | 40 | Barrier |
 | 50 | Ancientpower |
 | 60 | Baton Pass |

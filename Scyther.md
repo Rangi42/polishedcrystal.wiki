@@ -41,7 +41,7 @@ Bug
 | 29 | Slash |
 | 33 | Glare |
 | 37 | Double Team |
-| 41 | X Scissor |
+| 41 | X-Scissor |
 | 45 | Night Slash |
 | 49 | Close Combat |
 | 50 | Air Slash |

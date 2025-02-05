@@ -43,7 +43,7 @@ Mineral
 | 30 | Rock Slide |
 | 34 | Wild Charge |
 | 36 | Explosion |
-| 40 | Double Edge |
+| 40 | Double-Edge |
 | 42 | Stone Edge |
 | - | - |
 | TM/HM | Dynamicpunch |

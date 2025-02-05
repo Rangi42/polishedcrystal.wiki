@@ -42,7 +42,7 @@ Plant
 | 28 | Healinglight |
 | 31 | Earth Power |
 | 34 | Solar Beam |
-| 37 | Double Edge |
+| 37 | Double-Edge |
 | 40 | Sunny Day |
 | 43 | Seed Bomb |
 | - | - |

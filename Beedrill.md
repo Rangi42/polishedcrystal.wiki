@@ -28,7 +28,7 @@ Bug
 | 1 | Poison Sting |
 | 1 | String Shot |
 | 1 | Fury Strikes |
-| 1 | U Turn |
+| 1 | U-turn |
 | 14 | Rage |
 | 17 | Pursuit |
 | 20 | Focus Energy |

@@ -25,7 +25,7 @@ Bug
 
 | Level | Move |
 |--------|-------|
-| 1 | Mud Slap |
+| 1 | Mud-Slap |
 | 1 | Defense Curl |
 | 1 | Rollout |
 | 5 | Encore |
@@ -81,6 +81,6 @@ Bug
 | Egg Move | Rollout |
 | Egg Move | Acid |
 | Egg Move | Knock Off |
-| Egg Move | Mud Slap |
+| Egg Move | Mud-Slap |
 | Egg Move | Rock Blast |
 

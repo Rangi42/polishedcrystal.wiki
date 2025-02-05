@@ -43,7 +43,7 @@ Water_2
 | 49 | Poison Jab |
 | 53 | Destiny Bond |
 | 57 | Hydro Pump |
-| 60 | Double Edge |
+| 60 | Double-Edge |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Toxic |

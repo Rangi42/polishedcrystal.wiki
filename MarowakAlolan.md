@@ -33,7 +33,7 @@ Monster
 | 13 | Leer |
 | 17 | Hex |
 | 21 | Bonemerang |
-| 23 | Will O Wisp |
+| 23 | Will-O-Wisp |
 | 27 | Shadow Claw |
 | 33 | Thrash |
 | 37 | Knock Off |

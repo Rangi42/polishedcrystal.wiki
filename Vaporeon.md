@@ -29,7 +29,7 @@ Ground
 | 1 | Tackle |
 | 1 | Leer |
 | 1 | Water Gun |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Double Kick |
 | 13 | Quick Attack |
 | 17 | Water Pulse |
@@ -38,7 +38,7 @@ Ground
 | 29 | Barrier |
 | 33 | Haze |
 | 37 | Scald |
-| 41 | Double Edge |
+| 41 | Double-Edge |
 | 45 | Hydro Pump |
 | - | - |
 | TM/HM | Curse |

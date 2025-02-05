@@ -35,7 +35,7 @@ Ground
 | 30 | Fire Spin |
 | 35 | Feint Attack |
 | 41 | Destiny Bond |
-| 45 | Will O Wisp |
+| 45 | Will-O-Wisp |
 | 50 | Flamethrower |
 | 56 | Crunch |
 | 60 | Nasty Plot |
@@ -86,5 +86,5 @@ Ground
 | Egg Move | Rage |
 | Egg Move | Reversal |
 | Egg Move | Counter |
-| Egg Move | Will O Wisp |
+| Egg Move | Will-O-Wisp |
 

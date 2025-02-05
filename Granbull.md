@@ -34,7 +34,7 @@ Ground, Fairy
 | 27 | Roar |
 | 35 | Rage |
 | 43 | Play Rough |
-| 51 | Double Edge |
+| 51 | Double-Edge |
 | 59 | Crunch |
 | 67 | Outrage |
 | - | - |

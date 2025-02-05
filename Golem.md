@@ -26,7 +26,7 @@ Mineral
 |--------|-------|
 | 1 | Tackle |
 | 1 | Defense Curl |
-| 4 | Mud Slap |
+| 4 | Mud-Slap |
 | 6 | Rapid Spin |
 | 10 | Rollout |
 | 12 | Magnitude |
@@ -38,7 +38,7 @@ Mineral
 | 34 | Rock Slide |
 | 40 | Earthquake |
 | 44 | Explosion |
-| 50 | Double Edge |
+| 50 | Double-Edge |
 | 54 | Stone Edge |
 | 60 | Gyro Ball |
 | - | - |

@@ -31,7 +31,7 @@ Flying
 |--------|-------|
 | 1 | Tackle |
 | 5 | Gust |
-| 9 | Mud Slap |
+| 9 | Mud-Slap |
 | 13 | Quick Attack |
 | 17 | Rage |
 | 21 | Charm |

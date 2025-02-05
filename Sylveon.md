@@ -29,7 +29,7 @@ Ground
 | 1 | Tackle |
 | 1 | Leer |
 | 1 | Disarm Voice |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Double Kick |
 | 13 | Quick Attack |
 | 17 | Swift |
@@ -38,7 +38,7 @@ Ground
 | 29 | Heal Bell |
 | 33 | Light Screen |
 | 37 | Moonblast |
-| 41 | Double Edge |
+| 41 | Double-Edge |
 | 45 | Play Rough |
 | - | - |
 | TM/HM | Curse |

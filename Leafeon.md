@@ -29,7 +29,7 @@ Ground
 | 1 | Tackle |
 | 1 | Leer |
 | 1 | Razor Leaf |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Double Kick |
 | 13 | Quick Attack |
 | 17 | Bite |
@@ -38,7 +38,7 @@ Ground
 | 29 | Swords Dance |
 | 33 | Healinglight |
 | 37 | Seed Bomb |
-| 41 | Double Edge |
+| 41 | Double-Edge |
 | 45 | Sunny Day |
 | - | - |
 | TM/HM | Curse |

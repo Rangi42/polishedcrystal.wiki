@@ -36,11 +36,11 @@ None
 | 24 | Flame Charge |
 | 31 | Swift |
 | 35 | Hex |
-| 43 | Will O Wisp |
+| 43 | Will-O-Wisp |
 | 48 | Flamethrower |
 | 56 | Shadow Ball |
 | 61 | Rollout |
-| 69 | Double Edge |
+| 69 | Double-Edge |
 | 74 | Dark Pulse |
 | 81 | Flare Blitz |
 | - | - |

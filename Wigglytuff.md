@@ -28,7 +28,7 @@ Fairy
 |--------|-------|
 | 1 | Minimize |
 | 1 | Nasty Plot |
-| 1 | Double Edge |
+| 1 | Double-Edge |
 | 1 | Play Rough |
 | 1 | Sing |
 | 1 | Defense Curl |

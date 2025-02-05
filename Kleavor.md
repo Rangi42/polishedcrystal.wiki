@@ -36,7 +36,7 @@ Bug
 | 29 | Slash |
 | 33 | Glare |
 | 37 | Defense Curl |
-| 41 | X Scissor |
+| 41 | X-Scissor |
 | 45 | Crunch |
 | 49 | Close Combat |
 | 50 | Stone Edge |

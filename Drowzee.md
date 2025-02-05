@@ -42,7 +42,7 @@ Humanshape
 | 37 | Belly Drum |
 | 41 | Zen Headbutt |
 | 45 | Swagger |
-| 49 | Psychic M |
+| 49 | Psychic |
 | 53 | Nasty Plot |
 | 57 | Toxic |
 | 61 | Future Sight |

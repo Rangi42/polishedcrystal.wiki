@@ -43,7 +43,7 @@ Ground
 | 32 | Screech |
 | 35 | Slash |
 | 40 | Healinglight |
-| 44 | X Scissor |
+| 44 | X-Scissor |
 | 47 | Crunch |
 | - | - |
 | TM/HM | Dynamicpunch |

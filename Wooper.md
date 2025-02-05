@@ -31,7 +31,7 @@ Water_1, Ground
 |--------|-------|
 | 1 | Water Gun |
 | 1 | Leer |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Scary Face |
 | 15 | Headbutt |
 | 19 | Recover |

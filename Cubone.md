@@ -33,7 +33,7 @@ Monster
 |--------|-------|
 | 1 | Growl |
 | 3 | Tackle |
-| 7 | Mud Slap |
+| 7 | Mud-Slap |
 | 11 | Headbutt |
 | 13 | Leer |
 | 17 | Focus Energy |
@@ -44,7 +44,7 @@ Monster
 | 33 | Thrash |
 | 37 | Magnitude |
 | 41 | Rock Smash |
-| 43 | Double Edge |
+| 43 | Double-Edge |
 | 47 | Reversal |
 | 51 | Outrage |
 | - | - |

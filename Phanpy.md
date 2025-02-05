@@ -41,7 +41,7 @@ Ground
 | 28 | Body Slam |
 | 33 | Charm |
 | 37 | Play Rough |
-| 42 | Double Edge |
+| 42 | Double-Edge |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Roar |

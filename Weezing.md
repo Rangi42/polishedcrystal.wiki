@@ -28,7 +28,7 @@ Indeterminate
 | 4 | Acid |
 | 7 | Smokescreen |
 | 12 | Endure |
-| 15 | Will O Wisp |
+| 15 | Will-O-Wisp |
 | 18 | Venoshock |
 | 23 | Rage |
 | 26 | Haze |

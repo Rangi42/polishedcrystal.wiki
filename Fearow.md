@@ -38,7 +38,7 @@ Flying
 | 32 | Focus Energy |
 | 36 | Roost |
 | 41 | Drill Peck |
-| 45 | Double Edge |
+| 45 | Double-Edge |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Toxic |

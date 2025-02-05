@@ -28,7 +28,7 @@ Indeterminate
 | 1 | Tackle |
 | 1 | Acid |
 | 4 | Defense Curl |
-| 7 | Mud Slap |
+| 7 | Mud-Slap |
 | 12 | Disable |
 | 15 | Venoshock |
 | 18 | Haze |

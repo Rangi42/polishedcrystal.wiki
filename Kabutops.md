@@ -29,7 +29,7 @@ Water_1, Water_3
 | 1 | Scratch |
 | 1 | Defense Curl |
 | 6 | Absorb |
-| 11 | Mud Slap |
+| 11 | Mud-Slap |
 | 16 | Rock Throw |
 | 21 | Leer |
 | 26 | Endure |

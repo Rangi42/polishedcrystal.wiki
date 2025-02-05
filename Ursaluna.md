@@ -41,7 +41,7 @@ Ground
 | 49 | Crunch |
 | 58 | Thrash |
 | 67 | Close Combat |
-| 76 | Double Edge |
+| 76 | Double-Edge |
 | 85 | Gunk Shot |
 | 1 | Bulldoze |
 | 1 | Gunk Shot |

@@ -31,7 +31,7 @@ Ground
 |--------|-------|
 | 1 | Scratch |
 | 1 | Defense Curl |
-| 3 | Mud Slap |
+| 3 | Mud-Slap |
 | 5 | Poison Sting |
 | 7 | Rollout |
 | 9 | Rapid Spin |

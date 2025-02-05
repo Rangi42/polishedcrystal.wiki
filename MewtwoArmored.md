@@ -35,7 +35,7 @@ None
 | 28 | Future Sight |
 | 37 | Barrier |
 | 46 | Recover |
-| 55 | Psychic M |
+| 55 | Psychic |
 | 64 | Power Gem |
 | 73 | Aura Sphere |
 | 82 | Amnesia |

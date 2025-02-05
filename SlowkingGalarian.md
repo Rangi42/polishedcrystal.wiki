@@ -39,7 +39,7 @@ Monster, Water_1
 | 32 | Zen Headbutt |
 | 36 | Nasty Plot |
 | 41 | Swagger |
-| 45 | Psychic M |
+| 45 | Psychic |
 | 49 | Rain Dance |
 | 54 | Belly Drum |
 | 58 | Recover |

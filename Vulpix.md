@@ -38,7 +38,7 @@ Ground
 | 12 | Confuse Ray |
 | 15 | Fire Spin |
 | 18 | Night Shade |
-| 20 | Will O Wisp |
+| 20 | Will-O-Wisp |
 | 23 | Feint Attack |
 | 26 | Hex |
 | 28 | Pain Split |

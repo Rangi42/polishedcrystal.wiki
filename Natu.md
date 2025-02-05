@@ -38,7 +38,7 @@ Flying
 | 20 | Pain Split |
 | 23 | Confuse Ray |
 | 28 | Recover |
-| 33 | Psychic M |
+| 33 | Psychic |
 | 36 | Roost |
 | 39 | Haze |
 | 44 | Future Sight |

@@ -34,7 +34,7 @@ Monster, Ground
 | 1 | Growl |
 | 4 | Thunder Wave |
 | 8 | Thundershock |
-| 11 | Mud Slap |
+| 11 | Mud-Slap |
 | 15 | Spark |
 | 18 | Heal Bell |
 | 22 | Take Down |
@@ -78,7 +78,7 @@ Monster, Ground
 | - | - |
 | Egg Move | Agility |
 | Egg Move | Reflect |
-| Egg Move | Mud Slap |
+| Egg Move | Mud-Slap |
 | Egg Move | Screech |
 | Egg Move | Thunderbolt |
 | Egg Move | Take Down |

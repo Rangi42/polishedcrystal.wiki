@@ -43,7 +43,7 @@ Bug
 | 38 | Slash |
 | 43 | Wing Attack |
 | 46 | Screech |
-| 49 | U Turn |
+| 49 | U-turn |
 | 54 | Air Slash |
 | 57 | Bug Buzz |
 | 62 | Fly |

@@ -36,7 +36,7 @@ Humanshape
 | 31 | Recover |
 | 33 | Barrier |
 | 36 | Baton Pass |
-| 38 | Psychic M |
+| 38 | Psychic |
 | 41 | Calm Mind |
 | 43 | Confuse Ray |
 | 46 | Future Sight |

@@ -30,7 +30,7 @@ Ground
 | 7 | Astonish |
 | 10 | Hypnosis |
 | 13 | Stomp |
-| 16 | Mud Slap |
+| 16 | Mud-Slap |
 | 21 | Headbutt |
 | 23 | Confuse Ray |
 | 27 | Calm Mind |
@@ -40,7 +40,7 @@ Ground
 | 49 | Skill Swap |
 | 55 | Hi Jump Kick |
 | 60 | Megahorn |
-| 65 | Double Edge |
+| 65 | Double-Edge |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Calm Mind |

@@ -38,7 +38,7 @@ Water_3
 | 21 | Metal Claw |
 | 25 | Stomp |
 | 29 | Protect |
-| 31 | X Scissor |
+| 31 | X-Scissor |
 | 35 | Close Combat |
 | 39 | Crabhammer |
 | 41 | Ancientpower |

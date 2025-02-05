@@ -42,7 +42,7 @@ Bug
 | 34 | Explosion |
 | 39 | Reflect |
 | 42 | Gyro Ball |
-| 45 | Double Edge |
+| 45 | Double-Edge |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Toxic |

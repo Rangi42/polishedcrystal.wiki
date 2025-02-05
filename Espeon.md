@@ -29,7 +29,7 @@ Ground
 | 1 | Tackle |
 | 1 | Leer |
 | 1 | Confusion |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Double Kick |
 | 13 | Quick Attack |
 | 17 | Swift |
@@ -37,8 +37,8 @@ Ground
 | 25 | Future Sight |
 | 29 | Reflect |
 | 33 | Healinglight |
-| 37 | Psychic M |
-| 41 | Double Edge |
+| 37 | Psychic |
+| 41 | Double-Edge |
 | 45 | Power Gem |
 | - | - |
 | TM/HM | Curse |

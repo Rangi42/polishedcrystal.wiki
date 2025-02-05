@@ -29,7 +29,7 @@ Ground
 | 1 | Tackle |
 | 1 | Leer |
 | 1 | Thundershock |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Double Kick |
 | 13 | Quick Attack |
 | 17 | Double Kick |
@@ -38,7 +38,7 @@ Ground
 | 29 | Agility |
 | 33 | Thunder Wave |
 | 37 | Thunderbolt |
-| 41 | Double Edge |
+| 41 | Double-Edge |
 | 45 | Thunder |
 | - | - |
 | TM/HM | Curse |

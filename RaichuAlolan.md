@@ -29,7 +29,7 @@ Ground, Fairy
 | 1 | Leer |
 | 1 | Quick Attack |
 | 1 | Thunderbolt |
-| 1 | Psychic M |
+| 1 | Psychic |
 | 1 | Reversal |
 | - | - |
 | TM/HM | Dynamicpunch |

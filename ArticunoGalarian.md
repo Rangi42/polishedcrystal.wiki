@@ -32,7 +32,7 @@ None
 | 22 | Extrasensory |
 | 29 | Ancientpower |
 | 36 | Agility |
-| 43 | Psychic M |
+| 43 | Psychic |
 | 50 | Air Slash |
 | 57 | Dream Eater |
 | 64 | Reflect |

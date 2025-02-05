@@ -44,7 +44,7 @@ Water_3
 | 35 | Reflect |
 | 37 | Power Gem |
 | 40 | Confuse Ray |
-| 42 | Psychic M |
+| 42 | Psychic |
 | 46 | Light Screen |
 | 49 | Hydro Pump |
 | - | - |

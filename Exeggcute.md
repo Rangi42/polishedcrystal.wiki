@@ -44,7 +44,7 @@ Plant
 | 37 | Healinglight |
 | 43 | Solar Beam |
 | 47 | Extrasensory |
-| 50 | Psychic M |
+| 50 | Psychic |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Toxic |

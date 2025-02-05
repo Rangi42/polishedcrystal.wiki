@@ -27,7 +27,7 @@ Flying
 |--------|-------|
 | 1 | Leer |
 | 1 | Peck |
-| 6 | Mud Slap |
+| 6 | Mud-Slap |
 | 9 | Bite |
 | 12 | Metal Claw |
 | 17 | Fury Strikes |

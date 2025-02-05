@@ -37,7 +37,7 @@ Bug
 | 29 | Slash |
 | 33 | Bug Buzz |
 | 37 | Defense Curl |
-| 41 | X Scissor |
+| 41 | X-Scissor |
 | 45 | Crunch |
 | 49 | Close Combat |
 | 50 | Iron Head |

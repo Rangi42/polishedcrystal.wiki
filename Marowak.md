@@ -28,7 +28,7 @@ Monster
 | 1 | Swords Dance |
 | 1 | Growl |
 | 3 | Tackle |
-| 7 | Mud Slap |
+| 7 | Mud-Slap |
 | 11 | Headbutt |
 | 13 | Leer |
 | 17 | Focus Energy |
@@ -39,7 +39,7 @@ Monster
 | 37 | Knock Off |
 | 43 | Magnitude |
 | 49 | Rock Smash |
-| 53 | Double Edge |
+| 53 | Double-Edge |
 | 59 | Reversal |
 | 65 | Outrage |
 | - | - |

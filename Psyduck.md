@@ -44,7 +44,7 @@ Water_1, Ground
 | 47 | Amnesia |
 | 40 | Hydro Pump |
 | 43 | Nasty Plot |
-| 46 | Psychic M |
+| 46 | Psychic |
 | - | - |
 | TM/HM | Dynamicpunch |
 | TM/HM | Curse |
@@ -101,5 +101,5 @@ Water_1, Ground
 | Egg Move | Psybeam |
 | Egg Move | Ice Beam |
 | Egg Move | Light Screen |
-| Egg Move | Psychic M |
+| Egg Move | Psychic |
 

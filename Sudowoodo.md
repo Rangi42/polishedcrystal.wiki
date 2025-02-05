@@ -36,7 +36,7 @@ Mineral
 | 29 | Rock Slide |
 | 33 | Counter |
 | 36 | Sucker Punch |
-| 40 | Double Edge |
+| 40 | Double-Edge |
 | 43 | Stone Edge |
 | 47 | Close Combat |
 | 50 | Iron Head |

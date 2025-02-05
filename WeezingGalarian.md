@@ -29,7 +29,7 @@ Indeterminate
 | 4 | Gust |
 | 7 | Smokescreen |
 | 12 | Endure |
-| 15 | Will O Wisp |
+| 15 | Will-O-Wisp |
 | 18 | Screech |
 | 23 | Rage |
 | 26 | Haze |

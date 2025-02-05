@@ -32,7 +32,7 @@ Bug
 | 16 | Rage |
 | 20 | Rock Throw |
 | 26 | Rock Smash |
-| 29 | X Scissor |
+| 29 | X-Scissor |
 | 33 | Feint Attack |
 | 36 | Outrage |
 | 40 | Swords Dance |

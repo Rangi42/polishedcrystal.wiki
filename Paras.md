@@ -41,7 +41,7 @@ Bug, Plant
 | 38 | Giga Drain |
 | 43 | Leech Life |
 | 49 | Healinglight |
-| 54 | X Scissor |
+| 54 | X-Scissor |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Toxic |

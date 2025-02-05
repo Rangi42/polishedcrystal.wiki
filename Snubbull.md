@@ -39,7 +39,7 @@ Ground, Fairy
 | 25 | Roar |
 | 31 | Rage |
 | 37 | Play Rough |
-| 43 | Double Edge |
+| 43 | Double-Edge |
 | 49 | Crunch |
 | - | - |
 | TM/HM | Dynamicpunch |

@@ -29,7 +29,7 @@ Water_1, Ground
 
 | Level | Move |
 |--------|-------|
-| 1 | Mud Slap |
+| 1 | Mud-Slap |
 | 1 | Leer |
 | 5 | Tackle |
 | 9 | Poison Sting |

@@ -39,7 +39,7 @@ Humanshape
 | 29 | Substitute |
 | 32 | Confuse Ray |
 | 36 | Trick |
-| 39 | Psychic M |
+| 39 | Psychic |
 | 43 | Future Sight |
 | 46 | Baton Pass |
 | 50 | Safeguard |

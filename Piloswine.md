@@ -35,7 +35,7 @@ Ground
 | 1 | Foresight |
 | 5 | Bite |
 | 8 | Ice Shard |
-| 11 | Mud Slap |
+| 11 | Mud-Slap |
 | 14 | Endure |
 | 18 | Magnitude |
 | 21 | Icy Wind |

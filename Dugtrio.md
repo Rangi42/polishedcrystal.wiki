@@ -26,7 +26,7 @@ Ground
 |--------|-------|
 | 1 | Tri Attack |
 | 1 | Night Slash |
-| 1 | Mud Slap |
+| 1 | Mud-Slap |
 | 1 | Scratch |
 | 1 | Charm |
 | 4 | Growl |

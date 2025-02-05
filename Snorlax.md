@@ -101,7 +101,7 @@ Monster
 | Egg Move | Charm |
 | Egg Move | Counter |
 | Egg Move | Curse |
-| Egg Move | Double Edge |
+| Egg Move | Double-Edge |
 | Egg Move | Lick |
 | Egg Move | Gunk Shot |
 

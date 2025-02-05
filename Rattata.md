@@ -40,7 +40,7 @@ Ground
 | 22 | Crunch |
 | 25 | Feint Attack |
 | 28 | Super Fang |
-| 31 | Double Edge |
+| 31 | Double-Edge |
 | 34 | Counter |
 | - | - |
 | TM/HM | Curse |

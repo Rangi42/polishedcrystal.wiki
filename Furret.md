@@ -103,6 +103,6 @@ Ground
 | Egg Move | Pursuit |
 | Egg Move | Reversal |
 | Egg Move | Slash |
-| Egg Move | Double Edge |
+| Egg Move | Double-Edge |
 | Egg Move | Trick |
 

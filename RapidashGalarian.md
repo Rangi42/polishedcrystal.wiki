@@ -37,7 +37,7 @@ Ground
 | 29 | Take Down |
 | 33 | Dazzlingleam |
 | 37 | Agility |
-| 41 | Psychic M |
+| 41 | Psychic |
 | 45 | Extremespeed |
 | 49 | Moonblast |
 | - | - |
@@ -81,7 +81,7 @@ Ground
 | Egg Move | Thrash |
 | Egg Move | Quick Attack |
 | Egg Move | Psybeam |
-| Egg Move | Psychic M |
+| Egg Move | Psychic |
 | Egg Move | Extremespeed |
 | Egg Move | Play Rough |
 

@@ -29,7 +29,7 @@ Indeterminate
 
 | Level | Move |
 |--------|-------|
-| 1 | Mud Slap |
+| 1 | Mud-Slap |
 | 6 | Ember |
 | 8 | Rock Throw |
 | 13 | Defense Curl |

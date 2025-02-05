@@ -41,7 +41,7 @@ Water_1, Fairy
 | 23 | Play Rough |
 | 28 | Scary Face |
 | 31 | Rain Dance |
-| 37 | Double Edge |
+| 37 | Double-Edge |
 | 40 | Close Combat |
 | 47 | Hydro Pump |
 | - | - |

@@ -31,7 +31,7 @@ Monster, Water_1
 |--------|-------|
 | 1 | Tackle |
 | 1 | Defense Curl |
-| 4 | Mud Slap |
+| 4 | Mud-Slap |
 | 6 | Rapid Spin |
 | 10 | Rollout |
 | 12 | Magnitude |
@@ -43,7 +43,7 @@ Monster, Water_1
 | 30 | Rock Slide |
 | 34 | Earthquake |
 | 36 | Explosion |
-| 40 | Double Edge |
+| 40 | Double-Edge |
 | 42 | Stone Edge |
 | - | - |
 | TM/HM | Curse |

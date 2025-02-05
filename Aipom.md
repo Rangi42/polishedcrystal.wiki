@@ -31,7 +31,7 @@ Ground
 |--------|-------|
 | 1 | Scratch |
 | 1 | Leer |
-| 4 | Mud Slap |
+| 4 | Mud-Slap |
 | 8 | Astonish |
 | 11 | Baton Pass |
 | 15 | Thief |
@@ -42,7 +42,7 @@ Ground
 | 32 | Double Slap |
 | 36 | Acrobatics |
 | 39 | Nasty Plot |
-| 43 | Double Edge |
+| 43 | Double-Edge |
 | - | - |
 | TM/HM | Dynamicpunch |
 | TM/HM | Curse |

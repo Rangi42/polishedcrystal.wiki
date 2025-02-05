@@ -28,7 +28,7 @@ Flying, Ground
 | 1 | Counter |
 | 1 | Quick Attack |
 | 1 | Peck |
-| 1 | Mud Slap |
+| 1 | Mud-Slap |
 | 1 | Leer |
 | 15 | Rock Smash (Faithful) |
 | 15 | Reversal (Polished) |

@@ -37,7 +37,7 @@ Ground
 | 41 | Zen Headbutt |
 | 48 | Swagger |
 | 55 | Thrash |
-| 63 | Double Edge |
+| 63 | Double-Edge |
 | 71 | Giga Impact |
 | 80 | Outrage |
 | - | - |

@@ -45,7 +45,7 @@ None
 | 44 | Belly Drum |
 | 49 | Crunch |
 | 50 | Gunk Shot |
-| 57 | Double Edge |
+| 57 | Double-Edge |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Calm Mind |
@@ -99,7 +99,7 @@ None
 | Egg Move | Charm |
 | Egg Move | Counter |
 | Egg Move | Curse |
-| Egg Move | Double Edge |
+| Egg Move | Double-Edge |
 | Egg Move | Lick |
 | Egg Move | Gunk Shot |
 

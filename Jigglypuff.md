@@ -46,7 +46,7 @@ Fairy
 | 35 | Gyro Ball |
 | 38 | Heal Bell |
 | 41 | Hyper Voice |
-| 45 | Double Edge |
+| 45 | Double-Edge |
 | - | - |
 | TM/HM | Dynamicpunch |
 | TM/HM | Curse |

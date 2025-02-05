@@ -26,7 +26,7 @@ Flying
 | Level | Move |
 |--------|-------|
 | 1 | Tackle |
-| 5 | Mud Slap |
+| 5 | Mud-Slap |
 | 9 | Gust |
 | 13 | Quick Attack |
 | 17 | Rage |

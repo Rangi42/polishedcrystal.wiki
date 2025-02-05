@@ -38,7 +38,7 @@ Ground, Fairy
 | 10 | Quick Attack |
 | 13 | Double Kick |
 | 18 | Thunder Wave |
-| 21 | Mud Slap |
+| 21 | Mud-Slap |
 | 23 | Double Team |
 | 26 | Spark |
 | 29 | Iron Tail |
