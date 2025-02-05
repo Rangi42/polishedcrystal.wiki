@@ -13,7 +13,7 @@ See [`odd_eggs.asm`](../blob/master/data/events/odd_eggs.asm) for the Odd Egg.
 | Your Starter          | Elm's Lab             | Chikorita, Cyndaquil, or Totodile                                        |
 | Togepi Egg            | Violet Poké Center    |                                                                          |
 | Odd Egg               | Day Care              | A Shiny baby with the Hidden Ability and Dizzy Punch                     |
-| Kenya the Farfetch'd  | Gate R35/Goldenrod    |                                                                          |
+| Kenya the Spearow     | Gate R35/Goldenrod    |                                                                          |
 | Johto GC Prizes       | Goldenrod Game Corner | Abra, Cubone, and Clefairy                                               |
 | Eevee                 | Ecruteak Poké Center  | Now given from Bill there instead of at his house                        |
 | Shuckie the Shuckle   | Cianwood              |                                                                          |
