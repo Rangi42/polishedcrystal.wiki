@@ -25,6 +25,7 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Evolve | Close Combat |
 | 1 | Close Combat |
 | 1 | Fire Punch |
 | 1 | Quick Attack |

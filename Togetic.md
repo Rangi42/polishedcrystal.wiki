@@ -29,6 +29,7 @@ Flying, Fairy
 
 | Level | Move |
 |--------|-------|
+| Evolve | Disarm Voice |
 | 1 | Growl |
 | 1 | Charm |
 | 1 | Disarm Voice |

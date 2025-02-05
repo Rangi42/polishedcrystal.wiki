@@ -25,6 +25,7 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Evolve | Swords Dance |
 | 1 | Swords Dance |
 | 1 | Tackle |
 | 5 | Supersonic |

@@ -24,6 +24,7 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Dazzlingleam |
 | 1 | Dazzlingleam |
 | 1 | Nasty Plot |
 | 1 | Ice Beam |

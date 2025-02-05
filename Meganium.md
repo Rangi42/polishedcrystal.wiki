@@ -26,6 +26,7 @@ Monster, Plant
 
 | Level | Move |
 |--------|-------|
+| Evolve | Petal Dance |
 | 1 | Petal Dance |
 | 1 | Tackle |
 | 1 | Growl |

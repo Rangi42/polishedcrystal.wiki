@@ -26,6 +26,7 @@ Monster, Water_1
 
 | Level | Move |
 |--------|-------|
+| Evolve | Night Slash |
 | 1 | Night Slash |
 | 1 | Scratch |
 | 1 | Leer |

@@ -25,6 +25,7 @@ Bug, Plant
 
 | Level | Move |
 |--------|-------|
+| Evolve | Shadow Claw |
 | 1 | Shadow Claw |
 | 1 | Scratch |
 | 2 | Sleep Powder |

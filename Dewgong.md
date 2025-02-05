@@ -25,6 +25,7 @@ Water_1, Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Icicle Spear |
 | 1 | Icicle Spear |
 | 1 | Headbutt |
 | 3 | Growl |

@@ -24,6 +24,7 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Evolve | Metal Claw |
 | 1 | Metal Claw |
 | 1 | Bullet Punch |
 | 1 | Quick Attack |

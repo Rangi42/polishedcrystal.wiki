@@ -24,6 +24,7 @@ Water_3
 
 | Level | Move |
 |--------|-------|
+| Evolve | Power Whip |
 | 1 | Power Whip |
 | 1 | Poison Sting |
 | 4 | Supersonic |

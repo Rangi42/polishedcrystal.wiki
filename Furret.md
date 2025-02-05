@@ -25,6 +25,7 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Agility |
 | 1 | Tackle |
 | 1 | Foresight |
 | 1 | Agility |

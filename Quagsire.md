@@ -25,6 +25,7 @@ Water_1, Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Ancientpower |
 | 1 | Ancientpower |
 | 1 | Water Gun |
 | 1 | Leer |

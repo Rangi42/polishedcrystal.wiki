@@ -25,6 +25,7 @@ Mineral
 
 | Level | Move |
 |--------|-------|
+| Evolve | Stone Edge |
 | 1 | Substitute |
 | 5 | Reversal |
 | 8 | Low Kick |

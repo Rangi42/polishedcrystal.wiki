@@ -24,6 +24,7 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Extrasensory |
 | 1 | Extrasensory |
 | 1 | Tackle |
 | 3 | Leer |

@@ -24,6 +24,7 @@ Plant
 
 | Level | Move |
 |--------|-------|
+| Evolve | Dragon Pulse |
 | 1 | Tackle |
 | 1 | Hypnosis |
 | 1 | Confusion |

@@ -24,6 +24,7 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Evolve | Foresight |
 | 1 | Tri Attack |
 | 1 | Teleport |
 | 1 | Foresight |

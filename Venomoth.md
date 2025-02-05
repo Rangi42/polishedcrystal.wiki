@@ -25,6 +25,7 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Evolve | Gust |
 | 1 | Bug Buzz |
 | 1 | Tackle |
 | 1 | Disable |

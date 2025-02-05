@@ -25,6 +25,7 @@ Monster, Water_1
 
 | Level | Move |
 |--------|-------|
+| Evolve | Gunk Shot |
 | 1 | Gunk Shot |
 | 1 | Curse |
 | 1 | Tackle |

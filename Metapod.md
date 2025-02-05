@@ -29,6 +29,7 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Evolve | Defense Curl |
 | 1 | Tackle |
 | 1 | String Shot |
 | 1 | Defense Curl |

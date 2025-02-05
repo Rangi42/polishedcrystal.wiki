@@ -24,6 +24,7 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Evolve | Rock Throw |
 | 1 | Rock Throw |
 | 1 | Quick Attack |
 | 1 | Leer |

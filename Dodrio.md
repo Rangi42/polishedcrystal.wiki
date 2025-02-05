@@ -24,6 +24,7 @@ Flying
 
 | Level | Move |
 |--------|-------|
+| Evolve | Tri Attack |
 | 1 | Tri Attack |
 | 1 | Peck |
 | 1 | Growl |

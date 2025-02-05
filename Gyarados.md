@@ -24,6 +24,7 @@ Water_2, Dragon
 
 | Level | Move |
 |--------|-------|
+| Evolve | Bite |
 | 1 | Waterfall |
 | 1 | Bite |
 | 1 | Thrash |

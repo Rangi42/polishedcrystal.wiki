@@ -25,6 +25,7 @@ Indeterminate
 
 | Level | Move |
 |--------|-------|
+| Evolve | Dazzlingleam |
 | 1 | Power Gem |
 | 1 | Shadow Ball |
 | 1 | Flamethrower |

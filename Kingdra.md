@@ -24,6 +24,7 @@ Water_1, Dragon
 
 | Level | Move |
 |--------|-------|
+| Evolve | Dragonbreath |
 | 1 | Dragonbreath |
 | 1 | Water Gun |
 | 5 | Smokescreen |

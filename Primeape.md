@@ -30,6 +30,7 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Rage |
 | 1 | Outrage |
 | 1 | Rage |
 | 1 | Scratch |

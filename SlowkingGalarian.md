@@ -25,6 +25,7 @@ Monster, Water_1
 
 | Level | Move |
 |--------|-------|
+| Evolve | Hex |
 | 1 | Hex |
 | 1 | Power Gem |
 | 1 | Hidden Power |

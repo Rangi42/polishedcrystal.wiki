@@ -24,6 +24,7 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Evolve | Double Kick |
 | 1 | Double Kick |
 | 1 | Bulk Up |
 | 5 | Agility |

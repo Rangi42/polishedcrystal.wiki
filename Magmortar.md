@@ -25,6 +25,7 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Evolve | Flash Cannon |
 | 1 | Flash Cannon |
 | 1 | Thunderpunch |
 | 1 | Haze |

@@ -25,6 +25,7 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Evolve | U-turn |
 | 1 | Poison Sting |
 | 1 | String Shot |
 | 1 | Fury Strikes |

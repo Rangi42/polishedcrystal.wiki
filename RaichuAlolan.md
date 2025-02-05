@@ -25,6 +25,7 @@ Ground, Fairy
 
 | Level | Move |
 |--------|-------|
+| Evolve | Psychic |
 | 1 | Thundershock |
 | 1 | Leer |
 | 1 | Quick Attack |

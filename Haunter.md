@@ -29,6 +29,7 @@ Indeterminate
 
 | Level | Move |
 |--------|-------|
+| Evolve | Shadow Claw |
 | 1 | Shadow Claw |
 | 1 | Hypnosis |
 | 1 | Lick |

@@ -31,6 +31,7 @@ Monster, Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Outrage |
 | 1 | Outrage |
 | 1 | Tackle |
 | 1 | Mud-Slap |

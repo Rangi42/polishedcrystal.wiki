@@ -24,6 +24,7 @@ Indeterminate
 
 | Level | Move |
 |--------|-------|
+| Evolve | Safeguard |
 | 1 | Safeguard |
 | 1 | Tackle |
 | 4 | Gust |

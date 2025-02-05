@@ -25,6 +25,7 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Pursuit |
 | 1 | Growl |
 | 1 | Tackle |
 | 1 | Leer |

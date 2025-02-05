@@ -25,6 +25,7 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Disarm Voice |
 | 1 | Growl |
 | 1 | Tackle |
 | 1 | Leer |

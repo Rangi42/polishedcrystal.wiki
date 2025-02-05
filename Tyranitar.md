@@ -25,6 +25,7 @@ Monster
 
 | Level | Move |
 |--------|-------|
+| Evolve | Stomp |
 | 1 | Stomp |
 | 1 | Low Kick |
 | 1 | Dragonbreath |

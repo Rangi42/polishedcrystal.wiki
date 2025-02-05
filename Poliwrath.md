@@ -25,6 +25,7 @@ Water_1
 
 | Level | Move |
 |--------|-------|
+| Evolve | Close Combat |
 | 1 | Bubble Beam |
 | 1 | Hypnosis |
 | 1 | Double Slap |

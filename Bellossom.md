@@ -26,6 +26,7 @@ Plant
 
 | Level | Move |
 |--------|-------|
+| Evolve | Petal Dance |
 | 1 | Mega Drain |
 | 1 | Heal Bell |
 | 1 | Sunny Day |

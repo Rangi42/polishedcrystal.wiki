@@ -24,6 +24,7 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Evolve | Low Kick |
 | 1 | Low Kick |
 | 1 | Bulk Up |
 | 6 | Focus Energy |

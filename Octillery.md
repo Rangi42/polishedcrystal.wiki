@@ -25,6 +25,7 @@ Water_1, Water_2
 
 | Level | Move |
 |--------|-------|
+| Evolve | Octazooka |
 | 1 | Octazooka |
 | 1 | Rock Blast |
 | 1 | Power Whip |

@@ -24,6 +24,7 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Evolve | Flash Cannon |
 | 1 | Flash Cannon |
 | 1 | Agility |
 | 1 | Toxic Spikes |

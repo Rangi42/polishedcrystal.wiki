@@ -24,6 +24,7 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Evolve | Strength |
 | 1 | Strength |
 | 1 | Rock Blast |
 | 1 | Low Kick |

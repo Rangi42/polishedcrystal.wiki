@@ -26,6 +26,7 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Evolve | Dragonbreath |
 | 1 | Dragonbreath |
 | 1 | Night Slash |
 | 1 | Tackle |

@@ -24,6 +24,7 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Evolve | Icicle Spear |
 | 1 | Icicle Spear |
 | 1 | Counter |
 | 1 | Mirror Coat |

@@ -24,6 +24,7 @@ Water_1, Water_3
 
 | Level | Move |
 |--------|-------|
+| Evolve | Icicle Spear |
 | 1 | Wrap |
 | 1 | Defense Curl |
 | 1 | Icicle Spear |
