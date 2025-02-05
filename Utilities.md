@@ -21,6 +21,12 @@
 - **Gourmet Maniac**: R32 Coast
 - **Ore Maniac**: Shamouti
 - **Rare Bone & Fossil Maniac**: Diglett's Cave
+- **Hypertraining IV/DV**: Celadon City Hotel, 2F
+- **Leftovers Seller**: Celadon City University, Caffetteria 2F
+- **Elemental Punches Tutor**: Standing outside of Goldenrod Game Corner
+- **Mulch Seller**: Goldenrod plant shop
+- **Sweet Honey Seller**: Goldenrod, house on the left of the Game Corner
+- **Safari Balls' Seller**: Fuchsia City
 
 
 ## Resetting
