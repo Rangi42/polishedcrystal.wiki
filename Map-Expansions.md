@@ -1,6 +1,8 @@
+*Main database: [`landmarks.asm`](../blob/master/data/maps/landmarks.asm)*
+
 ## Re-Expansions
 
-Much like HG/SS, some areas have returned to the game.
+Much like HG/SS, some areas have returned to the game;
 
 - Viridian Forest
 - Celadon Hotel
@@ -13,7 +15,6 @@ Much like HG/SS, some areas have returned to the game.
 
 ## New Areas
 
-
 ### FR/LG & Emerald
 
 - Navel Rock
@@ -22,26 +23,26 @@ Much like HG/SS, some areas have returned to the game.
 
 ### HG/SS
 
-- Slowpoke Well Entrance (also referring to SW97 well entrance)
+- Slowpoke Well Entrance (also referring to the SW97 well entrance)
+- Bellchime Trail
 - Cliff Edge Gate & Cliff Cave
 - Route 47 & Embedded Tower
 - Route 48
 - Tohjo Falls Hidden Room
 - Sinjoh Ruins & Mystri Stage
-- [[Gen. IV Battle Factory|Battle Facilities#Battle Factory]] (now located at Vermilion)
+- [[Gen. IV Battle Factory|Battle Facilities#Battle Factory]], now located at Vermilion
 
-
-Johto Safari Zone, north of R48, is now replaced by Yellow Forest (below)
+Johto Safari Zone, north of R48, is now replaced by [Yellow Forest](#pokéwalker-routes).
 
 
 ### Pokéwalker Routes
 
 - Noisy Forest
-- Rugged Road (*coming soon ™️)
+- Rugged Road
 - Beautiful Beach
-- Suburban Area > Celadon Outskirts (unfinished)
+- Suburban Area > Celadon Outskirts
 - Dim Cave
-- Town Outskirts > Violet Outskirts (unfinished)
+- Town Outskirts > Violet Outskirts
 - Warm Beach
 - Volcano Path > Cinnabar Volcano
 - Scary Cave
@@ -55,6 +56,29 @@ Johto Safari Zone, north of R48, is now replaced by Yellow Forest (below)
 - Hidden Grottoes across the world
 
 
+### Anime
+
+#### *M2SB*
+
+- Additional episodes for Tohjo Falls Hidden Room, including Cinnabar Lab
+
+
+#### *The Power of One* & the Orange League Saga
+
+- Shamouti Island & co. ([by/from Luna][Credits])
+- Valencia Island & co. ([by/from Pia Carrot][Credits])
+
+
+#### Johto Saga
+
+- Snowtop Mountain
+
+
+#### Media
+
+- Celadon University (Oak's old school)
+
+
 ### Polished Crystal
 
 <!--TODO: any other reference to other titles?-->
@@ -65,24 +89,11 @@ Johto Safari Zone, north of R48, is now replaced by Yellow Forest (below)
 - Murky Swamp
 - Goldenrod Harbor
 - Route 35 Coast
-- Magnet Tunnel (*coming soon ™️)
-- Ecruteak Shrine ([by/from Luna](../blob/master/CREDITS.md#content))
+- Magnet Tunnel
+- Ecruteak Shrine ([by/from Luna][Credits])
 - Route 16 West
-- Lucky Island
-- Uraga Channel
+- Lucky Island (linked with the trendy phrase)
+- Uraga Channel (referring to the [real place](https://en.wikipedia.org/wiki/Uraga_Channel))
+- Rocky Beach
 
-
-### *M2SB*
-
-- Additional episodes for Tohjo Falls Hidden Room
-
-
-### *The Power of One* & the Orange League Saga
-
-- Shamouti Island & co. ([by/from Luna](../blob/master/CREDITS.md#content))
-- Valencia Island & co. ([by/from Pia Carrot](../blob/master/CREDITS.md#content))
-
-
-### Johto Saga
-
-- Snowtop Mountain (*coming soon ™️)
+[Credits]: ../blob/master/CREDITS.md#content
