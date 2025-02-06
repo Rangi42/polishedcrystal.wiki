@@ -21,28 +21,33 @@ Since IVs in Gen. I and II have historically been referred to as "determinant va
 IVs in Polished Crystal range from 0 to 15, stored for each of the six stats (instead of four).
 
 - IVs determine the type of Hidden Power using the parity of the six numbers as in Gen. III+. ([`hidden_power.asm`](../blob/master/engine/battle/hidden_power.asm))
-  - Only on Modified, Fairy-type Hidden Power is now available.
+  - Only in the Regular version, Fairy-type Hidden Power is now available.
+- IVs are independent from Shininess, Gender, or forms, as in later Generations.
 - The [gameplay preferences] have two IV-related options:
   - `Color variation`: IVs will affect the coloration of all Pokémon, both Shiny and non-Shiny. ([`vary_colors.asm`](../blob/master/engine/gfx/vary_colors.asm))
-    - The IV-based color variation is [distinct from Shininess](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny). Shiny Pokémon appear with the dedicated animation and the star-shaped icon as in FR/LG and later.
-    - It uses complicated calculations so players can't predict IVs from the tints and shades. It's NOT "the closer to the original the better" situation, though Perfect-IV Pokémon result in the original coloration.
+    - The IV-based color variation is [distinct from Shininess](../blob/master/FAQ.md#my-pok%C3%A9mon-is-a-different-color-is-it-shiny). Shiny Pokémon appear with the dedicated animation and the star-shaped icon as in FR/LG onwards.
+    - It uses complicated calculations so players can't predict IVs from the tints and shades. It's NOT "the closer to the original the better" situation, though perfect-IV Pokémon result in the original coloration.
     - It was inspired by Stadium's nickname-based system.
   - `Perfect stats`: All Pokémon, both yours and your opponents', will be treated as if fully Hyper-Trained. The actual IVs are still reserved for things determined by them.
-- IVs are independent from Shininess, Gender, or forms, as in later Generations.
 
 ### Hyper Training
 
-Hyper Training is available at Celadon Hotel, a Gen. VII+ function that puts an IV modifier for a stat to be treated as if it had the highest. Give a Bottle Cap to Mr. Hyper in the hotel to have him Hyper-Train a stat of your Pokémon. Polished Mr. Hyper no longer requires Lv. 100 and now trains the IVs of a stat of maxed (252) EVs. The Bottle Cap is grind-able by Fishing.
+[Hyper Training](https://bulbapedia.bulbagarden.net/wiki/Hyper_Training) is available at the Celadon Hotel, a Gen. VII+ function that puts an IV modifier for a stat to be treated as if it had the highest. Give a Bottle Cap to Mr. Hyper in the hotel to have him Hyper-Train a stat of your Pokémon. Polished Mr. Hyper no longer requires Lv. 100 and now trains the IVs of a stat of maxed (252) EVs. The Bottle Cap is grind-able by Fishing.
 
 
 ## EVs
 
-EVs in Polished Crystal max out at 252 for each stat. Each species has an `ev_yield` for the amount of points to be given to EVs when defeated, which is now shown in the Pokédex.
+EVs in Polished Crystal max out at 252 for each stat. Each species has an `ev_yield` for the amount of points to be given to EVs when defeated as in Gen. III+. `ev_yield` is now shown in the Pokédex by 1–3 dots.
 
 The [gameplay preferences] has the `EV gain` option:
 - `510` ensures the modern limit of 510 EVs in total;
 - `All` uncaps the total EVs, allowing a Pokémon to have 252 EVs for all six stats; and
-- `No` completely disables EVs.
+- `No` completely disregard EVs gained by (or set for) all Pokémon, both yours and your opponents', as if they had 0 EVs. (The EV gain still occurs; it just gets unused.)
+
+Since the preferences are switchable during the gameplay, switching the `EV gain` option at a later point is possible:
+- From `No` to another: loads the unused EVs earned so far
+- From one to `510`: lowers EVs evenly until they fall below the 510 cap
+
 
 ### Power Items
 
@@ -56,6 +61,7 @@ The Power items are available in this game: three in pre-E4 and the rest in post
 | Power Lens   | SpAtk | Mira   | Scary Cave           |
 | Power Band   | SpDef | Anabel | Battle Tower Outside |
 | Power Anklet | Spe   | Marley | Quiet Cave           |
+
 
 ### EV Training Spots
 
