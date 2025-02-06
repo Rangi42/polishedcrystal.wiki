@@ -13,4 +13,5 @@ Miscellaneous in-game how-tos.
   - Electirizer: Elekid in Magnet Tunnel
   - Magmarizer: Magby on Burned Tower B1F
 - Early-game Headbutt (without the Tutor): [[Wooper]], Lv. 15
-- Early-game Dragon Dance for the Mirror Herb method: [[Dunsparce]], Lv. 31
+- Useful moves for the Mirror Herb method (usually *after* consulting Blackthorn Move Deleter):
+  - Dragon Dance: Lv. 31 [[Dunsparce]]; Lv. 45 [[Gyarados]]; Lv. 46 [[Horsea]]; Lv. 51 [[Dratini]]; [[Arcanine]] + Move Reminder
