@@ -1,3 +1,10 @@
+## Contents
+
+- [Polished Type Changes](#polished-type-changes)
+- [Polished Evolution Changes](#polished-evolution-changes)
+- [Polished Ability Changes](#polished-ability-changes)
+- [Polished Base Stat Changes](#polished-base-stat-changes)
+
 ## Polished Type Changes
 
 | Pokemon                | Faithful | Polished |
