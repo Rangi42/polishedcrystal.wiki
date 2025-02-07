@@ -1,4 +1,4 @@
-In Polished Crystal, wild Pokémon can sometimes be found holding a common item (item 1, 50%) or a rare item (item 2, 5%). If a Pokémon has the same item in both held item slots, it will be found with that item 100% of the time.
+In Polished Crystal, wild Pokémon can sometimes be found holding a common item (item 1, 50%) or a rare item (item 2, 5%). If a Pokémon has the same item in both held item slots, the probability will be 55%.
 
 Having a Pokémon leading your party with the ability Compound Eyes or Super Luck, or holding an Amulet Coin, will increase the odds of finding a held item on a wild Pokémon to 60% and 20% for item 1 and item 2 respectively. Note that Thief will not steal an item if the user is already holding an item.
 
