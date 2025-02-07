@@ -124,8 +124,6 @@
 
 [Dudunsparce](Dudunsparce)
 
-[Dudunsparce](Dudunsparce)
-
 [Mareep](Mareep)
 
 [Flaaffy](Flaaffy)
@@ -181,8 +179,6 @@
 [Politoed](Politoed)
 
 [Magikarp](Magikarp)
-
-[Gyarados](Gyarados)
 
 [Gyarados](Gyarados)
 
