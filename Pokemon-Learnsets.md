@@ -420,7 +420,7 @@
 
 [Farfetch'd (Galarian)](FarfetchdGalarian)
 
-[Sirfetch (D)](SirfetchD)
+[Sirfetch'd](Sirfetchd)
 
 [Natu](Natu)
 
