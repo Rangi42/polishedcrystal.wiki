@@ -25,5 +25,6 @@
 - [[Updating Polished Crystal and Save Patching]]
 - [[Utilities]]
 - [[Wild Encounters]]
+- [[Wild Held Items]]
 - [[Wonder Trade]]
 - [[Trainers]]
