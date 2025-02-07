@@ -1,6 +1,6 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Sirfetch (D)](SirfetchD)&nbsp;&nbsp;[Xatu](Xatu)&nbsp;&#8594;
+&#8592;&nbsp;[Sirfetch'd](Sirfetchd)&nbsp;&nbsp;[Xatu](Xatu)&nbsp;&#8594;
 ## Natu
 
 ### Base Stats
