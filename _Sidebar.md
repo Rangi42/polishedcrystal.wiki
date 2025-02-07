@@ -14,7 +14,7 @@
 - [[Nuzlocke]]
 - [[Overworld Weather]]
 - [[Pickup]]
-- [[Pokemon Types, Stats, and Abilities]]
+- [[Pokemon Type, Evolution, Ability, and Stat Changes]]
 - [[Pokemon Learnsets]]
 - [[Regional Forms]]
 - [[Roaming Pokemon]]
