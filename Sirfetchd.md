@@ -1,7 +1,7 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
 &#8592;&nbsp;[Farfetch'd (Galarian)](FarfetchdGalarian)&nbsp;&nbsp;[Natu](Natu)&nbsp;&#8594;
-## Sirfetch (D)
+## Sirfetch'd
 
 ### Base Stats
 
@@ -70,3 +70,12 @@ Flying, Ground
 | TM/HM | Knock Off |
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
+| - | - |
+| Egg Move | Counter |
+| Egg Move | Foresight |
+| Egg Move | Gust |
+| Egg Move | Quick Attack |
+| Egg Move | Steel Wing |
+| Egg Move | Night Slash |
+| Egg Move | Roost |
+
