@@ -103,3 +103,10 @@ Monster, Water_1
 | TM/HM | Trick Room |
 | TM/HM | Zap Cannon |
 | TM/HM | Zen Headbutt |
+| - | - |
+| Egg Move | Belly Drum |
+| Egg Move | Future Sight |
+| Egg Move | Stomp |
+| Egg Move | Safeguard |
+| Egg Move | Zen Headbutt |
+
