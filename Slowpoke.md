@@ -17,9 +17,10 @@
 
 ### Evolution Data
 
-| Version | Type | Method | Evolution |
-|:--------|:-  |:-  |:-  |
-| - | Evolve Level | 25 | Graveler |
+| Version | Type | Method | Evolution | Form | Time Of Day |
+|:--------|:-  |:-  |:-  |:-  |:-  |
+| - | Evolve Holding | Kings Rock | Slowking | Plain Form | Anytime |
+| - | Evolve Level | 37 | Slowbro |
 
 ### Egg Groups
 
@@ -29,22 +30,21 @@ Monster, Water_1
 
 | Level | Move |
 |--------|-------|
+| 1 | Curse |
 | 1 | Tackle |
-| 1 | Defense Curl |
-| 4 | Mud-Slap |
-| 6 | Rapid Spin |
-| 10 | Rollout |
-| 12 | Magnitude |
-| 16 | Rock Throw |
-| 18 | Ancientpower |
-| 22 | Bulldoze |
-| 24 | Rock Blast |
-| 28 | Sandstorm |
-| 30 | Rock Slide |
-| 34 | Earthquake |
-| 36 | Explosion |
-| 40 | Double-Edge |
-| 42 | Stone Edge |
+| 5 | Growl |
+| 9 | Water Gun |
+| 14 | Confusion |
+| 19 | Disable |
+| 23 | Headbutt |
+| 28 | Water Pulse |
+| 32 | Zen Headbutt |
+| 36 | Safeguard |
+| 41 | Amnesia |
+| 45 | Psychic |
+| 49 | Rain Dance |
+| 54 | Belly Drum |
+| 58 | Recover |
 | - | - |
 | TM/HM | Curse |
 | TM/HM | Calm Mind |
