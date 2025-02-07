@@ -1,14 +1,14 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Slowbro (Galarian)](SlowbroGalarian)&nbsp;&nbsp;[Slowking (Galarian)](SlowkingGalarian)&nbsp;&#8594;
-## Slowking
+&#8592;&nbsp;[Slowpoke (Galarian)](SlowpokeGalarian)&nbsp;&nbsp;[Slowbro (Galarian)](SlowbroGalarian)&nbsp;&#8594;
+## Slowbro
 
 ### Base Stats
 
 | Version           | Type     | HP                    | Atk                    | Def                    | SAt                    | SDf                    | Speed                    |
 |:------------------|:---------|:----------------------|:-----------------------|:-----------------------|:-----------------------|:-----------------------|:-------------------------|
-| Faithful | Water, Psychic | 95 | 75 | 80 | 100 | 110 | 30 |
-| Polished | - | 95 | 75 | 80 | 100 | 120 | 30 |
+| Faithful | Water, Psychic | 95 | 75 | 110 | 100 | 80 | 30 |
+| Polished | - | 95 | 75 | 120 | 100 | 80 | 30 |
 
 ### Abilities
 
@@ -25,8 +25,7 @@ Monster, Water_1
 
 | Level | Move |
 |--------|-------|
-| 1 | Power Gem |
-| 1 | Hidden Power |
+| 1 | Defense Curl |
 | 1 | Curse |
 | 1 | Tackle |
 | 5 | Growl |
@@ -36,12 +35,12 @@ Monster, Water_1
 | 23 | Headbutt |
 | 28 | Water Pulse |
 | 32 | Zen Headbutt |
-| 36 | Nasty Plot |
-| 41 | Swagger |
-| 45 | Psychic |
-| 49 | Rain Dance |
-| 54 | Belly Drum |
-| 58 | Recover |
+| 36 | Safeguard |
+| 43 | Amnesia |
+| 49 | Psychic |
+| 55 | Rain Dance |
+| 62 | Belly Drum |
+| 68 | Recover |
 | - | - |
 | TM/HM | Dynamicpunch |
 | TM/HM | Curse |
@@ -69,6 +68,7 @@ Monster, Water_1
 | TM/HM | Flamethrower |
 | TM/HM | Fire Blast |
 | TM/HM | Swift |
+| TM/HM | Aerial Ace |
 | TM/HM | Substitute |
 | TM/HM | Facade |
 | TM/HM | Rest |
