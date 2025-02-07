@@ -33,7 +33,7 @@ Polished Crystal sometimes runs ahead of the canon: e.g. it implemented the Defe
 ## General Mechanics
 
 - [[IVs and EVs]] / [[Friendship]] / [[Breeding]]
-- Revamped Pokédex and PC storage
+- Revamped Pokédex and [[PC storage|Storage]]
 - [[Utilities]], e.g. Bill's grandpa now living in Goldenrod instead of Route 25 for earlier access to Evolution stones.
 - Time of day now has Evening for the third section, between Day and Night: 5 am - 9 am - 5 pm - 9 pm - 5 am. ([`misc_constants.asm`](../blob/master/constants/misc_constants.asm))
 - The Shiny icon is now a star as it was from FR/LG to LGP/E. It'll be yellow as in FR/LG when its color is available.
@@ -48,9 +48,9 @@ Polished Crystal sometimes runs ahead of the canon: e.g. it implemented the Defe
 
 *Main database: the [`base_stats`](../tree/master/data/pokemon/base_stats) directory* 
 
-Refer to the in-game Pokédex.\* The Regular version features numerous enhancements on stats: base stat buffs, non-canon assignments of types and Abilities including Mega-based ones, and so on. [Canon base stat changes](https://bulbapedia.bulbagarden.net/wiki/Base_stats#Changes) are still applied to Faithful.
+The Regular version contains changes in base stats, types, and Abilities; some are inspired by Mega-Evolved forms. The Pokédex now displays stats information on the `Stats` tab. See also [[Pokémon Type, Evolution, Ability, and Stat Changes|Pokemon-Type,-Evolution,-Ability,-and-Stat-Changes]] for the changes in the Regular version compared to Faithful, and [[Pokémon Learnsets|Pokemon-Learnsets]] for detailed information about every Pokémon available in the game.
 
-Refer to [[Pokémon Type, Evolution, Ability, and Stat Changes|Pokemon-Type,-Evolution,-Ability,-and-Stat-Changes]] to see the changes the Polished ROM makes to Pokémon types, evolutions, abilities, and stats compared to the Faithful ROM. Refer to [[Pokémon Learnsets|Pokemon-Learnsets]] to find detailed information about every Pokémon available in Polished Crystal.
+Note that [canon base-stats changes](https://bulbapedia.bulbagarden.net/wiki/Base_stats#Changes) still apply to Faithful.
 
 
 ### Hidden Abilities
