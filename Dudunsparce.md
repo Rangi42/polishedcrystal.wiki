@@ -1,6 +1,6 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Dudunsparce](Dudunsparce)&nbsp;&nbsp;[Mareep](Mareep)&nbsp;&#8594;
+&#8592;&nbsp;[Dunsparce](Dunsparce)&nbsp;&nbsp;[Mareep](Mareep)&nbsp;&#8594;
 ## Dudunsparce
 
 ### Base Stats
