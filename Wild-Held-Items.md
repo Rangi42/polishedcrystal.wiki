@@ -116,7 +116,7 @@
 | Mr. Mime | Persim Berry | Persim Berry |
 | Farfetch'd | No Item | Leek |
 | Farfetch'd (Galarian) | No Item | Leek |
-| Sirfetch (D) | No Item | Leek |
+| Sirfetch'd | No Item | Leek |
 | Qwilfish | No Item | Poison Barb |
 | Qwilfish (Hisuian) | No Item | Poison Barb |
 | Overqwil | No Item | Poison Barb |
