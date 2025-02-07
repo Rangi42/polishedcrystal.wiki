@@ -1,6 +1,6 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Gyarados](Gyarados)&nbsp;&nbsp;[Goldeen](Goldeen)&nbsp;&#8594;
+&#8592;&nbsp;[Magikarp](Magikarp)&nbsp;&nbsp;[Goldeen](Goldeen)&nbsp;&#8594;
 ## Gyarados
 
 ### Base Stats
