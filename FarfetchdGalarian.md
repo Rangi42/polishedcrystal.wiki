@@ -1,6 +1,6 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Farfetch'd](Farfetchd)&nbsp;&nbsp;[Sirfetch (D)](SirfetchD)&nbsp;&#8594;
+&#8592;&nbsp;[Farfetch'd](Farfetchd)&nbsp;&nbsp;[Sirfetch'd](Sirfetchd)&nbsp;&#8594;
 ## Farfetch'd (Galarian)
 
 ### Base Stats
@@ -72,6 +72,7 @@ Flying, Ground
 | TM/HM | Sleep Talk |
 | TM/HM | Swagger |
 | - | - |
+| Egg Move | Counter |
 | Egg Move | Foresight |
 | Egg Move | Gust |
 | Egg Move | Quick Attack |
