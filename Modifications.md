@@ -46,11 +46,11 @@ Polished Crystal sometimes runs ahead of the canon: e.g. it implemented the Defe
 
 ## Pokémon Stats
 
-*Main database: the [`base_stats`](../tree/master/data/pokemon/base_stats) directory*
+*Main database: the [`base_stats`](../tree/master/data/pokemon/base_stats) directory* 
 
-Refer to the in-game Pokédex.\* The Regular version features numerous enhancements on stats: base stat buffs, non-canon assignments of types and Abilities including Mega-based ones, and so on. [Canon base-stat changes](https://bulbapedia.bulbagarden.net/wiki/Base_stats#Changes) are still applied to Faithful.
+Refer to the in-game Pokédex.\* The Regular version features numerous enhancements on stats: base stat buffs, non-canon assignments of types and Abilities including Mega-based ones, and so on. [Canon base stat changes](https://bulbapedia.bulbagarden.net/wiki/Base_stats#Changes) are still applied to Faithful.
 
-\* The handy table of [[types, stats and Abilities by Pokémon|Pokemon Types, Stats, and Abilities]] is currently out of date; updates are in progress.
+Refer to [[Pokémon Type, Evolution, Ability, and Stat Changes|Pokemon-Type,-Evolution,-Ability,-and-Stat-Changes]] to see the changes the Polished ROM makes to Pokémon types, evolutions, abilities, and stats compared to the Faithful ROM. Refer to [[Pokémon Learnsets|Pokemon-Learnsets]] to find detailed information about every Pokémon available in Polished Crystal.
 
 
 ### Hidden Abilities
