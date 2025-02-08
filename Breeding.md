@@ -5,7 +5,7 @@ Happy breeding!
 
 *See also: [`breeding.asm`](../blob/master/engine/pokemon/breeding.asm), [`daycare.asm`](../blob/master/engine/events/daycare.asm); [[Modifications]]*
 
-- Egg Groups: see [[Pokémon list|Pokemon Types, Stats, and Abilities]]
+- Egg Groups: [[Pokémon Learnsets|Pokemon Learnsets]] have Egg Group info on each species' page.
 - Egg Moves ([`egg_moves.asm`](../blob/master/data/pokemon/egg_moves.asm))
     - The male parent passes them first, then the female.
 - Mr. PKMN will now exchange your Red Scale with a perfect-IV (6IV) Shiny Ditto.
