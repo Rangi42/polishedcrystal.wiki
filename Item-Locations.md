@@ -11,7 +11,7 @@ For items and locations not listed here, you can search the repository for items
 * **Ability Patch (Changes to/from Hidden Ability):** Defeat Kimono Girl Mina at Dragon's Den, Battle Tower Prize
 * **Amulet Coin:** Gift from Lyra in Olivine Cage
 * **Destiny Knot:** Goldenrod Harbor Mart, Route 27
-* **Dome Fossil:** Mt. Moon, rare chance from breakable rocks
+* **Dome Fossil:** Mt. Moon, Rare chance from breakable rocks
 * **Dubious Disc:** Celadon City
 * **Dusk Stone:** Dark Cave, Union Cave, Bill's grandpa, Prize from Bug-Catching Contest at night
 * **Dragon Scale:** Mt. Mortar, Wild Horsea/Seadra/Kingdra/Dratini/Dragonair/Dragonite
@@ -21,7 +21,7 @@ For items and locations not listed here, you can search the repository for items
 * **Fire Stone:** Bill's Grandpa, Schoolboy Alan, Celadon Dept. Store
 * **Go Googles:** Olivine Port
 * **King's Rock:** Slowpoke Well, Mahogany Mart (after clearing Rocket Base), Wild Slowpoke/Slowbro/Slowking/Poliwhirl/Poliwrath
-* **Helix Fossil:** Mt. Moon, rare chance from breakable rocks or may appear from breakable rocks
+* **Helix Fossil:** Mt. Moon, Rare chance from breakable rocks or may appear from breakable rocks
 * **Leaf Stone:** Bill's grandpa, Picknicker Gina, Celadon Dept. Store
 * **Leftovers:** Celadon Cafeteria, Wild Munchlax/Snorlack
 * **Linking Cord:** Union Cave, Proffesor's aid at Route 38/Ecruteak Gate, Celadon Dept. Store.
@@ -30,9 +30,9 @@ For items and locations not listed here, you can search the repository for items
 * **Mirror Herb:** Goldenrod Harbor Mart
 * **Moon Stone:** Bill's grandpa, Mt. Moon
 * **Odd Souvenir:** Show Professor Elm a Togepi with your Trainer ID after hatching the mystery egg
-* **Old Amber:** Pewter City, rare chance from breakable rocks.
+* **Old Amber:** Pewter City, Rare chance from breakable rocks.
 * **Protector:** Mt. Mortar, Wild Rhyhorn/Rhydon
-* **Razor Claw:** Quiet Cave, wild Sneasel.
+* **Razor Claw:** Quiet Cave, Wild Sneasel.
 * **Razor Fang:** Victory Road, Wild Gligar.
 * **Shiny Stone:** Cherrygrove Bay, National Park, Bill's grandpa Prize from Bug-Catching Contest in the morning
 * **Sun Stone:** Bill's grandpa, Prize from Bug-Catching Contest in the evening
