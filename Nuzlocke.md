@@ -41,4 +41,4 @@ To impose level caps on yourself:
 - Red: 90
 - ???: 100
 
-For more spoilers, browse the [`trainer` directory](../blob/master/data/trainers) for the opposing Trainers' teams.
+For more spoilers, browse the [`trainers` directory](../blob/master/data/trainers) for the opposing Trainers' teams.
