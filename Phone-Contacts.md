@@ -52,8 +52,8 @@ The listed locations are where you can register their number.
 
 ## Useful Information
 * **Bill (Ecruteak):** Call for update on how full your PC is.
-* **Professor Elm** (New Bark Town): Call to learn how you can evolve your lead Pokémon.
-* **Pokefan Derek** (Route 39): May notify you on Bug Catching Contest days.
+* **Professor Elm (New Bark Town):** Call to learn how you can evolve your lead Pokémon.
+* **Pokefan Derek (Route 39):** May notify you on Bug Catching Contest days.
 * **Lyra (Day Care):** Call to learn when lead Pokémon learns next move.
 * **Mom (New Bark Town):** Call to manage money saving.
 * **Camper Todd (Route 34):** Notifies you of Goldenrod Dept. Store Sale
