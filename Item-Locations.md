@@ -1,10 +1,9 @@
 This page lists the locations of frequently sought items. This list is not exhaustive and generally prioritizes the first locations that you can find each item.
 
-**For TM, HM, and Move Tutor Locations, see** [`tmhm_moves.asm`][tmhm].
+* For TM, HM, and Move Tutor Locations, see [`tmhm_moves.asm`][tmhm].
 
 [tmhm]: ../blob/master/data/moves/tmhm_moves.asm
-
-For items and locations not listed here, you can search the repository for items using an underscore instead of a space (e.g., "Ability_Cap")
+* For items and locations not listed here, you can search the repository for items using an underscore instead of a space (e.g., "Ability_Cap")
 
 ## Commonly sought items
 * **Ability Cap (Changes between standard abilities):** Buena's Password, Battle Tower Prize
