@@ -16,24 +16,24 @@ For items and locations not listed here, you can search the repository for items
 * **Dusk Stone:** Dark Cave, Union Cave, Bill's grandpa, Prize from Bug-Catching Contest at night
 * **Dragon Scale:** Mt. Mortar, Wild Horsea/Seadra/Kingdra/Dratini/Dragonair/Dragonite
 * **Electirizer:** Rock Tunnel, Wild Elekid/Electabuzz
-* **Eon Mail:** Goldenrod Dept Store
+* **Eon Mail:** Goldenrod Dept. Store
 * **Eviolite:** Buena's Password, Give Pokefan at Goldenrod PokeCenter Eon Mail, Hold item of Grimer received in trade at Goldenrod Harbor
 * **Fire Stone:** Bill's Grandpa, Schoolboy Alan, Celadon Dept. Store
 * **Go Googles:** Olivine Port
-* **King's Rock:** Slowpoke Well, Mahogany Mart (after clearing Rocket Base), Wild Slowpoke/Slowbro/Slowking/Poliwhirl/Poliwrath
 * **Helix Fossil:** Mt. Moon, Rare chance from breakable rocks or may appear from breakable rocks
+* **King's Rock:** Slowpoke Well, Mahogany Mart (after clearing Rocket Base), Wild Slowpoke/Slowbro/Slowking/Poliwhirl/Poliwrath
 * **Leaf Stone:** Bill's grandpa, Picknicker Gina, Celadon Dept. Store
 * **Leftovers:** Celadon Cafeteria, Wild Munchlax/Snorlack
 * **Linking Cord:** Union Cave, Proffesor's aid at Route 38/Ecruteak Gate, Celadon Dept. Store.
 * **Magmarizer:** Cinnabar Island, Wild Magby/Magmar
-* **Metal Coat:** Goldenrod Department Store (Floor B1), Wild Magnemite
+* **Metal Coat:** Goldenrod Dept. Store (Floor B1), Wild Magnemite
 * **Mirror Herb:** Goldenrod Harbor Mart
 * **Moon Stone:** Bill's grandpa, Mt. Moon
 * **Odd Souvenir:** Show Professor Elm a Togepi with your Trainer ID after hatching the mystery egg
 * **Old Amber:** Pewter City, Rare chance from breakable rocks.
 * **Protector:** Mt. Mortar, Wild Rhyhorn/Rhydon
-* **Razor Claw:** Quiet Cave, Wild Sneasel.
-* **Razor Fang:** Victory Road, Wild Gligar.
+* **Razor Claw:** Quiet Cave, Wild Sneasel
+* **Razor Fang:** Victory Road, Wild Gligar
 * **Shiny Stone:** Cherrygrove Bay, National Park, Bill's grandpa Prize from Bug-Catching Contest in the morning
 * **Sun Stone:** Bill's grandpa, Prize from Bug-Catching Contest in the evening
 * **Thunderstone:** Bill's grandpa, Lass Dana, Celadon Dept. Store
