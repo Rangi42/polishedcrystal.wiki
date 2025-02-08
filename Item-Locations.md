@@ -17,7 +17,7 @@ For items and locations not listed here, you can search the repository for items
 * **Dragon Scale:** Mt. Mortar, Wild Horsea/Seadra/Kingdra/Dratini/Dragonair/Dragonite
 * **Electirizer:** Rock Tunnel, Wild Elekid/Electabuzz
 * **Eon Mail:** Goldenrod Dept Store
-* **Eviolite:** Buena's Password, Give Pokefan at Goldenrod PokeCenter Eon Mail, Trade Tentacool for Grimer in Goldenrod Harbor
+* **Eviolite:** Buena's Password, Give Pokefan at Goldenrod PokeCenter Eon Mail, Hold item of Grimer received in trade at Goldenrod Harbor
 * **Fire Stone:** Bill's Grandpa, Schoolboy Alan, Celadon Dept. Store
 * **Go Googles:** Olivine Port
 * **King's Rock:** Slowpoke Well, Mahogany Mart (after clearing Rocket Base), Wild Slowpoke/Slowbro/Slowking/Poliwhirl/Poliwrath
