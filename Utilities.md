@@ -10,6 +10,7 @@
 - **Bill's Grandpa**: now at Goldenrod, for missions for Evolution Stone
 - **Name Rater**: Goldenrod
 - **[[Friendship]] Rater**: Goldenrod
+- **[[Phone Contacts]]**: See listing for locations; provide items, rematches, and useful information
 - **Photographer**: Cianwood
 - **Rei's Blessing or Battle**: chosen daily at Ecruteak Shrine
 - **Daisy's Grooming**: daily at 3–4PM
