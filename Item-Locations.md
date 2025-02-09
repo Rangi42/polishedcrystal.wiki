@@ -18,7 +18,7 @@ This page lists the locations of frequently sought items. This list is not exhau
 * **Eon Mail:** Goldenrod Dept. Store
 * **Eviolite:** Buena's Password, Give Pokefan at Goldenrod PokeCenter Eon Mail, Hold item of Grimer received in trade at Goldenrod Harbor
 * **Fire Stone:** Bill's Grandpa, Schoolboy Alan, Celadon Dept. Store
-* **Go Googles:** Olivine Port
+* **Go Goggles:** Olivine Port
 * **Helix Fossil:** Mt. Moon, Rare chance from breakable rocks or may appear from breakable rocks
 * **King's Rock:** Slowpoke Well, Mahogany Mart (after clearing Rocket Base), Wild Slowpoke/Slowbro/Slowking/Poliwhirl/Poliwrath
 * **Leaf Stone:** Bill's grandpa, Picknicker Gina, Celadon Dept. Store
