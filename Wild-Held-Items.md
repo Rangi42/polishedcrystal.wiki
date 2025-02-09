@@ -1,8 +1,29 @@
-In Polished Crystal, wild Pokémon can sometimes be found holding a common item (item 1, 50%) or a rare item (item 2, 5%). If a Pokémon has the same item in both held item slots, the probability will be 55%.
+In Polished Crystal, wild Pokémon can sometimes be found holding a common item (`item 1`, 50%) or a rare item (`item 2`, 5%). If a Pokémon has the same item in both held-item slots, the probability will be 55%. `always item 2` is used for the guaranteed held item.
 
-Having a Pokémon leading your party with the ability Compound Eyes or Super Luck, or holding an Amulet Coin, will increase the odds of finding a held item on a wild Pokémon to 60% and 20% for item 1 and item 2 respectively. Note that Thief will not steal an item if the user is already holding an item.
+Having a Pokémon leading your party with the Ability Compound Eyes or Super Luck (or, only in the Regular version, holding an Amulet Coin) will increase the odds of finding a held item on a wild Pokémon to 60% and 20% for `item 1` and `item 2`, respectively. Note that Thief will not steal an item if the user is already holding an item.
 
-| Pokemon | Item 1 | Item 2 |
+In the Regular version, the Amulet Coin method pairs well with Repels and encounter-inducing Abilities. Flash Fire, Lightning Rod / Static, Harvest, and Magnet Pull have a 50% chance of inducing the corresponding type Pokémon; and Arena Trap, Illuminate, and No Guard double the encounter rate per step.
+
+
+## Commonly Sought Held Items
+
+{{stub}}
+
+- Magmarizer: Magby, `item 2`; 2% encounter on Burned Tower B1F
+  - ~22.8% encounter with Repels + Flash Fire
+- Electirizer: Elekid, `item 2`; 2% encounter in Magnet Tunnel
+  - Repels + L-Rod/Static
+- Metal Coat: Magnemite, on R38/39 or Magnet Tunnel
+  - Repels + L-Rod/Static or Magnet Pull
+- King's Rock
+- Razor Fang
+- Razor Claw
+- Leftovers
+
+
+## List of Wild Held Items
+
+| Pokémon | Item 1 | Item 2 |
 |:--------|:-------|:-------|
 | Spearow | No Item | Sharp Beak |
 | Fearow | No Item | Sharp Beak |
