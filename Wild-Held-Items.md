@@ -9,16 +9,25 @@ In the Regular version, the Amulet Coin method pairs well with Repels and encoun
 
 {{stub}}
 
-- Magmarizer: Magby, `item 2`; 2% encounter on Burned Tower B1F
-  - ~22.8% encounter with Repels + Flash Fire
-- Electirizer: Elekid, `item 2`; 2% encounter in Magnet Tunnel
-  - Repels + L-Rod/Static
-- Metal Coat: Magnemite, on R38/39 or Magnet Tunnel
-  - Repels + L-Rod/Static or Magnet Pull
+- Magmarizer: Magby, `item 2`
+  - Lv. 15, Burned Tower B1F: 2% ➡️ ~25.88% with Repels and Flash Fire
+- Electirizer: Elekid, `item 2`
+  - (scaled level), Magnet Tunnel: 2% ➡️ ~12.59% with Repels and (L-Rod or Static) in Morn/Day
+- Metal Coat: Magnemite, `item 2`
+  - Lv. 16, Route 38: 20% ➡️ 60% with Magnet Pull, L-Rod or Static (~63.16% with Repels added in Morn/Day)
+  - Lv. 16, Route 39: 20% ➡️ 60% with Magnet Pull, L-Rod or Static
+  - (scaled level), Magnet Tunnel: 18%
 - King's Rock
-- Razor Fang
+- Razor Fang: Gligar, `item 2`, *only at Night*
+  - Lv. 24, Route 42: 5% ➡️ *100%* with Repels
+  - Lv. 34, Route 44: 5% ➡️ *100%* with Repels
+  - Lv. 34, Route 45: 30%
+  - (scaled level), Rugged Road: 15%
 - Razor Claw
-- Leftovers
+- Leftovers: Munchlax, `item 2`, *only in Morn/Day*
+  - (scaled level), Quiet Cave
+    - 1F: 10% ➡️ 66.67% with Repels
+    - B1F: 10% ➡️ ~14.71% with Repels
 
 
 ## List of Wild Held Items
