@@ -125,7 +125,7 @@ Entei and Raikou [[roam|Roaming Pokemon]] and, as in later Generations, if they 
 
 *Main database: [`moves.asm`](../blob/master/data/moves/moves.asm)*
 
-The move database hasn't been expanded yet, limiting its size to 254.\* About 30% of the moves in vanilla have been replaced with the ones from later Generations, and a few merged together. Some newer moves have their name shortened due to the character limit, e.g. Dazzling Gleam >> `DazzlinGleam`. ([`name.asm`](../blob/master/data/moves/names.asm))
+The move database hasn't been expanded yet, limiting its size to 255.\* About 30% of the moves in vanilla have been replaced with the ones from later Generations, and a few merged together. Some newer moves have their name shortened due to the character limit, e.g. Dazzling Gleam >> `DazzlinGleam`. ([`name.asm`](../blob/master/data/moves/names.asm))
 
 See also:
 - The [[learnset|Pokemon Learnsets]] page
@@ -133,7 +133,7 @@ See also:
 
 Some older moves have also received animation updates.
 
-\* It's usually 253 in the 8-bit structure as #0 and #255 (`$00, $FF`) are reserved for special cases, but Polished Crystal uses a trick allocating Struggle to #255, saving one slot. Move database expansion to 10 bits has been suggested; it's a long way to go.
+\* It's usually 254 in the 8-bit structure as #0 and #255 (`$00, $FF`) are reserved for special cases, but Polished Crystal uses a trick allocating Struggle to #255, saving one slot. Move database expansion to 10 bits has been suggested; it's a long way to go.
 
 
 ### Explicit Mergers and Renames
