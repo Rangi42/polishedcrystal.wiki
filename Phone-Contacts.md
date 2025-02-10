@@ -51,7 +51,7 @@ The listed locations are where you can register their number.
 * **Fisher Wilton (Route 44)**
 
 ## Useful Information
-* **Bill (Ecruteak):** Call for update on how full your PC is.
+* **Bill (From sister in Goldenrod):** Call for update on how full your PC is.
 * **Professor Elm (New Bark Town):** Call to learn how you can evolve your lead Pokémon.
 * **Pokefan Derek (Route 39):** May notify you on Bug Catching Contest days.
 * **Lyra (Day Care):** Call to learn when lead Pokémon learns next move.
