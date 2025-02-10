@@ -15,7 +15,7 @@ This page lists the locations of frequently sought items. This list is not exhau
 * **Dusk Stone:** Dark Cave, Union Cave, Bill's grandpa, Prize from Bug-Catching Contest at night
 * **Dragon Scale:** Mt. Mortar, Wild Horsea/Seadra/Kingdra/Dratini/Dragonair/Dragonite
 * **Electirizer:** Rock Tunnel, Wild Elekid/Electabuzz
-* **Eon Mail:** Goldenrod Dept. Store
+* **Eon Mail:** Goldenrod Dept. Store (2F, After receiving Eevee from Bill)
 * **Eviolite:** Buena's Password, Give Pokefan at Goldenrod PokeCenter Eon Mail, Hold item of Grimer received in trade at Goldenrod Harbor
 * **Exp. Share:** Professor's Aid at gate between Ilex Forest and Azealea.
 * **Fire Stone:** Bill's Grandpa, Schoolboy Alan, Celadon Dept. Store
