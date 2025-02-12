@@ -16,7 +16,7 @@ This page lists the locations of frequently sought items. This list is NOT exhau
 * **Electirizer**: Rock Tunnel; wild Elekid/Electabuzz
 * **Eon Mail**: Goldenrod Dept. Store (2F, after receiving Eevee from Bill)
 * **Eviolite**: Buena's Password; give Eon Mail to Pokéfan in Goldenrod PCC; held by Grimer of the trade NPC at Goldenrod Harbor
-* **Exp. Share**: Professor's Aid in Gate Azalea/Ilex
+* **Exp. Share**: Professor's Aid in Gate Azalea/Ilex; Indigo Plateau Mart; Celadon Dept. Store
 * **Fire Stone**: Bill's Grandpa, Schoolboy Alan, Celadon Dept. Store
 * **Go-Goggles**: Olivine Port
 * **Helix Fossil**: Mt. Moon; may appear from breakable rocks
