@@ -32,11 +32,11 @@ Polished Crystal sometimes runs ahead of the canon: e.g. it implemented the Defe
 
 ## General Mechanics
 
-- [[IVs and EVs]] / [[Friendship]] / [[Breeding]]
+- [[IVs and EVs]] / [[Friendship]] / [[Breeding]] / [[TMs and HMs]]
 - Revamped Pokédex and [[PC storage|Storage]]
 - [[Utilities]], e.g. Bill's grandpa now living in Goldenrod instead of Route 25 for earlier access to Evolution stones.
 - Time of day now has Evening for the third section, between Day and Night: 5 am - 9 am - 5 pm - 9 pm - 5 am. ([`misc_constants.asm`](../blob/master/constants/misc_constants.asm))
-- The Shiny icon is now a star as it was from FR/LG to LGP/E. It'll be yellow as in FR/LG when its color is available.
+- The Shiny icon is now a star as it'd been since FR/LG until LGP/E. The star will be yellow as in FR/LG when its color is available.
 - The Masuda method of Shiny breeding is now triggered by a pair of Pokémon of different OTIDs. ([[Breeding]])
 - The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor. While the Abilities don't stack with each other, they do with the Oval Charm.
 - In the Regular version, the Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item\* as do Compound Eyes and Super Luck. The item and the Abilities don't stack with each other.
@@ -89,7 +89,7 @@ See [[wild encounters]] to learn how to understand the main database. [Evening](
 ### Forms
 
 - [[Regional forms]] of the species pertaining to Gen. I–II appear in this game: Alolan, Galarian, Hisuian, and Paldean, as well as Kitakami.
-  - Paradox Pokémon are NOT planned.
+  - Paradox Pokémon aren't planned.
 - There are cosmetic variants like Arbok with different belly patterns, Magikarp with [Magikarp Jump](https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon:_Magikarp_Jump)-based patterns, and more. Some may have a special role in the story, such as Red Gyarados and [Spiky-eared Pichu](https://bulbapedia.bulbagarden.net/wiki/Spiky-eared_Pichu).
 
 
@@ -101,19 +101,21 @@ Call Elm in-game for Evolution info. Here are some notable points:
 - The Linking Cord appears in the game. Standard trade Evolutions now require it, instead of Link Trade.
 - Item trade Evolutions don't need the Linking Cord; they evolve by levelling up while holding the required item.
 - Location-based Evolutions occur; most (but *not all*) cases allow stone-based Evolution as a second method.
-- All Eeveelutions now accept the corresponding Evolution stone. Espeon and Umbreon retains the Friendship method, while Sylveon doesn't.
+- All Eeveelutions now accept the corresponding Evolution stone. Espeon and Umbreon also retains the Friendship method, while Sylveon doesn't.
 - Region-based Evolutions vary in methods:
   - Many retains the original requirement, e.g. Alolan Sandslash.
   - A few evolve by levelling up with the related held item, e.g. Galarian Weezing and Kleavor.
   - A few use the same method as their Kanto/Johto counterpart, e.g. Alolan Meowth and Galarian Slowpoke.
-  - The Strange Souvenir (named `Odd Souvenir` in-game) is now an Evolution item for *branch* Evolutions of Alola.
-  - As a parity measure, Hisuian Typhlosion can't be obtained by Evolution.
-  - Bloodmoon Ursaluna is obtainable by Evolution with a certain requirement.
+  - The Strange Souvenir (named `Odd Souvenir` in-game) is now an Evolution item for Alolan *branch* Evolutions, e.g. Alolan Raichu.
+  - As a parity measure for the starters, Hisuian Typhlosion can't be obtained by Evolution.
+  - Bloodmoon Ursaluna is obtainable by Evolution at the Murky Swamp.\*
 - Due to the [move-database restriction](#moves), move-based Evolutions may assign another move, or even use another method.
   - Dunsparce and Hisuian Qwilfish: level-up
   - Stantler: location
   - Mime Jr.: level-up for Kanto; location/stone for Galar
 - In the Regular version, Flaaffy now evolves into Ampharos at Lv. 36 instead of 30.
+
+\* Subject to change
 
 
 ### Roamers
