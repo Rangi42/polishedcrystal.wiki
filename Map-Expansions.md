@@ -2,7 +2,7 @@
 
 ## Re-Expansions
 
-Much like HG/SS, some areas have returned to the game;
+Some areas have returned to the game, including but not limited to what HG/SS did:
 
 - Viridian Forest
 - Celadon Hotel
@@ -40,7 +40,6 @@ Johto Safari Zone, north of R48, is now replaced by [Yellow Forest](#pokéwalker
 - Noisy Forest
 - Rugged Road
 - Beautiful Beach
-- Suburban Area > Celadon Outskirts
 - Dim Cave
 - Town Outskirts > Violet Outskirts
 - Warm Beach
@@ -58,6 +57,11 @@ Johto Safari Zone, north of R48, is now replaced by [Yellow Forest](#pokéwalker
 
 ### Anime
 
+#### Media
+
+- Celadon University (Oak's old school)
+
+
 #### *M2SB*
 
 - Additional episodes for Tohjo Falls Hidden Room, including Cinnabar Lab
@@ -72,11 +76,6 @@ Johto Safari Zone, north of R48, is now replaced by [Yellow Forest](#pokéwalker
 #### Johto Saga
 
 - Snowtop Mountain
-
-
-#### Media
-
-- Celadon University (Oak's old school)
 
 
 ### Polished Crystal
