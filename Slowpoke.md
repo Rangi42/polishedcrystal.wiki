@@ -20,7 +20,7 @@
 | Version | Type | Method | Evolution | Form | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Kings Rock | Slowking | Plain Form | Anytime |
-| - | Evolve Level | 37 | Slowbro |
+| - | Evolve Level | 37 | Slowbro | - | - |
 
 ### Egg Groups
 
