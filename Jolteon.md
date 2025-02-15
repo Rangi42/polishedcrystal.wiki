@@ -33,7 +33,7 @@ Ground
 | 5 | Mud-Slap |
 | 9 | Double Kick |
 | 13 | Quick Attack |
-| 17 | Double Kick |
+| 17 | Spark |
 | 20 | Light Screen |
 | 25 | Pin Missile |
 | 29 | Agility |
