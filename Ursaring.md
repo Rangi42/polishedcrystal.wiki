@@ -17,11 +17,11 @@
 
 ### Evolution Data
 
-| Version | Type | Method | Evolution |
-|:--------|:-  |:-  |:-  |
-| - | Evolve Item | Moon Stone | Ursaluna |
-| - | Evolve Location | Sinjoh Ruins | Ursaluna |
-| - | Evolve Location | Mystri Stage | Ursaluna |
+| Version | Type | Method | Evolution | Form |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Item | Moon Stone | Ursaluna | - |
+| - | Evolve Location | Sinjoh Ruins | Ursaluna | - |
+| - | Evolve Location | Mystri Stage | Ursaluna | - |
 | - | Evolve Location | Murky Swamp | Ursaluna | Ursaluna Bloodmoon Form |
 
 ### Egg Groups
