@@ -29,7 +29,7 @@ Flying
 | 1 | Peck |
 | 1 | Growl |
 | 5 | Quick Attack |
-| 9 | Rage |
+| 8 | Rage |
 | 12 | Fury Strikes |
 | 15 | Pursuit |
 | 19 | Baton Pass |
