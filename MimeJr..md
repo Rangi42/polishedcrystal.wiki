@@ -20,7 +20,7 @@
 | Version | Type | Method | Evolution | Form |
 |:--------|:-  |:-  |:-  |:-  |
 | - | Evolve Location | Ice Path | Mr  Mime | Galarian Form |
-| - | Evolve Level | 30 | Mr  Mime |
+| - | Evolve Level | 30 | Mr  Mime | - |
 | - | Evolve Item | Ice Stone | Mr  Mime | Galarian Form |
 
 ### Egg Groups
