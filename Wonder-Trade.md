@@ -5,7 +5,7 @@ Polished Crystal has an offline Wonder Trade, a Gen. VI–VII online feature. ([
 
 1. You trade a Pokémon through the machine behind the clerk in the center of Goldenrod PCC
 1. The game loads its level
-1. The game instantly returns a random Pokémon of the same level under the conditions of the valid level range and form ([`valid_level.asm`](../blob/master/data/pokemon/valid_levels.asm), [`valid_variants.asm`](../blob/master/data/pokemon/valid_variants.asm))
+1. The game instantly returns a random Pokémon of the same level under the conditions of the valid level range and form ([`valid_level.asm`](../blob/master/data/pokemon/valid_levels.asm), [`valid_variants.asm`](../blob/master/data/pokemon/variant_forms.asm))
 
 
 ## Features
