@@ -38,29 +38,10 @@ Ground
 | 29 | Slash |
 | 38 | Scary Face |
 | 47 | Rest |
-| 49 | Crunch |
+| 49 | Earthquake |
 | 58 | Thrash |
 | 67 | Close Combat |
 | 76 | Double-Edge |
-| 85 | Gunk Shot |
-| 1 | Bulldoze |
-| 1 | Gunk Shot |
-| 1 | Thief |
-| 1 | Scratch |
-| 1 | Leer |
-| 1 | Lick |
-| 1 | Healinglight |
-| 8 | Fury Strikes |
-| 15 | Feint Attack |
-| 22 | Defense Curl |
-| 25 | Shadow Ball |
-| 29 | Slash |
-| 38 | Scary Face |
-| 47 | Rest |
-| 49 | Night Slash |
-| 58 | Moonblast |
-| 67 | Focus Blast |
-| 76 | Hyper Beam |
 | 85 | Gunk Shot |
 | - | - |
 | TM/HM | Dynamicpunch |
@@ -103,6 +84,7 @@ Ground
 | TM/HM | Counter |
 | TM/HM | Defense Curl |
 | TM/HM | Double Edge |
+| TM/HM | Earth Power |
 | TM/HM | Endure |
 | TM/HM | Fire Punch |
 | TM/HM | Headbutt |
