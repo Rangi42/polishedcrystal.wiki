@@ -39,7 +39,7 @@ Plant
 | 40 | Ancientpower |
 | 43 | Body Slam |
 | 46 | Pain Split |
-| 49 | Swords Dance |
+| 48 | Swords Dance |
 | 50 | Baton Pass |
 | 53 | Power Whip |
 | - | - |
