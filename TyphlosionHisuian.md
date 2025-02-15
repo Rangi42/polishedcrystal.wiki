@@ -13,8 +13,8 @@
 
 | Version             | Abilities                  |
 |:--------------------|:---------------------------|
-| Faithful | Blaze, Blaze, Flash Fire |
-| Polished | Blaze, Flame Body, Flash Fire |
+| Faithful | Blaze, Blaze, Frisk |
+| Polished | Blaze, Flame Body, Frisk |
 
 
 ### Egg Groups
