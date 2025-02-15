@@ -20,7 +20,7 @@
 | Version | Type | Method | Evolution | Form | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Charcoal | Weezing | Galarian Form | Anytime |
-| - | Evolve Level | 35 | Weezing |
+| - | Evolve Level | 35 | Weezing | - | - |
 
 ### Egg Groups
 
