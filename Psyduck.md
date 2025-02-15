@@ -41,7 +41,7 @@ Water_1, Ground
 | 28 | Aqua Tail |
 | 31 | Rain Dance |
 | 34 | Psybeam |
-| 47 | Amnesia |
+| 37 | Amnesia |
 | 40 | Hydro Pump |
 | 43 | Nasty Plot |
 | 46 | Psychic |
