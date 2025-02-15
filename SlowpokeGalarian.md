@@ -20,7 +20,7 @@
 | Version | Type | Method | Evolution | Form | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |:-  |
 | - | Evolve Holding | Kings Rock | Slowking | Galarian Form | Anytime |
-| - | Evolve Level | 37 | Slowbro | Galarian Form |
+| - | Evolve Level | 37 | Slowbro | Galarian Form | - |
 
 ### Egg Groups
 
