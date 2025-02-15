@@ -18,9 +18,9 @@
 
 ### Evolution Data
 
-| Version | Type | Method | Evolution |
-|:--------|:-  |:-  |:-  |
-| - | Evolve Level | 28 | Marowak |
+| Version | Type | Method | Evolution | Form |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Level | 28 | Marowak | - |
 | - | Evolve Item | Odd Souvenir | Marowak | Alolan Form |
 
 ### Egg Groups
