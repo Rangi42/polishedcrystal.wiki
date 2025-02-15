@@ -17,9 +17,9 @@
 
 ### Evolution Data
 
-| Version | Type | Method | Evolution |
-|:--------|:-  |:-  |:-  |
-| - | Evolve Item | Water Stone | Poliwrath |
+| Version | Type | Method | Evolution | Time Of Day |
+|:--------|:-  |:-  |:-  |:-  |
+| - | Evolve Item | Water Stone | Poliwrath | - |
 | - | Evolve Holding | Kings Rock | Politoed | Anytime |
 
 ### Egg Groups
