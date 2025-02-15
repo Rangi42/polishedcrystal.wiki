@@ -39,7 +39,7 @@ Water_1
 | 18 | Rain Dance |
 | 21 | Body Slam |
 | 27 | Bubble Beam |
-| 28 | Low Kick |
+| 32 | Low Kick |
 | 37 | Belly Drum |
 | 43 | Growth |
 | 48 | Hydro Pump |
