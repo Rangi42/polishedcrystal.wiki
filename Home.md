@@ -23,6 +23,7 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
   - `polishedcrystal-3.1.x.gbc` is the main `regular` version, which includes [[modifications]] on moves, Pokémon, etc.
   - `polishedcrystal-faithful-3.1.x.gbc` is the alternative `faithful` version, which omits some non-canon changes.
   - Avoid playing the debug build, `polishedcrystal-debug`, unless you're testing for the devs.
+  - Some emulators' save-state feature is incompatible, particularly with the [[new Pokémon Box|Storage]]. Use an emulator recommended in the release page.
 - The upgrade of your save file from `v3.0.0-beta` or `v3.0.0` (previously `9bit`) is available by the [Polished Crystal Save Patcher](https://github.com/fellowship-of-the-roms/polished-save-patcher). Back up your save before patching, and follow the patcher's instructions.
 - `v2.2.0`, which was finished in Sept. 2016 (and tagged later in 2017 as such), is obsolete and out of support; the upgrade of `v2.2.0` saves is unavailable.
 - Cheating isn't officially supported. Asking the devs for cheat codes is disallowed. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
