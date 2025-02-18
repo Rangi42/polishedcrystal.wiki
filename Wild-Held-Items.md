@@ -2,7 +2,12 @@ In Polished Crystal, wild Pokémon can sometimes be found holding a common item 
 
 Having a Pokémon leading your party with the Ability Compound Eyes or Super Luck (or, only in the Regular version, holding an Amulet Coin) will increase the odds of finding a held item on a wild Pokémon to 60% and 20% for `item 1` and `item 2`, respectively. Note that Thief will not steal an item if the user is already holding an item.
 
-In the Regular version, the Amulet Coin method pairs well with Repels and encounter-inducing Abilities. Flash Fire, Lightning Rod / Static, Harvest, and Magnet Pull have a 50% chance of inducing the corresponding type Pokémon; and Arena Trap, Illuminate, and No Guard double the encounter rate per step.
+Super Luck [[Murkrow]] is extremely handy, learning Thief at Lv. 25. It can be found on Route 38 and 39 at night (5%) or by [[Headbutting|Headbutt Trees]] a rare tree on most Routes.
+
+In the Regular version, the Amulet Coin method pairs well with Repels and useful Abilities:
+- Flash Fire, Lightning Rod / Static, Harvest, and Magnet Pull have a 50% chance of inducing the corresponding type Pokémon;
+- Arena Trap, Illuminate, and No Guard double the encounter rate per step; and
+- Frisk!
 
 
 ## Commonly Sought Held Items
@@ -10,24 +15,24 @@ In the Regular version, the Amulet Coin method pairs well with Repels and encoun
 {{stub}}
 
 - Magmarizer: Magby, `item 2`
-  - Lv. 15, Burned Tower B1F: 2% ➡️ ~25.88% with Repels and Flash Fire
+  - Lv. 15, Burned Tower B1F: 2% encounter ➡️ ~25.88% with Repels and Flash Fire
 - Electirizer: Elekid, `item 2`
-  - (scaled level), Magnet Tunnel: 2% ➡️ ~12.59% with Repels and (L-Rod or Static) in Morn/Day
+  - (scaled level), Magnet Tunnel: 2% encounter ➡️ ~12.59% with Repels and (L-Rod or Static) in Morn/Day
 - Metal Coat: Magnemite, `item 2`
-  - Lv. 16, Route 38: 20% ➡️ 60% with Magnet Pull, L-Rod or Static (~63.16% with Repels added in Morn/Day)
-  - Lv. 16, Route 39: 20% ➡️ 60% with Magnet Pull, L-Rod or Static
-  - (scaled level), Magnet Tunnel: 18%
+  - Lv. 16, Route 38: 20% encounter ➡️ 60% with Magnet Pull, L-Rod or Static (~63.16% with Repels added in Morn/Day)
+  - Lv. 16, Route 39: 20% encounter ➡️ 60% with Magnet Pull, L-Rod or Static
+  - (scaled level), Magnet Tunnel: 18% encounter
 - King's Rock
 - Razor Fang: Gligar, `item 2`, *only at Night*
-  - Lv. 24, Route 42: 5% ➡️ *100%* with Repels
-  - Lv. 34, Route 44: 5% ➡️ *100%* with Repels
-  - Lv. 34, Route 45: 30%
-  - (scaled level), Rugged Road: 15%
+  - Lv. 24, Route 42: 5% encounter ➡️ *100%* with Repels
+  - Lv. 34, Route 44: 5% encounter ➡️ *100%* with Repels
+  - Lv. 34, Route 45: 30% encounter
+  - (scaled level), Rugged Road: 15% encounter
 - Razor Claw
 - Leftovers: Munchlax, `item 2`, *only in Morn/Day*
   - (scaled level), Quiet Cave
-    - 1F: 10% ➡️ 66.67% with Repels
-    - B1F: 10% ➡️ ~14.71% with Repels
+    - 1F: 10% encounter ➡️ 66.67% with Repels
+    - B1F: 10% encounter ➡️ ~14.71% with Repels
 
 
 ## List of Wild Held Items
