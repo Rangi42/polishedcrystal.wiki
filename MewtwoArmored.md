@@ -42,73 +42,74 @@ None
 | 91 | Nasty Plot |
 | 100 | Psystrike |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Bulk Up |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Safeguard |
-| TM/HM | Bulldoze |
-| TM/HM | Solar Beam |
-| TM/HM | Iron Tail |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Shadow Ball |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Flamethrower |
-| TM/HM | Sandstorm |
-| TM/HM | Fire Blast |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Rock Slide |
-| TM/HM | Focus Blast |
-| TM/HM | Energy Ball |
-| TM/HM | Drain Punch |
-| TM/HM | Will O Wisp |
-| TM/HM | Water Pulse |
-| TM/HM | Poison Jab |
-| TM/HM | Avalanche |
-| TM/HM | Giga Impact |
-| TM/HM | Flash |
-| TM/HM | Stone Edge |
-| TM/HM | Thunder Wave |
-| TM/HM | Strength |
-| TM/HM | Agility |
-| TM/HM | Aqua Tail |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Fire Punch |
-| TM/HM | Headbutt |
-| TM/HM | Ice Punch |
-| TM/HM | Icy Wind |
-| TM/HM | Pay Day |
-| TM/HM | Seismic Toss |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
-| TM/HM | Trick |
-| TM/HM | Trick Room |
-| TM/HM | Zap Cannon |
-| TM/HM | Zen Headbutt |
+| TM 01 | Dynamicpunch |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 08 | Bulk Up |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 20 | Safeguard |
+| TM 21 | Bulldoze |
+| TM 22 | Solar Beam |
+| TM 23 | Iron Tail |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 30 | Shadow Ball |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 35 | Flamethrower |
+| TM 37 | Sandstorm |
+| TM 38 | Fire Blast |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 48 | Rock Slide |
+| TM 52 | Focus Blast |
+| TM 53 | Energy Ball |
+| TM 60 | Drain Punch |
+| TM 61 | Will-O-Wisp |
+| TM 63 | Water Pulse |
+| TM 66 | Poison Jab |
+| TM 67 | Avalanche |
+| TM 68 | Giga Impact |
+| TM 70 | Flash |
+| TM 71 | Stone Edge |
+| TM 73 | Thunder Wave |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Aqua Tail |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Fire Punch |
+| Move Tutor | Headbutt |
+| Move Tutor | Ice Punch |
+| Move Tutor | Icy Wind |
+| Move Tutor | Pay Day |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
+| Move Tutor | Trick |
+| Move Tutor | Trick Room |
+| Move Tutor | Zap Cannon |
+| Move Tutor | Zen Headbutt |

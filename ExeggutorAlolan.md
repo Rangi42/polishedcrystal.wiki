@@ -34,48 +34,49 @@ Plant
 | 37 | Power Whip |
 | 47 | Outrage |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Bulldoze |
-| TM/HM | Solar Beam |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Flamethrower |
-| TM/HM | Sludge Bomb |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Energy Ball |
-| TM/HM | Dragon Pulse |
-| TM/HM | Explosion |
-| TM/HM | Giga Impact |
-| TM/HM | Flash |
-| TM/HM | Swords Dance |
-| TM/HM | Strength |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Rollout |
-| TM/HM | Seed Bomb |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Trick Room |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 21 | Bulldoze |
+| TM 22 | Solar Beam |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 35 | Flamethrower |
+| TM 36 | Sludge Bomb |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 53 | Energy Ball |
+| TM 59 | Dragon Pulse |
+| TM 64 | Explosion |
+| TM 68 | Giga Impact |
+| TM 70 | Flash |
+| TM 75 | Swords Dance |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Rollout |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Trick Room |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Mega Drain |
 | Egg Move | Healinglight |

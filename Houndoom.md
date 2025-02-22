@@ -41,44 +41,45 @@ Ground
 | 60 | Nasty Plot |
 | 65 | Dark Pulse |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Solar Beam |
-| TM/HM | Iron Tail |
-| TM/HM | Return |
-| TM/HM | Shadow Ball |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Sludge Bomb |
-| TM/HM | Fire Blast |
-| TM/HM | Swift |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Flame Charge |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Dark Pulse |
-| TM/HM | Will O Wisp |
-| TM/HM | Giga Impact |
-| TM/HM | Strength |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Hyper Voice |
-| TM/HM | Sleep Talk |
-| TM/HM | Sucker Punch |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 22 | Solar Beam |
+| TM 23 | Iron Tail |
+| TM 27 | Return |
+| TM 30 | Shadow Ball |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 36 | Sludge Bomb |
+| TM 38 | Fire Blast |
+| TM 39 | Swift |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 43 | Flame Charge |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 58 | Dark Pulse |
+| TM 61 | Will-O-Wisp |
+| TM 68 | Giga Impact |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Sucker Punch |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Destiny Bond |
 | Egg Move | Fire Spin |

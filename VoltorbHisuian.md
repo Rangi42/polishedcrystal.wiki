@@ -48,36 +48,37 @@ Mineral
 | 46 | Gyro Ball |
 | 48 | Mirror Coat |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Giga Drain |
-| TM/HM | Solar Beam |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Return |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Swift |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Thief |
-| TM/HM | Energy Ball |
-| TM/HM | Wild Charge |
-| TM/HM | Explosion |
-| TM/HM | Flash |
-| TM/HM | Volt Switch |
-| TM/HM | Thunder Wave |
-| TM/HM | Gyro Ball |
-| TM/HM | Agility |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Rollout |
-| TM/HM | Sleep Talk |
-| TM/HM | Sucker Punch |
-| TM/HM | Swagger |
-| TM/HM | Zap Cannon |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 19 | Giga Drain |
+| TM 22 | Solar Beam |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 27 | Return |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 39 | Swift |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 46 | Thief |
+| TM 53 | Energy Ball |
+| TM 57 | Wild Charge |
+| TM 64 | Explosion |
+| TM 70 | Flash |
+| TM 72 | Volt Switch |
+| TM 73 | Thunder Wave |
+| TM 74 | Gyro Ball |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Rollout |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Sucker Punch |
+| Move Tutor | Swagger |
+| Move Tutor | Zap Cannon |

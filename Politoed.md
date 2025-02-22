@@ -34,52 +34,53 @@ Water_1
 | 27 | Swagger |
 | 48 | Hyper Voice |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Giga Drain |
-| TM/HM | Bulldoze |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Psychic |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Focus Blast |
-| TM/HM | Energy Ball |
-| TM/HM | Scald |
-| TM/HM | Water Pulse |
-| TM/HM | Giga Impact |
-| TM/HM | Surf |
-| TM/HM | Strength |
-| TM/HM | Whirlpool |
-| TM/HM | Waterfall |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Hyper Voice |
-| TM/HM | Ice Punch |
-| TM/HM | Icy Wind |
-| TM/HM | Seismic Toss |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 01 | Dynamicpunch |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 19 | Giga Drain |
+| TM 21 | Bulldoze |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 29 | Psychic |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 52 | Focus Blast |
+| TM 53 | Energy Ball |
+| TM 55 | Scald |
+| TM 63 | Water Pulse |
+| TM 68 | Giga Impact |
+| HM 03 | Surf |
+| HM 04 | Strength |
+| HM 05 | Whirlpool |
+| HM 06 | Waterfall |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Ice Punch |
+| Move Tutor | Icy Wind |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Encore |
 | Egg Move | Haze |

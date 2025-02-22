@@ -44,53 +44,54 @@ Ground
 | 74 | Earthquake |
 | 81 | Flare Blitz |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Bulldoze |
-| TM/HM | Solar Beam |
-| TM/HM | Iron Tail |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Fire Blast |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Flame Charge |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Rock Slide |
-| TM/HM | Focus Blast |
-| TM/HM | Wild Charge |
-| TM/HM | Will O Wisp |
-| TM/HM | Shadow Claw |
-| TM/HM | Giga Impact |
-| TM/HM | Gyro Ball |
-| TM/HM | Cut |
-| TM/HM | Strength |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Fire Punch |
-| TM/HM | Headbutt |
-| TM/HM | Rollout |
-| TM/HM | Seismic Toss |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
+| TM 01 | Dynamicpunch |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 21 | Bulldoze |
+| TM 22 | Solar Beam |
+| TM 23 | Iron Tail |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 38 | Fire Blast |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 43 | Flame Charge |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 48 | Rock Slide |
+| TM 52 | Focus Blast |
+| TM 57 | Wild Charge |
+| TM 61 | Will-O-Wisp |
+| TM 65 | Shadow Claw |
+| TM 68 | Giga Impact |
+| TM 74 | Gyro Ball |
+| HM 01 | Cut |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Fire Punch |
+| Move Tutor | Headbutt |
+| Move Tutor | Rollout |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
 | - | - |
 | Egg Move | Double Kick |
 | Egg Move | Extrasensory |

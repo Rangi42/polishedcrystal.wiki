@@ -42,67 +42,68 @@ Monster, Water_1
 | 62 | Belly Drum |
 | 68 | Recover |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Safeguard |
-| TM/HM | Bulldoze |
-| TM/HM | Iron Tail |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Psychic |
-| TM/HM | Shadow Ball |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Fire Blast |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Focus Blast |
-| TM/HM | Scald |
-| TM/HM | Drain Punch |
-| TM/HM | Water Pulse |
-| TM/HM | Avalanche |
-| TM/HM | Giga Impact |
-| TM/HM | Flash |
-| TM/HM | Thunder Wave |
-| TM/HM | Surf |
-| TM/HM | Strength |
-| TM/HM | Whirlpool |
-| TM/HM | Waterfall |
-| TM/HM | Aqua Tail |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Ice Punch |
-| TM/HM | Icy Wind |
-| TM/HM | Pay Day |
-| TM/HM | Seismic Toss |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Trick |
-| TM/HM | Trick Room |
-| TM/HM | Zap Cannon |
-| TM/HM | Zen Headbutt |
+| TM 01 | Dynamicpunch |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 20 | Safeguard |
+| TM 21 | Bulldoze |
+| TM 23 | Iron Tail |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 29 | Psychic |
+| TM 30 | Shadow Ball |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 38 | Fire Blast |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 52 | Focus Blast |
+| TM 55 | Scald |
+| TM 60 | Drain Punch |
+| TM 63 | Water Pulse |
+| TM 67 | Avalanche |
+| TM 68 | Giga Impact |
+| TM 70 | Flash |
+| TM 73 | Thunder Wave |
+| HM 03 | Surf |
+| HM 04 | Strength |
+| HM 05 | Whirlpool |
+| HM 06 | Waterfall |
+| - | - |
+| Move Tutor | Aqua Tail |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Ice Punch |
+| Move Tutor | Icy Wind |
+| Move Tutor | Pay Day |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Trick |
+| Move Tutor | Trick Room |
+| Move Tutor | Zap Cannon |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Belly Drum |
 | Egg Move | Future Sight |

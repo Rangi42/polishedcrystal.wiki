@@ -44,42 +44,43 @@ Bug
 | 55 | Psychic |
 | 59 | Bug Buzz |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Venoshock |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Solar Beam |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Double Team |
-| TM/HM | Sludge Bomb |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Leech Life |
-| TM/HM | Roost |
-| TM/HM | Energy Ball |
-| TM/HM | Acrobatics |
-| TM/HM | Giga Impact |
-| TM/HM | U Turn |
-| TM/HM | Flash |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 09 | Venoshock |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 22 | Solar Beam |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 32 | Double Team |
+| TM 36 | Sludge Bomb |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 50 | Leech Life |
+| TM 51 | Roost |
+| TM 53 | Energy Ball |
+| TM 62 | Acrobatics |
+| TM 68 | Giga Impact |
+| TM 69 | U-turn |
+| TM 70 | Flash |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Agility |
 | Egg Move | Baton Pass |

@@ -43,46 +43,47 @@ Monster, Dragon
 | 54 | Crunch |
 | 61 | Flare Blitz |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Dragon Claw |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hone Claws |
-| TM/HM | Protect |
-| TM/HM | Iron Tail |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Fire Blast |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Flame Charge |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Rock Slide |
-| TM/HM | Dragon Pulse |
-| TM/HM | Will O Wisp |
-| TM/HM | Shadow Claw |
-| TM/HM | Swords Dance |
-| TM/HM | Cut |
-| TM/HM | Strength |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Fire Punch |
-| TM/HM | Headbutt |
-| TM/HM | Seismic Toss |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
+| TM 01 | Dynamicpunch |
+| TM 02 | Dragon Claw |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 12 | Hone Claws |
+| TM 17 | Protect |
+| TM 23 | Iron Tail |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 38 | Fire Blast |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 43 | Flame Charge |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 48 | Rock Slide |
+| TM 59 | Dragon Pulse |
+| TM 61 | Will-O-Wisp |
+| TM 65 | Shadow Claw |
+| TM 75 | Swords Dance |
+| HM 01 | Cut |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Fire Punch |
+| Move Tutor | Headbutt |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
 | - | - |
 | Egg Move | Ancientpower |
 | Egg Move | Belly Drum |

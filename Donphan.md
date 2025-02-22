@@ -41,44 +41,45 @@ Ground
 | 43 | Earthquake |
 | 50 | Giga Impact |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Bulldoze |
-| TM/HM | Iron Tail |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Sandstorm |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Rock Slide |
-| TM/HM | Poison Jab |
-| TM/HM | Giga Impact |
-| TM/HM | Stone Edge |
-| TM/HM | Gyro Ball |
-| TM/HM | Strength |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Counter |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Hyper Voice |
-| TM/HM | Knock Off |
-| TM/HM | Rollout |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 21 | Bulldoze |
+| TM 23 | Iron Tail |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 37 | Sandstorm |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 48 | Rock Slide |
+| TM 66 | Poison Jab |
+| TM 68 | Giga Impact |
+| TM 71 | Stone Edge |
+| TM 74 | Gyro Ball |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Counter |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Knock Off |
+| Move Tutor | Rollout |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Focus Energy |
 | Egg Move | Play Rough |

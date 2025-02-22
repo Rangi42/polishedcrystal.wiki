@@ -45,39 +45,40 @@ Flying
 | 51 | Moonblast |
 | 55 | Dream Eater |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Steel Wing |
-| TM/HM | Roost |
-| TM/HM | Giga Impact |
-| TM/HM | Flash |
-| TM/HM | Fly |
-| TM/HM | Agility |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Hyper Voice |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 47 | Steel Wing |
+| TM 51 | Roost |
+| TM 68 | Giga Impact |
+| TM 70 | Flash |
+| HM 02 | Fly |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Agility |
 | Egg Move | Feint Attack |

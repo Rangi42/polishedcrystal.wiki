@@ -51,38 +51,39 @@ Fairy, Plant
 | 56 | Dazzlingleam |
 | 60 | Energy Ball |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Solar Beam |
-| TM/HM | Return |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Dazzlingleam |
-| TM/HM | Energy Ball |
-| TM/HM | Acrobatics |
-| TM/HM | U Turn |
-| TM/HM | Flash |
-| TM/HM | Swords Dance |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Charm |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Pay Day |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 22 | Solar Beam |
+| TM 27 | Return |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 49 | Dazzlingleam |
+| TM 53 | Energy Ball |
+| TM 62 | Acrobatics |
+| TM 69 | U-turn |
+| TM 70 | Flash |
+| TM 75 | Swords Dance |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Charm |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Pay Day |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Encore |
 | Egg Move | Seed Bomb |

@@ -47,54 +47,55 @@ None
 | 50 | Gunk Shot |
 | 57 | Double-Edge |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Bulldoze |
-| TM/HM | Solar Beam |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Shadow Ball |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Sandstorm |
-| TM/HM | Fire Blast |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Rock Slide |
-| TM/HM | Water Pulse |
-| TM/HM | Surf |
-| TM/HM | Strength |
-| TM/HM | Whirlpool |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Fire Punch |
-| TM/HM | Headbutt |
-| TM/HM | Hyper Voice |
-| TM/HM | Ice Punch |
-| TM/HM | Icy Wind |
-| TM/HM | Pay Day |
-| TM/HM | Rollout |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 21 | Bulldoze |
+| TM 22 | Solar Beam |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 30 | Shadow Ball |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 37 | Sandstorm |
+| TM 38 | Fire Blast |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 48 | Rock Slide |
+| TM 63 | Water Pulse |
+| HM 03 | Surf |
+| HM 04 | Strength |
+| HM 05 | Whirlpool |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Fire Punch |
+| Move Tutor | Headbutt |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Ice Punch |
+| Move Tutor | Icy Wind |
+| Move Tutor | Pay Day |
+| Move Tutor | Rollout |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Charm |
 | Egg Move | Counter |

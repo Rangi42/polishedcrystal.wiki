@@ -51,40 +51,41 @@ Mineral
 | 49 | Double-Edge |
 | 52 | Earthquake |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Bulldoze |
-| TM/HM | Iron Tail |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flash Cannon |
-| TM/HM | Sandstorm |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Rock Slide |
-| TM/HM | Dragon Pulse |
-| TM/HM | Explosion |
-| TM/HM | Stone Edge |
-| TM/HM | Gyro Ball |
-| TM/HM | Strength |
-| TM/HM | Body Slam |
-| TM/HM | Double Edge |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Iron Head |
-| TM/HM | Rollout |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 21 | Bulldoze |
+| TM 23 | Iron Tail |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 34 | Flash Cannon |
+| TM 37 | Sandstorm |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 48 | Rock Slide |
+| TM 59 | Dragon Pulse |
+| TM 64 | Explosion |
+| TM 71 | Stone Edge |
+| TM 74 | Gyro Ball |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Double-Edge |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Iron Head |
+| Move Tutor | Rollout |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Defense Curl |
 | Egg Move | Rock Slide |

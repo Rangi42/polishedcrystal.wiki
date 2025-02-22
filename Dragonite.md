@@ -49,68 +49,69 @@ Water_1, Dragon
 | 75 | Hyper Beam |
 | 81 | Hurricane |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Dragon Claw |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hone Claws |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Safeguard |
-| TM/HM | Bulldoze |
-| TM/HM | Iron Tail |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Sandstorm |
-| TM/HM | Fire Blast |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Steel Wing |
-| TM/HM | Rock Slide |
-| TM/HM | Roost |
-| TM/HM | Focus Blast |
-| TM/HM | Dragon Pulse |
-| TM/HM | Water Pulse |
-| TM/HM | Giga Impact |
-| TM/HM | Stone Edge |
-| TM/HM | Thunder Wave |
-| TM/HM | Cut |
-| TM/HM | Fly |
-| TM/HM | Surf |
-| TM/HM | Strength |
-| TM/HM | Whirlpool |
-| TM/HM | Waterfall |
-| TM/HM | Agility |
-| TM/HM | Aqua Tail |
-| TM/HM | Body Slam |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Fire Punch |
-| TM/HM | Headbutt |
-| TM/HM | Ice Punch |
-| TM/HM | Icy Wind |
-| TM/HM | Iron Head |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
-| TM/HM | Zap Cannon |
+| TM 01 | Dynamicpunch |
+| TM 02 | Dragon Claw |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 12 | Hone Claws |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 20 | Safeguard |
+| TM 21 | Bulldoze |
+| TM 23 | Iron Tail |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 37 | Sandstorm |
+| TM 38 | Fire Blast |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 47 | Steel Wing |
+| TM 48 | Rock Slide |
+| TM 51 | Roost |
+| TM 52 | Focus Blast |
+| TM 59 | Dragon Pulse |
+| TM 63 | Water Pulse |
+| TM 68 | Giga Impact |
+| TM 71 | Stone Edge |
+| TM 73 | Thunder Wave |
+| HM 01 | Cut |
+| HM 02 | Fly |
+| HM 03 | Surf |
+| HM 04 | Strength |
+| HM 05 | Whirlpool |
+| HM 06 | Waterfall |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Aqua Tail |
+| Move Tutor | Body Slam |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Fire Punch |
+| Move Tutor | Headbutt |
+| Move Tutor | Ice Punch |
+| Move Tutor | Icy Wind |
+| Move Tutor | Iron Head |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
+| Move Tutor | Zap Cannon |
 | - | - |
 | Egg Move | Extremespeed |
 | Egg Move | Haze |

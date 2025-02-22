@@ -26,4 +26,4 @@ None
 |--------|-------|
 | 1 | Hidden Power |
 | - | - |
-| TM/HM | Hidden Power |
+| TM 10 | Hidden Power |

@@ -44,36 +44,37 @@ Plant
 | 47 | Sucker Punch |
 | 50 | Swords Dance |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Venoshock |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Solar Beam |
-| TM/HM | Return |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Sludge Bomb |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Leech Life |
-| TM/HM | Energy Ball |
-| TM/HM | Poison Jab |
-| TM/HM | Flash |
-| TM/HM | Swords Dance |
-| TM/HM | Cut |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Knock Off |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Sucker Punch |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 09 | Venoshock |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 22 | Solar Beam |
+| TM 27 | Return |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 36 | Sludge Bomb |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 50 | Leech Life |
+| TM 53 | Energy Ball |
+| TM 66 | Poison Jab |
+| TM 70 | Flash |
+| TM 75 | Swords Dance |
+| HM 01 | Cut |
+| - | - |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Knock Off |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Sucker Punch |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Encore |
 | Egg Move | Leech Life |

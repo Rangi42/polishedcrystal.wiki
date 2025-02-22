@@ -47,45 +47,46 @@ Humanshape
 | 43 | Scary Face |
 | 45 | Dynamicpunch |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Bulk Up |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Bulldoze |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Fire Blast |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Rock Slide |
-| TM/HM | Focus Blast |
-| TM/HM | False Swipe |
-| TM/HM | Poison Jab |
-| TM/HM | Strength |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Fire Punch |
-| TM/HM | Headbutt |
-| TM/HM | Ice Punch |
-| TM/HM | Knock Off |
-| TM/HM | Seismic Toss |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
+| TM 01 | Dynamicpunch |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 08 | Bulk Up |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 21 | Bulldoze |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 38 | Fire Blast |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 48 | Rock Slide |
+| TM 52 | Focus Blast |
+| TM 54 | False Swipe |
+| TM 66 | Poison Jab |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Fire Punch |
+| Move Tutor | Headbutt |
+| Move Tutor | Ice Punch |
+| Move Tutor | Knock Off |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
 | - | - |
 | Egg Move | Bullet Punch |
 | Egg Move | Encore |

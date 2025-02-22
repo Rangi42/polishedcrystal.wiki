@@ -48,40 +48,41 @@ Plant
 | 48 | Baton Pass |
 | 50 | Power Whip |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Solar Beam |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Sludge Bomb |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Leech Life |
-| TM/HM | Energy Ball |
-| TM/HM | Giga Impact |
-| TM/HM | Flash |
-| TM/HM | Swords Dance |
-| TM/HM | Cut |
-| TM/HM | Body Slam |
-| TM/HM | Double Edge |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Knock Off |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 22 | Solar Beam |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 36 | Sludge Bomb |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 50 | Leech Life |
+| TM 53 | Energy Ball |
+| TM 68 | Giga Impact |
+| TM 70 | Flash |
+| TM 75 | Swords Dance |
+| HM 01 | Cut |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Double-Edge |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Knock Off |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Confusion |
 | Egg Move | Amnesia |

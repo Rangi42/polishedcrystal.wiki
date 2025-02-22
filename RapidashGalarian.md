@@ -42,38 +42,39 @@ Ground
 | 45 | Extremespeed |
 | 49 | Moonblast |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Iron Tail |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Swift |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Wild Charge |
-| TM/HM | Giga Impact |
-| TM/HM | Swords Dance |
-| TM/HM | Strength |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Pay Day |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Trick Room |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 23 | Iron Tail |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 39 | Swift |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 57 | Wild Charge |
+| TM 68 | Giga Impact |
+| TM 75 | Swords Dance |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Pay Day |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Trick Room |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Charm |
 | Egg Move | Double Kick |

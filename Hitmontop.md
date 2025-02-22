@@ -41,43 +41,44 @@ Humanshape
 | 55 | Close Combat |
 | 60 | Reversal |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Bulk Up |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Bulldoze |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Sandstorm |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Rock Slide |
-| TM/HM | Focus Blast |
-| TM/HM | Stone Edge |
-| TM/HM | Gyro Ball |
-| TM/HM | Strength |
-| TM/HM | Agility |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Rollout |
-| TM/HM | Seismic Toss |
-| TM/HM | Sleep Talk |
-| TM/HM | Sucker Punch |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 08 | Bulk Up |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 21 | Bulldoze |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 37 | Sandstorm |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 48 | Rock Slide |
+| TM 52 | Focus Blast |
+| TM 71 | Stone Edge |
+| TM 74 | Gyro Ball |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Rollout |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Sucker Punch |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Bullet Punch |
 | Egg Move | Hi Jump Kick |

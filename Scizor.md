@@ -44,52 +44,53 @@ Bug
 | 50 | Iron Head |
 | 57 | Swords Dance |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Venoshock |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Safeguard |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flash Cannon |
-| TM/HM | Sandstorm |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Steel Wing |
-| TM/HM | Roost |
-| TM/HM | False Swipe |
-| TM/HM | X Scissor |
-| TM/HM | Acrobatics |
-| TM/HM | Giga Impact |
-| TM/HM | U Turn |
-| TM/HM | Swords Dance |
-| TM/HM | Cut |
-| TM/HM | Fly |
-| TM/HM | Strength |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Fire Punch |
-| TM/HM | Headbutt |
-| TM/HM | Ice Punch |
-| TM/HM | Iron Head |
-| TM/HM | Knock Off |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 09 | Venoshock |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 20 | Safeguard |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 34 | Flash Cannon |
+| TM 37 | Sandstorm |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 47 | Steel Wing |
+| TM 51 | Roost |
+| TM 54 | False Swipe |
+| TM 56 | X-Scissor |
+| TM 62 | Acrobatics |
+| TM 68 | Giga Impact |
+| TM 69 | U-turn |
+| TM 75 | Swords Dance |
+| HM 01 | Cut |
+| HM 02 | Fly |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Fire Punch |
+| Move Tutor | Headbutt |
+| Move Tutor | Ice Punch |
+| Move Tutor | Iron Head |
+| Move Tutor | Knock Off |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
 | - | - |
 | Egg Move | Baton Pass |
 | Egg Move | Bug Buzz |

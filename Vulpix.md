@@ -52,40 +52,41 @@ Ground
 | 50 | Flare Blitz |
 | 53 | Healinglight |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Safeguard |
-| TM/HM | Iron Tail |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Fire Blast |
-| TM/HM | Swift |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Flame Charge |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Energy Ball |
-| TM/HM | Dark Pulse |
-| TM/HM | Will O Wisp |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 20 | Safeguard |
+| TM 23 | Iron Tail |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 38 | Fire Blast |
+| TM 39 | Swift |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 43 | Flame Charge |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 53 | Energy Ball |
+| TM 58 | Dark Pulse |
+| TM 61 | Will-O-Wisp |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Flame Charge |
 | Egg Move | Disable |

@@ -43,44 +43,45 @@ Ground
 | 47 | Earthquake |
 | 53 | Night Slash |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hone Claws |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Bulldoze |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flash Cannon |
-| TM/HM | Sludge Bomb |
-| TM/HM | Sandstorm |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Rock Slide |
-| TM/HM | Shadow Claw |
-| TM/HM | Giga Impact |
-| TM/HM | Stone Edge |
-| TM/HM | Cut |
-| TM/HM | Agility |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Double Edge |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Iron Head |
-| TM/HM | Sleep Talk |
-| TM/HM | Sucker Punch |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 12 | Hone Claws |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 21 | Bulldoze |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 34 | Flash Cannon |
+| TM 36 | Sludge Bomb |
+| TM 37 | Sandstorm |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 48 | Rock Slide |
+| TM 65 | Shadow Claw |
+| TM 68 | Giga Impact |
+| TM 71 | Stone Edge |
+| HM 01 | Cut |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Double-Edge |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Iron Head |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Sucker Punch |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Ancientpower |
 | Egg Move | Feint Attack |

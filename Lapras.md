@@ -44,52 +44,53 @@ Monster, Water_1
 | 50 | Outrage |
 | 54 | Megahorn |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Safeguard |
-| TM/HM | Bulldoze |
-| TM/HM | Solar Beam |
-| TM/HM | Iron Tail |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Dragon Pulse |
-| TM/HM | Water Pulse |
-| TM/HM | Avalanche |
-| TM/HM | Giga Impact |
-| TM/HM | Surf |
-| TM/HM | Strength |
-| TM/HM | Whirlpool |
-| TM/HM | Waterfall |
-| TM/HM | Aqua Tail |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Hyper Voice |
-| TM/HM | Icy Wind |
-| TM/HM | Iron Head |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Zap Cannon |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 20 | Safeguard |
+| TM 21 | Bulldoze |
+| TM 22 | Solar Beam |
+| TM 23 | Iron Tail |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 59 | Dragon Pulse |
+| TM 63 | Water Pulse |
+| TM 67 | Avalanche |
+| TM 68 | Giga Impact |
+| HM 03 | Surf |
+| HM 04 | Strength |
+| HM 05 | Whirlpool |
+| HM 06 | Waterfall |
+| - | - |
+| Move Tutor | Aqua Tail |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Icy Wind |
+| Move Tutor | Iron Head |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Zap Cannon |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Aurora Beam |
 | Egg Move | Dragon Dance |

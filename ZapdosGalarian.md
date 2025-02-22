@@ -42,34 +42,35 @@ None
 | 92 | Hurricane |
 | 99 | Reversal |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Bulk Up |
-| TM/HM | Hidden Power |
-| TM/HM | Hone Claws |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Bulldoze |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Steel Wing |
-| TM/HM | False Swipe |
-| TM/HM | Giga Impact |
-| TM/HM | U Turn |
-| TM/HM | Fly |
-| TM/HM | Agility |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Knock Off |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 08 | Bulk Up |
+| TM 10 | Hidden Power |
+| TM 12 | Hone Claws |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 21 | Bulldoze |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 47 | Steel Wing |
+| TM 54 | False Swipe |
+| TM 68 | Giga Impact |
+| TM 69 | U-turn |
+| HM 02 | Fly |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Knock Off |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |

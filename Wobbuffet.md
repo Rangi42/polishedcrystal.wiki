@@ -35,9 +35,10 @@ Indeterminate
 | 1 | Safeguard |
 | 1 | Destiny Bond |
 | - | - |
-| TM/HM | Safeguard |
-| TM/HM | Charm |
-| TM/HM | Counter |
+| TM 20 | Safeguard |
+| - | - |
+| Move Tutor | Charm |
+| Move Tutor | Counter |
 | - | - |
 | Egg Move | Charm |
 | Egg Move | Encore |

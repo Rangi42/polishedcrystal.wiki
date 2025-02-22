@@ -41,46 +41,47 @@ Bug, Plant
 | 59 | Healinglight |
 | 66 | X-Scissor |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Venoshock |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hone Claws |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Solar Beam |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Sludge Bomb |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Leech Life |
-| TM/HM | Energy Ball |
-| TM/HM | False Swipe |
-| TM/HM | X Scissor |
-| TM/HM | Shadow Claw |
-| TM/HM | Giga Impact |
-| TM/HM | Flash |
-| TM/HM | Swords Dance |
-| TM/HM | Cut |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Knock Off |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 09 | Venoshock |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 12 | Hone Claws |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 22 | Solar Beam |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 36 | Sludge Bomb |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 50 | Leech Life |
+| TM 53 | Energy Ball |
+| TM 54 | False Swipe |
+| TM 56 | X-Scissor |
+| TM 65 | Shadow Claw |
+| TM 68 | Giga Impact |
+| TM 70 | Flash |
+| TM 75 | Swords Dance |
+| HM 01 | Cut |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Knock Off |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Agility |
 | Egg Move | Leech Seed |

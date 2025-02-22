@@ -32,5 +32,3 @@ Water_2, Dragon
 | 1 | Splash |
 | 15 | Tackle |
 | 30 | Reversal |
-| - | - |
-| TM/HM | Tmhm |

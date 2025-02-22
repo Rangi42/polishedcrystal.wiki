@@ -32,5 +32,3 @@ Bug
 | 1 | Poison Sting |
 | 1 | String Shot |
 | 9 | Bug Bite |
-| - | - |
-| TM/HM | Tmhm |

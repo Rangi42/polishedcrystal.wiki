@@ -42,42 +42,43 @@ Ground, Dragon
 | 56 | Bulk Up |
 | 63 | Gunk Shot |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Bulk Up |
-| TM/HM | Venoshock |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Giga Drain |
-| TM/HM | Bulldoze |
-| TM/HM | Iron Tail |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Double Team |
-| TM/HM | Sludge Bomb |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Rock Slide |
-| TM/HM | Leech Life |
-| TM/HM | Dark Pulse |
-| TM/HM | Poison Jab |
-| TM/HM | Giga Impact |
-| TM/HM | Strength |
-| TM/HM | Aqua Tail |
-| TM/HM | Body Slam |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 08 | Bulk Up |
+| TM 09 | Venoshock |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 19 | Giga Drain |
+| TM 21 | Bulldoze |
+| TM 23 | Iron Tail |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 32 | Double Team |
+| TM 36 | Sludge Bomb |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 48 | Rock Slide |
+| TM 50 | Leech Life |
+| TM 58 | Dark Pulse |
+| TM 66 | Poison Jab |
+| TM 68 | Giga Impact |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Aqua Tail |
+| Move Tutor | Body Slam |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Crunch |
 | Egg Move | Disable |

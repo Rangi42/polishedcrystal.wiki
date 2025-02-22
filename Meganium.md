@@ -47,44 +47,45 @@ Monster, Plant
 | 72 | Outrage |
 | 80 | Moonblast |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Safeguard |
-| TM/HM | Bulldoze |
-| TM/HM | Solar Beam |
-| TM/HM | Iron Tail |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Dazzlingleam |
-| TM/HM | Energy Ball |
-| TM/HM | Giga Impact |
-| TM/HM | Flash |
-| TM/HM | Swords Dance |
-| TM/HM | Cut |
-| TM/HM | Strength |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 20 | Safeguard |
+| TM 21 | Bulldoze |
+| TM 22 | Solar Beam |
+| TM 23 | Iron Tail |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 49 | Dazzlingleam |
+| TM 53 | Energy Ball |
+| TM 68 | Giga Impact |
+| TM 70 | Flash |
+| TM 75 | Swords Dance |
+| HM 01 | Cut |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Leech Seed |
 | Egg Move | Vine Whip |

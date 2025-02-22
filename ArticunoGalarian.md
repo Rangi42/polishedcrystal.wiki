@@ -42,36 +42,37 @@ None
 | 92 | Hurricane |
 | 99 | Aeroblast |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Safeguard |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Flash Cannon |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Steel Wing |
-| TM/HM | Dazzlingleam |
-| TM/HM | Giga Impact |
-| TM/HM | U Turn |
-| TM/HM | Fly |
-| TM/HM | Agility |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Trick Room |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 20 | Safeguard |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 34 | Flash Cannon |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 47 | Steel Wing |
+| TM 49 | Dazzlingleam |
+| TM 68 | Giga Impact |
+| TM 69 | U-turn |
+| HM 02 | Fly |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Trick Room |

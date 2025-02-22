@@ -32,5 +32,3 @@ Bug
 | 1 | Tackle |
 | 1 | String Shot |
 | 9 | Bug Bite |
-| - | - |
-| TM/HM | Tmhm |

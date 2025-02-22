@@ -46,38 +46,39 @@ Plant
 | 47 | Extrasensory |
 | 50 | Psychic |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Solar Beam |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Sludge Bomb |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Energy Ball |
-| TM/HM | Explosion |
-| TM/HM | Flash |
-| TM/HM | Swords Dance |
-| TM/HM | Strength |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Rollout |
-| TM/HM | Seed Bomb |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Trick Room |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 22 | Solar Beam |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 36 | Sludge Bomb |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 53 | Energy Ball |
+| TM 64 | Explosion |
+| TM 70 | Flash |
+| TM 75 | Swords Dance |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Rollout |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Trick Room |
 | - | - |
 | Egg Move | Mega Drain |
 | Egg Move | Healinglight |

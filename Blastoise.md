@@ -47,58 +47,59 @@ Monster, Water_1
 | 67 | Shell Smash |
 | 75 | Iron Head (Polished) |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Bulldoze |
-| TM/HM | Iron Tail |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flash Cannon |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Rock Slide |
-| TM/HM | Focus Blast |
-| TM/HM | Scald |
-| TM/HM | Dark Pulse |
-| TM/HM | Dragon Pulse |
-| TM/HM | Water Pulse |
-| TM/HM | Avalanche |
-| TM/HM | Giga Impact |
-| TM/HM | Gyro Ball |
-| TM/HM | Surf |
-| TM/HM | Strength |
-| TM/HM | Whirlpool |
-| TM/HM | Waterfall |
-| TM/HM | Aqua Tail |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Ice Punch |
-| TM/HM | Icy Wind |
-| TM/HM | Iron Head |
-| TM/HM | Rollout |
-| TM/HM | Seismic Toss |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Zap Cannon |
-| TM/HM | Zen Headbutt |
+| TM 01 | Dynamicpunch |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 21 | Bulldoze |
+| TM 23 | Iron Tail |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 34 | Flash Cannon |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 48 | Rock Slide |
+| TM 52 | Focus Blast |
+| TM 55 | Scald |
+| TM 58 | Dark Pulse |
+| TM 59 | Dragon Pulse |
+| TM 63 | Water Pulse |
+| TM 67 | Avalanche |
+| TM 68 | Giga Impact |
+| TM 74 | Gyro Ball |
+| HM 03 | Surf |
+| HM 04 | Strength |
+| HM 05 | Whirlpool |
+| HM 06 | Waterfall |
+| - | - |
+| Move Tutor | Aqua Tail |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Ice Punch |
+| Move Tutor | Icy Wind |
+| Move Tutor | Iron Head |
+| Move Tutor | Rollout |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Zap Cannon |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Confusion |
 | Egg Move | Crunch |

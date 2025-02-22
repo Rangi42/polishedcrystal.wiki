@@ -42,69 +42,70 @@ Fairy
 | 57 | Substitute |
 | 65 | Double-Edge |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Safeguard |
-| TM/HM | Bulldoze |
-| TM/HM | Solar Beam |
-| TM/HM | Iron Tail |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Shadow Ball |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Sandstorm |
-| TM/HM | Fire Blast |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Rock Slide |
-| TM/HM | Dazzlingleam |
-| TM/HM | Focus Blast |
-| TM/HM | Wild Charge |
-| TM/HM | Drain Punch |
-| TM/HM | Water Pulse |
-| TM/HM | Avalanche |
-| TM/HM | Giga Impact |
-| TM/HM | Flash |
-| TM/HM | Thunder Wave |
-| TM/HM | Strength |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Counter |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Fire Punch |
-| TM/HM | Headbutt |
-| TM/HM | Hyper Voice |
-| TM/HM | Ice Punch |
-| TM/HM | Icy Wind |
-| TM/HM | Rollout |
-| TM/HM | Seismic Toss |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
-| TM/HM | Zap Cannon |
-| TM/HM | Zen Headbutt |
+| TM 01 | Dynamicpunch |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 20 | Safeguard |
+| TM 21 | Bulldoze |
+| TM 22 | Solar Beam |
+| TM 23 | Iron Tail |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 30 | Shadow Ball |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 37 | Sandstorm |
+| TM 38 | Fire Blast |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 48 | Rock Slide |
+| TM 49 | Dazzlingleam |
+| TM 52 | Focus Blast |
+| TM 57 | Wild Charge |
+| TM 60 | Drain Punch |
+| TM 63 | Water Pulse |
+| TM 67 | Avalanche |
+| TM 68 | Giga Impact |
+| TM 70 | Flash |
+| TM 73 | Thunder Wave |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Counter |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Fire Punch |
+| Move Tutor | Headbutt |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Ice Punch |
+| Move Tutor | Icy Wind |
+| Move Tutor | Rollout |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
+| Move Tutor | Zap Cannon |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Heal Bell |
 

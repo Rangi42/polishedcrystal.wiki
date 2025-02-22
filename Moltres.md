@@ -43,36 +43,37 @@ None
 | 92 | Hurricane |
 | 99 | Solar Beam |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Safeguard |
-| TM/HM | Solar Beam |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Sandstorm |
-| TM/HM | Fire Blast |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Flame Charge |
-| TM/HM | Rest |
-| TM/HM | Steel Wing |
-| TM/HM | Roost |
-| TM/HM | Will O Wisp |
-| TM/HM | Giga Impact |
-| TM/HM | U Turn |
-| TM/HM | Fly |
-| TM/HM | Agility |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 20 | Safeguard |
+| TM 22 | Solar Beam |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 37 | Sandstorm |
+| TM 38 | Fire Blast |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 43 | Flame Charge |
+| TM 44 | Rest |
+| TM 47 | Steel Wing |
+| TM 51 | Roost |
+| TM 61 | Will-O-Wisp |
+| TM 68 | Giga Impact |
+| TM 69 | U-turn |
+| HM 02 | Fly |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |

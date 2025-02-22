@@ -39,37 +39,38 @@ Water_3
 | 32 | Pin Missile |
 | 50 | Icicle Crash |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Return |
-| TM/HM | Double Team |
-| TM/HM | Swift |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Water Pulse |
-| TM/HM | Explosion |
-| TM/HM | Poison Jab |
-| TM/HM | Avalanche |
-| TM/HM | Giga Impact |
-| TM/HM | Surf |
-| TM/HM | Whirlpool |
-| TM/HM | Waterfall |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Icy Wind |
-| TM/HM | Rollout |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 27 | Return |
+| TM 32 | Double Team |
+| TM 39 | Swift |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 63 | Water Pulse |
+| TM 64 | Explosion |
+| TM 66 | Poison Jab |
+| TM 67 | Avalanche |
+| TM 68 | Giga Impact |
+| HM 03 | Surf |
+| HM 05 | Whirlpool |
+| HM 06 | Waterfall |
+| - | - |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Icy Wind |
+| Move Tutor | Rollout |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Barrier |
 | Egg Move | Bubble Beam |

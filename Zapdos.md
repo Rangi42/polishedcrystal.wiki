@@ -43,39 +43,40 @@ None
 | 92 | Hurricane |
 | 99 | Zap Cannon |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Sandstorm |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Steel Wing |
-| TM/HM | Roost |
-| TM/HM | Wild Charge |
-| TM/HM | Giga Impact |
-| TM/HM | U Turn |
-| TM/HM | Flash |
-| TM/HM | Volt Switch |
-| TM/HM | Thunder Wave |
-| TM/HM | Fly |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Zap Cannon |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 37 | Sandstorm |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 47 | Steel Wing |
+| TM 51 | Roost |
+| TM 57 | Wild Charge |
+| TM 68 | Giga Impact |
+| TM 69 | U-turn |
+| TM 70 | Flash |
+| TM 72 | Volt Switch |
+| TM 73 | Thunder Wave |
+| HM 02 | Fly |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Zap Cannon |

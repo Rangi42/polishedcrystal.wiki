@@ -45,41 +45,42 @@ Indeterminate
 | 43 | Pain Split |
 | 46 | Toxic Spikes |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Venoshock |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Giga Drain |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Sludge Bomb |
-| TM/HM | Fire Blast |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Rock Slide |
-| TM/HM | Explosion |
-| TM/HM | Poison Jab |
-| TM/HM | Strength |
-| TM/HM | Body Slam |
-| TM/HM | Endure |
-| TM/HM | Fire Punch |
-| TM/HM | Ice Punch |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
-| TM/HM | Zap Cannon |
+| TM 01 | Dynamicpunch |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 09 | Venoshock |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 19 | Giga Drain |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 36 | Sludge Bomb |
+| TM 38 | Fire Blast |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 48 | Rock Slide |
+| TM 64 | Explosion |
+| TM 66 | Poison Jab |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Body Slam |
+| Move Tutor | Endure |
+| Move Tutor | Fire Punch |
+| Move Tutor | Ice Punch |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
+| Move Tutor | Zap Cannon |
 | - | - |
 | Egg Move | Haze |
 | Egg Move | Lick |

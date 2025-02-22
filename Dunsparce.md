@@ -55,57 +55,58 @@ Ground
 | 51 | Reversal |
 | 53 | Outrage |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Bulk Up |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Bulldoze |
-| TM/HM | Solar Beam |
-| TM/HM | Iron Tail |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Earthquake |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Shadow Ball |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Fire Blast |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Rock Slide |
-| TM/HM | Roost |
-| TM/HM | Wild Charge |
-| TM/HM | Water Pulse |
-| TM/HM | Poison Jab |
-| TM/HM | Thunder Wave |
-| TM/HM | Gyro Ball |
-| TM/HM | Strength |
-| TM/HM | Agility |
-| TM/HM | Aqua Tail |
-| TM/HM | Baton Pass |
-| TM/HM | Body Slam |
-| TM/HM | Counter |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Rollout |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Zap Cannon |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 08 | Bulk Up |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 21 | Bulldoze |
+| TM 22 | Solar Beam |
+| TM 23 | Iron Tail |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 26 | Earthquake |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 30 | Shadow Ball |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 38 | Fire Blast |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 48 | Rock Slide |
+| TM 51 | Roost |
+| TM 57 | Wild Charge |
+| TM 63 | Water Pulse |
+| TM 66 | Poison Jab |
+| TM 73 | Thunder Wave |
+| TM 74 | Gyro Ball |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Aqua Tail |
+| Move Tutor | Baton Pass |
+| Move Tutor | Body Slam |
+| Move Tutor | Counter |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Rollout |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Zap Cannon |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Agility |
 | Egg Move | Astonish |

@@ -41,41 +41,42 @@ Water_1, Ground
 | 53 | Hurricane |
 | 57 | Blizzard |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Return |
-| TM/HM | Double Team |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Steel Wing |
-| TM/HM | Roost |
-| TM/HM | Water Pulse |
-| TM/HM | Avalanche |
-| TM/HM | Fly |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Counter |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Ice Punch |
-| TM/HM | Icy Wind |
-| TM/HM | Rollout |
-| TM/HM | Seed Bomb |
-| TM/HM | Seismic Toss |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 27 | Return |
+| TM 32 | Double Team |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 47 | Steel Wing |
+| TM 51 | Roost |
+| TM 63 | Water Pulse |
+| TM 67 | Avalanche |
+| HM 02 | Fly |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Counter |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Ice Punch |
+| Move Tutor | Icy Wind |
+| Move Tutor | Rollout |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Aurora Beam |
 | Egg Move | Destiny Bond |

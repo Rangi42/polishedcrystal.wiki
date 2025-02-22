@@ -45,50 +45,51 @@ Ground
 | 49 | Night Slash |
 | 55 | Dark Pulse |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hone Claws |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Iron Tail |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | False Swipe |
-| TM/HM | Dark Pulse |
-| TM/HM | Water Pulse |
-| TM/HM | Shadow Claw |
-| TM/HM | U Turn |
-| TM/HM | Flash |
-| TM/HM | Cut |
-| TM/HM | Agility |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Hyper Voice |
-| TM/HM | Icy Wind |
-| TM/HM | Knock Off |
-| TM/HM | Pay Day |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Zap Cannon |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 12 | Hone Claws |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 23 | Iron Tail |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 54 | False Swipe |
+| TM 58 | Dark Pulse |
+| TM 63 | Water Pulse |
+| TM 65 | Shadow Claw |
+| TM 69 | U-turn |
+| TM 70 | Flash |
+| HM 01 | Cut |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Icy Wind |
+| Move Tutor | Knock Off |
+| Move Tutor | Pay Day |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Zap Cannon |
 | - | - |
 | Egg Move | Charm |
 | Egg Move | Hypnosis |

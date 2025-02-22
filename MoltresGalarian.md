@@ -42,31 +42,32 @@ None
 | 92 | Hurricane |
 | 99 | Night Slash |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Safeguard |
-| TM/HM | Return |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Thief |
-| TM/HM | Steel Wing |
-| TM/HM | Dark Pulse |
-| TM/HM | Shadow Claw |
-| TM/HM | Giga Impact |
-| TM/HM | U Turn |
-| TM/HM | Fly |
-| TM/HM | Agility |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Sleep Talk |
-| TM/HM | Sucker Punch |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 20 | Safeguard |
+| TM 27 | Return |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 46 | Thief |
+| TM 47 | Steel Wing |
+| TM 58 | Dark Pulse |
+| TM 65 | Shadow Claw |
+| TM 68 | Giga Impact |
+| TM 69 | U-turn |
+| HM 02 | Fly |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Sucker Punch |
+| Move Tutor | Swagger |

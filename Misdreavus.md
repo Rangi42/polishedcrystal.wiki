@@ -46,46 +46,47 @@ Indeterminate
 | 55 | Power Gem |
 | 62 | Nasty Plot |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Flamethrower |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Dazzlingleam |
-| TM/HM | Dark Pulse |
-| TM/HM | Will O Wisp |
-| TM/HM | Flash |
-| TM/HM | Thunder Wave |
-| TM/HM | Charm |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Hyper Voice |
-| TM/HM | Icy Wind |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Sucker Punch |
-| TM/HM | Swagger |
-| TM/HM | Trick |
-| TM/HM | Zap Cannon |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 35 | Flamethrower |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 49 | Dazzlingleam |
+| TM 58 | Dark Pulse |
+| TM 61 | Will-O-Wisp |
+| TM 70 | Flash |
+| TM 73 | Thunder Wave |
+| - | - |
+| Move Tutor | Charm |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Icy Wind |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Sucker Punch |
+| Move Tutor | Swagger |
+| Move Tutor | Trick |
+| Move Tutor | Zap Cannon |
 | - | - |
 | Egg Move | Destiny Bond |
 | Egg Move | Nasty Plot |

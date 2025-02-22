@@ -51,38 +51,39 @@ Ground
 | 50 | Moonblast |
 | 53 | Healinglight |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Safeguard |
-| TM/HM | Iron Tail |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Swift |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Dark Pulse |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Body Slam |
-| TM/HM | Charm |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Icy Wind |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 20 | Safeguard |
+| TM 23 | Iron Tail |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 39 | Swift |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 58 | Dark Pulse |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Body Slam |
+| Move Tutor | Charm |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Icy Wind |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Zen Headbutt |
 | - | - |
 | Egg Move | Disable |
 | Egg Move | Blizzard |

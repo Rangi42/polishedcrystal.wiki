@@ -46,34 +46,35 @@ Plant
 | 54 | Growth |
 | 59 | Petal Dance |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Venoshock |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Solar Beam |
-| TM/HM | Return |
-| TM/HM | Double Team |
-| TM/HM | Sludge Bomb |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Dazzlingleam |
-| TM/HM | Energy Ball |
-| TM/HM | Drain Punch |
-| TM/HM | Flash |
-| TM/HM | Swords Dance |
-| TM/HM | Cut |
-| TM/HM | Charm |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Hyper Voice |
-| TM/HM | Seed Bomb |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 09 | Venoshock |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 22 | Solar Beam |
+| TM 27 | Return |
+| TM 32 | Double Team |
+| TM 36 | Sludge Bomb |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 49 | Dazzlingleam |
+| TM 53 | Energy Ball |
+| TM 60 | Drain Punch |
+| TM 70 | Flash |
+| TM 75 | Swords Dance |
+| HM 01 | Cut |
+| - | - |
+| Move Tutor | Charm |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Charm |
 | Egg Move | Razor Leaf |

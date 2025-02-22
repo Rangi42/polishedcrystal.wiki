@@ -43,37 +43,38 @@ None
 | 92 | Hurricane |
 | 99 | Aeroblast |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Roar |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Sandstorm |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Steel Wing |
-| TM/HM | Roost |
-| TM/HM | Water Pulse |
-| TM/HM | Avalanche |
-| TM/HM | Giga Impact |
-| TM/HM | U Turn |
-| TM/HM | Fly |
-| TM/HM | Agility |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Icy Wind |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 05 | Roar |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 37 | Sandstorm |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 47 | Steel Wing |
+| TM 51 | Roost |
+| TM 63 | Water Pulse |
+| TM 67 | Avalanche |
+| TM 68 | Giga Impact |
+| TM 69 | U-turn |
+| HM 02 | Fly |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Icy Wind |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |

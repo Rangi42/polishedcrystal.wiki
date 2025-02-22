@@ -42,32 +42,33 @@ Flying
 | 32 | Roost |
 | 36 | Drill Peck |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Return |
-| TM/HM | Double Team |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Steel Wing |
-| TM/HM | Roost |
-| TM/HM | False Swipe |
-| TM/HM | U Turn |
-| TM/HM | Fly |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 27 | Return |
+| TM 32 | Double Team |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 47 | Steel Wing |
+| TM 51 | Roost |
+| TM 54 | False Swipe |
+| TM 69 | U-turn |
+| HM 02 | Fly |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Astonish |
 | Egg Move | Feint Attack |

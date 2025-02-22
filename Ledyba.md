@@ -45,45 +45,46 @@ Bug
 | 36 | Air Slash |
 | 40 | Double-Edge |
 | - | - |
-| TM/HM | Dynamicpunch |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Giga Drain |
-| TM/HM | Safeguard |
-| TM/HM | Solar Beam |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Roost |
-| TM/HM | Drain Punch |
-| TM/HM | Acrobatics |
-| TM/HM | U Turn |
-| TM/HM | Flash |
-| TM/HM | Swords Dance |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Ice Punch |
-| TM/HM | Knock Off |
-| TM/HM | Rollout |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
-| TM/HM | Thunderpunch |
+| TM 01 | Dynamicpunch |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 19 | Giga Drain |
+| TM 20 | Safeguard |
+| TM 22 | Solar Beam |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 51 | Roost |
+| TM 60 | Drain Punch |
+| TM 62 | Acrobatics |
+| TM 69 | U-turn |
+| TM 70 | Flash |
+| TM 75 | Swords Dance |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Ice Punch |
+| Move Tutor | Knock Off |
+| Move Tutor | Rollout |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
+| Move Tutor | Thunderpunch |
 | - | - |
 | Egg Move | Dizzy Punch |
 | Egg Move | Encore |

@@ -46,44 +46,45 @@ Water_1, Water_2
 | 64 | Aura Sphere |
 | 70 | Hyper Beam |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Double Team |
-| TM/HM | Flash Cannon |
-| TM/HM | Flamethrower |
-| TM/HM | Sludge Bomb |
-| TM/HM | Fire Blast |
-| TM/HM | Swift |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Energy Ball |
-| TM/HM | Scald |
-| TM/HM | Water Pulse |
-| TM/HM | Giga Impact |
-| TM/HM | Thunder Wave |
-| TM/HM | Surf |
-| TM/HM | Whirlpool |
-| TM/HM | Waterfall |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Icy Wind |
-| TM/HM | Seed Bomb |
-| TM/HM | Seismic Toss |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 32 | Double Team |
+| TM 34 | Flash Cannon |
+| TM 35 | Flamethrower |
+| TM 36 | Sludge Bomb |
+| TM 38 | Fire Blast |
+| TM 39 | Swift |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 53 | Energy Ball |
+| TM 55 | Scald |
+| TM 63 | Water Pulse |
+| TM 68 | Giga Impact |
+| TM 73 | Thunder Wave |
+| HM 03 | Surf |
+| HM 05 | Whirlpool |
+| HM 06 | Waterfall |
+| - | - |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Icy Wind |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Seismic Toss |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Splash |
 | Egg Move | Haze |

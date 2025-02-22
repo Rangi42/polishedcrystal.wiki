@@ -42,37 +42,38 @@ Ground
 | 41 | Double-Edge |
 | 45 | Play Rough |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Safeguard |
-| TM/HM | Iron Tail |
-| TM/HM | Return |
-| TM/HM | Dig |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Swift |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Dazzlingleam |
-| TM/HM | Flash |
-| TM/HM | Cut |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Hyper Voice |
-| TM/HM | Pay Day |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 20 | Safeguard |
+| TM 23 | Iron Tail |
+| TM 27 | Return |
+| TM 28 | Dig |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 39 | Swift |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 49 | Dazzlingleam |
+| TM 70 | Flash |
+| HM 01 | Cut |
+| - | - |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Hyper Voice |
+| Move Tutor | Pay Day |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Charm |
 

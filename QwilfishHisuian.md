@@ -49,42 +49,43 @@ Water_2
 | 57 | Explosion |
 | 60 | Double-Edge |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Venoshock |
-| TM/HM | Hidden Power |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Return |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Sludge Bomb |
-| TM/HM | Swift |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Scald |
-| TM/HM | Dark Pulse |
-| TM/HM | Water Pulse |
-| TM/HM | Explosion |
-| TM/HM | Poison Jab |
-| TM/HM | Thunder Wave |
-| TM/HM | Gyro Ball |
-| TM/HM | Swords Dance |
-| TM/HM | Surf |
-| TM/HM | Whirlpool |
-| TM/HM | Waterfall |
-| TM/HM | Agility |
-| TM/HM | Aqua Tail |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Icy Wind |
-| TM/HM | Rollout |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 09 | Venoshock |
+| TM 10 | Hidden Power |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 27 | Return |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 36 | Sludge Bomb |
+| TM 39 | Swift |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 55 | Scald |
+| TM 58 | Dark Pulse |
+| TM 63 | Water Pulse |
+| TM 64 | Explosion |
+| TM 66 | Poison Jab |
+| TM 73 | Thunder Wave |
+| TM 74 | Gyro Ball |
+| TM 75 | Swords Dance |
+| HM 03 | Surf |
+| HM 05 | Whirlpool |
+| HM 06 | Waterfall |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Aqua Tail |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Icy Wind |
+| Move Tutor | Rollout |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |

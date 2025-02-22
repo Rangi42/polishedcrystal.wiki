@@ -42,44 +42,45 @@ Water_2
 | 54 | Hydro Pump |
 | 58 | Light Screen |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hail |
-| TM/HM | Hidden Power |
-| TM/HM | Ice Beam |
-| TM/HM | Blizzard |
-| TM/HM | Hyper Beam |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Thunderbolt |
-| TM/HM | Thunder |
-| TM/HM | Return |
-| TM/HM | Double Team |
-| TM/HM | Flash Cannon |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Dazzlingleam |
-| TM/HM | Scald |
-| TM/HM | Wild Charge |
-| TM/HM | Water Pulse |
-| TM/HM | Giga Impact |
-| TM/HM | Flash |
-| TM/HM | Volt Switch |
-| TM/HM | Thunder Wave |
-| TM/HM | Surf |
-| TM/HM | Whirlpool |
-| TM/HM | Waterfall |
-| TM/HM | Agility |
-| TM/HM | Aqua Tail |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Icy Wind |
-| TM/HM | Sleep Talk |
-| TM/HM | Sucker Punch |
-| TM/HM | Swagger |
-| TM/HM | Zap Cannon |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 07 | Hail |
+| TM 10 | Hidden Power |
+| TM 13 | Ice Beam |
+| TM 14 | Blizzard |
+| TM 15 | Hyper Beam |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 24 | Thunderbolt |
+| TM 25 | Thunder |
+| TM 27 | Return |
+| TM 32 | Double Team |
+| TM 34 | Flash Cannon |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 49 | Dazzlingleam |
+| TM 55 | Scald |
+| TM 57 | Wild Charge |
+| TM 63 | Water Pulse |
+| TM 68 | Giga Impact |
+| TM 70 | Flash |
+| TM 72 | Volt Switch |
+| TM 73 | Thunder Wave |
+| HM 03 | Surf |
+| HM 05 | Whirlpool |
+| HM 06 | Waterfall |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Aqua Tail |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Icy Wind |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Sucker Punch |
+| Move Tutor | Swagger |
+| Move Tutor | Zap Cannon |
 | - | - |
 | Egg Move | Agility |
 | Egg Move | Haze |

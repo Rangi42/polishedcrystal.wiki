@@ -45,42 +45,43 @@ Flying, Ground
 | 49 | Air Slash |
 | 55 | Brave Bird |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Protect |
-| TM/HM | Iron Tail |
-| TM/HM | Return |
-| TM/HM | Rock Smash |
-| TM/HM | Double Team |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Attract |
-| TM/HM | Thief |
-| TM/HM | Steel Wing |
-| TM/HM | Roost |
-| TM/HM | False Swipe |
-| TM/HM | Acrobatics |
-| TM/HM | Poison Jab |
-| TM/HM | U Turn |
-| TM/HM | Swords Dance |
-| TM/HM | Cut |
-| TM/HM | Fly |
-| TM/HM | Surf |
-| TM/HM | Strength |
-| TM/HM | Agility |
-| TM/HM | Baton Pass |
-| TM/HM | Body Slam |
-| TM/HM | Double Edge |
-| TM/HM | Endure |
-| TM/HM | Headbutt |
-| TM/HM | Knock Off |
-| TM/HM | Sleep Talk |
-| TM/HM | Swagger |
+| TM 03 | Curse |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 17 | Protect |
+| TM 23 | Iron Tail |
+| TM 27 | Return |
+| TM 31 | Rock Smash |
+| TM 32 | Double Team |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 45 | Attract |
+| TM 46 | Thief |
+| TM 47 | Steel Wing |
+| TM 51 | Roost |
+| TM 54 | False Swipe |
+| TM 62 | Acrobatics |
+| TM 66 | Poison Jab |
+| TM 69 | U-turn |
+| TM 75 | Swords Dance |
+| HM 01 | Cut |
+| HM 02 | Fly |
+| HM 03 | Surf |
+| HM 04 | Strength |
+| - | - |
+| Move Tutor | Agility |
+| Move Tutor | Baton Pass |
+| Move Tutor | Body Slam |
+| Move Tutor | Double-Edge |
+| Move Tutor | Endure |
+| Move Tutor | Headbutt |
+| Move Tutor | Knock Off |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Swagger |
 | - | - |
 | Egg Move | Foresight |
 | Egg Move | Gust |

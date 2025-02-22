@@ -42,49 +42,50 @@ None
 | 91 | Perish Song |
 | 100 | Aura Sphere |
 | - | - |
-| TM/HM | Curse |
-| TM/HM | Calm Mind |
-| TM/HM | Toxic |
-| TM/HM | Hidden Power |
-| TM/HM | Sunny Day |
-| TM/HM | Hyper Beam |
-| TM/HM | Light Screen |
-| TM/HM | Protect |
-| TM/HM | Rain Dance |
-| TM/HM | Giga Drain |
-| TM/HM | Safeguard |
-| TM/HM | Solar Beam |
-| TM/HM | Return |
-| TM/HM | Psychic |
-| TM/HM | Shadow Ball |
-| TM/HM | Double Team |
-| TM/HM | Reflect |
-| TM/HM | Sandstorm |
-| TM/HM | Swift |
-| TM/HM | Aerial Ace |
-| TM/HM | Substitute |
-| TM/HM | Facade |
-| TM/HM | Rest |
-| TM/HM | Dazzlingleam |
-| TM/HM | Energy Ball |
-| TM/HM | Water Pulse |
-| TM/HM | Giga Impact |
-| TM/HM | U Turn |
-| TM/HM | Flash |
-| TM/HM | Thunder Wave |
-| TM/HM | Swords Dance |
-| TM/HM | Cut |
-| TM/HM | Baton Pass |
-| TM/HM | Defense Curl |
-| TM/HM | Double Edge |
-| TM/HM | Dream Eater |
-| TM/HM | Earth Power |
-| TM/HM | Endure |
-| TM/HM | Seed Bomb |
-| TM/HM | Skill Swap |
-| TM/HM | Sleep Talk |
-| TM/HM | Sucker Punch |
-| TM/HM | Swagger |
-| TM/HM | Trick |
-| TM/HM | Trick Room |
-| TM/HM | Zen Headbutt |
+| TM 03 | Curse |
+| TM 04 | Calm Mind |
+| TM 06 | Toxic |
+| TM 10 | Hidden Power |
+| TM 11 | Sunny Day |
+| TM 15 | Hyper Beam |
+| TM 16 | Light Screen |
+| TM 17 | Protect |
+| TM 18 | Rain Dance |
+| TM 19 | Giga Drain |
+| TM 20 | Safeguard |
+| TM 22 | Solar Beam |
+| TM 27 | Return |
+| TM 29 | Psychic |
+| TM 30 | Shadow Ball |
+| TM 32 | Double Team |
+| TM 33 | Reflect |
+| TM 37 | Sandstorm |
+| TM 39 | Swift |
+| TM 40 | Aerial Ace |
+| TM 41 | Substitute |
+| TM 42 | Facade |
+| TM 44 | Rest |
+| TM 49 | Dazzlingleam |
+| TM 53 | Energy Ball |
+| TM 63 | Water Pulse |
+| TM 68 | Giga Impact |
+| TM 69 | U-turn |
+| TM 70 | Flash |
+| TM 73 | Thunder Wave |
+| TM 75 | Swords Dance |
+| HM 01 | Cut |
+| - | - |
+| Move Tutor | Baton Pass |
+| Move Tutor | Defense Curl |
+| Move Tutor | Double-Edge |
+| Move Tutor | Dream Eater |
+| Move Tutor | Earth Power |
+| Move Tutor | Endure |
+| Move Tutor | Seed Bomb |
+| Move Tutor | Skill Swap |
+| Move Tutor | Sleep Talk |
+| Move Tutor | Sucker Punch |
+| Move Tutor | Swagger |
+| Move Tutor | Trick |
+| Move Tutor | Trick Room |
+| Move Tutor | Zen Headbutt |

@@ -35,5 +35,3 @@ Ground
 | 71 | Sketch |
 | 81 | Sketch |
 | 91 | Sketch |
-| - | - |
-| TM/HM | Tmhm |

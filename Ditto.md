@@ -26,5 +26,3 @@ Ditto
 | Level | Move |
 |--------|-------|
 | 1 | Transform |
-| - | - |
-| TM/HM | Tmhm |

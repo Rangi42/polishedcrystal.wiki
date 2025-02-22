@@ -33,5 +33,3 @@ Bug
 | 1 | Poison Sting |
 | 1 | String Shot |
 | 1 | Defense Curl |
-| - | - |
-| TM/HM | Tmhm |
