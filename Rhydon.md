@@ -31,6 +31,8 @@ Monster, Ground
 
 | Level | Move |
 |--------|-------|
+| Dim Cave | Crunch |
+| - | - |
 | Evolve | Outrage |
 | 1 | Outrage |
 | 1 | Tackle |

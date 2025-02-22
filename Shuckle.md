@@ -25,6 +25,8 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Ruins Of Alph | Ancientpower |
+| - | - |
 | 1 | Mud-Slap |
 | 1 | Defense Curl |
 | 1 | Rollout |

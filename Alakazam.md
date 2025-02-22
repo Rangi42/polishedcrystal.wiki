@@ -24,6 +24,8 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Cerulean Cave | Metronome |
+| - | - |
 | Evolve | Foresight |
 | 1 | Tri Attack |
 | 1 | Teleport |

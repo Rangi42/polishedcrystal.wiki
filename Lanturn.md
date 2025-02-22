@@ -25,6 +25,8 @@ Water_2
 
 | Level | Move |
 |--------|-------|
+| Scary Cave | Sucker Punch |
+| - | - |
 | 1 | Water Gun |
 | 1 | Supersonic |
 | 6 | Thunder Wave |

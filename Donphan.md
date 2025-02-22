@@ -24,6 +24,8 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Rocky Beach | Low Kick |
+| - | - |
 | Evolve | Fury Strikes |
 | 1 | Fury Strikes |
 | 1 | Gunk Shot |

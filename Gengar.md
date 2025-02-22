@@ -25,6 +25,8 @@ Indeterminate
 
 | Level | Move |
 |--------|-------|
+| Cerulean Cave | Metronome |
+| - | - |
 | Evolve | Shadow Claw |
 | 1 | Shadow Claw |
 | 1 | Hypnosis |

@@ -29,6 +29,8 @@ Water_1, Dragon
 
 | Level | Move |
 |--------|-------|
+| Warm Beach | Flamethrower |
+| - | - |
 | 1 | Water Gun |
 | 5 | Smokescreen |
 | 9 | Leer |

@@ -26,6 +26,8 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Seafoam Islands | Metronome |
+| - | - |
 | 1 | Petal Dance |
 | 1 | Tackle |
 | 1 | Lick |

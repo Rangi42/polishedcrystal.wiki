@@ -30,6 +30,8 @@ Water_1
 
 | Level | Move |
 |--------|-------|
+| Cerulean Cape | Metronome |
+| - | - |
 | 1 | Sweet Kiss |
 | 1 | Water Gun |
 | 5 | Hypnosis |

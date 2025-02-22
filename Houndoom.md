@@ -24,6 +24,8 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Fire Island | Sucker Punch |
+| - | - |
 | 1 | Leer |
 | 1 | Ember |
 | 4 | Pursuit |

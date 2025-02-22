@@ -30,6 +30,8 @@ Indeterminate
 
 | Level | Move |
 |--------|-------|
+| Mahogany Town | Explosion |
+| - | - |
 | 1 | Tackle |
 | 4 | Acid |
 | 7 | Smokescreen |

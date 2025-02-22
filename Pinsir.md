@@ -24,6 +24,8 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Safari Zone | Slash |
+| - | - |
 | 1 | Fury Strikes |
 | 1 | Focus Energy |
 | 4 | Wrap |

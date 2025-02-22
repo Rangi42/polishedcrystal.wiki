@@ -32,6 +32,8 @@ Monster, Ground
 
 | Level | Move |
 |--------|-------|
+| Route 32 Coast | Pursuit |
+| - | - |
 | 1 | Tackle |
 | 1 | Growl |
 | 4 | Thunder Wave |

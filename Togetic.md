@@ -29,6 +29,8 @@ Flying, Fairy
 
 | Level | Move |
 |--------|-------|
+| Lucky Island | 0 |
+| - | - |
 | Evolve | Disarm Voice |
 | 1 | Growl |
 | 1 | Charm |

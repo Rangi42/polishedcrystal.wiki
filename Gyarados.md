@@ -24,6 +24,8 @@ Water_2, Dragon
 
 | Level | Move |
 |--------|-------|
+| Route 23 | Power Whip |
+| - | - |
 | Evolve | Bite |
 | 1 | Waterfall |
 | 1 | Bite |

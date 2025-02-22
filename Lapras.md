@@ -24,6 +24,8 @@ Monster, Water_1
 
 | Level | Move |
 |--------|-------|
+| Union Cave | Shell Smash |
+| - | - |
 | 1 | Ancientpower |
 | 1 | Dragon Rage |
 | 1 | Dragonbreath |

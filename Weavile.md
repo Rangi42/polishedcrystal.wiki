@@ -25,6 +25,8 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Ice Island | Low Kick |
+| - | - |
 | 1 | Scratch |
 | 1 | Leer |
 | 1 | Bite |

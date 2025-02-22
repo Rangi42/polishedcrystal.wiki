@@ -29,6 +29,8 @@ None
 
 | Level | Move |
 |--------|-------|
+| Quiet Cave | Giga Impact |
+| - | - |
 | 1 | Sweet Kiss |
 | 1 | Metronome |
 | 1 | Tackle |

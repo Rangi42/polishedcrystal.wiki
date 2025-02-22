@@ -29,6 +29,8 @@ Indeterminate
 
 | Level | Move |
 |--------|-------|
+| Soul House | Moonblast |
+| - | - |
 | Evolve | Shadow Claw |
 | 1 | Shadow Claw |
 | 1 | Hypnosis |

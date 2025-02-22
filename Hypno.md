@@ -24,6 +24,8 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Shrine Ruins | Metronome |
+| - | - |
 | 1 | Tackle |
 | 1 | Hypnosis |
 | 5 | Disable |

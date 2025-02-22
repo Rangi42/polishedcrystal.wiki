@@ -31,6 +31,10 @@ Ground, Fairy
 
 | Level | Move |
 |--------|-------|
+| Viridian Forest | Disarm Voice |
+| Yellow Forest | Fly |
+| Yellow Forest | Surf |
+| - | - |
 | 1 | Thundershock |
 | 1 | Leer |
 | 5 | Growl |

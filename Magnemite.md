@@ -30,6 +30,8 @@ Mineral
 
 | Level | Move |
 |--------|-------|
+| Magnet Tunnel | Psybeam |
+| - | - |
 | 1 | Supersonic |
 | 1 | Tackle |
 | 5 | Thundershock |

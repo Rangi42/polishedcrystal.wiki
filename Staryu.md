@@ -29,6 +29,8 @@ Water_3
 
 | Level | Move |
 |--------|-------|
+| Route 34 Coast | Dream Eater |
+| - | - |
 | 1 | Tackle |
 | 1 | Defense Curl |
 | 4 | Water Gun |

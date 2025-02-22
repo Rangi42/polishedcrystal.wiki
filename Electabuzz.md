@@ -30,6 +30,8 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Rock Tunnel | Metronome |
+| - | - |
 | 1 | Quick Attack |
 | 1 | Leer |
 | 5 | Thundershock |

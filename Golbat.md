@@ -30,6 +30,9 @@ Flying
 
 | Level | Move |
 |--------|-------|
+| Scary Cave | Hypnosis |
+| Shamouti Tunnel | Outrage |
+| - | - |
 | 1 | Screech |
 | 1 | Absorb |
 | 1 | Crunch |

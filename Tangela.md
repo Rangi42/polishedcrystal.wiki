@@ -29,6 +29,8 @@ Plant
 
 | Level | Move |
 |--------|-------|
+| Safari Zone | Leech Seed |
+| - | - |
 | 1 | Wrap |
 | 4 | Sleep Powder |
 | 7 | Vine Whip |

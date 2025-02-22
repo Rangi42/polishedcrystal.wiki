@@ -29,6 +29,8 @@ Water_1, Ground
 
 | Level | Move |
 |--------|-------|
+| Goldenrod Harbor | Encore |
+| - | - |
 | 1 | Scratch |
 | 4 | Leer |
 | 7 | Water Gun |

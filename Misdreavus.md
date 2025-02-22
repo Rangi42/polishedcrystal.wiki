@@ -29,6 +29,9 @@ Indeterminate
 
 | Level | Move |
 |--------|-------|
+| Murky Swamp | Sucker Punch |
+| Soul House | Heal Bell |
+| - | - |
 | 1 | Growl |
 | 1 | Teleport |
 | 1 | Disarm Voice |

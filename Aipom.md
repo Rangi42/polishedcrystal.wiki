@@ -29,6 +29,8 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| Route 44 | Rock Blast |
+| - | - |
 | 1 | Scratch |
 | 1 | Leer |
 | 4 | Mud-Slap |

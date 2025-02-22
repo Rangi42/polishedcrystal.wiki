@@ -29,6 +29,8 @@ Bug
 
 | Level | Move |
 |--------|-------|
+| Noisy Forest | Pain Split |
+| - | - |
 | 1 | Tackle |
 | 1 | Protect |
 | 6 | Focus Energy |

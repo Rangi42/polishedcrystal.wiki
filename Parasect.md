@@ -25,6 +25,8 @@ Bug, Plant
 
 | Level | Move |
 |--------|-------|
+| Route 49 | Confuse Ray |
+| - | - |
 | Evolve | Shadow Claw |
 | 1 | Shadow Claw |
 | 1 | Scratch |

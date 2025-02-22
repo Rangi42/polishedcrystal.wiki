@@ -25,6 +25,8 @@ Monster
 
 | Level | Move |
 |--------|-------|
+| Safari Zone | 0 |
+| - | - |
 | 1 | Dizzy Punch |
 | 1 | Leer |
 | 7 | Low Kick |

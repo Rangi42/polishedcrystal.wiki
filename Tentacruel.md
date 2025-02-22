@@ -24,6 +24,8 @@ Water_3
 
 | Level | Move |
 |--------|-------|
+| Uraga Channel | Recover |
+| - | - |
 | Evolve | Power Whip |
 | 1 | Power Whip |
 | 1 | Poison Sting |

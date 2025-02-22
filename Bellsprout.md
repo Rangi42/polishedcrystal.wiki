@@ -29,6 +29,8 @@ Plant
 
 | Level | Move |
 |--------|-------|
+| Sprout Tower | Growth |
+| - | - |
 | 1 | Vine Whip |
 | 7 | Growth |
 | 11 | Wrap |

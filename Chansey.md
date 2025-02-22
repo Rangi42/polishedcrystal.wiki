@@ -29,6 +29,8 @@ Fairy
 
 | Level | Move |
 |--------|-------|
+| Lucky Island | Tri Attack |
+| - | - |
 | 1 | Defense Curl |
 | 1 | Tackle |
 | 1 | Growl |

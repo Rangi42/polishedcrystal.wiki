@@ -29,6 +29,8 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
+| Cinnabar Volcano | Metronome |
+| - | - |
 | 1 | Haze |
 | 1 | Leer |
 | 5 | Ember |

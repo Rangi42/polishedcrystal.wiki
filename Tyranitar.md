@@ -25,6 +25,8 @@ Monster
 
 | Level | Move |
 |--------|-------|
+| Silver Cave | Dragon Dance |
+| - | - |
 | Evolve | Stomp |
 | 1 | Stomp |
 | 1 | Low Kick |

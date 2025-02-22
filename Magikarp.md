@@ -29,6 +29,8 @@ Water_2, Dragon
 
 | Level | Move |
 |--------|-------|
+| Lake Of Rage | Hydro Pump |
+| - | - |
 | 1 | Splash |
 | 15 | Tackle |
 | 30 | Reversal |
