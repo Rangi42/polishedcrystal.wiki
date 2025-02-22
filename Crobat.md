@@ -26,6 +26,7 @@ Flying
 | Level | Move |
 |--------|-------|
 | Evolve | X-Scissor |
+| - | - |
 | 1 | X-Scissor |
 | 1 | Screech |
 | 1 | Absorb |

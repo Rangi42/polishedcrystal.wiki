@@ -25,6 +25,7 @@ Humanshape
 | Level | Move |
 |--------|-------|
 | Evolve | Dizzy Punch |
+| - | - |
 | 1 | Dizzy Punch |
 | 1 | Bulk Up |
 | 6 | Agility |

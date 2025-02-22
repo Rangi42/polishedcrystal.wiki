@@ -26,6 +26,7 @@ Water_1, Dragon
 | Level | Move |
 |--------|-------|
 | Evolve | Wing Attack |
+| - | - |
 | 1 | Hurricane |
 | 1 | Close Combat |
 | 1 | Fire Punch |

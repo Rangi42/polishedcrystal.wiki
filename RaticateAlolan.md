@@ -26,6 +26,7 @@ Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Scary Face |
+| - | - |
 | 1 | Scary Face |
 | 1 | Swords Dance |
 | 1 | Tackle |

@@ -28,6 +28,7 @@ Monster
 | Silver Cave | Dragon Dance |
 | - | - |
 | Evolve | Stomp |
+| - | - |
 | 1 | Stomp |
 | 1 | Low Kick |
 | 1 | Dragonbreath |

@@ -25,6 +25,7 @@ Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Swift |
+| - | - |
 | 1 | Bubble Beam |
 | 1 | Play Rough |
 | 1 | Swift |

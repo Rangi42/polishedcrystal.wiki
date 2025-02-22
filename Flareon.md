@@ -26,6 +26,7 @@ Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Ember |
+| - | - |
 | 1 | Growl |
 | 1 | Tackle |
 | 1 | Leer |

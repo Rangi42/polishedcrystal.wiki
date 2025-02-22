@@ -26,6 +26,7 @@ Water_1
 | Level | Move |
 |--------|-------|
 | Evolve | Giga Drain |
+| - | - |
 | 1 | Giga Drain |
 | 1 | Bubble Beam |
 | 1 | Hypnosis |

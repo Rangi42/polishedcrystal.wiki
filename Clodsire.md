@@ -26,6 +26,7 @@ Water_1, Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Megahorn |
+| - | - |
 | 1 | Megahorn |
 | 1 | Mud-Slap |
 | 1 | Leer |

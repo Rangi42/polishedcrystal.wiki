@@ -25,6 +25,7 @@ Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Tri Attack |
+| - | - |
 | 1 | Tri Attack |
 | 1 | Night Slash |
 | 1 | Mud-Slap |

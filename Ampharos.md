@@ -26,6 +26,7 @@ Monster, Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Thunderpunch |
+| - | - |
 | 1 | Thunderpunch |
 | 1 | Fire Punch |
 | 1 | Dragon Pulse |

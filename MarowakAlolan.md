@@ -26,6 +26,7 @@ Monster
 | Level | Move |
 |--------|-------|
 | Evolve | Swords Dance |
+| - | - |
 | 1 | Swords Dance |
 | 1 | Growl |
 | 3 | Tackle |

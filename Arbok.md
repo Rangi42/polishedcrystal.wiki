@@ -25,6 +25,7 @@ Ground, Dragon
 | Level | Move |
 |--------|-------|
 | Evolve | Crunch |
+| - | - |
 | 1 | Wrap |
 | 1 | Leer |
 | 1 | Crunch |

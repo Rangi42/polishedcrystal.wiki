@@ -28,6 +28,7 @@ Bug
 | Stormy Beach | 0 |
 | - | - |
 | Evolve | Gust |
+| - | - |
 | 1 | Bug Buzz |
 | 1 | Tackle |
 | 1 | Disable |

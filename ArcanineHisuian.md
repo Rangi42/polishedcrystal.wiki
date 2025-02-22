@@ -25,6 +25,7 @@ Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Extremespeed |
+| - | - |
 | 1 | Bulk Up |
 | 1 | Growl |
 | 1 | Bite |

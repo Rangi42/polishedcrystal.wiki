@@ -25,6 +25,7 @@ Water_1, Water_3
 | Level | Move |
 |--------|-------|
 | Evolve | Slash |
+| - | - |
 | 1 | Slash |
 | 1 | Low Kick |
 | 1 | Scratch |

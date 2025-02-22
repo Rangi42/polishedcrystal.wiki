@@ -26,6 +26,7 @@ Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Shadow Claw |
+| - | - |
 | 1 | Shadow Claw |
 | 1 | Outrage |
 | 1 | Rage |

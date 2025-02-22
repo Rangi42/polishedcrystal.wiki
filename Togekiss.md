@@ -25,6 +25,7 @@ Flying, Fairy
 | Level | Move |
 |--------|-------|
 | Evolve | Disarm Voice |
+| - | - |
 | 1 | Disarm Voice |
 | 1 | Hurricane |
 | 1 | Extremespeed |

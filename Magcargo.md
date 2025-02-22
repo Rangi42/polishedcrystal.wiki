@@ -26,6 +26,7 @@ Indeterminate
 | Level | Move |
 |--------|-------|
 | Evolve | Shell Smash |
+| - | - |
 | 1 | Shell Smash |
 | 1 | Mud-Slap |
 | 6 | Ember |

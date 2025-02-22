@@ -26,6 +26,7 @@ Plant
 | Level | Move |
 |--------|-------|
 | Evolve | Ember |
+| - | - |
 | 1 | Splash |
 | 1 | Tackle |
 | 1 | Absorb |

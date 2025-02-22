@@ -26,6 +26,7 @@ None
 | Level | Move |
 |--------|-------|
 | Evolve | Shadow Claw |
+| - | - |
 | 1 | Shadow Claw |
 | 1 | Astonish |
 | 1 | Tackle |

@@ -33,6 +33,7 @@ Mineral
 | Level | Move |
 |--------|-------|
 | Evolve | Tri Attack |
+| - | - |
 | 1 | Tri Attack |
 | 1 | Supersonic |
 | 1 | Tackle |

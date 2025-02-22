@@ -27,6 +27,7 @@ Ground
 | Rocky Beach | Low Kick |
 | - | - |
 | Evolve | Fury Strikes |
+| - | - |
 | 1 | Fury Strikes |
 | 1 | Gunk Shot |
 | 1 | Horn Attack |

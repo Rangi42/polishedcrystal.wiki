@@ -26,6 +26,7 @@ Bug
 | Level | Move |
 |--------|-------|
 | Evolve | Bug Bite |
+| - | - |
 | 1 | Bug Bite |
 | 1 | Focus Energy |
 | 1 | Poison Sting |

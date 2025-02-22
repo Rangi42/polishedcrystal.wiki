@@ -32,6 +32,7 @@ Flying, Fairy
 | Lucky Island | 0 |
 | - | - |
 | Evolve | Disarm Voice |
+| - | - |
 | 1 | Growl |
 | 1 | Charm |
 | 1 | Disarm Voice |

@@ -26,6 +26,7 @@ Mineral
 | Level | Move |
 |--------|-------|
 | Evolve | Tri Attack |
+| - | - |
 | 1 | Tri Attack |
 | 1 | Mirror Coat |
 | 1 | Barrier |

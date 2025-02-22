@@ -27,6 +27,7 @@ Bug
 | Level | Move |
 |--------|-------|
 | Evolve | Gust |
+| - | - |
 | 1 | Tackle |
 | 1 | String Shot |
 | 1 | Gust |

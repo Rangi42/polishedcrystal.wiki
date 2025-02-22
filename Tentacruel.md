@@ -27,6 +27,7 @@ Water_3
 | Uraga Channel | Recover |
 | - | - |
 | Evolve | Power Whip |
+| - | - |
 | 1 | Power Whip |
 | 1 | Poison Sting |
 | 4 | Supersonic |

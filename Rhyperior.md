@@ -26,6 +26,7 @@ Monster, Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Outrage |
+| - | - |
 | 1 | Outrage |
 | 1 | Poison Jab |
 | 1 | Tackle |

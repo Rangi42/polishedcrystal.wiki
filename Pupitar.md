@@ -31,6 +31,7 @@ Monster
 | Level | Move |
 |--------|-------|
 | Evolve | Defense Curl |
+| - | - |
 | 1 | Defense Curl |
 | 1 | Tackle |
 | 1 | Bite |

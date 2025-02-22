@@ -25,6 +25,7 @@ Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Play Rough |
+| - | - |
 | 1 | Play Rough |
 | 1 | Megahorn |
 | 1 | Growl |

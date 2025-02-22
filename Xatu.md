@@ -26,6 +26,7 @@ Flying
 | Level | Move |
 |--------|-------|
 | Evolve | Air Slash |
+| - | - |
 | 1 | Air Slash |
 | 1 | Peck |
 | 1 | Leer |

@@ -27,6 +27,7 @@ Monster, Dragon
 | Level | Move |
 |--------|-------|
 | Evolve | Wing Attack |
+| - | - |
 | 1 | Wing Attack |
 | 1 | Flare Blitz |
 | 1 | Dragonbreath |

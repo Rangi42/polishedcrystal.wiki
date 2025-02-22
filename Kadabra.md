@@ -30,6 +30,7 @@ Humanshape
 | Level | Move |
 |--------|-------|
 | Evolve | Foresight |
+| - | - |
 | 1 | Teleport |
 | 1 | Foresight |
 | 16 | Confusion |

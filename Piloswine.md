@@ -30,6 +30,7 @@ Ground
 | Level | Move |
 |--------|-------|
 | Evolve | Fury Strikes |
+| - | - |
 | 1 | Ancientpower |
 | 1 | Fury Strikes |
 | 1 | Peck |

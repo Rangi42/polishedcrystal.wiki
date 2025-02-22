@@ -25,6 +25,7 @@ Indeterminate
 | Level | Move |
 |--------|-------|
 | Evolve | Recover |
+| - | - |
 | 1 | Splash |
 | 1 | Charm |
 | 1 | Encore |

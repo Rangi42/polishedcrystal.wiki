@@ -26,6 +26,7 @@ Mineral
 | Level | Move |
 |--------|-------|
 | Evolve | Iron Tail |
+| - | - |
 | 1 | Iron Tail |
 | 1 | Tackle |
 | 1 | Defense Curl |

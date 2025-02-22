@@ -34,6 +34,7 @@ Monster, Ground
 | Dim Cave | Crunch |
 | - | - |
 | Evolve | Outrage |
+| - | - |
 | 1 | Outrage |
 | 1 | Tackle |
 | 1 | Mud-Slap |

@@ -26,6 +26,7 @@ Monster, Water_1
 | Level | Move |
 |--------|-------|
 | Evolve | Flash Cannon |
+| - | - |
 | 1 | Flash Cannon |
 | 1 | Aura Sphere |
 | 1 | Zap Cannon |
