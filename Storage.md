@@ -2,7 +2,7 @@
 
 Polished Crystal has revamped the Pokémon Storage System:
 
-- It now has 16 Boxes, with a total capacity of 320.
+- It now has 20 Boxes, with a total capacity of 400.
 - It now has a UI similar to that in Gen. III and onwards, e.g.:
   - Fully visual Box with mini sprites
   - Three modes: default, Pokémon relocation mode, Item mode
