@@ -8,4 +8,4 @@ Each milestone rewards you with a star on your Trainer Card:
 - Get a record in the Hall of Fame
 - Complete the Pokédex, *including* the Mythicals
 - Defeat the *post*-Red Trainer
-- Win against one of the Polished [[battle facility|Battle Facilities]] leaders.
+- Win against both of the Polished [[battle facility|Battle Facilities]] leaders, Palmer and Thorton.
