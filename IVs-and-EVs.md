@@ -48,6 +48,7 @@ Since the preferences are switchable during the gameplay, switching the `EV gain
 - From `No` to another: loads the unused EVs earned so far
 - From one to `510`: lowers EVs evenly until they fall below the 510 cap
 
+EVs can be removed using EV reducing berries, found in Cherrygrove Bay. Berries reduce 10 EVs in the relevant stat per berry applied. Desired berries can be gathered quickly and in quantity using Mulch on the berry tree, and Mulch is able to be bought from the flower shop in Goldenrod City.
 
 ### Power Items
 
