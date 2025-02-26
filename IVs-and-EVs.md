@@ -70,7 +70,7 @@ The Power items are available in this game: three in pre-E4 and the rest in post
 {{stub}}
 
 - **HP:** Surf in the water behind the counter in Cliff Edge Gate to encounter only Wooper and Quagsire.
-- **Attack:** Fishing with the Good Rod at Dark Cave, Slowpoke Well, Route 42, Route 47 and Yellow Forest has an 80% chance of returning a Goldeen encounter. 
+- **Attack:** Fishing with the Good Rod at Dark Cave, Slowpoke Well, Route 42, Route 47 and Yellow Forest has a 65% chance of returning a Goldeen encounter. 
 - **Defense:** Route 45 at night only has Geodude, Gligar and Graveler encounters.
 - **Special Defense:** Surf at either New Bark Town, Cherrygrove City or Olivine Port to encounter only Tentacool and Tentacruel.
 - **Speed:** Surf at Blackthorn City to encounter only Magikarp. Alternatively, spam Old Rod or Good Rod at most towns to encounter only Magikarp and Poliwag.
