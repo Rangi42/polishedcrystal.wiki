@@ -5,7 +5,7 @@ ROM-hack titles get frequent updates by nature. Although in most cases your prev
 
 ## General Instruction
 
-- Follow the [official Polished save patcher](https://github.com/fellowship-of-the-roms/polished-save-patcher) if your save file needs patching.
+- Follow the [official Polished save patcher](https://fellowship-of-the-roms.github.io/polished-save-patcher/) if your save file needs patching.
 - Grab the latest [release](../releases).
 - Make sure that the game and the save (`.gbc` and `.sav`) have the same name.
 - Some emulators create save states automatically. Delete them before continuing playing.
