@@ -84,10 +84,8 @@ The guest Trainers who give you a copy of the Power items will go to Battle Towe
 - Riley: Atk +18
 - Buck: Def +14
 - Mira: SpAtk +18
-- Anabel: HP +2, SpDef +14\*
-- Marley: Atk +2, Spe +13\*
-
-\* Updates on the party are in progress. Although Anabel's Snorlax and Marley's Arcanine are both iconic, they'll have to give way to the EV-training convenience.
+- Anabel: HP +2, SpDef +14
+- Marley: Atk +2, Spe +13
 
 
 ## Stats Judge
