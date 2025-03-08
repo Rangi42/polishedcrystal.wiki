@@ -5,7 +5,7 @@ Headbutting a tree may now yield a [Wing](https://bulbapedia.bulbagarden.net/wik
 
 ## Headbutt Encounters
 
-Headbutt encounters in Polished Crystal work in the same way as vanilla: *the rightmost digit of your Trainer ID* determines which trees in an area give rare encounters. Refer to Headbutt tree calculators for vanilla to find which trees to Headbutt, e.g. [Pokestats' tree finder](https://pokestats.gg/headbutt-tree-finder). (Make sure to select `Crystal`.) Vanilla calculators are at least applicable to the areas without map expansions and should suffice for e.g. Heracross hunting.
+Headbutt encounters in Polished Crystal work in the same way as vanilla: *the rightmost digit of your Trainer ID* determines which trees in an area give rare encounters. Refer to Headbutt tree calculators for vanilla to find which trees to Headbutt, e.g. [Headbutt Grid](http://tshadowknight.com/Headbutt%20Grid.htm). (Make sure to select `Crystal`.) Vanilla calculators are at least applicable to the areas without map expansions and should suffice for e.g. Heracross hunting.
 
 Notably, Azalea now has several more Headbutt trees so that the rare-encounter tree is accessible to all players, including those whose Trainer ID ends with 7.
 
