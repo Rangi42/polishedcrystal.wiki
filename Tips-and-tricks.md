@@ -8,9 +8,14 @@ Miscellaneous in-game how-tos.
 - Friendship Evolutions ↪️ [[Friendship]]
 - Held item hunting ↪️ [[Wild Held Items]]
 - Early-game Headbutt (without the Tutor): [[Wooper]], Lv. 15
+- Money:
+  - Valuables from smashable rocks at the Ruins of Alph
 - Levelling up:
   - Side areas; now scales with your Badge count
-  - [Honey](https://bulbapedia.bulbagarden.net/wiki/Honey) (called Sweet Honey on Regular), vendor in Goldenrod; now scales with your lead's level
+  - [Honey](https://bulbapedia.bulbagarden.net/wiki/Honey)\* vendor in Goldenrod; now scales with your lead's level
   - [Exp. Candy](https://bulbapedia.bulbagarden.net/wiki/Exp._Candy) vendor in the Goldenrod Underground
+  - A classic way: deposit your money with Mom and "practice" with E4
 - Useful moves for the Mirror Herb method (usually *after* consulting Blackthorn Move Deleter):
   - Dragon Dance: Lv. 31 [[Dunsparce]]; Lv. 45 [[Gyarados]]; Lv. 46 [[Horsea]]; Lv. 51 [[Dratini]]; [[Arcanine]] + Move Reminder
+
+\* "*Sweet* Honey" on Regular
