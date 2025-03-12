@@ -1,72 +1,49 @@
-## Overworld Weather in Polished Crystal
+In Polished Crystal, certain areas have dynamic overworld weather: **rain, thunderstorms, snow, or sandstorms**; based on story flags, day-of-week checks, or permanent map settings. While the vanilla would only darkened the screen at night, this game creates a more immersive experience with the weather visuals and sound effects.
 
-In Polished Crystal, certain areas will have dynamic overworld weather—rain, thunderstorms, snow, or sandstorms—based on story flags, day-of-week checks, or permanent map settings. While vanilla Pokémon Crystal only darkened the screen at night, Polished Crystal creates a more immersive experience with these weather visuals and sound effects. **In battles, each overworld weather corresponds to its standard Pokémon battle weather** (Rain, Hail, or Sandstorm).
+Each overworld weather corresponds to the standard in-battle weather: Rain, Hail, or Sandstorm.
 
----
 
-### Rain & Thunderstorm (Overcast Areas)
+## List of Overworld Weather
 
-Polished Crystal designates some areas as “overcast,” meaning they can have **rain** or a **thunderstorm** instead of clear weather.
+*Main databases: [`engine/events/overcast.asm`](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/overcast.asm), [`engine/events/weather.asm`](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/weather.asm), and [`engine/overworld/weather.asm`](https://github.com/Rangi42/polishedcrystal/blob/master/engine/overworld/weather.asm)*
 
-**Where & When Overcast Occurs:**
-- **Azalea Town & Route 33**  
-  - Overcast (rain/thunder) on Sundays, Tuesdays, Thursdays, Saturdays **after** defeating Team Rocket in Slowpoke Well.  
-  - Before the Slowpokes return, the weather is clear.
+The code defines how each map is flagged for permanent or conditional weather, how the game decides thunder vs. rain, and the probabilities behind lightning and thunder effects.
 
-- **Lake of Rage & Route 43**  
-  - Always overcast before defeating Team Rocket in the Mahogany Hideout (i.e., before the civilians return).  
-  - Afterward, overcast only on Mondays, Wednesdays, and Fridays; clear otherwise.
 
-- **Stormy Beach**  
-  - Permanently overcast year-round, with no day/event conditions.
+### Overcast: Rain and Thunderstorm
 
-- **Goldenrod City & Nearby Routes**  
-  - Overcast only during the Team Rocket takeover event in Goldenrod.  
-  - Reverts to clear once the takeover is resolved.
+Some areas can have rain or a thunderstorm instead of clear weather, designated as "overcast":
+- Rain: Falling raindrop sprites and raindrop splashes on the ground
+- Thunderstorm: Heavier rain plus occasional lightning flashes and thunder sounds (about a ~0.5% chance for each game frame to trigger a flash/crash)
 
-**How Rain vs. Thunderstorm Is Chosen:**
-- When you **enter or re-enter** an overcast map, the game randomly decides whether it’s normal rain or a thunderstorm.
-- There is roughly a **25% chance** for a thunderstorm (with lightning) instead of normal rain.
-- The weather stays the same while you remain on that map. Re-entering the map can cause it to recalculate, potentially switching from rain to thunder or vice versa.
+When you (re-)enter an overcast map, the game randomly decides whether it’s normal rain or a thunderstorm; there is roughly a 25% chance for a thunderstorm. The weather stays the same while you remain on that map; re-entering the map re-rolls the weather, potentially switching from rain to thunder or vice versa.
 
-**Overworld Effects:**
-- **Rain:** Falling raindrop sprites and raindrop splashes on the ground.
-- **Thunderstorm:** Heavier rain plus occasional lightning flashes and thunder sounds.  
-  - During a thunderstorm, each game frame has about a **0.5% chance** to trigger a lightning flash and thunder crash.
+Overcast translates to Rain at the start of battle.
 
-**Battle Weather Correspondence:**  
-- Overcast (rain or thunderstorm) in the overworld translates to **Rain** at the start of battle.
+#### Locations
+- **Azalea Town + Route 33**:  
+  - Overcast (rain/thunder) on Sun./Tues./Thurs./Sat. *after* defeating the Team Rocket in the Slowpoke Well
+  - Clear until the Slowpoke's return
+- **Lake of Rage + Route 43**:
+  - Always overcast before defeating the Team Rocket in the Mahogany Hideout (i.e. before the civilians return)
+  - Afterward, overcast only on Mon./Wed./Fri.; clear otherwise
+- **Stormy Beach**: Permanently overcast (no day/event conditions)
+- **Goldenrod City and nearby Routes**:
+  - Overcast only during the Team Rocket takeover
+  - Reverts to clear once the takeover is resolved
 
----
 
 ### Snow
 
-**Primary Location:**
-- **Snowtop Mountain (Outside & Inside)**  
-  - Always snowing in these maps; no special requirements or day-of-week checks.
+Gentle snowflake sprites drift downward across the screen. It translates to Hail at the start of battle.
 
-**Overworld Effects:**
-- Gentle snowflake sprites drifting downward across the screen.
+#### Locations
+- **Snowtop Mountain**, both inside and outside: Always snowing (no special requirements or day-of-week checks)
 
-**Battle Weather Correspondence:**
-- Overworld snow translates to **Hail** at the start of battle.
-
----
 
 ### Sandstorm
 
-**Primary Location:**
-- **Rugged Road (North & South)**  
-  - A desert-like area with a permanent sandstorm.
+Sand/sandgrain sprites blow across the screen. It translates to Sandstorm at the start of battle.
 
-**Overworld Effects:**
-- Blowing sand/sandgrain sprites across the screen.
-
-**Battle Weather Correspondence:**
-- Overworld sandstorm translates to **Sandstorm** at the start of battle.
-
----
-
-### Additional Notes
- 
-- **Source Code:** These mechanics are defined in Polished Crystal’s [engine/events/overcast.asm](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/overcast.asm), [engine/events/weather.asm](https://github.com/Rangi42/polishedcrystal/blob/master/engine/events/weather.asm), and [engine/overworld/weather.asm](https://github.com/Rangi42/polishedcrystal/blob/master/engine/overworld/weather.asm). The code shows how each map is flagged for permanent or conditional weather, how the game decides thunder vs. rain, and the probabilities behind lightning and thunder effects.
+#### Locations
+- **Rugged Road**, both north and south: A desert-like area with a permanent sandstorm
