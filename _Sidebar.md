@@ -14,6 +14,7 @@
 - [[Nuzlocke]]
 - [[Overworld Weather]]
 - [[Pickup]]
+- [[Phone Contacts]]
 - [[Pokemon Learnsets]]
 - [[Pokemon Type, Evolution, Ability, and Stat Changes]]
 - [[Regional Forms]]
