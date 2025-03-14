@@ -19,7 +19,7 @@
 
 | Version | Type | Method | Evolution | Time Of Day |
 |:--------|:-  |:-  |:-  |:-  |
-| - | Evolve Holding | Up Grade | Porygon2 | Anytime |
+| - | Evolve Holding | Upgrade | Porygon2 | Anytime |
 
 ### Egg Groups
 
