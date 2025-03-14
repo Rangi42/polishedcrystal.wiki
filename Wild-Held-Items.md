@@ -78,8 +78,8 @@ In the Regular version, the Amulet Coin method pairs well with Repels and useful
 | Gengar | No Item | Spell Tag |
 | Onix | Lagging Tail | Hard Stone |
 | Steelix | No Item | Metal Coat |
-| Bellsprout | Gold Leaf | Gold Leaf |
-| Weepinbell | Gold Leaf | Gold Leaf |
+| Bellsprout | Gold Leaf | No Item |
+| Weepinbell | Gold Leaf | No Item |
 | Victreebel | Always Item 2 | Big Root |
 | Paras | Tinymushroom | Big Mushroom |
 | Parasect | Tinymushroom | Big Mushroom |
@@ -92,8 +92,8 @@ In the Regular version, the Amulet Coin method pairs well with Repels and useful
 | Slowbro (Galarian) | No Item | Kings Rock |
 | Slowking | No Item | Kings Rock |
 | Slowking (Galarian) | No Item | Kings Rock |
-| Oddish | Silver Leaf | Silver Leaf |
-| Gloom | Silver Leaf | Silver Leaf |
+| Oddish | Silver Leaf | No Item |
+| Gloom | Silver Leaf | No Item |
 | Vileplume | Always Item 2 | Miracle Seed |
 | Bellossom | No Item | Miracle Seed |
 | Abra | No Item | Twistedspoon |
@@ -206,8 +206,8 @@ In the Regular version, the Amulet Coin method pairs well with Repels and useful
 | Sneasler | Grip Claw | Quick Claw |
 | Misdreavus | No Item | Spell Tag |
 | Mismagius | No Item | Spell Tag |
-| Porygon | No Item | Up Grade |
-| Porygon2 | No Item | Up Grade |
+| Porygon | No Item | Upgrade |
+| Porygon2 | No Item | Upgrade |
 | Porygon (Z) | No Item | Dubious Disc |
 | Happiny | Hard Stone | Lucky Egg |
 | Chansey | Oval Stone | Lucky Egg |
