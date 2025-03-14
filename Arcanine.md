@@ -73,3 +73,14 @@ Ground
 | Move Tutor | Iron Head |
 | Move Tutor | Sleep Talk |
 | Move Tutor | Swagger |
+| - | - |
+| Egg Move | Double Kick |
+| Egg Move | Fire Spin |
+| Egg Move | Healinglight |
+| Egg Move | Thrash |
+| Egg Move | Crunch |
+| Egg Move | Flare Blitz |
+| Egg Move | Body Slam |
+| Egg Move | Safeguard |
+| Egg Move | Close Combat |
+
