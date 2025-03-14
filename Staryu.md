@@ -71,7 +71,6 @@ Water_3
 | TM 41 | Substitute |
 | TM 42 | Facade |
 | TM 44 | Rest |
-| TM 45 | Attract |
 | TM 49 | Dazzlingleam |
 | TM 55 | Scald |
 | TM 63 | Water Pulse |
