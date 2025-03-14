@@ -15,6 +15,11 @@
 |:--------------------|:---------------------------|
 | - | Intimidate, Flash Fire, Justified |
 
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Item | Fire Stone | Arcanine |
 
 ### Egg Groups
 
@@ -24,6 +29,26 @@ Ground
 
 | Level | Move |
 |--------|-------|
+| 1 | Growl |
+| 1 | Bite |
+| 1 | Roar |
+| 6 | Ember |
+| 8 | Leer |
+| 10 | Safeguard |
+| 12 | Baton Pass |
+| 17 | Fire Spin |
+| 19 | Reversal |
+| 21 | Double Kick |
+| 23 | Take Down |
+| 28 | Flame Charge |
+| 30 | Agility |
+| 32 | Thrash |
+| 34 | Flamethrower |
+| 39 | Crunch |
+| 41 | Sunny Day |
+| 43 | Outrage |
+| 45 | Play Rough |
+| 49 | Flare Blitz |
 | - | - |
 | TM 03 | Curse |
 | TM 05 | Roar |
