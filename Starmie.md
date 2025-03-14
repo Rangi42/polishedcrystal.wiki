@@ -59,7 +59,6 @@ Water_3
 | TM 41 | Substitute |
 | TM 42 | Facade |
 | TM 44 | Rest |
-| TM 45 | Attract |
 | TM 46 | Thief |
 | TM 49 | Dazzlingleam |
 | TM 52 | Focus Blast |
