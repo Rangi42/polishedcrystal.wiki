@@ -378,11 +378,11 @@
 
 [Tauros](Tauros)
 
-[Tauros (Paldean)](TaurosPaldean)
+[Taurous (Combat Breed) (Paldean)](TaurousCombatBreedPaldean)
 
-[Tauros (Paldean)](TaurosPaldean)
+[Taurous (Blaze Breed) (Paldean)](TaurousBlazeBreedPaldean)
 
-[Tauros (Paldean)](TaurosPaldean)
+[Taurous (Aqua Breed) (Paldean)](TaurousAquaBreedPaldean)
 
 [Miltank](Miltank)
 
