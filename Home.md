@@ -27,8 +27,10 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 - The upgrade of your save file from `v3.0.0-beta` or `v3.0.0` (previously `9bit`) is available by the [Polished Crystal Save Patcher](https://github.com/fellowship-of-the-roms/polished-save-patcher). Back up your save before patching, and follow the patcher's instructions.
 - `v2.2.0`, which was finished in Sept. 2016 (and tagged later in 2017 as such), is obsolete and out of support; the upgrade of `v2.2.0` saves is unavailable.
 - Cheating isn't officially supported. Asking the devs for cheat codes is disallowed. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
+  - The game may update the data structure time after time and therefore can't have cheat-code lists. Refrain from mindlessly follow cheat codes shared a while ago.
+  - For the same reason, it's risky to share cheat codes publicly, particularly when the development is active; indeed, cheat-code experts in the Discord server will provide cheating info in DMs instead.
+  - Consider also learning and performing hex-editing within the emulator, or cloning the repository to code and create a custom build.
   - Applying vanilla cheat codes to this game would not only be ineffective but also detrimental because of the different data structure. In other words, *if you use vanilla ones on Polished, you almost certainly mess up your game/save*, RIP 🪦 
-  - The game may update the data structure time after time and therefore can't have cheat-code lists. Refrain from mindlessly follow cheat codes shared a while ago. Consider learning and performing hex-editing, or looking for code experts in the Discord chat.
 - Asking the devs for the estimated time of arrival (ETA) is also disallowed. (That's a general rule in the fan-game community; fan games don't revolve around schedules or deadlines.) Follow the `#development` channel in the Discord server.
 
 ### Info for Testers
