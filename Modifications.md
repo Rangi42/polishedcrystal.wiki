@@ -101,21 +101,22 @@ Call Elm in-game for Evolution info. Here are some notable points:
 - The Linking Cord appears in the game. Standard trade Evolutions now require it, instead of Link Trade.
 - Item trade Evolutions don't need the Linking Cord; they evolve by levelling up while holding the required item.
 - Location-based Evolutions occur; most (but *not all*) cases allow stone-based Evolution as a second method.
+  - e.g. Ursaring now evolves to Ursaluna at the Sinjoh Ruins and the Mystri Stage or by a Moon Stone.\*
 - All Eeveelutions now accept the corresponding Evolution stone. Espeon and Umbreon also retains the Friendship method, while Sylveon doesn't.
 - Region-based Evolutions vary in methods:
   - Many retains the original requirement, e.g. Alolan Sandslash.
   - A few evolve by levelling up with the related held item, e.g. Galarian Weezing and Kleavor.
   - A few use the same method as their Kanto/Johto counterpart, e.g. Alolan Meowth and Galarian Slowpoke.
   - The Strange Souvenir (named `Odd Souvenir` in-game) is now an Evolution item for Alolan *branch* Evolutions, e.g. Alolan Raichu.
-  - As a parity measure for the starters, Hisuian Typhlosion can't be obtained by Evolution.
-  - Bloodmoon Ursaluna is obtainable by Evolution at the Murky Swamp.\*
+  - As a parity measure for the starters, Hisuian Typhlosion can't be obtained by Evolution.\**
 - Due to the [move-database restriction](#moves), move-based Evolutions may assign another move, or even use another method.
   - Dunsparce and Hisuian Qwilfish: level-up
   - Stantler: location
   - Mime Jr.: level-up for Kanto; location/stone for Galar
 - In the Regular version, Flaaffy now evolves into Ampharos at Lv. 36 instead of 30.
 
-\* Subject to change
+\* Currently, Ursaring can even evolve to Bloodmoon Ursaluna at the Murky Swamp; it'll be removed, and a special encounter event will be introduced instead.
+\** Subject to change, based on what will happen in LEGENDS: Z-A.
 
 
 ### Roamers
