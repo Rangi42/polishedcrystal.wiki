@@ -19,6 +19,9 @@ Polished Crystal values hardware accuracy; emulators to play it must be good eno
 
 ## Android
 
+### EX Plus Alpha
+GBC emu (Gambatte-based)
+
 ### Retroarch
 Core: Sameboy, Gambatte; mGBA
 
