@@ -3,6 +3,7 @@
 - [[Bug-Catching Contest]]
 - [[Contributing]] with a list of to-do lists of the project
 - [[Emulators]]
+- [[End-game]]
 - [[Friendship]]
 - [[Gift Pokémon|Gift Pokemon]]
 - [[GitHub Search]]
@@ -12,6 +13,7 @@
 - [[IVs and EVs]]
 - [[Map Expansions]]
 - [[Modifications]]
+- [[Moves]]
 - [[Nuzlocke]]
 - [[Overworld Weather]]
 - [[Phone Contacts]]
