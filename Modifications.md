@@ -144,9 +144,16 @@ The [[breeding]] page explains new features in this game for simpler and/or more
 
 ## Items
 
+The item list has been modernized, from Sitrus Berries to Loaded Dices.
+
 The [[item locations]] page lists commonly sought-after items. The [[wild held items]] page is useful for item hunting. In the Regular version, the Amulet Coin held by your lead now boosts the chance of encountering a wild Pokémon holding an item\* as do Compound Eyes and Super Luck. The item and the Abilities don't stack with each other.
 
 \* The boost by the Amulet Coin was implemented ahead of the Abilities; it has remained effective.
+
+
+## Maps
+
+The Pokégear Map now has HG/SS-look layout, with a function similar to the Fly button in modern titles. The [[map expansions]] page lists new areas compared to the vanilla.
 
 
 ## In-game Resources
