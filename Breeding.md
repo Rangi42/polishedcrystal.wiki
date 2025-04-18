@@ -22,6 +22,7 @@ Happy breeding!
 - The [Mirror Herb for Egg Move transfers](https://bulbapedia.bulbagarden.net/wiki/Mirror_Herb#Outside_of_battle) between the parents is applicable, but a transfer now occurs with a 1/256 chance for each step by the player while the parents are left in the Day Care.
 - The Ability Capsule and the Ability Patch are now effective when held by parents, giving a 25% chance of producing Hidden Ability offspring for each parent holding one.
 - After the held-item check above, the female (or non-Ditto) parent now has a 60% chance of passing its Ability, no matter which Ability it is.
+- The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor. While the Abilities don't stack with each other, they do with the Oval Charm.
 - Nidoran-F has an equal chance of having Nidoran-F or Nidoran-M as her offspring.
 - Nidorina and Nidoqueen can now breed as part of the Monster/Field Group.\**
 
