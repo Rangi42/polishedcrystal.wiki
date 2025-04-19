@@ -11,12 +11,14 @@ See also: the [move chart by attributes](https://discord.com/channels/3326980090
 \* It's usually 254 in the 8-bit structure as #0 and #255 (`$00, $FF`) are reserved for special cases, but Polished Crystal uses a trick allocating Struggle to #255, saving one slot. Move database expansion to 10 bits has been suggested; it's a long way to go.
 
 ## Contents
+- [Contents](#contents)
 - [Explicit Mergers and Renames](#explicit-mergers-and-renames)
 - [Common Learnset Consolidations](#common-learnset-consolidations)
 - [Later Generation Moves](#later-generation-moves)
 - [Move Stat Changes](#move-stat-changes)
   - [All Versions](#all-versions)
   - [Regular](#regular)
+- [Unique Wild Moves](#unique-wild-moves)
 - [Easter Eggs](#easter-eggs)
 
 
@@ -171,6 +173,12 @@ While most of the move-stat modifications are exclusive to the Regular version, 
 |  229 | Rapid Spin     | PP: 40 → 20                                                    |
 |  237 | Hidden Power   | Type: Normal → ??? <br> Can become Fairy type <br> BP: 60 → 70 |
 |  250 | Whirlpool      | BP: 35 → 40 <br> Acc.: 85% → 90%                               |
+
+
+## Unique Wild Moves
+*Main database: [`unique_wild_moves.asm`](../blob/master/data/pokemon/unique_wild_moves.asm)*
+
+Wild Pokémon in this game may have a special move depending on locations, such as Shell Smash for the Friday Lapras in the Union Cave.
 
 
 ## Easter Eggs
