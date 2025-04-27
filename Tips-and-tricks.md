@@ -19,7 +19,7 @@ Miscellaneous in-game how-tos.
   - A classic way: deposit your money with Mom and "train" with E4
 - Bottle Cap fishing: Super Rod at ponds, e.g. in Violet and Ecruteak
   - Ponds: 0.5% Bottle Cap; 55% Pokémon encounter
-  - Lead with Suction Cups or Sticky Hold
+  - Leading with Suction Cups or Sticky Hold will only boost the encounter rate, which will lower the Bottle Cap chance
 - Phones + items ↪️ [[Phone contacts]]
   - Switch daylight saving time on/off repeatedly by asking Mom
     - Delete all but the relevant number(s) (temporarily) before this grinding
