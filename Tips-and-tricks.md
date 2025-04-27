@@ -11,13 +11,15 @@ Miscellaneous in-game how-tos.
 - Money:
   - Valuables from smashable rocks at the Ruins of Alph
 - Levelling up:
-  - Side areas; now scales with your Badge count
-  - The [Honey](https://bulbapedia.bulbagarden.net/wiki/Honey)\* vendor at a house in Goldenrod; now scales with your lead's level
-  - The [Exp. Candy](https://bulbapedia.bulbagarden.net/wiki/Exp._Candy) vendor in the Goldenrod Underground
+  - Wild encounters in some areas, particularly new ones added to the G/S/C map, scale with your Badge count
+  - The [Honey](https://bulbapedia.bulbagarden.net/wiki/Honey)\* vendor at a house in Goldenrod; the wild encounter triggered by Honey now scales with your lead's level
+    - Works well in the end-game, with Lucky Island
+  - The [Exp. Candy](https://bulbapedia.bulbagarden.net/wiki/Exp._Candy) vendor in the Goldenrod Underground: now $1 == 1 Exp.
+    - Handier than Rare Candies at early levels
   - A classic way: deposit your money with Mom and "train" with E4
 - Bottle Cap fishing: Super Rod at ponds, e.g. in Violet and Ecruteak
   - Ponds: 0.5% Bottle Cap; 55% Pokémon encounter
-  - Lead with Suction Cups or Sticky Hold, which, in this game, gives a second chance if missed
+  - Lead with Suction Cups or Sticky Hold
 - Phones + items ↪️ [[Phone contacts]]
   - Switch daylight saving time on/off repeatedly by asking Mom
     - Delete all but the relevant number(s) (temporarily) before this grinding
