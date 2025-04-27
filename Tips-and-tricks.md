@@ -12,7 +12,7 @@ Miscellaneous in-game how-tos.
   - Valuables from smashable rocks at the Ruins of Alph
 - Levelling up:
   - Side areas; now scales with your Badge count
-  - The [Honey](https://bulbapedia.bulbagarden.net/wiki/Honey)\* vendor at the Goldenrod flower shop; now scales with your lead's level
+  - The [Honey](https://bulbapedia.bulbagarden.net/wiki/Honey)\* vendor at a house in Goldenrod; now scales with your lead's level
   - The [Exp. Candy](https://bulbapedia.bulbagarden.net/wiki/Exp._Candy) vendor in the Goldenrod Underground
   - A classic way: deposit your money with Mom and "train" with E4
 - Bottle Cap fishing: Super Rod at ponds, e.g. in Violet and Ecruteak
