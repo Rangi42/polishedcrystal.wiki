@@ -9,6 +9,7 @@
 - [[GitHub Search]]
 - [[Headbutt Trees]]
 - [[Hidden Abilities]]
+- [[Hidden Grottoes]]
 - [[Item Locations]]
 - [[IVs and EVs]]
 - [[Map Expansions]]
