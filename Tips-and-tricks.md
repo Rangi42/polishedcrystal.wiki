@@ -10,6 +10,7 @@ Miscellaneous in-game how-tos.
 - Early-game Headbutt (without the Tutor): [[Wooper]], Lv. 15
 - Money:
   - Valuables from smashable rocks at the Ruins of Alph
+  - [Post-E4] Mulches onto Starf Berries at Route 6 to sell them to the gourmet maniac at Cherrygrove Bay
 - Levelling up:
   - Wild encounters in some areas, particularly new ones added to the G/S/C map, scale with your Badge count
   - The [Honey](https://bulbapedia.bulbagarden.net/wiki/Honey)\* vendor at a house in Goldenrod; the wild encounter triggered by Honey now scales with your lead's level
