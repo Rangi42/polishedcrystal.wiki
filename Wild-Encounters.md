@@ -18,3 +18,6 @@ For the other encounter types:
 - `roammon_maps` for [[Roamers|Roaming Pokemon]] 
 - `treemons` for [[Headbutt Trees]] with area specifications defined in `treemon_maps`; encounters may refer to `treemons_asleep` for Asleep ones
 - `unlocked_unowns` for Unown at the Ruins of Alph
+
+## See also
+- [[Hidden Grottoes]]
