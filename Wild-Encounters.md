@@ -21,3 +21,6 @@ For the other encounter types:
 
 ## See also
 - [[Hidden Grottoes]]
+
+## External Link
+- [A simplified wild-encounter table list by Wawa](https://wawaboopboop.github.io/Polished-Crystal-Wild-Pokemon-Browser/) (WIP)
