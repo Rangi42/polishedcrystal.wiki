@@ -17,7 +17,7 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 
 *Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- ***Read the [release](../releases) page***. As of Feb. 2025, the latest official build is **`v3.1.x`**, tagged as `Latest` on GitHub.
+- ***Read the [release](../releases) page***. As of May 2025, the latest official build is **`v3.1.x`**, tagged as `Latest` on GitHub.
   - You can run a full playthrough in `v3.1.x`.
     - [Known issues](../issues) and a few new side-quest things are [[work in progress|Contributing]].
   - `polishedcrystal-3.1.x.gbc` is the main `regular` version, which includes [[modifications]] on moves, Pokémon, etc.
@@ -26,9 +26,11 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
   - Some emulators' save-state feature is incompatible, particularly with the [[new Pokémon Box|Storage]]. Use an emulator recommended in the release page.
 - The upgrade of your save file from `v3.0.0-beta` or `v3.0.0` (previously `9bit`) is available by the [Polished Crystal Save Patcher](https://github.com/fellowship-of-the-roms/polished-save-patcher). Back up your save before patching, and follow the patcher's instructions.
 - `v2.2.0`, which was finished in Sept. 2016 (and tagged later in 2017 as such), is obsolete and out of support; the upgrade of `v2.2.0` saves is unavailable.
-- Cheating isn't officially supported. Asking the devs for cheat codes is disallowed. See [the `.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for details.
+- Cheating isn't officially supported; asking the devs for cheat codes is disallowed.
+  - The game doesn't oppose cheating; rather, it opposes false bug reports arising from cheating.
+  - See the [`.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) for how to cheat.
   - The game may update the data structure time after time and therefore can't have cheat-code lists. Refrain from mindlessly follow cheat codes shared a while ago.
-  - For the same reason, it's risky to share cheat codes publicly, particularly when the development is active; indeed, cheat-code experts in the Discord server will provide cheating info in DMs instead.
+  - For the same reason, it's risky to share cheat codes publicly, particularly when the development is active. Cheat-code experts in the Discord server will provide cheating info in DMs instead.
   - Consider also learning and performing hex-editing within the emulator, or cloning the repository to code and create a custom build.
   - Applying vanilla cheat codes to this game would not only be ineffective but also detrimental because of the different data structure. In other words, *if you use vanilla ones on Polished, you almost certainly mess up your game/save*, RIP 🪦 
 - Asking the devs for the estimated time of arrival (ETA) is also disallowed. (That's a general rule in the fan-game community; fan games don't revolve around schedules or deadlines.) Follow the `#development` channel in the Discord server.
