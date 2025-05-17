@@ -1,6 +1,6 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Farigiraf](Farigiraf)&nbsp;&nbsp;[Taurous (Combat Breed) (Paldean)](TaurousCombatBreedPaldean)&nbsp;&#8594;
+&#8592;&nbsp;[Farigiraf](Farigiraf)&nbsp;&nbsp;[Tauros (Combat Breed) (Paldean)](TaurosCombatBreedPaldean)&nbsp;&#8594;
 ## Tauros
 
 ### Base Stats
