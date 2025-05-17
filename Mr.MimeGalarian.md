@@ -15,6 +15,11 @@
 |:--------------------|:---------------------------|
 | - | Vital Spirit, Screen Cleaner, Ice Body |
 
+### Evolution Data
+
+| Version | Type | Method | Evolution |
+|:--------|:-  |:-  |:-  |
+| - | Evolve Level | 42 | Mr  Rime |
 
 ### Egg Groups
 
@@ -24,28 +29,6 @@ Humanshape
 
 | Level | Move |
 |--------|-------|
-| 1 | Recover |
-| 1 | Encore |
-| 1 | Protect |
-| 1 | Light Screen |
-| 1 | Reflect |
-| 1 | Safeguard |
-| 1 | Dazzlingleam |
-| 1 | Tackle |
-| 1 | Rapid Spin |
-| 1 | Baton Pass |
-| 1 | Ice Shard |
-| 12 | Confusion |
-| 16 | Metronome |
-| 20 | Icy Wind |
-| 24 | Double Kick |
-| 28 | Psybeam |
-| 32 | Hypnosis |
-| 36 | Mirror Coat |
-| 40 | Sucker Punch |
-| 44 | Ice Beam |
-| 48 | Psychic |
-| 52 | Confuse Ray |
 | - | - |
 | TM 01 | Dynamicpunch |
 | TM 03 | Curse |
