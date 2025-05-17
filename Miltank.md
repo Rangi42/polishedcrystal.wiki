@@ -1,6 +1,6 @@
 &#8593;&nbsp;[Back to Pokemon Learnsets](Pokemon-Learnsets)
 
-&#8592;&nbsp;[Tauros (Aqua Breed) (Paldean)](TaurousAquaBreedPaldean)&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;
+&#8592;&nbsp;[Tauros (Aqua Breed) (Paldean)](TaurosAquaBreedPaldean)&nbsp;&nbsp;[Magby](Magby)&nbsp;&#8594;
 ## Miltank
 
 ### Base Stats
