@@ -22,13 +22,14 @@ In the Regular version, the Amulet Coin method pairs well with Repels and useful
   - Lv. 16, Route 38: 20% encounter ➡️ 60% with Magnet Pull, L-Rod or Static (~63.16% with Repels added in Morn/Day)
   - Lv. 16, Route 39: 20% encounter ➡️ 60% with Magnet Pull, L-Rod or Static
   - (scaled level), Magnet Tunnel: 18% encounter
-- King's Rock
+- King's Rock: Slowpoke, `item 2`
+  - Lv. 20, Slowpoke Well B1F, *surfing*: *100%*
 - Razor Fang: Gligar, `item 2`, *only at Night*
   - Lv. 24, Route 42: 5% encounter ➡️ *100%* with Repels
   - Lv. 34, Route 44: 5% encounter ➡️ *100%* with Repels
   - Lv. 34, Route 45: 30% encounter
   - (scaled level), Rugged Road: 15% encounter
-- Razor Claw: Sneasel, `item 2`, *only at night, only regular form*
+- Razor Claw: Sneasel, `item 2`, *only at Night, only regular form*
   - Lv 36, Ice Path B3F: 10% encounter ➡️ *100%* with Repels
 - Leftovers: Munchlax, `item 2`, *only in Morn/Day*
   - (scaled level), Quiet Cave
