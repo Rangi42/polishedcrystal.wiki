@@ -28,7 +28,8 @@ In the Regular version, the Amulet Coin method pairs well with Repels and useful
   - Lv. 34, Route 44: 5% encounter ➡️ *100%* with Repels
   - Lv. 34, Route 45: 30% encounter
   - (scaled level), Rugged Road: 15% encounter
-- Razor Claw
+- Razor Claw: Sneasel, `item 2`, *only at night, only regular form*
+  - Lv 36, Ice Path B3F: 10% encounter ➡️ *100%* with Repels
 - Leftovers: Munchlax, `item 2`, *only in Morn/Day*
   - (scaled level), Quiet Cave
     - 1F: 10% encounter ➡️ 66.67% with Repels
