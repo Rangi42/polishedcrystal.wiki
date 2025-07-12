@@ -17,7 +17,7 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 
 *Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- ***Read the [release](../releases) page***. As of May 2025, the latest official build is **`v3.1.x`**, tagged as `Latest` on GitHub.
+- ***Read the [release](../releases) page***. As of July 2025, the latest official build is **`v3.1.x`**, tagged as `Latest` on GitHub.
   - You can run a full playthrough in `v3.1.x`.
     - [Known issues](../issues) and a few new side-quest things are [[work in progress|Contributing]].
   - `polishedcrystal-3.1.x.gbc` is the main `regular` version, which includes [[modifications]] on moves, Pokémon, etc.
@@ -42,3 +42,11 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 ## Pages
 
 Use the sidebar of this wiki. It could be at the bottom on mobile browsers.
+
+## External Links
+
+### WIP Auto-Generated Databases
+
+Some players are working on automating database websites for this game, though the process is still incomplete:
+- [PolishedDex](https://polisheddex.vercel.app/) by [Cammy](https://github.com/caomicc/polisheddex)
+- [Polished Crystal Wild Pokémon Browser](https://wawaboopboop.github.io/Polished-Crystal-Wild-Pokemon-Browser/) by [wawa](https://github.com/wawaboopboop/Polished-Crystal-Wild-Pokemon-Browser)
