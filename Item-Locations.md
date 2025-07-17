@@ -29,7 +29,7 @@ This page lists the locations of frequently sought items. This list is NOT exhau
 * **Metal Coat**: Goldenrod Dept. Store Underground; wild Magnemite
 * **Mirror Herb**: Goldenrod Harbor Mart
 * **Moon Stone**: Bill's Grandpa; nighttime Bug-Catching Contest prize; Mt. Moon
-* **Odd Souvenir**: Show Professor Elm a Togepi with your Trainer ID after hatching the mystery egg
+* **Odd Souvenir**: Show Professor Elm a Togepi with your Trainer ID after hatching the mystery egg; a Shamouti event; then on Shamouti bazaar
 * **Old Amber**: Pewter City; may appear from breakable rocks
 * **Protector**: Mt. Mortar; wild Rhyhorn/Rhydon
 * **Razor Claw**: Quiet Cave; wild Sneasel
