@@ -33,7 +33,11 @@ IVs in this game range from 0 to 15, stored for each of the six stats (instead o
 
 ### Hyper Training
 
-[Hyper Training](https://bulbapedia.bulbagarden.net/wiki/Hyper_Training) is available at the Celadon Hotel, a Gen. VII+ function that puts an IV modifier for a stat to be treated as if it had the highest. Give a Bottle Cap to Mr. Hyper in the hotel to have him Hyper-Train a stat of your Pokémon. Mr. Hyper in this game no longer requires Lv. 100; he now trains the IVs of a stat of maxed (252) EVs. The Bottle Cap is grind-able by Fishing.
+[Hyper Training](https://bulbapedia.bulbagarden.net/wiki/Hyper_Training) is available at the Celadon Hotel, a Gen. VII+ function that puts an IV modifier for a stat to be treated as if it had the highest. Give a Bottle Cap to Mr. Hyper in the hotel to have him Hyper-Train a stat of your Pokémon. The Bottle Cap is grind-able by the Super Rod.
+
+Mr. Hyper in this game no longer demands Lv. 100:
+- If `EV gain == 510` (see below), the requirement is now Lv. 50+;
+- Otherwise, the stat to be trained must have the maxed (252) EVs.
 
 
 ## EVs
@@ -43,7 +47,7 @@ EVs in this game max out at 252 for each stat. Each species has an `ev_yield` fo
 The [gameplay preferences] has the `EV gain` option:
 - `510` ensures the modern limit of 510 EVs in total;
 - `All` uncaps the total EVs, allowing a Pokémon to have 252 EVs for all six stats; and
-- `No` completely disregard EVs gained by (or set for) all Pokémon, both yours and your opponents', as if they had 0 EVs. (The EV gain still occurs, remaining just unused.)
+- `No` disregard EVs gained by (or set for) all Pokémon, both yours and your opponents', as if they had 0 EVs. (The EV gain still occurs, remaining just unused except for the Hyper Training requirement.)
 
 Since the preferences are switchable during the gameplay, switching the `EV gain` option at a later point is possible:
 - From `No` to another: loads the unused EVs earned so far
