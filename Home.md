@@ -69,5 +69,5 @@ Use the sidebar of this wiki. It could be at the bottom on mobile browsers.
 ### WIP Auto-Generated Databases
 
 Some players are working on automating database websites for this game, though the process is still incomplete:
-- [PolishedDex](https://polisheddex.vercel.app/) by [Cammy](https://github.com/caomicc/polisheddex)
+- [Polished Dex](https://www.polisheddex.app/) by [Cammy](https://github.com/caomicc/polisheddex)
 - [Polished Crystal Wild Pokémon Browser](https://wawaboopboop.github.io/Polished-Crystal-Wild-Pokemon-Browser/) by [wawa](https://github.com/wawaboopboop/Polished-Crystal-Wild-Pokemon-Browser)
