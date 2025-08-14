@@ -39,6 +39,27 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 
 `Development Rolling Release`, built from the `master` branch, exists for the development purpose, not for public playtesting.
 
+### Known Issues in v3.1.1
+*Fixed internally; the fix will go live in v3.2*
+- The Magikarp size competition at the Lake of Rage is broken, particularly when played in imperial units;
+- When the `Evolve in battle` option is turned on, levelling up in battle may cause a weird Ability activation and/or minor graphical glitches;
+- Traded Pokémon gain boosted EXP even if the `Traded Pokémon obey` option is turned on;
+- Bloodmoon Ursaluna can't learn Earth Power;
+- Ursaring is allowed to evolve to Bloodmoon Ursaluna in Murky Swamp (to be replaced by an event-exclusive encounter);
+- Galarian Mr. Mime and Mr. Rime can breed Mime Jr., but Kantonian Mr. Mime can't;
+- Safeguard can't prevent contact-based Abilities and Toxic Spikes;
+- Wonder Trading and Judge Machine may not display Pokédex No. 256+;
+- Eggs obtained from Wonder Trading may require too many steps for hatching;
+- Sending a Pokémon of No. 256+ in Wonder Trading may crash the game, particularly on receiving the Spiky-eared Pichu;
+- Forms related to held items may not switch properly when the item is swapped out with another Pokémon;
+- The registered-as-caught ball icon in wild battles may not apply to cosmetic form variants;
+- The Ghost in Violet Outskirts may be registered as `Seen` in Pokédex even if it remains unidentified;
+- Surf/Flying Pikachu can't be female;
+- Wild Smeargle in the Ruins of Alph may have two Sketch slots;
+- The Sweet Honey's level-manipulation effect is allowed to work on Roaming Pokémon;
+- The initial six rental Pokémon in Battle Factory may include two or more of the same Pokémon; and
+- Minor graphical glitches: move animation, overworld sprites and weather, etc.
+
 ## Pages
 
 Use the sidebar of this wiki. It could be at the bottom on mobile browsers.
