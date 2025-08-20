@@ -6,8 +6,9 @@
 
 ## List of to-do lists
 
-- [The issue page of the repo](../issues), including to-dos and known issues coding-wise
-- [TODO.md](../blob/master/TODO.md): the devs' to-do list with their plans and suggestions
+- [Milestones](../milestones)
+  - Uncategorized issues can be found in the [Issues](../issues) page
+- [TODO.md](../blob/master/TODO.md), but somewhat outdated
 - [Commented-out "TODO"s in the source code](../search?q=todo&type=code) (via GitHub's search function)
 
-…and this community-driven wiki, for more documentation!
+…and this community-driven wiki, for better documentation!
