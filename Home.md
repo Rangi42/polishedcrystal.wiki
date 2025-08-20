@@ -41,8 +41,9 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 
 ### Known Issues in v3.1.1
 *Fixed internally; the fix will go live in v3.2*
+- The title screen displays `v3.1.0` instead of `v3.1.1`;
 - The Magikarp size competition at the Lake of Rage is broken, particularly when played in imperial units;
-- When the `Evolve in battle` option is turned on, levelling up in battle may cause a weird Ability activation and/or minor graphical glitches;
+- When the `Evolve in battle` option is turned on, levelling up in battle may cause weird Ability activations and/or minor graphical glitches;
 - Traded Pokémon gain boosted EXP even if the `Traded Pokémon obey` option is turned on;
 - Bloodmoon Ursaluna can't learn Earth Power;
 - Ursaring is allowed to evolve to Bloodmoon Ursaluna in Murky Swamp (to be replaced by an event-exclusive encounter);
@@ -68,6 +69,7 @@ Use the sidebar of this wiki. It could be at the bottom on mobile browsers.
 
 ### WIP Auto-Generated Databases
 
-Some players are working on automating database websites for this game, though the process is still incomplete:
+Some players are working on automating database websites for this game. Show them some support!
+
 - [Polished Dex](https://www.polisheddex.app/) by [Cammy](https://github.com/caomicc/polisheddex)
 - [Polished Crystal Wild Pokémon Browser](https://wawaboopboop.github.io/Polished-Crystal-Wild-Pokemon-Browser/) by [wawa](https://github.com/wawaboopboop/Polished-Crystal-Wild-Pokemon-Browser)
