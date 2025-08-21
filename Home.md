@@ -58,6 +58,7 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 - Surf/Flying Pikachu can't be female;
 - Wild Smeargle in the Ruins of Alph may have two Sketch slots;
 - The Sweet Honey's level-manipulation effect is allowed to work on Roaming Pokémon;
+- Completing the Pokédex doesn't upgrade the Trainer Card;
 - The initial six rental Pokémon in Battle Factory may include two or more of the same Pokémon; and
 - Minor graphical glitches: move animation, overworld sprites and weather, etc.
 
