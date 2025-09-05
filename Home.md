@@ -76,5 +76,5 @@ Use the sidebar of this wiki. It could be at the bottom on mobile browsers.
 Some players are working on automating database websites for this game. Show them some support!
 
 - [Polished Dex](https://www.polisheddex.app/) by [Cammy](https://github.com/caomicc/polisheddex)
-- [Polished Cheats](https://polishedcheats.vercel.app/) by Rel3vation
+- [Polished Cheats](https://polishedcheats.vercel.app/) by Rev3lation
 - [Polished Crystal Wild Pokémon Browser](https://wawaboopboop.github.io/Polished-Crystal-Wild-Pokemon-Browser/) by [wawa](https://github.com/wawaboopboop/Polished-Crystal-Wild-Pokemon-Browser)
