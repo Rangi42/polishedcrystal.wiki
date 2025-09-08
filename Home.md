@@ -33,7 +33,7 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 
 ### Info for Cheaters
 
-Refer to the [auto-generated cheating database linked below](#external-links) and read the description carefully. Avoid asking the devs for cheat codes.
+Refer to the [auto-generated tools linked below](#external-links) and read the description carefully. Avoid asking the devs for cheat codes.
 
 The devs have been concerned about false bug reports caused by cheating. Cheat codes overwrite a specific data byte, so using incorrect or outdated ones not only fails to work but also corrupts your game/save:
 - This game's data structure is significantly different from the vanilla's, so vanilla codes are highly likely to cause corruption. For the same reason, PKHeX is incompatible.
@@ -71,10 +71,14 @@ Use the sidebar of this wiki. It could be at the bottom on mobile browsers.
 
 ## External Links
 
+Some players are working on automating databases and tools for this game. Show them some support!
+
 ### WIP Auto-Generated Databases
 
-Some players are working on automating database websites for this game. Show them some support!
-
 - [Polished Dex](https://www.polisheddex.app/) by [Cammy](https://github.com/caomicc/polisheddex)
-- [Polished Cheats](https://polishedcheats.vercel.app/) by Rev3lation
 - [Polished Crystal Wild Pokémon Browser](https://wawaboopboop.github.io/Polished-Crystal-Wild-Pokemon-Browser/) by [wawa](https://github.com/wawaboopboop/Polished-Crystal-Wild-Pokemon-Browser)
+
+### WIP Auto-Generated Tools
+
+- [Polished Editor](https://polishededitor.vercel.app/) by Rev3lation
+- [Polished Cheats](https://polishedcheats.vercel.app/) by Rev3lation
