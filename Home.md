@@ -17,7 +17,7 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 
 *Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
 
-- ***Read the [release](../releases) page***. As of August 2025, the latest official build is **`v3.1.1`**, tagged as `Latest` on GitHub.
+- ***Read the [release](../releases) page***. As of Sept. 2025, the latest official build is **`v3.1.1`**, tagged as `Latest` on GitHub.
   - `v3.1.1` is fully playable, except for [known issues](#known-issues-in-v311) and a few new side-quest areas.
   - `polishedcrystal-3.1.1.gbc` is the main `regular` version, which includes [[modifications]] on moves, Pokémon, etc.
   - `polishedcrystal-faithful-3.1.1.gbc` is the alternative `faithful` version, which omits some non-canon changes.
@@ -33,14 +33,16 @@ Make sure to read **the official [README](../blob/master/README.md) and [FAQ](..
 
 ### Info for Cheaters
 
-Refer to the [auto-generated tools linked below](#external-links) and read the description carefully. Avoid asking the devs for cheat codes.
+Use the [editor tool linked below](#external-links) (instead of PKHeX). Avoid asking the devs for cheat codes.
 
 The devs have been concerned about false bug reports caused by cheating. Cheat codes overwrite a specific data byte, so using incorrect or outdated ones not only fails to work but also corrupts your game/save:
-- This game's data structure is significantly different from the vanilla's, so vanilla codes are highly likely to cause corruption. For the same reason, PKHeX is incompatible.
-- Due to its active development, the game may often reorganize its data, which outdates codes quickly. Auto-generated databases will help, once they become stable.
+- This game's data structure is significantly different from the vanilla's; so PKHeX is incompatible, and vanilla codes are highly likely to cause corruption.
+- Due to its active development, the game may often reorganize its data, which outdates cheat codes quickly.
 
-For those interested in learning cheating, read the [`.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for). Other viable and steady options include hex-editing within the emulator or cloning the repository to code and create a custom build.
-
+For those interested in more complex cheating:
+- Read the [`.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) to learn how to generate valid cheat codes;
+- Use your emulator's hex editor; or
+- Clone the repository to code and create a custom build.
 
 ### Known Issues in v3.1.1
 *Fixed internally; the fix will go live in `v3.2`*
@@ -65,9 +67,11 @@ For those interested in learning cheating, read the [`.sym` file guide](../blob/
 - The initial six rental Pokémon in Battle Factory may include two or more of the same Pokémon; and
 - Minor graphical glitches: move animation, overworld sprites and weather, etc.
 
+
 ## Pages
 
 Use the sidebar of this wiki. It could be at the bottom on mobile browsers.
+
 
 ## External Links
 
@@ -81,4 +85,4 @@ Some players are working on automating databases and tools for this game. Show t
 ### WIP Auto-Generated Tools
 
 - [Polished Editor](https://polishededitor.vercel.app/) by Rev3lation
-- [Polished Cheats](https://polishedcheats.vercel.app/) by Rev3lation
+<!--- [Polished Cheats](https://polishedcheats.vercel.app/) by Rev3lation-->
