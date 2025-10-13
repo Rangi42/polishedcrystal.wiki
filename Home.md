@@ -1,35 +1,39 @@
-*The major update, **`v3.1`**, is now live! 🎉 It'll take some time for this wiki to get up to date.*
+***`v3.2`** is now live! 🎉 It'll take some time for this wiki to get up to date.*
 
 ## Welcome to the Polished Crystal Wiki!
 
-This is a community-driven wiki for Polished Crystal — by players, for players. Not all information might be entirely up to date by nature; the only fully accurate, fully up-to-date information is the source code in the repository, e.g.:
-- [**`v3.1.1`**](../tree/v3.1.1)
-- [**`master`**](../tree/master) corresponding to `Development Rolling Release`
+This is a community-driven wiki for Polished Crystal — by players, for players.
 
-Make sure to read **the official [README](../blob/master/README.md) and [FAQ](../blob/master/FAQ.md)**; both pages are being updated, though.
+Not all information might be entirely up to date by nature. The only fully accurate, fully up-to-date information is the source code in the [repository][v3.2.0 repo].
+(If a `Development Rolling Release` exists, the `master` branch will track it. Browse the repository with care.)
+
+Make sure to read **the official [README] and [FAQ]**:
 
 > If you have a question about playing Polished Crystal, or think you've found a bug, please read this FAQ first.
 >
-> — Polished Crystal dev team, `FAQ.md`
+> — Polished Crystal dev team, [`FAQ.md`][FAQ]
 
 
 ## General Gameplay Notice
 
-*Main article: [FAQ § Which file do I need to play?](../blob/master/FAQ.md#which-file-do-i-need-to-play)*
+***Read the official [Releases] page carefully***. It also links to the save patcher for upgrading your save files from older versions.
+As of Oct. 2025, the latest official build is **`v3.2.0`**, tagged as `Latest` on GitHub.
 
-- ***Read the [release](../releases) page***. As of Sept. 2025, the latest official build is **`v3.1.1`**, tagged as `Latest` on GitHub.
-  - `v3.1.1` is fully playable, except for [known issues](#known-issues-in-v311) and a few new side-quest areas.
-  - `polishedcrystal-3.1.1.gbc` is the main `regular` version, which includes [[modifications]] on moves, Pokémon, etc.
-  - `polishedcrystal-faithful-3.1.1.gbc` is the alternative `faithful` version, which omits some non-canon changes.
-  - Avoid playing the debug build, `polishedcrystal-debug`, unless you're testing for the devs.
-  - Some emulators' save-state feature is incompatible, particularly with the [[new Pokémon Box|Storage]]. Use an emulator recommended in the release page.
-- The upgrade of your save file from `v3.0.0-beta` or `v3.0.0` (previously called `9bit`) is available by the [Polished Crystal Save Patcher](https://github.com/fellowship-of-the-roms/polished-save-patcher). Back up your save before patching, and follow the patcher's instructions.
-- `v2.2.0`, which was finished in Sept. 2016 (and tagged as such in 2017), is obsolete and out of support; the upgrade of `v2.2.0` saves is unavailable.
-- It's impolite to ask the devs for the estimated time of arrival (ETA); that's a general rule for fan-games, as they don't revolve around schedules or deadlines. Follow the `#development` channel in the Discord server.
+Some additional notes:
+- A few new side quests may only be teased in-game; those areas are works in progress.
+- The game requires accurate emulators shown on [Releases] and [FAQ], particularly because some emulators (and their save-state function) are incompatible with the [[new Pokémon Box|Storage]] and corrupt it.
+- It's impolite to ask the devs for the estimated time of arrival (ETA); that's a general rule for fan-games, as they don't revolve around schedules or deadlines. Follow the `#development` channel in the [Discord] server.
+- About older versions:
+  - `v2.2.0`, finished in Sept. 2016 (and tagged as such in 2017), is obsolete and out of support; the upgrade of `v2.2.0` saves is unavailable.
+  - What was called `9bit` became `v3.0.0`.
+
+### Known Issues
+
+*TBA*
 
 ### Info for Testers
 
-`Development Rolling Release`, built from the `master` branch, exists for the development purpose, not for public playtesting.
+If a `Development Rolling Release` exists, it won't be intended for public playtesting but for the development purpose. Ask the devs about playtesting if you wish to help them.
 
 ### Info for Cheaters
 
@@ -44,31 +48,8 @@ For those interested in more complex cheating:
 - Use your emulator's hex editor; or
 - Clone the repository to code and create a custom build.
 
-### Known Issues in v3.1.1
-*Fixed internally; the fix will go live in `v3.2`*
-- The title screen displays `v3.1.0` instead of `v3.1.1`;
-- The Magikarp size competition at the Lake of Rage is broken, particularly when played in imperial units;
-- When the `Evolve in battle` option is turned on, levelling up in battle may cause weird Ability activations and/or minor graphical glitches;
-- Traded Pokémon gain boosted EXP even if the `Traded Pokémon obey` option is turned on;
-- Bloodmoon Ursaluna can't learn Earth Power;
-- Ursaring is allowed to evolve to Bloodmoon Ursaluna in Murky Swamp (to be replaced by an event-exclusive encounter);
-- Galarian Mr. Mime and Mr. Rime can breed Mime Jr., but Kantonian Mr. Mime can't;
-- Safeguard can't prevent contact-based Abilities or Toxic Spikes;
-- Wonder Trading and Judge Machine may not display Pokédex No. 256+;
-- Eggs obtained from Wonder Trading may require too many steps for hatching;
-- Sending a Pokémon of No. 256+ in Wonder Trading may crash the game, particularly on receiving the Spiky-eared Pichu;
-- Forms related to held items may not switch properly when the item is swapped out with another Pokémon;
-- The registered-as-caught ball icon in wild battles may not apply to cosmetic form variants;
-- The Ghost in Violet Outskirts may be registered as `Seen` in Pokédex even if it remains unidentified;
-- Surf/Flying Pikachu can't be female;
-- Wild Smeargle in the Ruins of Alph may have two Sketch slots;
-- The Sweet Honey's level-manipulation effect is allowed to work on Roaming Pokémon;
-- Completing the Pokédex doesn't upgrade the Trainer Card;
-- The initial six rental Pokémon in Battle Factory may include two or more of the same Pokémon; and
-- Minor graphical glitches: move animation, overworld sprites and weather, etc.
 
-
-## Pages
+## Wiki Pages
 
 Use the sidebar of this wiki. It could be at the bottom on mobile browsers.
 
@@ -86,3 +67,11 @@ Some players are working on automating databases and tools for this game. Show t
 
 - [Polished Editor](https://polishededitor.vercel.app/) by Rev3lation
 <!--- [Polished Cheats](https://polishedcheats.vercel.app/) by Rev3lation-->
+
+[v3.2.0 repo]: https://github.com/Rangi42/polishedcrystal/tree/v3.2.0
+<!-- [master repo]: https://github.com/Rangi42/polishedcrystal -->
+[README]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.0/README.md
+[FAQ]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.0/FAQ.md
+<!-- [FAQ#which-file-do-i-need-to-play]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.0/FAQ.md#which-file-do-i-need-to-play -->
+[Releases]: https://github.com/Rangi42/polishedcrystal/releases
+[Discord]: https://discord.gg/ZK5pqK8
