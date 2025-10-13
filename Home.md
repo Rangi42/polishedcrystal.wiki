@@ -29,7 +29,7 @@ Some additional notes:
 
 ### Known Issues
 
-*TBA*
+- Radio texts may be bugged.
 
 ### Info for Testers
 
