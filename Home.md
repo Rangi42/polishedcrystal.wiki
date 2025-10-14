@@ -29,7 +29,9 @@ Some additional notes:
 
 ### Known Issues
 
-- Radio texts may be bugged.
+- Some come-into-play Abilities may be duped.
+- Hurricane's animation doesn't look like a wind.
+- A few texts may be bugged: Elm; Blaine; Places and People radio.
 
 ### Info for Testers
 
