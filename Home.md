@@ -29,8 +29,11 @@ Some additional notes:
 
 ### Known Issues
 
+- Inver's Pokémon may be bugged.
 - Some come-into-play Abilities may be duped.
+- Damage-dealing moves with a stat-raising effect may fail to trigger the boost when knocking out a non-last opponent.
 - Hurricane's animation doesn't look like a wind.
+- Alolan Dugtrio lacks its back sprites.
 - A few texts may be bugged: Elm; Blaine; Places and People radio.
 
 ### Info for Testers
