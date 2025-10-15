@@ -42,7 +42,7 @@ If a `Development Rolling Release` exists, it won't be intended for public playt
 
 ### Info for Cheaters
 
-Use the [editor tool linked below](#external-links) (instead of PKHeX). Avoid asking the devs for cheat codes.
+Use the [tools linked below](#external-links) (instead of PKHeX). Avoid asking the devs for cheat codes.
 
 The devs have been concerned about false bug reports caused by cheating. Cheat codes overwrite a specific data byte, so using incorrect or outdated ones not only fails to work but also corrupts your game/save:
 - This game's data structure is significantly different from the vanilla's; so PKHeX is incompatible, and vanilla codes are highly likely to cause corruption.
@@ -70,8 +70,9 @@ Some players are working on automating databases and tools for this game. Show t
 
 ### WIP Auto-Generated Tools
 
-- [Polished Editor](https://polishededitor.vercel.app/) by Rev3lation
-<!--- [Polished Cheats](https://polishedcheats.vercel.app/) by Rev3lation-->
+- `v3.1.1` [Polished Editor](https://polishededitor.vercel.app/) by [Rev3lation](https://github.com/KohKaiSern/polishededitor)
+- **`v3.2.0`** [Polished Cheats](https://polishedcheats.vercel.app/) by [Rev3lation](https://github.com/KohKaiSern/polishedcheats)
+
 
 [v3.2.0 repo]: https://github.com/Rangi42/polishedcrystal/tree/v3.2.0
 <!-- [master repo]: https://github.com/Rangi42/polishedcrystal -->
