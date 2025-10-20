@@ -29,12 +29,14 @@ Some additional notes:
 
 ### Known Issues
 
+- Intimidate may trigger twice, overriding opponent Ability activations.
+- Damage-dealing moves with an additional effect may fail to trigger it when knocking out an opponent: e.g. Flame Charge against a non-last opponent; Thief against a wild Pokémon.
 - Inver's Pokémon may be bugged.
-- Some come-into-play Abilities may be duped.
-- Damage-dealing moves with a stat-raising effect may fail to trigger the boost when knocking out a non-last opponent.
 - Hurricane's animation doesn't look like a wind.
-- Alolan Dugtrio lacks its back sprites.
-- A few texts may be bugged: Elm; Blaine; Places and People radio.
+- Alolan Dugtrio lacks its back sprite.
+- A few texts may be bugged: e.g. Elm; Blaine; Places and People radio.
+- Blanche's pronoun may be incorrect.
+- Some Gen. IX learnsets are missing.
 
 ### Info for Testers
 
