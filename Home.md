@@ -31,6 +31,7 @@ Some additional notes:
 
 - Intimidate may trigger twice, overriding opponent Ability activations.
 - Damage-dealing moves with an additional effect may fail to trigger it when knocking out an opponent: e.g. Flame Charge against a non-last opponent; Thief against a wild Pokémon.
+- Residual damage by Toxic may be wrong.
 - Inver's Pokémon may be bugged.
 - Hurricane's animation doesn't look like a wind.
 - Alolan Dugtrio lacks its back sprite.
