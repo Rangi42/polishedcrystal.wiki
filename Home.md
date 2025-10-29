@@ -73,8 +73,7 @@ Some players are working on automating databases and tools for this game. Show t
 
 ### WIP Auto-Generated Tools
 
-- `v3.2.0` [Polished Editor](https://polishededitor.vercel.app/) by [Rev3lation](https://github.com/KohKaiSern/polishededitor)
-- **`v3.2.0`** [Polished Cheats](https://polishedcheats.vercel.app/) by [Rev3lation](https://github.com/KohKaiSern/polishedcheats)
+- **`v3.2.0`** [Polished Editor](https://polishededitor.vercel.app/) by [Rev3lation](https://github.com/KohKaiSern/polishededitor)
 
 
 [v3.2.0 repo]: https://github.com/Rangi42/polishedcrystal/tree/v3.2.0
