@@ -29,6 +29,7 @@ Some additional notes:
 
 ### Known Issues
 
+- Your party lead may affect the gender of wild Pokémon you encounter.
 - Eusine's words and deeds may ignore your progress on the three Beasts.
 - Some Gen. IX learnsets are missing.
 - A few Trainers may have a team of horrible movepools.
