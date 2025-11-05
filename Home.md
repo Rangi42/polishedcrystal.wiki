@@ -4,7 +4,7 @@
 
 This is a community-driven wiki for Polished Crystal — by players, for players.
 
-Not all information might be entirely up to date by nature. The only fully accurate, fully up-to-date information is the source code in the [repository][v3.2.0 repo].
+Not all information might be entirely up to date by nature. The only fully accurate, fully up-to-date information is the source code in the [repository][v3.2.1 repo].
 (If a `Development Rolling Release` exists, the `master` branch will track it. Browse the repository with care.)
 
 Make sure to read **the official [README] and [FAQ]**:
@@ -17,7 +17,7 @@ Make sure to read **the official [README] and [FAQ]**:
 ## General Gameplay Notice
 
 ***Read the official [Releases] page carefully***. It also links to the save patcher for upgrading your save files from older versions.
-As of Oct. 2025, the latest official build is **`v3.2.0`**, tagged as `Latest` on GitHub.
+As of Nov. 2025, the latest official build is **`v3.2.1`**, tagged as `Latest` on GitHub.
 
 Some additional notes:
 - A few new side quests may only be teased in-game; those areas are works in progress.
@@ -29,15 +29,9 @@ Some additional notes:
 
 ### Known Issues
 
-- Intimidate may trigger twice, overriding opponent Ability activations.
-- Damage-dealing moves with an additional effect may fail to trigger it when knocking out an opponent: e.g. Flame Charge against a non-last opponent; Thief against a wild Pokémon.
-- Some secondary damage calculations may be wrong: e.g. Toxic; confusion damage.
-- Inver's Pokémon may be bugged, which may even crash the game.
-- Hurricane's animation doesn't look like a wind.
-- Alolan Dugtrio lacks its back sprite.
-- A few texts may be bugged: e.g. Elm; Blaine; Places and People radio.
-- Blanche's pronoun may be incorrect.
+- Eusine's words and deeds may ignore your progress on the three Beasts.
 - Some Gen. IX learnsets are missing.
+- A few Trainers may have a team of horrible movepools.
 
 ### Info for Testers
 
@@ -73,13 +67,13 @@ Some players are working on automating databases and tools for this game. Show t
 
 ### WIP Auto-Generated Tools
 
-- **`v3.2.0`** [Polished Editor](https://polishededitor.vercel.app/) by [Rev3lation](https://github.com/KohKaiSern/polishededitor)
+- **`v3.2.1`** [Polished Editor](https://polishededitor.vercel.app/) by [Rev3lation](https://github.com/KohKaiSern/polishededitor)
 
 
-[v3.2.0 repo]: https://github.com/Rangi42/polishedcrystal/tree/v3.2.0
+[v3.2.1 repo]: https://github.com/Rangi42/polishedcrystal/tree/v3.2.1
 <!-- [master repo]: https://github.com/Rangi42/polishedcrystal -->
-[README]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.0/README.md
-[FAQ]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.0/FAQ.md
-<!-- [FAQ#which-file-do-i-need-to-play]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.0/FAQ.md#which-file-do-i-need-to-play -->
+[README]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.1/README.md
+[FAQ]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.1/FAQ.md
+<!-- [FAQ#which-file-do-i-need-to-play]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.1/FAQ.md#which-file-do-i-need-to-play -->
 [Releases]: https://github.com/Rangi42/polishedcrystal/releases
 [Discord]: https://discord.gg/ZK5pqK8
