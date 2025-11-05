@@ -1,6 +1,6 @@
 In Polished Crystal, wild Pokémon can sometimes be found holding a common item (`item 1`, 50%) or a rare item (`item 2`, 5%). If a Pokémon has the same item in both held-item slots, the probability will be 55%. `always item 2` is used for the guaranteed held item.
 
-Having a Pokémon leading your party with the Ability Compound Eyes or Super Luck (or, only in the Regular version, holding an Amulet Coin) will increase the odds of finding a held item on a wild Pokémon to 60% and 20% for `item 1` and `item 2`, respectively. Note that Thief will not steal an item if the user is already holding an item.
+Having a Pokémon leading your party with the Ability Compound Eyes or Super Luck (or, only in the Regular version, holding an Amulet Coin) will increase the odds of finding a held item on a wild Pokémon to 60% and 20% for `item 1` and `item 2`, respectively. Note that as of version 3.2.1 Thief and Knock Off will automatically place an item in the bag if the user is already holding an item. Trainers’ items will be returned to them if stolen during a battle.
 
 Super Luck [[Murkrow]] is extremely handy, learning Thief at Lv. 25. It can be found on Route 38 and 39 at night (5%) or by [[Headbutting|Headbutt Trees]] a rare tree on most Routes.
 
