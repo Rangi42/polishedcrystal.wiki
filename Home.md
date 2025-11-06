@@ -33,6 +33,7 @@ Some additional notes:
 - Eusine's words and deeds may ignore your progress on the three Beasts.
 - Some Gen. IX learnsets are missing.
 - A few Trainers may have a team of horrible movepools.
+- The Hyper-Trained icon may appear at a weird place.
 
 ### Info for Testers
 
