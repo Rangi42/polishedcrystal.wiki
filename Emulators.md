@@ -1,17 +1,19 @@
 {{stub}}
 
-Polished Crystal values hardware accuracy; emulators to play it must be good enough.
+Polished Crystal values hardware accuracy. Emulators to play it must be good enough.
+
+*Main article: [FAQ § Which emulator should I use?][faq emu]*
 
 ## Windows
+- Sameboy
 - BGB
   - Game Link supported
-- Sameboy
 - mGBA
 
 ## MacOS
 - Sameboy
 - mGBA
-- Wine + BGB
+- (Wine + BGB)
 
 ## Linux
 - Sameboy
@@ -28,12 +30,12 @@ Core: Sameboy, Gambatte; mGBA
 ## iPhone
 
 ### Sameboy for iOS
-Find the app on the App Store.
+Available on the App Store
 
-It's somewhat annoying that Sameboy for iOS works quite differently:
-- It generates a *real-time* savestate. (`.auto`)
-- It defaults to the savestate of the last played game when launched, and that may even affect the `.sav` immediately.
-  - Whenever you modify a `.gbc` or `.sav` outside the app, you must delete the `.auto`s before launching it.
+Note that it's quite different from the desktop version:
+- It generates a *real-time* savestate (`.auto`);
+- When launched, it defaults to the savestate of the last played game, properly overwriting the `.sav` immediately;
+  - Modifying a `.gbc` or `.sav` file must be done outside the app and must involve removing the `.auto`s;
 - It uses a per-game directory structure like this:
 ```
 Sameboy/
@@ -63,3 +65,5 @@ Sameboy/
 ## DO NOT USE
 - ❌ VisualBoy Advance(-M)
 - ❌ My (Old)Boy!
+
+[faq emu]: https://github.com/Rangi42/polishedcrystal/blob/master/FAQ.md#which-emulator-should-i-use
