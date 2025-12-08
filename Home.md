@@ -4,7 +4,7 @@
 
 This is a community-driven wiki for Polished Crystal — by players, for players.
 
-Not all information might be entirely up to date by nature. The only fully accurate, fully up-to-date information is the source code in the [repository][v3.2.1 repo].
+Not all information might be entirely up to date by nature. The only fully accurate, fully up-to-date information is the source code in the [repository][v3.2.2 repo].
 (If a `Development Rolling Release` exists, the `master` branch will track it. Browse the repository with care.)
 
 Make sure to read **the official [README] and [FAQ]**:
@@ -17,7 +17,7 @@ Make sure to read **the official [README] and [FAQ]**:
 ## General Gameplay Notice
 
 ***Read the official [Releases] page carefully***. It also links to the save patcher for upgrading your save files from older versions.
-As of Nov. 2025, the latest official build is **`v3.2.1`**, tagged as `Latest` on GitHub.
+As of Dec. 2025, the latest official build is **`v3.2.2`**, tagged as `Latest` on GitHub.
 
 Some additional notes:
 - A few new side quests may only be teased in-game; those areas are works in progress.
@@ -29,12 +29,12 @@ Some additional notes:
 
 ### Known Issues
 
-- The Badly Poisoned status deals incorrect damage.
-- Your party lead may affect the gender of wild Pokémon you encounter.
 - Eusine's words and deeds may ignore your progress on the three Beasts.
+- The roaming Beasts fail to play their encounter theme.
 - Some Gen. IX learnsets are missing.
-- A few Trainers may have a team of horrible movepools.
-- The Hyper-Trained icon may appear at a weird place.
+- A few Trainers may have a team of horrible movesets.
+- There are a few corner cases in Mold Breaker.
+- The special-gift Shiny Togepi may max out its PPs in a inconsistent way.
 
 ### Info for Testers
 
@@ -49,7 +49,7 @@ The devs have been concerned about false bug reports caused by cheating. Cheat c
 - Due to its active development, the game may often reorganize its data, which outdates cheat codes quickly.
 
 For those interested in more complex cheating:
-- Read the [`.sym` file guide](../blob/master/FAQ.md#what-are-the-sym-files-for) to learn how to generate valid cheat codes;
+- Read the [`.sym` file guide][sym guide] to learn how to generate valid cheat codes;
 - Use your emulator's hex editor; or
 - Clone the repository to code and create a custom build.
 
@@ -73,10 +73,11 @@ Some players are working on automating databases and tools for this game. Show t
 - **`v3.2.1`** [Polished Editor](https://polishededitor.vercel.app/) by [Rev3lation](https://github.com/KohKaiSern/polishededitor)
 
 
-[v3.2.1 repo]: https://github.com/Rangi42/polishedcrystal/tree/v3.2.1
+[v3.2.2 repo]: https://github.com/Rangi42/polishedcrystal/tree/v3.2.2
 <!-- [master repo]: https://github.com/Rangi42/polishedcrystal -->
-[README]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.1/README.md
-[FAQ]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.1/FAQ.md
-<!-- [FAQ#which-file-do-i-need-to-play]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.1/FAQ.md#which-file-do-i-need-to-play -->
+[README]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.2/README.md
+[FAQ]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.2/FAQ.md
+<!-- [FAQ#which-file-do-i-need-to-play]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.2/FAQ.md#which-file-do-i-need-to-play -->
 [Releases]: https://github.com/Rangi42/polishedcrystal/releases
+[sym guide]: https://github.com/Rangi42/polishedcrystal/blob/v3.2.2/FAQ.md#what-are-the-sym-files-for
 [Discord]: https://discord.gg/ZK5pqK8
