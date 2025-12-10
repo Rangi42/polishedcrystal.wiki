@@ -63,7 +63,7 @@ The replacements apply to both Regular and Faithful, barring Brick Break.
 |   # | Old           | New             |
 |----:|---------------|-----------------|
 |   1 | Pound         | Acrobatics      |
-|   4 | Comet Punch   | Aereal Ace      |
+|   4 | Comet Punch   | Aerial Ace      |
 |   5 | Mega Punch    | Dragon Claw     |
 |  11 | Vice Grip     | X-Scissor       |
 |  12 | Guillotine    | Night Slash     |
