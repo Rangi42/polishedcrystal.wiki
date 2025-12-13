@@ -29,6 +29,7 @@ Some additional notes:
 
 ### Known Issues
 
+- In some corner cases with the full party, receiving Mr. Pokémon's gift crashes.
 - Eusine's words and deeds may ignore your progress on the three Beasts.
 - The roaming Beasts fail to play their encounter theme.
 - Pokémon move learnsets aren't fully updated to Gen. IX+.
