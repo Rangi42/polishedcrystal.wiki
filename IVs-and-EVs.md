@@ -81,7 +81,7 @@ EV grinding won't be necessary in a regular playthrough, but it should be used f
 - **HP:** Surf in the water behind the counter in Cliff Edge Gate to encounter only Wooper and Quagsire.
 - **Attack:** Surf at Route 42 to encounter only Goldeen and Seaking.
 - **Defense:** At night, the grass on Route 45 only has Geodude, Gligar and Graveler encounters.
-- **Special Attack:** Surf at Ilex Forest, Route 35 and Goldenrod Harbor to encounter only Psyduck and Golduck encounters.
+- **Special Attack:** Surf at Ilex Forest, Route 35 and Goldenrod Harbor to encounter only Psyduck and Golduck.
 - **Special Defense:** Surf at either New Bark Town, Cherrygrove City or Olivine Port to encounter only Tentacool and Tentacruel.
 - **Speed:** Surf at Blackthorn City to encounter only Magikarp. Alternatively, spam Old Rod or Good Rod at most towns to encounter only Magikarp and Poliwag.
 
