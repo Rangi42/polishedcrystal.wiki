@@ -19,7 +19,12 @@ Happy breeding!
 - The Everstone for passing Nature, the Power items for the corresponding IVs, and the Destiny Knot for five IVs instead of three are all available.
 - [The Masuda method](https://bulbapedia.bulbagarden.net/wiki/Masuda_method) is also available for Shiny breeding. It's now triggered by a couple of different OTIDs, instead of different languages.\*
   - Since Shininess is [[independent from IVs|IVs and EVs]] as in Gen. III+, parents' Shininess has no impact on their offspring.
-- The [Mirror Herb for Egg Move transfers](https://bulbapedia.bulbagarden.net/wiki/Mirror_Herb#Outside_of_battle) between the parents is applicable, but a transfer now occurs with a 1/256 chance for each step by the player while the parents are left in the Day Care.
+- The [Mirror Herb for Egg Move transfers](https://bulbapedia.bulbagarden.net/wiki/Mirror_Herb#Outside_of_battle) between the parents is applicable, but a transfer now occurs with a 1/256 chance for each step by the player while the parents are left in the Day Care. To transfer egg moves to a Pokémon:
+    1. Ensure you have empty move slots (the move deleter is in Blackthorn City).
+    2. Give the inheritor a Mirror Herb (able to be purchased from Goldenrod Harbor).
+    3. Choose another Pokémon that has the egg move you want to pass. They do not need to be able to breed offspring with the inheritor, so this Pokémon can have any gender or egg group.
+    4. Put both Pokémon in the daycare.
+    5. Each time you take a step there is a 1/256 chance for the move transfer to occur.
 - The Ability Capsule and the Ability Patch are now effective when held by parents, giving a 25% chance of producing Hidden Ability offspring for each parent holding one.
 - After the held-item check above, the female (or non-Ditto) parent now has a 60% chance of passing its Ability, no matter which Ability it is.
 - The Oval Charm now doubles the speed of hatching an Egg as do Flame Body and Magma Armor. While the Abilities don't stack with each other, they do with the Oval Charm.
@@ -52,4 +57,4 @@ If you (have to) decide on manual breeding, here's the traditional method, thoug
 1. Hatch Eggs while speeding it up with Flame Body or Magma Armor
 1. Keep breeding with a 4IV parent and the 6IV Ditto
 
-Props to vanilla breeders for the knowledge.
+Props to vanilla breeders for the knowledge
