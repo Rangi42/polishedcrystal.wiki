@@ -25,7 +25,7 @@ Unlike the main series games, the machine can accept an Egg and return a random 
 ## Unobtainable Species
 
 Wonder Trade *can't* send you:
-- The Legendaries
+- The Legendaries or other Pokémon that are static encounters
 - Unown
 - Eggs for non-Egg deposits
 
