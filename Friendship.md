@@ -47,4 +47,6 @@ From LGPE and Gen. VIII onwards, **Friendship** (commonly referred to as **Happi
 
 ## List of Affection Bonuses
 
-{{stub}}
+* Affection threshold 1 (180-219): 10% to endure attacks
+* Affection threshold 2 (220-254): 15% to endure attacks, 20% to heal a status problem at the end of the turn
+* Affection threshold 3 (255): 20% to endure attacks, 20% to heal a status problem at the end of the turn, 10% to evade attacks, doubled critical hit ratio
