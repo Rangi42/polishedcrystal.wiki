@@ -6,7 +6,7 @@
 - **Move Maniac**: Cianwood, for a Gold Leaf
 - **Move Deleter**: Blackthorn
 - **[[Stats Judge|IVs and EVs#Stats Judge]]**: Goldenrod PCC
-- **[[Day Care|Breeding]]**: R34
+- **[[Day Care|Breeding]]**: Route 34
 - **Bill's Grandpa**: Now at Goldenrod; Evolution Stone rewards for the mission
 - **Name Rater**: Goldenrod
 - **[[Friendship]] Rater**: Goldenrod
